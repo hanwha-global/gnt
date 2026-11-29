@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T12:29+09:00",
+ "updated_at": "2026-11-29T11:33+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -35,6 +35,14 @@
    "label": "미국",
    "items": [
     {
+     "date": "2026-11-28",
+     "time": "17:24",
+     "title": "Gold and silver prices recover, but Fed rate-hike risks persist: Where could prices head in six months? Expert views",
+     "src": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTGpCc2lvMzkzcWxEbG1nN21aSkZQLU1IVDU5QjdoNTZrUjN0OUZwN2hkSGlzdUlIZkRya3RDWXVseDNzckRNdkJLbzdIdWU0dDdSTDFSLUZDcXlJV09ERFdZT1BhaEQ1VHJOODVxNWFadzFkTk5HM1BNRE4xMzFGLVl5S19vSkJDMFFqb2pvUGZCNUtCNDlFd0dRSUktV0dRVUEyNGhqc1BnV2NscTQtWFJCM3poZFpzeXppcDkwMDJiWmR4RHVVNlh1SFF2WHR3TjdMZ2ctSXZ4a1ZZVGFFYzVWckhYbVAzbU0zSXN6eXFPUDY2RnlQQkRkYXFvUWNNTW1yd2VMZU42Tmd1TUHSAZMCQVVfeXFMTmxma3NtNUU4Q2VVZmdKOUhyNUpLVFNCaHV6U2dEQmtKc25rT2pvOV96aTlDWlg5dHZPVlZfcENVWGh2YzdjSWpXZVJZcXFaOVJQaW9EMlVYNVpNZFhSWm5IYUlmc0t6QW1OSmJ1aUNkWE9scFpnc24wTG5NZGh6a3B3a2RjcWNpSFBONE5fa3U5bVJLRjVkWVptZ09wbDZacVJUNHBRRmxHOVlnWGZFcEl0SjlGMTNEZEU3UFNaemFSaXM3TGxFZzZrcExQdmR5Yjd0aXhEdG5wd3UxVnlDeU9oYWEwQl9uZWRRWUZYZVdqWlU2bHBra0xpMWs3YVNhVlhwR1ROVTgtOThCNDN3aU45TWc?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-11-27",
      "time": "17:13",
      "title": "Gold price forecast: Fed rate hike in December may limit recovery to ₹1.30 lakh per 10 grams by 2026-end, says expert",
@@ -49,20 +57,20 @@
      "src": "미주조선일보",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ObWdvT3JocXRQak1qOWJMb092WjNkbm5reE1ONENCT2RXTHhBYVJtRXlqMWFyR29uSncxYVRxQi1jOVpEd0JaQXprTDQwemtjd2RFeGt0UVFtWnhuRFRiNFpzQVlWbGg4UW9pb2g5UlhYeENhdXc?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-11-26",
-     "time": "14:35",
-     "title": "Korean treasury yields fall across the board ahead of BOK rate decision",
-     "src": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jT2piN2YzQ3doTUdEckRfQmptb1c2Ym5pLWNjVXFqTWY5VVMyckt4SndYT1RUVEtBN1lXSzRMa3BCOVJRSjMyWHg1MTdkZnBhTU4yUXA3Yw?oc=5",
-     "priority": false
     }
    ]
   },
   "ID": {
    "label": "인도네시아",
    "items": [
+    {
+     "date": "2026-11-28",
+     "time": "22:53",
+     "title": "JCI Rallies 3.73% as MSCI Reform Hopes Lift Indonesia Stocks",
+     "src": "Jakarta Globe",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUU5LVE9JTGtjb2MwV0gyLTkwWkotTk9xcWNGaTJzWEZyQ2xEejdEQTRJUVNaQXp4Nm1oSC1OdmdZZXJ5emVDdWQ1N2ktMS1rZDFzeEZhYkpKTGk5TEtuYVM3V2JEaS1qbzU4bThnbG8tNHk5eVNReUhuS1dQelBNRjB6ODFCRFRkVFJNSTVWRzNMOWZVQ3c?oc=5",
+     "priority": true
+    },
     {
      "date": "2026-11-27",
      "time": "15:59",
@@ -76,15 +84,7 @@
      "time": "18:23",
      "title": "Rupiah hits new low as dollar strengthens, MSCI fears mount",
      "src": "The Jakarta Post",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmlkekhNR1hLc2ZwUThpelFxRHNJOXdvc1N0NmJFRm8yV0hkUzZHR0gwS1hGUUc5ZTczaFFhMHByR3ViRC1VY2MzSWstckVBNmZPV18wQmhLZ0dZU0hMS3AyTDhGSDBKVTFQM09OZW5kcS1Wd2QzUGJTdTh1dDF6bHBjTS1FdmhpZFZiamZobnBkZ1dMUWdBeVVoNldYNE1DaWZGNUJiQUw5MnFJU3c?oc=5",
-     "priority": true
-    },
-    {
-     "date": "2026-11-26",
-     "time": "17:36",
-     "title": "Rupiah Sinks to Record Low of Rp 18,400 Amid MSCI Concerns",
-     "src": "Jakarta Globe",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0FPQW55TjIyYXhpV1h6aUJXbS02c0NCTXZnbzR1b3V3TVgzX000YU1iQUpobFNVeFMtYmpFUnNWR21OaWRPVlRjbE1CTWdnd2RrbXVPTUZaLW9OMXJNT3RvQXNiYVNlUFpLRFVOaHlZd3VxS0JCRmREM0R6RWU4b2ZZQk9GWkx6OVAwWlc1MmlyU3lz?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbDFvTTlmLVRweXc1d3lOOElVZ1pyWHhRak5wRms5OTl3MUNmOU1jTzFKMnpqTkVfMGdxSmRDb0ZNRlZ6UnFsRHN4SzgteTF4SFk2OURWMkxaaTYtVHNLSGdmdTg5SWRodTJXd2ctOVBrTkt3amtHaE9ldEt2N3lQTGlPOU41bUoxTmpXUHFYRWN5c01CdTRYRnNabmFPeXlLWVhfc1ZBSmxqUGNsQXJhZGJEX0k2QzdZT3FQNks1OTRTc05zd1RKYUpyYkQwM0dUaDktbnNSWGI0MXVHeVhyNURGemJvRkU?oc=5",
      "priority": true
     }
    ]
@@ -122,14 +122,6 @@
    "label": "일본",
    "items": [
     {
-     "date": "2026-10-29",
-     "time": "17:53",
-     "title": "Nikkei Climbs 1.1% as Advantest Profit Upgrade Powers Tokyo Chip Rally Ahead of Bank of Japan Rate Decision",
-     "src": "International Business Times Australia",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGJDV2FMT0hPME92RFFVZG1TYmRSeVNOWkwwb0RsUjVQTVBLaWg2YVhvc3VnZGxUMks3SWNqVV85WXo0YWFnc25Bd2RwQnFXc3c1a0MyeXBIYy1NbXhub09MMlpBblhuYVJaYllXa2U5S0RYczdYeUROM0RGOF9RYkVzam5FZw?oc=5",
-     "priority": true
-    },
-    {
      "date": "2026-11-27",
      "time": "13:18",
      "title": "Japan’s Nikkei rises, set for weekly gains as AI stocks rebound",
@@ -143,6 +135,14 @@
      "title": "Tokyo’s faster pace of inflation backs case for Bank of Japan rate hike",
      "src": "The Straits Times",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTlJMSWZnYjhwT1VBb0JIZ3IyS0VuOS1yUHNTdGJrSVlra2ZHQ1R0Tmx1WXhtdWoyV3RZN3B0bkY4cmlRc2RIRnVaRDRxUjRtZmpGNnhQbXVPUlVBampVTGFYOXRMd2Fja3A3aE1iYjIta2gtRXFXQjJXMVZ4S280TFhiYWdrNmg1ekZCMzZuOFY5VUdhX3c3TTZkU2FCdGlUN2w4MDhwLTd6VEtO?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-11-27",
+     "time": "09:55",
+     "title": "Tokyo’s Faster Pace of Inflation Backs Case for BOJ Rate Hike",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcC1BOTk5RDl4MEhDRXl4a1J6VktNMlVWWWx4WnZoMzdEdHRfM1hoS2RmZWdfUFNzMk9JVlBJYTAxMzRMdzlPMXE5WHZUaHg5TVhYUWlhTlI4blpWazdfTG9nTjhnbGVrM3FWMjF2YjhhZG56SWtid0Z6YmFWMkJlejNwdzU1cnVJTl9jZm1aV2g3M0lXVnRtWENUVDJZLVdQNThfRDZTdE1VSmtWd29ibC1TZw?oc=5",
      "priority": false
     }
    ]
@@ -217,19 +217,19 @@
      "priority": true
     },
     {
-     "date": "2026-11-27",
-     "time": "20:54",
-     "title": "India bonds slump as oil spike adds to RBI hike bets",
+     "date": "2026-11-28",
+     "time": "15:13",
+     "title": "Bond market to stay cautious ahead of RBI policy: Equirus",
      "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVml4aE42alZNUlplVVdBTU9LRm5NelBvd1lQMjI4eEZwaU5oWGR2N21WSWdPV3gzN29qWDktMjF0UTZuZkVDSjFpcnVldGRZSzRqekRqb3NIeVVSUmpPa21YbmtXUWgxcUNhTENiM1lnR1ZVVzhUMXRaWDdNTUlYa3ZYem9XOVExVDdhRlFLRlZMd3Nsa0VJak9acDNMLUZqVVBUU1BCVHU4TGxKUzNHZmJ6QXFVMDJXYjdWT2FIQ1ZfX0ZPSEdnMtIBwgFBVV95cUxPU19tcXdOWHdGaDZxR2ZKbG9feEhTYi1QQnoyNnl5ZWpTYUNHV2l3ZHRlOU1jWVlxQkRSLWRNLTVxcjBCREZqZzNkNDVQQzdZTWpaMTdHREx2X2dPeXg0eVpNVnJlUExheG9kVk9SR2pSTnI0S1ZuTElXMHRHUElaS0NUOGp3T2J5ZkdpYU5vdzkwRGU3M1ZSV3NmZUR6UDVIU0dvSXBEMldQOXk1eEplN1hQYVpzbnhsTVRMOFJyUkVLZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekE0N0R5VVRYN2cyUlFITmtGOXVRY2o0dVdfRWlGd3J6LWx3blAyc3lSTjFtcExfVGZHLXpfU0NOamd6UG9BZTcxaWg0OEZGMEE2aVRXUEdxQ1hVRnhWNmxpS19NX1J1YkRGN25sZmR3Q1lveXBLM0pvUy03ZGwtMTVNTXdmTXJjdl8ySXdWcWtQMHhnZmxTbWQ5Vy1aTGdFTWlwdGk2QzJuWUNiX3FuTVZvYVdrTm14TGJpS1g5VFFfNURxSHExOWdkVi0wd9IBxwFBVV95cUxQQ1dCYXdlbk1HWGpMWHhLSEgwNUZheDMyMFhuNzREbUwzQTdkQk9MaFF6NHlvRVNpNENKYmZjSExFb2dORU84RTY3NUVuTlJuSmtLMTNreG4zZ3dGanhybnBnQnFzeGd0dWFPRHVrMlVjR2R4X1dvb3ZrajZ4NFZGT2ZhT21PejY1bmtadG9OU0Rfa3AyMjROelNxdGVkZzBHXzBTMnA0Q29GVkhBOVdHM1NvekdjVWJHNC1hQlplQXF2MFNaVWZB?oc=5",
      "priority": false
     },
     {
      "date": "2026-11-27",
-     "time": "20:20",
-     "title": "Nomura raises December RBI rate hike call to 50 bps, BoB sticks to 25 bps",
-     "src": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnZZbG5SYmZfSEM5TGt1Um5YTEVBU1p2SXQxQ0xsc0NLeTVsOTV0YzAtRFFvdlc4R0hxdmVqUVlTVHpRbU1lRmtPeXNpcmZCZzB3eG1iSndzWjZHbVg5c08tWjVyZTNvbFBkVEk5dnI3SFVzSTl2RG5udTVxeC1UWklRMWJ3cElQMVhCbjMwWXlva2lIanhxY3Q5VEp0NWM1V20zQ1FRdnhma0NfNGRnNFJsOEstaWd1VEpQbl9DZW94elhrY0hVZ1I3NWJYV0hUWDlvSnZR0gHbAUFVX3lxTE9SeG9HdVotdnBDMm9WN2Z1MVpSV1VSckJfMlJ6eXJUUUdHZEdGYUY2cTlCVEt6VHc4THEybUgxakswbU1udVdUZGN4cVFoQ1VZb2VoRW41cUVqa2RZaUZLZ0ZBakxncFJmLW1FSF9XX094UFc4bjh5WWdzZ1VBai1DemtIMHF5dGlwQjZ0a3I5RkU3NWtFS2hNQjBmaU1TTUczOGphTWNYSHJxVW8tazlVSEpCOWFQUTJBQUVEMmRXb2tOM1FWUTNMeklMUUoxVGVTNElyc19hX0dtZw?oc=5",
+     "time": "20:54",
+     "title": "India bonds slump as oil spike adds to RBI hike bets",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTmtodFliU0VMVFZKNGNnSTJrTHVvZkNzRjlqVGRhbzhnZ2ZLa3pFNkhVTC0yMDd4MTctRnNhOHdEZC1DMFl4QzFfbGVwX0FVWkp0TmhsOUpmVkE5SVRsWWlVVnoxbG1kOHM1TVZNdXNFUjhtWkhGazUtOUtQc1pJcHprTHJybmU4SWdYb2tuejRUX3picXc5RUNuck54azhKNjVjRndLellvNTVBYzFrRHNoZDJtc3cwQ2t1bdIBwgFBVV95cUxPU19tcXdOWHdGaDZxR2ZKbG9feEhTYi1QQnoyNnl5ZWpTYUNHV2l3ZHRlOU1jWVlxQkRSLWRNLTVxcjBCREZqZzNkNDVQQzdZTWpaMTdHREx2X2dPeXg0eVpNVnJlUExheG9kVk9SR2pSTnI0S1ZuTElXMHRHUElaS0NUOGp3T2J5ZkdpYU5vdzkwRGU3M1ZSV3NmZUR6UDVIU0dvSXBEMldQOXk1eEplN1hQYVpzbnhsTVRMOFJyUkVLZw?oc=5",
      "priority": false
     }
    ]
