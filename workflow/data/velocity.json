@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T03:51:18+00:00",
+ "updated_at": "2026-11-29T02:58:32+00:00",
  "brokercheck": {
   "crd": "126588",
   "name": "VELOCITY CLEARING, LLC",
@@ -60,7 +60,7 @@
     "position": "CO PRESIDENT"
    }
   ],
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "sros": [
    {
     "name": "FINRA",
@@ -280,7 +280,7 @@
     "auto": false
    }
   ],
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "former_names": [
    {
     "name": "QUANTEX CLEARING, LLC",
@@ -719,7 +719,7 @@
  },
  "dart": {
   "corp_code": "00113058",
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "unit": "백만원",
   "periods": [
    {
@@ -1077,8 +1077,8 @@
   {
    "date": "2026-10-21",
    "title": "Velocity Clearing bolsters Global Markets leadership",
-   "src": "Asset Servicing Times",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlhUTGludHAxMHFINVNGTGJGbzMwTzlma1VLVTZLdVgzMEt3ZHg3QkRwYTVneE1ENTVmOWM2RGp4N3Qwd1lOYmMwenBYdWxxU2RsSTlzdnRqaVc4Z19seHJQZVJHVmREdXBUR1JjT0stMWtaa1lVWnlTXzlDdjRlUnJza3JBb29Wd2FtWV9aUGJuTDNtbUU3Zg?oc=5",
+   "src": "Securities Finance Times",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXpDZ2ZBVEpJakdfYjczV01TellRakh1SVlRM3Zxbi1MVVdZVUhydTVwSnBuOHJ2Q08wVjJPcU9ZbWJhS1k3NmRGdjRYcFVLMHZWcFpDVGlsem9idG9fT1VXMU9KeDdIUGtYdDgtektuNTZTZmZ3dTdjcWtqM05XTmNETG8xZzV3S1ZYVVczQ3dhRkt3bnlidlc2RTNOcHMzQTNv?oc=5",
    "lang": "en"
   },
   {
@@ -1124,6 +1124,8 @@
    "lang": "en"
   }
  ],
- "news_checked": "2026-11-28",
- "errors": []
+ "news_checked": "2026-11-29",
+ "errors": [
+  "누리집: 재무상태표 PDF 링크 없음(이전 값 유지)"
+ ]
 }
