@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T03:41:14+00:00",
+ "updated": "2026-11-29T02:46:26+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -63,13 +63,47 @@
    "info.gov.hk"
   ]
  },
- "errors": [
-  "KR: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-11-27",
+   "auto_checked": "2026-11-29",
    "items": [
+    {
+     "date": "2026-11-28",
+     "title": "26년 제1차 ｢가상자산위원회｣ 개최",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXZWYkJCLVBYVVJwRC02Y0I0Q01VT09HMVpzSDVRQnUxdnd0dFVfM21IS05LZWhiUDBzbXVKRkRYdG11YVB4a2ZDbkxld1oyV2ZwWXhlZ3A0YTd4cHB2M0dHRFh3VWxaNjUzbkp3NWdXM1ZFUEN0YXlNcmR3MG9yeW9zcnYyS3RaZkJnX3pTSHVFbjBpTG8zZ0NoYVAyMWhpS0FpTEhR?oc=5",
+     "src": "금융위원회",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "title": "\"디지털자산플랫폼운영자의 주식 소유 제한 예외와 관련하여 구체적 사항은 정해진 바 없습니다\" - 11.27일, 한국경제, 서울경제, 머니투데이 기사에 대한 정부입장 설명",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWmdiYzd6UlZmLVBEOU5oaEhOZVd0RkZGMXpjcE5IYUhNekF4SXVLV1M1UzdUQ1F1Q3dMVmdqOW5NaXVIVDRMSm1wYlRVeVFlQ19VazdWbmRJQmVUTUNwOEJyV1k5cm5VVTR3S3RjblNON21rWDI4X3BDU09vSHNsQjNBVGhXZTQ3RGZFbnJPWQ?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-11-27",
+     "title": "“디지털자산플랫폼운영자의 주식 소유 제한 예외와 관련하여 구체적 사항은 정해진 바 없습니",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcmVaaHREWktRdm9DZDZwemE2cXZ2bW1tcWkwQ3Fvd2Via0F3eWgtUWxJUGZicHZ5cGd3akVqcXRJQUFrMU5RWlpOdFJ6SktWeTF1ajRTTWZKSkRaUzJVaEZCdTNoMzJRMFZHOWMwUzA4XzhLNEZMQjZheXlLVTY5ZGs1aVJMQ1RrV2pIdHdB?oc=5",
+     "src": "금융위원회",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-11-26",
+     "title": "불법 가상자산 취급업자(특금법상 미신고 가상자산사업자)에 대한 수사의뢰(DAXA, 3건) 및 접속차단(2건) 요청",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVWY3MlozTS1ZRVB2ZlM3MmRpUUxDN21wOTBLR1cxRGotcjdGRXFKdG9qME53RHAtZXJScmk5eXR6VGVtb0hMTkh2Zks5bUZvZGJ0Y1lTSXlRT1JLNjNLNE9QZ3lRZUpxeFZOMDZHZE0tc2V2bTltd2dyOE02WGFhNDA4TmZaSmxDTWpEdW1Vbw?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "vasp"
+     ]
+    },
     {
      "date": "2026-11-25",
      "title": "스테이블코인, 은행 과반 지분 컨소시엄부터 발행 허용 추진",
@@ -113,15 +147,6 @@
      "src": "대한민국 정책브리핑",
      "topics": [
       "vasp"
-     ]
-    },
-    {
-     "date": "2026-11-13",
-     "title": "26년 제1차 ｢가상자산위원회｣ 개최",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSGUxRkl0VlVVbm1PcFBuc0tVTkhzMHBfLUJEYnU0QTl6T05pc3lOaHpFZFBmZ3FwTnl5dlFpMUZMUjRmeWpMa2tUS2szQ3VVSjc0Q1RRR1RVNjRiNF9KZkxEU0ZiUDVmZk1OeG9aTzVLdzNqRXVPZk5KTmxyLU9HTjRESnRFSzVreUt3NmxoYkNVSHZaR1AwTkJ6ZlpRZ0pJTF9vMlNR?oc=5",
-     "src": "금융위원회",
-     "topics": [
-      "general"
      ]
     },
     {
@@ -220,15 +245,6 @@
      "date": "2026-11-01",
      "title": "글로벌 해킹 위협에 대비한 국내 가상자산사업자의 사고대응력 제고를 위해 긴밀하고 신속하게 대응해 나가겠습니다.",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcDZtMDcwbDZlNjN5LWE0NG1rWlE0emNNa0JNdDRxS2l4bTNhUndwbnNSaU04VFZpaFNZWVdqOGdWYjRZUzJUTEg2MFBTbFQwa0NvdFdvcnBxaTJBMl9jR0R0TUNTYk1MNERmcGp5bFFKZFVVcWtRNGMwMXhlZ3hPdW9HS0lQcFhHSjM3bA?oc=5",
-     "src": "대한민국 정책브리핑",
-     "topics": [
-      "vasp"
-     ]
-    },
-    {
-     "date": "2026-10-30",
-     "title": "불법 가상자산 취급업자(특금법상 미신고 가상자산사업자)에 대한 수사의뢰(DAXA, 3건) 및 접속차단(2건) 요청",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53YkFFR1c0dkJ3aWdGMjdXOG9nd19UMm1wdW1KZTZNbGh3UVlLUGZVWEVRSjh3dzVHVllmeVNRbDNBaU4xMmpUeXVmcTU2Z3pxSjg5Mmc4b0YyVU4zeFdnUGpBRDdJeTNNRjd0a3JsTnNIQ1c4?oc=5",
      "src": "대한민국 정책브리핑",
      "topics": [
       "vasp"
@@ -410,8 +426,17 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-11-28",
+   "auto_checked": "2026-11-29",
    "items": [
+    {
+     "date": "2026-11-27",
+     "title": "Digital Token Identifier Foundation, Rowan Varrall - FR-2026-0033-01-C56",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tdzlmLWxTY2ZORmVOSmEtOVpUM0llWE5hZXUzRnFtSUtocDAwNzl2Z2p6eTN2Y2J0ZDVPU3gwTWVsQzJwaEVMNzJEN0tyc0FWNVVrYnBEOFU2bGpRdEJCNmdmM2lZUWVxUkJtN09DNjZTS0dGRUNiR2s0NFZ2X2c?oc=5",
+     "src": "Federal Reserve (.gov)",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-11-23",
      "title": "CFTC Staff Issues Advisory Concerning the Use of Crypto Assets to Satisfy Financial Resources Requirements",
@@ -506,15 +531,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-11-28",
+   "auto_checked": "2026-11-29",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-11-28",
+   "auto_checked": "2026-11-29",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-11-28",
+   "auto_checked": "2026-11-29",
    "items": [
     {
      "date": "2026-11-19",
@@ -564,7 +589,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-11-28",
+   "auto_checked": "2026-11-29",
    "items": [
     {
      "date": "2026-11-12",
@@ -578,7 +603,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-11-28",
+   "auto_checked": "2026-11-29",
    "items": [
     {
      "date": "2026-10-28",
@@ -592,7 +617,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-11-28",
+   "auto_checked": "2026-11-29",
    "items": [
     {
      "date": "2026-11-26",
@@ -723,8 +748,26 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-11-28",
+   "auto_checked": "2026-11-29",
    "items": [
+    {
+     "date": "2026-11-27",
+     "title": "INTERNATIONAL DIGITAL ASSET ASSOCIATION",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmxmaWhsVDgwQktjUGRiUC1MQWVybXVqWEZxM1c0RktYTHFCYW1vRkxmY2Nna1dqSWNtdHI1bHQ4cDgzQVhoemUzMTVfcWlqYlpTbVRBUlBOakxSMmRDbDIxbmRWUHhwMHBsYW5aSWJxdm12QThqTzZ4WE9DX3NDNEFRUlludGM?oc=5",
+     "src": "Find and update company information",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "title": "Visual design of automatic access control system tokens: a user guide",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQN3pYMFZLYnlFRHFjYW5Cbkt1b1hzcnNvUmhwUEVqVTI2UnNqblYxT2RCaE50S2FvRXQ3S3pmUHU5TWJXS0x6MUs3c1BGZm9uMGluRGtad21tQjl6TXJ0c1dubk94bzVKejh3blJ5LWh2dTdVWnJ2MEVVTjBVZndURlZacDh3ckY5dVFpcjlVNGZGMHljVFh5TE5yWDJuUVFjM203X3plOWtuandTOU8teTkwNjhCSXo4c1RFZExXOW1UMFZUbFlGbU9ILXJTN2NNSDM1YVk4S2lCSUNHUFFNSjJiMENveHExdnhYZXlsSjR0NHBWNVhDRA?oc=5",
+     "src": "National Protective Security Authority | NPSA",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-11-22",
      "title": "The Financial Services and Markets Act 2000 (Cryptoassets) (Miscellaneous Amendments) Regulations 2026",
@@ -890,7 +933,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-11-28",
+   "auto_checked": "2026-11-29",
    "items": [
     {
      "date": "2026-11-26",
