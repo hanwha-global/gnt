@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "note": "중앙은행 공식 일정 페이지를 매일 자동으로 읽는다. '보조'는 공식 페이지를 읽지 못해 공표 일정을 옮겨 적은 목록. 결과는 정책금리 월말 값 변화로 자동 표시.",
  "banks": {
   "US": {
    "source": "공식",
-   "count": 10,
+   "count": 9,
    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   "EU": {
    "source": "공식",
-   "count": 10,
+   "count": 9,
    "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
   },
   "UK": {
@@ -19,7 +19,7 @@
   },
   "JP": {
    "source": "공식",
-   "count": 9,
+   "count": 8,
    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
   },
   "CA": {
@@ -49,27 +49,6 @@
   }
  },
  "events": [
-  {
-   "date": "2026-10-29",
-   "bank": "EU",
-   "name": "ECB",
-   "note": "10/28~29",
-   "source": "보조"
-  },
-  {
-   "date": "2026-10-29",
-   "bank": "US",
-   "name": "미국 FOMC",
-   "note": "10/27~28",
-   "source": "공식"
-  },
-  {
-   "date": "2026-10-30",
-   "bank": "JP",
-   "name": "일본 BOJ",
-   "note": "10/29~30",
-   "source": "공식"
-  },
   {
    "date": "2026-11-05",
    "bank": "UK",
