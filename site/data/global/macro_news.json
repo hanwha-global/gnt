@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T14:17+09:00",
+ "updated_at": "2026-11-30T23:04+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -36,6 +36,14 @@
    "items": [
     {
      "date": "2026-11-30",
+     "time": "19:16",
+     "title": "Treasury yields mixed on final November trading day as markets await jobs data",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxUG1KVlh2UkduSjB5X0oxX1BkeUVibXota292a2FDY1Q3aEYtM3RFQkxCRkVvcHNaWmNZNlM2aWp0ZzRxSHFianBiY1h4WlMwaXc5UnhtZUZ5T0l4U1RzdjNkWnRTNGNZUWNTcXRxd9IBdEFVX3lxTE0tXy13MV9RR1RzUTJQN1lwbUh4eWxKT3lWdW5FaGYzNVhMNEZPb0FFYnlxOHhpSTdXbGNXNVY3djVoNjUwbU1FNy1RUkFzY3NDTVhQeEk5X0dfVXgxaGppa2htX2xZZzc5MTAxQTItd0d1bHE1?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-11-30",
      "time": "08:15",
      "title": "“고용 탄탄, 물가는 여전”…연준, 12월 기준금리 인상 무게｜Global Money Club",
      "src": "중앙일보",
@@ -48,14 +56,6 @@
      "title": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각",
      "src": "이데일리",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXRnT0xXN2c2MURtdGZ1LURXMGRHcnIxYnFtX2IzeGVBSW5ZRklnOWtnNEY0eXZjSF91NV9zYldHd2RJVGtoT2VOMGlYajdfZmVJcmJZOE1WNFEtV3ZEUlFiRklwcDlDR1k3Rk1hQllCaUI2QWVlbTBIZHdqMTJJVA?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-11-30",
-     "time": "07:42",
-     "title": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\"",
-     "src": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aMlFfUVhGUEd1VjV1RjE0NDZMdTdRVHQwMndGbVFKNmVRVFM3UXBpOEw0aHVPeGcxb0RQOUJQSUJUUTA4akhoY0JMQW8zWVlON2lsTzlNbXlWVkhrdmZ6TjhIWXdtX29wbk42bWo1dng?oc=5",
      "priority": false
     }
    ]
@@ -93,19 +93,27 @@
    "label": "베트남",
    "items": [
     {
+     "date": "2026-11-30",
+     "time": "17:58",
+     "title": "KB Securities Vietnam: Additional U.S. Tariffs on Vietnam Likely to Be Set at 20%",
+     "src": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scWJ0VXJjU1AyMTh2ZDVoSU9OUnFYRWFZTnA5RFRXanpHOXd0c0U4SzlFQWZIUmpubGZiSzBFcVlhbXViZklMMUpKb1RtaDdBakozaVVCTzY?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-11-30",
+     "time": "17:58",
+     "title": "KB증권 베트남 \"미국의 대베트남 추가 관세, 실제 적용 수준은 20% 가능성 높아\"",
+     "src": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ucXh6UTZ2WjZGYnMxVUZiN3VxMXhiM2ZaS3NQcDZWT3ZDMFdneGwyejJEYmpJbUJxelI2WDNaLS1xV2g4VG8wWXlMbmhTSXFyZzcwdW1uSENRQQ?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-11-28",
      "time": "08:41",
      "title": "베트남 증시 2030년 시총 GDP 120% 육성…자본시장 대전환",
      "src": "글로벌이코노믹",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPangyYlRnU0hHYzVMczBXQjdhZVdCNThfOFVEWVRHMFNLQUlsREdoVWRPQmtIRnRDYk5kcXA1ek1SUlZucFhDM2xNR2RFR3VuREE5d2RId0VEVE8yX0I4UTczZnBXdENxbVpmb3pQTXhKQnR0NVBzVUM4U3g3ZG1MM2NpTDA0S24x?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-11-27",
-     "time": "07:45",
-     "title": "NH투자증권 “베트남 증시 관세 우려 과도…무역협상 진전 시 반등 기대”",
-     "src": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZdlA0aUVsZ3B0RGRrdzVPOC1XcHBfZEhCMldYOFlLUm9LRzhaY3FocFhmU2Z6ckhpYzhCOGgtdUdkcG0tcGdXUE9RVHFvM2VldXJfWQ?oc=5",
      "priority": false
     }
    ]
@@ -115,26 +123,26 @@
    "items": [
     {
      "date": "2026-11-30",
-     "time": "12:20",
-     "title": "Bank of Japan chief signals strong chance of December rate hike",
-     "src": "Nikkei Asia",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeHB5aGxWdmtNeTF2V0FYYXd4czhFNTh6YmlsQ1NPY1VQY29ldkQ1RFJ5blF3emh0SENLX1lFOVVsdE1XeEphaGNOakdzWk92UFk3cEMyaDdzNmdiR1k0NVNmVzE5QVZVY2p5R19ETUxyQ3dNQWdSVTFiWm1lRVpWbE5HODUySDQtV0xJbHN4Z0s5WjVMWmlkRzZUVGRnODllUlRIS2ttNzJoaGowSEE?oc=5",
+     "time": "18:08",
+     "title": "Nikkei 225 Reclaims 60,000 As Chip Stocks Rally And Kioxia Soars 12%, Shrugging Off Hawkish Bank Of Japan Talk",
+     "src": "International Business Times Australia",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVhZVVJUaDRCdWx4X1c3OVdPZVc3Nzdudm00QXh0eGU1ZnQtSzJkM192b090VnBnendDaGJPR0VwUE9UdTY4UHNOSVlnNWdJWmpMeHFCd2FEZjEtQmZmRTAxdTVhQWJOdUJzdXVVR1owNEdhY1llbkVUUGhqWkVLR2ROZ3VybEFpMlJ5eQ?oc=5",
      "priority": false
     },
     {
      "date": "2026-11-30",
-     "time": "12:07",
+     "time": "15:18",
      "title": "BOJ’s Ueda Gives Speech That Reinforces December Rate Hike View",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWp6RWVzZlJDcjQzVUtDcm1jVnZGMVoyUUFqakxNbFc5OTJXMW9IZmxYMHA2OVNfakpuMkR5VGsxMDFMWHVQcXBCMmRMOHhLZTUzVktvOE1BckduSHlpandkWHdfc1d5U1pRUk9tdTN4YWxwSnMtcEdiUXJiOGpkOG1TdVM0M252QkdqZ0ZiM1NfWmFic1lveWJlTnNNdXJocG5KeEN6c051NmtFMXlZV29FTEs?oc=5",
      "priority": false
     },
     {
      "date": "2026-11-30",
-     "time": "10:37",
-     "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmR2JGclVQUFFIWVlOYTFZWHh0c2JPaTFuV3FlcFB5RXZ3T3B0TlQ2dm9jVWlLc0daeXp3RXJhNUVMTVl1WDlYeC1KRGtwa0o4NjNSS1hZaUVQbkZPcGRvamhCbldpWkVCd0ZTV3BLZXpHS2xNUlHSAXtBVV95cUxOSG9Ib05Tam93eTJ0dVgzWEtYVl9vWEpOUDVsYlJyd1ZheHRNRHJSSlFsODVHZGR5NUppMm12NTZ3eFJtM3prMlVuOVRmUDBULWkwa3Z5OEtoUVpsMkVVb01Gb3lOVzJUbFpkLUFXUy1KTzdFRl9tdWtCMHc?oc=5",
+     "time": "12:55",
+     "title": "Bank of Japan chief signals strong chance of December rate hike",
+     "src": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX1h5cnNUUExUUDlfa0l4OElOeEtUQ05sRTg2RkczNUsxUy1hYmxwUWEzM1FxS0VSTTVZT1p4SXJEZ1h4OEZMRmJ2X0IzX2FKbnpuVWJzcFV4NG0xV1ZIRkdENW95alBEdVhiYXBnVklOVnFmNnlremVHV05HdjVvOF9KcUVDRVJYMldvd21Ta2lST0VXRlh0SkNxZXV2RVRrUlFj?oc=5",
      "priority": false
     }
    ]
@@ -143,27 +151,27 @@
    "label": "중국·홍콩",
    "items": [
     {
+     "date": "2026-11-30",
+     "time": "16:11",
+     "title": "Chinese banks to cut rate on interbank demand deposits: Reuters",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWl9ZRHgxZVRtRlhBeE9xMHNKRS1KRGxMRE90cms0X0xPeEZUY1l1WWhxclJTUEJabFN2UDFVU2NySjNHbi1vVy02WlQzS0JORElVaWxBZ0otLTlOcU5fWDU5RmpnWkV0MVhhY0tFMjZ0VFpycl9TNE96WlNQN0pxaTNXbFVZV18wOW5ranJR0gGOAUFVX3lxTE5aX1lEeDFlVG1GWEF4T3Ewc0pFLUpEbExET3RyazRfTE94RlRjWXVZaHFyUlNQQlpsU3ZQMVVTY3JKM0duLW9XLTZaVDNLQk5ESVVpbEFnSi0tOU5xTl9YNTlGamdaRXQxWGFjS0UyNnRUWnJyX1M0T3paU1A3SnFpM1dsVVlXXzA5bmtqclE?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-11-30",
+     "time": "14:45",
+     "title": "Chinese banks to cut rate on interbank demand deposits, sources say",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVlNMUdHV3FNOTF4M3gzeV9ZRHNKT2hzemd3UnVRendUUFlqMzV5Tk9fUmpXMjhXdGpZc0x0WlNMcDN5S3o4c09tVENJY0ZEcWFUTk0yVmF1QkxESTZJU2Z3eUdUUFlLYzRJYVlIYzIxYUR2Y2NHcGY0Z1M4Tnc1a2Rpa1RhakRsMzZKZnZla0lCblZ6bG9VM0F6OXNHSlIzakVGOA?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-11-29",
      "time": "14:11",
      "title": "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
      "src": "Business Standard",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVmRhNUtJWkZMODktMlNBR0hWQURrTmx6ck5MRmllV3hhcjZlbEduTGlvcUw3cjF0N3pfYmM5YllpTTYtSzZwcjBVekVUdWttT3JtdUFibGliNDRlVnVDVDBSVGtGOWtMNGJHVUJVRzl6cnF0eVcwRFhfQjg5UlU1cTJlT2JhRVZkLTVDMVNIUWJhb3M1ZzNrcG4zSDBTSjMzNzlUVFNhR1FzWlFRU0dDY0ZGRWhxN0VOMXRfV1Rab2w3aG5jUUV4Y3VjNVZ0dTVmaHpVa3FhVFdDVm1BRHR4cFV30gHnAUFVX3lxTFBlbTc5Q0w1MXVsZF9YUGpLeWpUTDRNbjQ3bU9wUWFLcDJXSnh0ekxUc2ozSm5KVXpfcFowSmpLTGZaZVBibXlNSXFuc2doMGw4by1kNmRZNDV1a0cyOWN5MEdfUVp1Slo3UV9PNnZrZ3lSZWdPQjFPU3pvZ0Jrc1RPT0t6T3VmSkpjSVp0a0VNUDFvTW16U0pzMXo1ckhQYWdKTU9GMGV0S3JGSGpLai1jNFhRdUtGQzA1b01aUWZDbUpLN1NUSHRBNGgyem9YekkxcXRxZGxWMlhSV2FqQkdBNzU5Ui15bw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-11-27",
-     "time": "22:08",
-     "title": "China stocks surge most in two years as Beijing vows stronger market support",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWxqTUV2X2RZam8zVGVSY2ZFTzRLQkxKYjdBUVJvR1dIOVlaczllTWRmay1FM3pMOHk5SlBjYkhxaDZ4YmJXbWM3NFpSRDBuWWs3T05QS2hZU2FoVzluTzJTMVFjQmhVS3B3a3ZQSXlOc0JKLV92RHZiNFZoNUlXUW5MMk1ncnpDXzVsMnhpTGx4OWpOVnpCNjlWRlJCa1Bp?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-11-27",
-     "time": "14:35",
-     "title": "China, Hong Kong stocks rise as AI and chip shares lead gains",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb2NyeUpKMGdlU1pFbkZXTGJWZENNMWRKNlphaS1VSHY1NU80cnVDMzdsdU9udm5pRG1ROXpxQW1JQ3JvSUtqZmRfYkZFMEVqTDc5MXF2UllXd0ZqMkJubXVDMktPTm03WjI3R1NXd0ZJV3p2ckFsMW9TZmZ4XzhxZHJYR3k0YjRQeXFVbkNPWlpGbEZYenZNWlphRldwRE1KTWpTbGpTUE1zbTJVZDg2dmMxbHVqTFlDVFd3ZkFZOFhUZmNCMWpvMDlwSWYzNXV1Z29F0gHYAUFVX3lxTE41Ym9EZkVXMUdwY3VSOE54VDNHVjVSd3ZJUWhBd1BPbU42b2ROQzZqSVJXLWQyOVQ3M3pUTm9aUmhPVjREWnduWV8tWGtLX3htWXZ0aHI5TkY1MGtETHA3X19DMFY5ZnpKVHdjLUJzMU1qdmFoV2xCamlkRHl4TF85MGRiUmFYc2M2OVpjVV9VSXJTcy14cW5laEpSLTJYejN0NXNlVWdRS21Jc00zbDBMWGg4dVA5TE4wMURWaXF3TVU3aGZFR2lFT0NYb3dZUW9feEgxRGtzRQ?oc=5",
      "priority": false
     }
    ]
@@ -218,10 +226,10 @@
     },
     {
      "date": "2026-11-30",
-     "time": "13:55",
-     "title": "Weekly policy watch: GDP data, PMI readings, RBI MPC decision in focus",
-     "src": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVkJ2Z0hCaUk1c0ZzVm1VbGFvclN3eWdKZEZwV3BkZkVnYnk2R1B3T1J2MHBZZ0JJY2xOQS0zTnBTTTV0MjN0ZkM5QzZmUVdRR2JKQkRtNnA0VF96aHJVWFJlNUY4bHZRdGI4RTBJR1Nfc0h2QVBndmZ5QzQyaVIzbGQwV3V6UXJoQk9OdmtrS0p6X3NLYk5CVUlzU01nY3B5bjZaU0tSR01rUWVOUDVMeldRel9mbDJaNUF1QklmNzNqUDg0dGNuVG1UZFFmZnlFR3B1U9IB2gFBVV95cUxON2xkZlM3dmc3N0Y1TkhOMzhRaFNORi1xdjFhUFlTcGlVX2Q3c2MwY3N5TE42a0FURVRiWlJiYVVpOVNxNGpVcWNYdGtJWS1Oc1NmV3VDcXhSNjdvbjlqY1VmNlRobWdTTGh4a3E0elE1Q29uU0djX1d6MldEU1J4LUwtcTEzS2luQjV5akxaVVpkZm0zdVg3NExBbHRleWVTMTh3dllGYjNNNGg3Nm84Ylk3Ni05R21SNGxpcFpaWHNjbkV2YVN2MzF4a29EREFGRkVRcDFPdGE5QQ?oc=5",
+     "time": "22:07",
+     "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTllEODh1cklEQ3BSeFdvdi1GQVJFcWJ5bFgzVHZhajFZSy1zQjJweHk2TnVqa0hMNDJpWVdPcmxyaG9OMTNGejJFbWxwODA1LU1KaGQyb1MxYllYSHhNWkdrYjJUenE2dVFSaWVFeGtkY1E0MWRZODhvOGcwMWwxMXlNbExDd3QwV1FyYkhuWExISnQzZW96N1J4WlgtcmVKQTRuZ0JzT0xrZURibldkY2Y1azlfM0x2eTlEMjRDWU8?oc=5",
      "priority": false
     }
    ]
