@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:58:21+00:00",
+ "updated": "2026-11-30T03:19:42+00:00",
  "keep_days": 180,
  "official_domains": {
   "KR": [
@@ -66,11 +66,11 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-05",
@@ -87,7 +87,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-12",
@@ -110,7 +110,7 @@
    ]
   },
   "SG": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-10-20",
@@ -127,7 +127,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-27",
@@ -156,7 +156,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-11",
@@ -197,12 +197,18 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": []
   },
   "HK": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
+    {
+     "date": "2026-11-27",
+     "title": "Liquor Licensing Board to meet on Tuesday",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pTWlWNEpZQlJ0UVZzNkJrTE5oMW0zVV9TTlRIMTVqSm1Yem1pVnZXcFpuOGt2Rnd6c0RBRjd2Sjc3VWdPV29xWlo5VENFWTQtdHh5Y2VjeUZEeFFYRHZPSXZ4aUVpUXlRYi1iTGhUT090MGM?oc=5",
+     "src": "www.info.gov.hk"
+    },
     {
      "date": "2026-11-27",
      "title": "WikiFX – Best SFC Regulated Forex Brokers",
@@ -220,12 +226,6 @@
      "title": "Circular to Licensed Corporations",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDB4VzBVNjhlZXZ6U09rb3loVjc2X2dleTRUWEx1WkFHQU5SSkdrbUxoSlpLNkFtT1daWEhfY1ctbFhTbERyZzRrYWRBOS1DbUdzY1NwZV9HX2JCYl85emluOHlraFUtQUtDeG9BbmQ3Q3A3cFhFV3k3NHRKYUVoRGdSVQ?oc=5",
      "src": "Securities & Futures Commission of Hong Kong"
-    },
-    {
-     "date": "2026-11-19",
-     "title": "Liquor Licensing Board to meet on Tuesday",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xSXctclhuMkNXVzlyQmFzdEtTblAyc3lkUGFocnZCMVZpM0NNU3Rtdlk0emJsTjNsRzVqZFJqQmVkazNuRk55cjItZHpMSFJtMnpiTEFyV0JpdzB2RFRCRi1iV0dOX1FaS2c3WWpFaGlMdw?oc=5",
-     "src": "www.info.gov.hk"
     },
     {
      "date": "2026-10-31",
@@ -260,7 +260,7 @@
    ]
   },
   "CN": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-16",
@@ -271,11 +271,11 @@
    ]
   },
   "GB": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": []
   },
   "IN": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-17",
@@ -286,12 +286,24 @@
    ]
   },
   "MN": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": []
   },
   "BR": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
+    {
+     "date": "2026-11-29",
+     "title": "Top 4 New Crypto Casino Brasil Brands to Vet for Licensing and Access",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcGdzdl9jN0o2QUYwZGEwU01EaDU4NEpsMTluU0xGMHZrdlloUWpWeVZodTdNZUxxdGtQNk03VWlKSkRXUDlZQ3RvbjMxM0FBMmVjM2tNN2U0UkV6akREWWJZZ3REVnN3dGhjdHBhY0hmMHFFd0o3QmcwbVJzNGdqaFNjRzRVa0c0SVZYS1JGLTJhN0ptMW5kQndDMkFvZlVXRC1ub3NyZ1ZaMHRGQlRVMTB0MER2MHNRVmdtb0JBQ3FDUnFGT3hiN3Nqbzd3SjRp?oc=5",
+     "src": "Observatório Parauapebas"
+    },
+    {
+     "date": "2026-11-28",
+     "title": "Gambling License Michigan Guide - episus",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSnlDdWltWWFzdWtIdGJuOUtoT2lLMjc3dklpUXZ5Nl9oNDFmZkExQTAwNWhkYThsRHFJdWdJTEgxc2xqSkprUU8zNjl5NExOTEV4NkVQQUhSVkw4OHpraUNXajdxLTBaTTZ6cGNiTmhMUXNaV1dpR1o0T0F0V2JVMHpZdkI?oc=5",
+     "src": "EpiSUS-Avançado"
+    },
     {
      "date": "2026-11-27",
      "title": "Gaming License Disqualifications California Reddit Insights - portal",
@@ -372,14 +384,14 @@
     },
     {
      "date": "2026-11-18",
-     "title": "Online Gambling Platforms Hub: Find Licensed Sites - portal",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVHdHRVhxZnZwU2VxSGtOd2hocEFlcGhESlI4TkVhMjhYaFdZdjhhc0hLWDZ3NzZaREQ3NUZiT3lYbm1fcFdSYUQxWUVVTlAycmN3R3ktdlg4OUpfTkktTFhfczQtb0lVVzJXVEJHOUo1RDRib2c0WEYzRnRjX1dWNHJPbFpQQQ?oc=5",
+     "title": "What's a State License: Your Guide - portal",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeVpPUEozakhfV3dWMlpaTEhad2tuODN4eEltdDN2WkhMRTJaNHlFYkhFd0pVQ1B0ZFNycTZQOE5uWDdrZ0hxOXJQNGJqeUxCQ2dZZFpWUHBpTUhNd3hPTVV5dTRHWmVUYzJlb1FHb1hRSUN6RXlYdm0zSWdsR1JJRkFR?oc=5",
      "src": "INMET"
     },
     {
      "date": "2026-11-18",
-     "title": "What's a State License: Your Guide - portal",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeVpPUEozakhfV3dWMlpaTEhad2tuODN4eEltdDN2WkhMRTJaNHlFYkhFd0pVQ1B0ZFNycTZQOE5uWDdrZ0hxOXJQNGJqeUxCQ2dZZFpWUHBpTUhNd3hPTVV5dTRHWmVUYzJlb1FHb1hRSUN6RXlYdm0zSWdsR1JJRkFR?oc=5",
+     "title": "Online Gambling Platforms Hub: Find Licensed Sites - portal",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVHdHRVhxZnZwU2VxSGtOd2hocEFlcGhESlI4TkVhMjhYaFdZdjhhc0hLWDZ3NzZaREQ3NUZiT3lYbm1fcFdSYUQxWUVVTlAycmN3R3ktdlg4OUpfTkktTFhfczQtb0lVVzJXVEJHOUo1RDRib2c0WEYzRnRjX1dWNHJPbFpQQQ?oc=5",
      "src": "INMET"
     },
     {
@@ -571,7 +583,7 @@
    ]
   },
   "TH": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-15",
@@ -582,7 +594,7 @@
    ]
   },
   "KH": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": []
   }
  }
