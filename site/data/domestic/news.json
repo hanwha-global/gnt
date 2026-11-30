@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T11:54+09:00",
+ "updated_at": "2026-11-30T14:17+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -583,17 +583,6 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
-   "title": "日 'NISA 머니무브' 정조준한 미래에셋증권, 산코證 품고 해외 12개국 깃발 꽂았다 [국경 넘는 K증권]",
-   "src": "이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBazQtTnR6V2luVFRia2cxQ1JkcUprT2dJVFhybFA0ZXNJYm5lMlVhenFXR3RSWEE0a0ZaZWRBYTRIZFdsRUpiSTU4MHQtU014c0J4MQ?oc=5",
-   "site": "www.etoday.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
    "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
    "src": "비즈니스포스트",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
@@ -620,6 +609,17 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HdFRtRFRNeVo0YzFWa2FwMzlvaExZVnBHakYtaVdzRHBrWHQyeTlnMTFwd3M3RkNnTTlfY3VsSTNlQnA1VDJFUVdja1g1aGhiU0ZlcGo4QnphUdIBWEFVX3lxTE5fdGo2d3drYU1YTlVvZlp3ZjE5V2VsaUZRWTNNVmNCd29UcWpGSjhBcEl2cGl0aUU4eHp6b3IydzZhNFN4bWRCVDl1SGxiUTR3NkhKbXRoVUs?oc=5",
    "site": "www.ajunews.com",
    "firms": []
+  },
+  {
+   "date": "2026-10-30",
+   "time": "16:00",
+   "title": "日 'NISA 머니무브' 정조준한 미래에셋증권, 산코證 품고 해외 12개국 깃발 꽂았다 [국경 넘는 K증권]",
+   "src": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBazQtTnR6V2luVFRia2cxQ1JkcUprT2dJVFhybFA0ZXNJYm5lMlVhenFXR3RSWEE0a0ZaZWRBYTRIZFdsRUpiSTU4MHQtU014c0J4MQ?oc=5",
+   "site": "www.etoday.co.kr",
+   "firms": [
+    "미래에셋증권"
+   ]
   },
   {
    "date": "2026-10-30",
@@ -744,9 +744,9 @@
    "date": "2026-10-29",
    "time": "16:00",
    "title": "미래에셋, 日 산코증권 인수…현지 리테일 시장 진출",
-   "src": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWVh6ckZteDhDZGp6SEFDUzBDakR6RDBPLTIyM1VWS24wdktPd0lnSTRPWlJheUJ2Q2Q5RzZQX1pmdGhtcDlmS3Y5UXdrTmNhaEE?oc=5",
-   "site": "www.mk.co.kr",
+   "src": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81WTAtaGw4MC05U0UzdTRubVpYLWhhdEFYYXVocEFTSmxrNFZ5c0pqZ2ltMzZDNl96QXhnZG8yTGxXSGZDMVhVU0JMdjNNdmdhY0E?oc=5",
+   "site": "stock.mk.co.kr",
    "firms": [
     "미래에셋증권"
    ]

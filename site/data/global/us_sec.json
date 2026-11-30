@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-23T04:53:25+00:00",
+ "updated_at": "2026-11-30T05:18:09+00:00",
  "source": "SEC EDGAR XBRL companyfacts (10-K/10-Q)",
  "unit": "USD",
  "rows": [
@@ -104,20 +104,20 @@
    "cik": "0000720005",
    "model": "WM·IB",
    "equity": {
-    "value": 12783000000,
-    "end": "2026-06-30",
-    "form": "10-Q",
+    "value": 13204000000,
+    "end": "2026-09-30",
+    "form": "10-K",
     "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
    },
    "net_income_fy": {
-    "value": 2135000000,
-    "end": "2025-09-30",
+    "value": 2368000000,
+    "end": "2026-09-30",
     "form": "10-K",
     "tag": "NetIncomeLoss"
    },
    "revenue_fy": {
-    "value": 14065000000,
-    "end": "2025-09-30",
+    "value": 15791000000,
+    "end": "2026-09-30",
     "form": "10-K",
     "tag": "RevenuesNetOfInterestExpense"
    },
