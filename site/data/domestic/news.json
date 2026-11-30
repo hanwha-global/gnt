@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T11:33+09:00",
+ "updated_at": "2026-11-30T11:54+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -158,6 +158,28 @@
  ],
  "items": [
   {
+   "date": "2026-11-30",
+   "time": "11:01",
+   "title": "삼성증권 \"2030년 ROE 15%·주주환원율 50%…디지털자산 시장도 진출\"",
+   "src": "대한경제",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96RU53aFhBTXdIc0NZSS1GNDk1MGJHa3ZlcVlJVlBMeXB1MEEwRU5vZUNOaU0xRTJlOHZqR3d3M1NacUNTVk5NbHpQR2N4bkxzU3loSFpMWWF0SnM4QzlsOWFPaGhUalF4U1BId1g3a1g2SVYx?oc=5",
+   "site": "www.dnews.co.kr",
+   "firms": [
+    "삼성증권"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "time": "16:17",
+   "title": "[Global Finance Awards] Mirae Asset Securities strengthens consumer protection with AI-driven innovation",
+   "src": "The Korea Herald",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjR0hoN1FYRF9PMkpNbUs2M29QaERWV2xqMzRNZFE2T19xRmhrdlpvSHRuUUNUOGdHMEpDYlQ1dzhhcXNpWHRidkJZdFJjU1RuSDJkYWlDQQ?oc=5",
+   "site": "www.koreaherald.com",
+   "firms": [
+    "미래에셋증권"
+   ]
+  },
+  {
    "date": "2026-11-24",
    "title": "Laba BSI Capai Rp 6,13 Triliun Hingga Kuartal III-2026, Begini Kata Kiwoom Sekuritas",
    "src": "kontan.co.id",
@@ -171,6 +193,17 @@
    ],
    "foreign": true,
    "lang": "id"
+  },
+  {
+   "date": "2026-11-20",
+   "time": "17:00",
+   "title": "삼성증권 발행어음 진출하고 국고채 입찰담합 과징금 부담 벗어나고, 박종문 첫 연임 힘 실리나",
+   "src": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1leWVSRDlGRzVGR3phaE1rVGw2ZWllQ3FDMzMwNWxyc2NFeHdOYXVuYXV3b2Z2WnhkMUdudnVnYjNQRm52R3VxQ3RGd2VTMlk4R2toWHRIMmJpZEhDbzl4eFNOcGRYaElScjR3dENGSEV5WEk?oc=5",
+   "site": "www.businesspost.co.kr",
+   "firms": [
+    "삼성증권"
+   ]
   },
   {
    "date": "2026-11-18",
@@ -550,6 +583,28 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
+   "title": "日 'NISA 머니무브' 정조준한 미래에셋증권, 산코證 품고 해외 12개국 깃발 꽂았다 [국경 넘는 K증권]",
+   "src": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBazQtTnR6V2luVFRia2cxQ1JkcUprT2dJVFhybFA0ZXNJYm5lMlVhenFXR3RSWEE0a0ZaZWRBYTRIZFdsRUpiSTU4MHQtU014c0J4MQ?oc=5",
+   "site": "www.etoday.co.kr",
+   "firms": [
+    "미래에셋증권"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "time": "16:00",
+   "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
+   "src": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
+   "site": "www.businesspost.co.kr",
+   "firms": [
+    "키움증권"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "time": "16:00",
    "title": "Operator of South Korea's Toss app to buy online Japanese brokerage Cheer",
    "src": "Nikkei Asia",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVFqWE9GT2NzcGE5MThEeWlyTGVkZS1xYUtNLVN5ZFlvVmJNN2tmVEdERnRwbnZWX242OTNqbkdfN1VyU0ZyWWZZZzh3Tk5YR0pKNmctdzJQb290ek8zTFJBX1A1eVZDcUs0UlFETXJPZ2NRRGNQa2pUb3ZFNE43WGktcFFCRzJ1eE1maFVnUXZHdmNnN01ZRk9RdWpFV3pIbnY2ci1jN2JFWEJudEtJRm9lZzJkYV9vMVRKUDRn?oc=5",
@@ -575,28 +630,6 @@
    "site": "www.ajunews.com",
    "firms": [
     "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
-   "title": "日 'NISA 머니무브' 정조준한 미래에셋증권, 산코證 품고 해외 12개국 깃발 꽂았다 [국경 넘는 K증권]",
-   "src": "이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBazQtTnR6V2luVFRia2cxQ1JkcUprT2dJVFhybFA0ZXNJYm5lMlVhenFXR3RSWEE0a0ZaZWRBYTRIZFdsRUpiSTU4MHQtU014c0J4MQ?oc=5",
-   "site": "www.etoday.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
-   "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
-   "src": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
-   "site": "www.businesspost.co.kr",
-   "firms": [
-    "키움증권"
    ]
   },
   {
@@ -711,9 +744,9 @@
    "date": "2026-10-29",
    "time": "16:00",
    "title": "미래에셋, 日 산코증권 인수…현지 리테일 시장 진출",
-   "src": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81WTAtaGw4MC05U0UzdTRubVpYLWhhdEFYYXVocEFTSmxrNFZ5c0pqZ2ltMzZDNl96QXhnZG8yTGxXSGZDMVhVU0JMdjNNdmdhY0E?oc=5",
-   "site": "stock.mk.co.kr",
+   "src": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWVh6ckZteDhDZGp6SEFDUzBDakR6RDBPLTIyM1VWS24wdktPd0lnSTRPWlJheUJ2Q2Q5RzZQX1pmdGhtcDlmS3Y5UXdrTmNhaEE?oc=5",
+   "site": "www.mk.co.kr",
    "firms": [
     "미래에셋증권"
    ]
@@ -743,46 +776,6 @@
   {
    "date": "2026-10-29",
    "time": "16:00",
-   "title": "Mirae Asset buys Japanese brokerage to break into retail market",
-   "src": "The Korea Herald",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51WXN6UElkRXVyUmRFRHBmb3diMGlpMEs5ZGRVb0NNeldrVW1renVkWG9jOUU3Nm43VVB0c1ktQTlIT2NmTHQ1RUV4M3dpcE51M1hDcS1hQQ?oc=5",
-   "site": "www.koreaherald.com",
-   "firms": []
-  },
-  {
-   "date": "2026-10-29",
-   "time": "16:00",
-   "title": "(LEAD) Mirae Asset to acquire Japanese brokerage Sanko",
-   "src": "Yonhap News Agency",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ISEpyU08zOUtua3ZkYVpxbmRLOW1hUHRLZERhMjNhRGQtZjNacWREMVUzamdjb3NWdC1RdndCZC1LVWhlSU1KU2pXMjd5ZzUzS0RMVmg4U081QQ?oc=5",
-   "site": "en.yna.co.kr",
-   "firms": []
-  },
-  {
-   "date": "2026-10-29",
-   "time": "16:00",
-   "title": "미래에셋증권, 日 산코증권 품는다…일본 증권업 직접 진출",
-   "src": "서울경제TV",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pQ1JkazdmV0J3NmlwUl9EelJfSHBINEJKNERsWXZyaHd3LWQxQnZkTjh3ZzNCX0tpWU5GVHk2eFF3SXZwd1JvSEJET0hJU2JUYUlCbWUyVXVtaVhZdTI1OXAwVFI?oc=5",
-   "site": "www.sentv.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-29",
-   "time": "16:00",
-   "title": "미래에셋, 日 산코증권 품는다…글로벌 시장 영토 확장(종합)",
-   "src": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNcFJkQ1lqWTFMbTUwbjhEZkF5dHFQbEwzOGUycklMNktvVTBhd2lDX016V1hPdlUwc2ZwemJlQTFfdW9NRDI2WmNPWUhaWDNyUnZneWRoS1RvXzDSAWBBVV95cUxPckFxUXAzN2RLUVhKSllGX1oyOThLVWl4ZDY0eEo4U2Q4OTJxakJPeXpYb1lSNnktbTd2MlFqWGR1UDhMS1R3ZGk5amNZaGc1VXJ5dFBaaEdRWEwwRmxOUHc?oc=5",
-   "site": "www.yna.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-29",
-   "time": "16:00",
    "title": "미래에셋, 日 산코증권 인수…일본 금융시장 공략 본격화",
    "src": "한국경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aVGlYNWxOcVl0YlAxVWlZSGpQZDNDOHR1ZWlZXzdsQnFvM3pPUlBqNl92WTBPSG9ESmZwSDQ0Q3V2QTdQUkdTMkw2M0VESE5PQy1uNzl4NFlvdw?oc=5",
@@ -790,6 +783,15 @@
    "firms": [
     "미래에셋증권"
    ]
+  },
+  {
+   "date": "2026-10-29",
+   "time": "16:00",
+   "title": "Mirae Asset buys Japanese brokerage to break into retail market",
+   "src": "The Korea Herald",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51WXN6UElkRXVyUmRFRHBmb3diMGlpMEs5ZGRVb0NNeldrVW1renVkWG9jOUU3Nm43VVB0c1ktQTlIT2NmTHQ1RUV4M3dpcE51M1hDcS1hQQ?oc=5",
+   "site": "www.koreaherald.com",
+   "firms": []
   }
  ],
  "errors": []

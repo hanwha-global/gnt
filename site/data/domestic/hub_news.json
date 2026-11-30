@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T11:30+09:00",
+ "updated_at": "2026-11-30T11:52+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -69,10 +69,10 @@
     "src": "IDX Channel",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS01iZEdLWDJSWWhyNDBhVmN1ZV9rLTJaRFFpZ0dEMFU3b011eGNzNnV6WVZCbF85Mm1Lb1JIZTFCOVV0bENWLVB5aDYxQ3FPZ1lpQmJkeGxLVGJKUElTRFZRWUxHaHpkcXAtajZjRHNWQ0ZJT0RITG1aSng5U2hKeWpqdV9VLVdGaHFmU0o0dExQbEhCd1RDMXRNUmVLTTN3aEEwc1FpUHlJRWFtQ2JUcUp5bWlmcUdla3dkSU1NUktJdkVQ0gHKAUFVX3lxTE5Nb3NlUk8zTFNHSVRxVzM3OUlHUVJCelRjVC01M1FiU194NVBZbmJKSGl2cmZoeld6cm1mQ0Mta0FnRnRoR1JVdV9Jd2ppMkJpZjBHRGVDNEVwa1l4bGEySmxnSk1SWTFudHlvSmlZZ2J6aFlNaEtEaGhkNmxXN3ItNzFPTlJMNXNHdTBrMkJYV0VDc1dqeE5EcGplNkp1YWFkV0k4SWNhNUl6ZTJVTzBkbkpQSURJbUVjNl95TnVaNU9lVEdyTGhTX0E?oc=5",
     "site": "www.idxchannel.com",
-    "title_ko": "KB 발버리 증권-다국적 자산운용, 뮤추얼 펀드 상품 마케팅을 위한 협력에 합의함",
     "foreign": true,
     "lang": "id",
-    "old": true
+    "old": true,
+    "title_ko": "KB 발버리 증권-다국적 자산운용, 뮤추얼 펀드 상품 마케팅을 위한 협력에 합의함"
    }
   ],
   "NH투자증권|미국": [
@@ -424,9 +424,9 @@
     "src": "Vietstock",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSlNNcXNCOVZ5cWVMTjkyZTlNZHNWR0ZLcC1iYkJITW1qTFFSUVFQdm9CUVdMUkFJdlhzMnZoQWNLbHN6UFVYRGlLa2hUay04M0NxZDdNQVY2cWNBb1RTUFBBRDlhVjg5cGJ5TkxFTTVwRWtHZEc3Z1JfNWV6OWVBWUlrR0tDQkpHdTFVN2dkMnU0VUJQVFNtZnBpOENlcEZFbzlvU2hZMVgtLXh5V2VtYmdSRVpoc3VYdExMVzNoc3Fob3NaSlFGVm1EVHNlZw?oc=5",
     "site": "vietstock.vn",
-    "title_ko": "신한증권 VINASTALK - 올인원 증권 투자 및 정보 플랫폼 출시",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "신한증권 VINASTALK - 올인원 증권 투자 및 정보 플랫폼 출시"
    },
    {
     "date": "2025-12-25",
@@ -494,6 +494,13 @@
     "src": "연합인포맥스",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oWGVVWHRYTy1tQ2JaQ3ZiNWk5Ul9OOXJ4OVV3ZXdSYWV5blhwX3FhWm9KWWM0VURrTlNnZFRRREp0ZzdjX0FEZXNZcU9jWDRYU3RCVXh2NlhCVkc5d3pFS3ZINzhCWUpRcWFEVDdndkY?oc=5",
     "site": "news.einfomax.co.kr"
+   },
+   {
+    "date": "2025-12-03",
+    "title": "글로벌로 뻗는 MTS…토스·키움·넥스트, 美·日 진출 '러시'",
+    "src": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92MV9IUndZYW5TSk1hXzhoTk15MVI5NGFsY193dXRHTGY3aDh5Q1F6UmlISkZ1emQ1YWFGZDMwUmhQYktlblFMNi1ZX2ZZdw?oc=5",
+    "site": "www.etnews.com"
    }
   ],
   "키움증권|싱가포르": [
@@ -522,9 +529,9 @@
     "src": "kontan.co.id",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1dwbUZDMno1WVlOSzBfRUtWakFwejdMRGZHaWZyUmEtSEJsZENGY29RZUZwVU9xV0U2ZE9Vc2FFT09kYWVETVlHc0h6cjlMWDlKdExYWUhtRWFqWUFWNHl0c1lzd3pyd0NDeWJ6QURrY3NPc2lBRlF1amo4eGtCMjBWVUpFR1ZjdHo4OV96b1V0MWJ1cmZWZndESjF2bDRvYWdNRHExU0hLaEJRT29uaGw0VTRmcXZN0gGyAUFVX3lxTFB6V0RXSnVLcGNJTl8xWlV2WTdXNG10akZ3N3VSUkRvS2VGaEZad1A3WE5kcExnbERyOXZrUTdUSmRMUTB1ck1lVmlKVG1GeXQ0OG5OV2tLVjVKbDdiTXRjRTRvNG5UWExRMDF1aHBLWDB5NDNXWHk1T0ZZeDg1ZjdtX3YwODI1aEtiMG9Ua1FsVHhCeFpPZ1hNOEJub1ZRWlJQMXJ2RkZaNkhvSjBHZUZVSWc?oc=5",
     "site": "keuangan.kontan.co.id",
+    "title_ko": "BSI 이익은 2026년 3분기까지 IDR 6조 1300억에 달합니다. 키움증권에 따르면 다음과 같습니다.",
     "foreign": true,
-    "lang": "id",
-    "title_ko": "BSI 이익은 2026년 3분기까지 IDR 6조 1300억에 달합니다. 키움증권에 따르면 다음과 같습니다."
+    "lang": "id"
    },
    {
     "date": "2026-09-08",
@@ -532,9 +539,9 @@
     "src": "kontan.co.id",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLXJmbXFCSFJLcG9lMHZtalQ3a1RXNUZLRnNqRmZEdlhua1R5MXFhSHRaalN4VVRJTmZvZlp2TnRZRmZsSkY4b21QemxfN0lIa05hVnN6WHVyMVJiTXpjeWgyVTlMS0ZvX1VGczd2WUNKcXhEWURhSVYzYmppTFQ0LURqUXlaRm5KYkZsMHZQdWpBX19yOF82dUx2QjlSRnNN0gGYAUFVX3lxTE5IRVpQS3pQbWpEMjhFOFJRMW5QS0hadFpjU0VieEJ3OHltZVZjZ0N1V0RfR29zWm1YM3hjd21lb1ZiZ0lWZHB3UnlDMElNd2ZSZkRWbjFrT0hYUDdjRjN0TWxkZTZScjFBQVl4TGJKT1hfSGtJdGV2a0JtRDdZRUtSaURhQk9sVlNqNjF6ZGlyX1FEMkJfQloz?oc=5",
     "site": "investasi.kontan.co.id",
+    "title_ko": "부진한 IPO, 키움증권 채권과 비즈니스 자문에 의존",
     "foreign": true,
-    "lang": "id",
-    "title_ko": "부진한 IPO, 키움증권 채권과 비즈니스 자문에 의존"
+    "lang": "id"
    },
    {
     "date": "2026-08-11",
@@ -608,9 +615,9 @@
     "src": "Thời báo Tài chính Việt Nam",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR29vMHZvUlNBR2RhTzJHaDJVbGt5anFVdnlNcTZOd2hpdEJBVWZGcnR2dHFiMjRYOTN4N3AyQ201MEJoMXc2UmhLcGxBR2RKZGQtM0JaNFZacVdBV3RFVVZ2Nkd0RzRnM3hISzBGQ18xX0tCazNYRG1rOXo3aGxtcTRSc19mR3J4ckNUMkd2dDltVGs3MnBPMUFfSTBMN1ZrOWxtQkZGZXluelZOOENwMlBwUQ?oc=5",
     "site": "thoibaotaichinhvietnam.vn",
-    "title_ko": "BIDV 증권(BSC): 3분기 매출은 19% 증가했으며, IB 부문이 크게 기여했습니다",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "BIDV 증권(BSC): 3분기 매출은 19% 증가했으며, IB 부문이 크게 기여했습니다"
    },
    {
     "date": "2026-07-21",
@@ -681,6 +688,13 @@
     "lang": "vi"
    },
    {
+    "date": "2026-07-07",
+    "title": "한국투자증권·미래에셋증권 베트남, 현지 브로커리지 점유율 '톱 10' 동반 안착",
+    "src": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SLV9oc296WGJJcGtpRUV1bU1fYnpyUldMS1RBMnFJOVBTUFNUbDlTN2FBTXR5MnVnT2ZTNkk4eUlBaVlNVlp4SHh5WEt3WDdwLWswOFVwWFlOdw?oc=5",
+    "site": "www.fnnews.com"
+   },
+   {
     "date": "2026-02-23",
     "title": "Đầu xuân, KIS Việt Nam triển khai “Lì xì Chứng Sĩ” 2026",
     "src": "CafeF",
@@ -699,16 +713,6 @@
     "title_ko": "KIS 베트남, 마진 K+, 대출 이자율 연간 5.5%에서 시작하다",
     "foreign": true,
     "lang": "vi"
-   },
-   {
-    "date": "2025-12-26",
-    "title": "KIS Việt Nam muốn mở rộng thị phần sau 15 năm hoạt động",
-    "src": "VnExpress",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVVF3ZWpoTUZ0UHpKbTJjUnYyNGRlUzVRbm9qYTRLalA4SDFMd0ZjQ2tINVJjM0c0MUR0SDdtdDJqdE1ydS1sLTc3eENKQnFvbVBOckktSnE3UjV0T2hTMHBtR3VNREJwUl8ySU0yaWtualhFbWNGbDEwd2s4bmE3T0lxNDVWMU85VGhLYTRUaEVLdm1B?oc=5",
-    "site": "vnexpress.net",
-    "foreign": true,
-    "lang": "vi",
-    "title_ko": "KIS 베트남은 15년 운영 후 시장 점유율 확대를 원합니다"
    }
   ],
   "한국투자증권|인도네시아": [
