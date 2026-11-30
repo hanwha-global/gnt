@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T23:04+09:00",
+ "updated_at": "2026-12-01T06:34+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -35,27 +35,27 @@
    "label": "미국",
    "items": [
     {
+     "date": "2026-12-01",
+     "time": "05:03",
+     "title": "Bond traders are betting on more Fed rate hikes beyond December",
+     "src": "MarketWatch",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2wtemxPcjdyUV9jTmhQSTNhTHJwSEtQRnhnOTVBV19PNHF0aDJCeXU2ZzhLM29UbnprSk5XZ0wxYU11UkdEQl9RWUliNFFzTVlENkVCajBvb2NJS0VGQjNFb2dmd2x6bUpqSndpWXdKQ1kwcHVpX0MzcEgyWTZTMk54cTVLT2RNc0t0SVhnak5KbEJOdWpzZk1nTkhBUGd1OVUtc1R0UTF5QQ?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-01",
+     "time": "00:05",
+     "title": "Bill Ackman: \"U.S. Stocks to Rally at Year-End; Expects December Rate Hike\"",
+     "src": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XeGxaV2NRbklESzExNTlvbVJzZkVoampRMGEzSFNnNTl2YnRYbS1xY0pFRWJqRHM5UjNudWwybzMyLXdNRW9lUG5aWS1vdmlVbWd1eG1VTktEaWFqdTAta1JTTHc?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-11-30",
      "time": "19:16",
-     "title": "Treasury yields mixed on final November trading day as markets await jobs data",
+     "title": "10-year Treasury yield steady on final November trading day as markets await jobs data",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxUG1KVlh2UkduSjB5X0oxX1BkeUVibXota292a2FDY1Q3aEYtM3RFQkxCRkVvcHNaWmNZNlM2aWp0ZzRxSHFianBiY1h4WlMwaXc5UnhtZUZ5T0l4U1RzdjNkWnRTNGNZUWNTcXRxd9IBdEFVX3lxTE0tXy13MV9RR1RzUTJQN1lwbUh4eWxKT3lWdW5FaGYzNVhMNEZPb0FFYnlxOHhpSTdXbGNXNVY3djVoNjUwbU1FNy1RUkFzY3NDTVhQeEk5X0dfVXgxaGppa2htX2xZZzc5MTAxQTItd0d1bHE1?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-11-30",
-     "time": "08:15",
-     "title": "“고용 탄탄, 물가는 여전”…연준, 12월 기준금리 인상 무게｜Global Money Club",
-     "src": "중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lQ1JNWUdNMm95WnhOc1otZUdSVHdfdDlNSTlHXy0ySWo5Rm1KVEJHQjgzUTVjNHhFb0JuUVM5eXoyQjB0Q3VkY19la2NBYkZfYVhhNy16OWp5QVk?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-11-30",
-     "time": "08:07",
-     "title": "금리 3번 더 오르나…美 채권시장, 이번 주 고용지표에 촉각",
-     "src": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXRnT0xXN2c2MURtdGZ1LURXMGRHcnIxYnFtX2IzeGVBSW5ZRklnOWtnNEY0eXZjSF91NV9zYldHd2RJVGtoT2VOMGlYajdfZmVJcmJZOE1WNFEtV3ZEUlFiRklwcDlDR1k3Rk1hQllCaUI2QWVlbTBIZHdqMTJJVA?oc=5",
      "priority": false
     }
    ]
@@ -139,10 +139,10 @@
     },
     {
      "date": "2026-11-30",
-     "time": "12:55",
-     "title": "Bank of Japan chief signals strong chance of December rate hike",
-     "src": "The Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX1h5cnNUUExUUDlfa0l4OElOeEtUQ05sRTg2RkczNUsxUy1hYmxwUWEzM1FxS0VSTTVZT1p4SXJEZ1h4OEZMRmJ2X0IzX2FKbnpuVWJzcFV4NG0xV1ZIRkdENW95alBEdVhiYXBnVklOVnFmNnlremVHV05HdjVvOF9KcUVDRVJYMldvd21Ta2lST0VXRlh0SkNxZXV2RVRrUlFj?oc=5",
+     "time": "14:36",
+     "title": "Bank of Japan’s Ueda speech reinforces December rate hike bets",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjNDSXF3X2t2ZUo0dmExTmJyZFJZdDAtMnhUQkVnZVZrblg5eUVSZC1GOGdSTFNySU85UmtObWtUdDlLS1Y5WlZRY0VQY18wN1VoWUFKUm45bVdhTG5fcWxQeE56V0dGcUdJMkhaS2tDWnFjNzZrVmhsWlNMX3pOYTdUVGl0ZWcyV1laN2c1QXhFUWYzcGFCTVlOZmdUSDJBS0J4WXdRWm9uOHk0amVCSGdrWFNwRHVkUzkwUlFqWUZObFk?oc=5",
      "priority": false
     }
    ]
@@ -225,11 +225,11 @@
      "priority": true
     },
     {
-     "date": "2026-11-30",
-     "time": "22:07",
-     "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTllEODh1cklEQ3BSeFdvdi1GQVJFcWJ5bFgzVHZhajFZSy1zQjJweHk2TnVqa0hMNDJpWVdPcmxyaG9OMTNGejJFbWxwODA1LU1KaGQyb1MxYllYSHhNWkdrYjJUenE2dVFSaWVFeGtkY1E0MWRZODhvOGcwMWwxMXlNbExDd3QwV1FyYkhuWExISnQzZW96N1J4WlgtcmVKQTRuZ0JzT0xrZURibldkY2Y1azlfM0x2eTlEMjRDWU8?oc=5",
+     "date": "2026-12-01",
+     "time": "02:01",
+     "title": "The case for a 50 bps rate hike by RBI as inflation pressures intensify",
+     "src": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeF8ySlJDWWpIZ2VIXy15dE9fLUIzYWJYRnFEUUtlaWlUYVY5Z1FiU1hSNXR0RHBpcGxXelI1Z3R5QWtDTnpuVmdzaElUanNRVHUzUW1yaVNnQUE2b0p4azRTYVYyc0hlMTVrOGFPSVJvVE1vdTNWQkg3Y1NTaTc1SW1vYmxHZ0IyVzdVb1BlY3Z2MzJrcDBmNFRpN0NHa1AxNGtpamRxMHo1TWk2bzVfTVhwU2pLbnJxcXB6b1IzUmRLZW5QU003Umgwb050andjd1FOdDNDdlDSAd4BQVVfeXFMTXZqNXhjWHF2Rl9PdHUyNll6RkZjQlFXNGhzZkV1dGtJUi1iZ2I0RldpT25qcGlrVmJzVDhLUDBPbUYtY1IyV0dsb01hWFhGMTZjb1o5VjMtZXpMYmR5OTV3ZUNYcUxHaHkyRmktcHhDNXVPSGY2YS1rSlh3RU53ekRDS3pXNXpHNmFuZUdmSTZQM01qZTBCdlA0SV9aTXRQdGs4UjlSMm9kN3NpUWdpRHRzNjJSN0hwTU55cmI5Tnl6TTRIQkc0N2dOZW02bDhlTDlZaHU4b0ExUk9WMnh3?oc=5",
      "priority": false
     }
    ]
