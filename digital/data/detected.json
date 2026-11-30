@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:46:26+00:00",
+ "updated": "2026-11-30T03:05:31+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-28",
@@ -426,7 +426,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-27",
@@ -531,15 +531,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-19",
@@ -589,7 +589,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-12",
@@ -603,7 +603,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-10-28",
@@ -617,7 +617,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-26",
@@ -640,7 +640,7 @@
     {
      "date": "2026-11-24",
      "title": "Introduction to the ECB Token Reference Model - a framework for standardisation discussions",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQU3R0aHdiRTJnOEJMNEJqaGEza1F6ZHQ1am5ZaXRVZXRTaEF2NHc5a1BlZmktaDNod1J4bklqUlhhM0pGaFZCSlhNNXBuVGVTdWZqbnJZUHQ4YzFaYi01c0JrOVFDb3o5YWRrTGVRNTBCX1NIU3ZRVUNjYw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlJNQWxqUjlsTEJXUEtDY2tTRnF5bkhicmdrNXFnMWx3OXJzWnFONWxWbzZwZ0JjX0NsOXBxWWtTZlBFbG1qZjFJYUY1QUd2alM4VHFISjJnWDZyNmdoRGZwcVFlOGgwXzVIN0s5Y3I0SE5jWHpwZGNFWXRXaDVNYU4xWV81c1dyZm1EY1A2WHVOOUVMME5YNDJOM0NxSDBhV0gtbDhYOA?oc=5",
      "src": "European Central Bank",
      "topics": [
       "general"
@@ -748,7 +748,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-27",
@@ -933,7 +933,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-11-29",
+   "auto_checked": "2026-11-30",
    "items": [
     {
      "date": "2026-11-26",
