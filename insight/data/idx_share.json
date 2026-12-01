@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-11-30T04:12:36+00:00",
- "checked_at": "2026-11-30T04:12:36+00:00",
+ "updated_at": "2026-12-01T11:54:02+00:00",
+ "checked_at": "2026-12-01T11:54:02+00:00",
  "source": {
   "label": "IDX 회원사별 거래 요약(Ringkasan Broker)",
   "url": "https://www.idx.co.id/id/data-pasar/ringkasan-perdagangan/ringkasan-broker/"
  },
  "method": "회원사별 매수+매도 거래대금 ÷ 전체 회원사 합계(정규·비정규 시장 포함)",
- "last_day": "2026-11-27",
+ "last_day": "2026-11-30",
  "ytd": {
   "from": "2026-01-02",
-  "to": "2026-11-27",
-  "days": 218,
-  "total": 8640828086619000,
+  "to": "2026-11-30",
+  "days": 219,
+  "total": 8679827364301828,
   "rows": [
    {
     "code": "XL",
     "name": "Stockbit Sekuritas Digital",
-    "value": 942754403224916,
-    "share": 10.91,
+    "value": 946126505188684,
+    "share": 10.9,
     "rank": 1,
     "korean": null
    },
    {
     "code": "CC",
     "name": "MANDIRI SEKURITAS",
-    "value": 882853135712730,
+    "value": 886926572416736,
     "share": 10.22,
     "rank": 2,
     "korean": null
@@ -32,7 +32,7 @@
    {
     "code": "AK",
     "name": "UBS Sekuritas Indonesia",
-    "value": 860430998431917,
+    "value": 864435870136093,
     "share": 9.96,
     "rank": 3,
     "korean": null
@@ -40,15 +40,15 @@
    {
     "code": "ZP",
     "name": "Maybank Sekuritas Indonesia",
-    "value": 572747167953739,
-    "share": 6.63,
+    "value": 576421346263961,
+    "share": 6.64,
     "rank": 4,
     "korean": null
    },
    {
     "code": "YU",
     "name": "CGS International Sekuritas Indonesia",
-    "value": 451254320925233,
+    "value": 453519776999849,
     "share": 5.22,
     "rank": 5,
     "korean": null
@@ -56,31 +56,31 @@
    {
     "code": "YP",
     "name": "Mirae Asset Sekuritas Indonesia",
-    "value": 430843221151106,
-    "share": 4.99,
+    "value": 432035467356406,
+    "share": 4.98,
     "rank": 6,
     "korean": "미래에셋증권"
    },
    {
     "code": "BK",
     "name": "J.P. Morgan Sekuritas Indonesia",
-    "value": 331615798407343,
-    "share": 3.84,
+    "value": 336829747175629,
+    "share": 3.88,
     "rank": 7,
-    "korean": null
-   },
-   {
-    "code": "LG",
-    "name": "Trimegah Sekuritas Indonesia Tbk.",
-    "value": 321291958052542,
-    "share": 3.72,
-    "rank": 8,
     "korean": null
    },
    {
     "code": "PD",
     "name": "Indo Premier Sekuritas",
-    "value": 320604167740166,
+    "value": 322111085440026,
+    "share": 3.71,
+    "rank": 8,
+    "korean": null
+   },
+   {
+    "code": "LG",
+    "name": "Trimegah Sekuritas Indonesia Tbk.",
+    "value": 321955850500542,
     "share": 3.71,
     "rank": 9,
     "korean": null
@@ -88,7 +88,7 @@
    {
     "code": "MG",
     "name": "Semesta Indovest Sekuritas",
-    "value": 282071394383176,
+    "value": 283058434464276,
     "share": 3.26,
     "rank": 10,
     "korean": null
@@ -96,7 +96,7 @@
    {
     "code": "XC",
     "name": "Ajaib Sekuritas Asia",
-    "value": 236651573342175,
+    "value": 237533143104375,
     "share": 2.74,
     "rank": 11,
     "korean": null
@@ -104,15 +104,15 @@
    {
     "code": "CP",
     "name": "KB Valbury Sekuritas",
-    "value": 232243983294050,
-    "share": 2.69,
+    "value": 232880535659350,
+    "share": 2.68,
     "rank": 12,
     "korean": "KB증권"
    },
    {
     "code": "SQ",
     "name": "BCA Sekuritas",
-    "value": 188762933509572,
+    "value": 189374633171872,
     "share": 2.18,
     "rank": 13,
     "korean": null
@@ -120,23 +120,23 @@
    {
     "code": "NI",
     "name": "BNI Sekuritas",
-    "value": 170863803567054,
-    "share": 1.98,
+    "value": 171373858933754,
+    "share": 1.97,
     "rank": 14,
     "korean": null
    },
    {
     "code": "KZ",
     "name": "CLSA Sekuritas Indonesia",
-    "value": 153118719869560,
-    "share": 1.77,
+    "value": 154356315488160,
+    "share": 1.78,
     "rank": 15,
     "korean": null
    },
    {
     "code": "AZ",
     "name": "Sucor Sekuritas",
-    "value": 144830276634384,
+    "value": 145390374906284,
     "share": 1.68,
     "rank": 16,
     "korean": null
@@ -144,7 +144,7 @@
    {
     "code": "DH",
     "name": "SINARMAS SEKURITAS",
-    "value": 144325920546692,
+    "value": 144718914909098,
     "share": 1.67,
     "rank": 17,
     "korean": null
@@ -152,15 +152,15 @@
    {
     "code": "RX",
     "name": "Macquarie Sekuritas Indonesia",
-    "value": 127310669378241,
-    "share": 1.47,
+    "value": 129557303117111,
+    "share": 1.49,
     "rank": 18,
     "korean": null
    },
    {
     "code": "OD",
     "name": "BRI Danareksa Sekuritas",
-    "value": 122478389590982,
+    "value": 123122196701282,
     "share": 1.42,
     "rank": 19,
     "korean": null
@@ -168,7 +168,7 @@
    {
     "code": "KK",
     "name": "Phillip Sekuritas Indonesia",
-    "value": 101048040435772,
+    "value": 101323239427972,
     "share": 1.17,
     "rank": 20,
     "korean": null
@@ -176,7 +176,7 @@
    {
     "code": "BB",
     "name": "Verdhana Sekuritas Indonesia",
-    "value": 100709379321258,
+    "value": 101236416602540,
     "share": 1.17,
     "rank": 21,
     "korean": null
@@ -184,23 +184,23 @@
    {
     "code": "KI",
     "name": "Ciptadana Sekuritas Asia",
-    "value": 92223140638727,
-    "share": 1.07,
+    "value": 92339494412757,
+    "share": 1.06,
     "rank": 22,
     "korean": "한화투자증권"
    },
    {
     "code": "GR",
     "name": "PANIN SEKURITAS Tbk.",
-    "value": 85229788764938,
-    "share": 0.99,
+    "value": 85493350474038,
+    "share": 0.98,
     "rank": 23,
     "korean": null
    },
    {
     "code": "YB",
     "name": "Yakin Bertumbuh Sekuritas",
-    "value": 84630449291624,
+    "value": 84795576426524,
     "share": 0.98,
     "rank": 24,
     "korean": null
@@ -208,7 +208,7 @@
    {
     "code": "IF",
     "name": "SAMUEL SEKURITAS INDONESIA",
-    "value": 83192441206762,
+    "value": 83317955118762,
     "share": 0.96,
     "rank": 25,
     "korean": null
@@ -216,15 +216,15 @@
    {
     "code": "BQ",
     "name": "Korea Investment and Sekuritas Indonesia",
-    "value": 82638405770593,
-    "share": 0.96,
+    "value": 82860958741693,
+    "share": 0.95,
     "rank": 26,
     "korean": "한국투자증권"
    },
    {
     "code": "XA",
     "name": "NH Korindo Sekuritas Indonesia",
-    "value": 59693871140513,
+    "value": 59893342162313,
     "share": 0.69,
     "rank": 32,
     "korean": "NH투자증권"
@@ -232,7 +232,7 @@
    {
     "code": "AG",
     "name": "Kiwoom Sekuritas Indonesia",
-    "value": 38977673631502,
+    "value": 39058268149902,
     "share": 0.45,
     "rank": 37,
     "korean": "키움증권"
@@ -240,7 +240,7 @@
    {
     "code": "AH",
     "name": "Shinhan Sekuritas Indonesia",
-    "value": 810110274956,
+    "value": 810121466156,
     "share": 0.01,
     "rank": 85,
     "korean": "신한투자증권"
@@ -551,7 +551,7 @@
     ],
     [
      "2026-11",
-     3.16,
+     3.15,
      8
     ]
    ]
@@ -612,8 +612,8 @@
     ],
     [
      "2026-11",
-     2.22,
-     11
+     2.18,
+     12
     ]
    ]
   },
@@ -673,7 +673,7 @@
     ],
     [
      "2026-11",
-     0.81,
+     0.8,
      24
     ]
    ]
@@ -795,7 +795,7 @@
     ],
     [
      "2026-11",
-     0.53,
+     0.52,
      32
     ]
    ]
@@ -856,7 +856,7 @@
     ],
     [
      "2026-11",
-     0.36,
+     0.35,
      35
     ]
    ]
@@ -918,7 +918,7 @@
     [
      "2026-11",
      0.02,
-     77
+     78
     ]
    ]
   }
