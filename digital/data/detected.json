@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:05:31+00:00",
+ "updated": "2026-12-01T10:20:57+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,8 +66,18 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-11-30",
+   "auto_checked": "2026-12-01",
    "items": [
+    {
+     "date": "2026-11-30",
+     "title": "온라인을 통한 신종 미신고 가상자산 영업에 적극 대응하겠습니다. - FIU, 12.1(화) 「신종 가상자산 영업행위 대응 관련 민간 전문가 간담회」 개최",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdWFkMkMwNExmZHdLWnUxV19leFowMUJvVjNXNkQtLVhIM1ZPUk84cFFlaEo0cWotczk3UGdxbV9FWG4zekNXUGdWZHh3THR1YTg4Q0JZbV9TT1dhR1p2bEJIQnBaYlRzNEl3bnVmSkZDSTdSSnhwNm1WanFIU2xfaU0ydTExaVlQVWRpRmtkU0pSaHhzajhFSXF4SElmX09yNWJQU1dmZFF3cjM1UnU3NHM3MXVyaUJMV2N2ang5OW9pSHRuYndPbzhsQ2ZjSzVrT3JvQ2RPaE1HY2lwRDA2dFFQcVBGUnRPaDJfN1ktSER5R1dxcl9HQzJUUkl1QklGNlU5d2x5ZDNHQmJaR3dUQ0pB?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "vasp",
+      "aml"
+     ]
+    },
     {
      "date": "2026-11-28",
      "title": "26년 제1차 ｢가상자산위원회｣ 개최",
@@ -426,7 +436,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-11-30",
+   "auto_checked": "2026-12-01",
    "items": [
     {
      "date": "2026-11-27",
@@ -531,16 +541,25 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-11-30",
+   "auto_checked": "2026-12-01",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-11-30",
+   "auto_checked": "2026-12-01",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-11-30",
+   "auto_checked": "2026-12-01",
    "items": [
+    {
+     "date": "2026-12-01",
+     "title": "Response to Letter “Protect retail crypto investors from cyberattacks” – The Straits Times, 17 November 2026",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPby1LUDROMU1Id3NUMmdwb1phR3R4V09OelVVZEFCY0NjdXA3Mmdka1ZEZmZ1d1ktaU12SUJNcXh0clJQNW9vSTZvc0ZYYUJtZmdZQmhYSEp1MnMwQzc1bFl1RXBqTVg1SmpqWmNTeG9yY0tYeHhGV0JINzl4T1hCNmR4c3Q5aU13bWRDU3c4eUxPeUdtdHpsaWZBejVUbXo1RGxtSkRlcGU5Tm5TWk43NTM4RVd3ZmwwU3c?oc=5",
+     "src": "Monetary Authority of Singapore",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-11-19",
      "title": "Guardian Tokenised Collateral Framework",
@@ -589,7 +608,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-11-30",
+   "auto_checked": "2026-12-01",
    "items": [
     {
      "date": "2026-11-12",
@@ -603,7 +622,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-11-30",
+   "auto_checked": "2026-12-01",
    "items": [
     {
      "date": "2026-10-28",
@@ -617,7 +636,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-11-30",
+   "auto_checked": "2026-12-01",
    "items": [
     {
      "date": "2026-11-26",
@@ -640,7 +659,7 @@
     {
      "date": "2026-11-24",
      "title": "Introduction to the ECB Token Reference Model - a framework for standardisation discussions",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlJNQWxqUjlsTEJXUEtDY2tTRnF5bkhicmdrNXFnMWx3OXJzWnFONWxWbzZwZ0JjX0NsOXBxWWtTZlBFbG1qZjFJYUY1QUd2alM4VHFISjJnWDZyNmdoRGZwcVFlOGgwXzVIN0s5Y3I0SE5jWHpwZGNFWXRXaDVNYU4xWV81c1dyZm1EY1A2WHVOOUVMME5YNDJOM0NxSDBhV0gtbDhYOA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQU3R0aHdiRTJnOEJMNEJqaGEza1F6ZHQ1am5ZaXRVZXRTaEF2NHc5a1BlZmktaDNod1J4bklqUlhhM0pGaFZCSlhNNXBuVGVTdWZqbnJZUHQ4YzFaYi01c0JrOVFDb3o5YWRrTGVRNTBCX1NIU3ZRVUNjYw?oc=5",
      "src": "European Central Bank",
      "topics": [
       "general"
@@ -748,8 +767,26 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-11-30",
+   "auto_checked": "2026-12-01",
    "items": [
+    {
+     "date": "2026-11-30",
+     "title": "DIGITAL ASSET HUB LTD",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUVDbWV3UHpkSjhMQjBRR2lxd051cVBDdC02Qnlzd3Z3NHljUzZnRk02eDZPU0lCTVNiNEFmaUJ3OU1GYnd4c3lLck1zQnRyb0V3NXhtdGhEZ0lPLWNhQy1vdk5aRkgwbjYtZGtaYjI5VWJwMEhnMnVPaEZiS2hOYUg3OElzZG8?oc=5",
+     "src": "Find and update company information",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-11-29",
+     "title": "TOKEN LABS LIMITED",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ1gyclVhdl9RSEJtU21kX3FzUEtPaVByTEoweVJCcFhnR1dkM2p6X18tTGhpMWJGNlA0UF9HOVBvMjZOQ1N4S3QyUDJjbUQwRldndXg5cUN4S3JMbm8yeVJkMGgzc3F6Ry1jV0NEU0dtUUJLalRtaW1GeHFlUmhDRQ?oc=5",
+     "src": "Find and update company information",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-11-27",
      "title": "INTERNATIONAL DIGITAL ASSET ASSOCIATION",
@@ -933,7 +970,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-11-30",
+   "auto_checked": "2026-12-01",
    "items": [
     {
      "date": "2026-11-26",
