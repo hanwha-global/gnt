@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T06:34+09:00",
+ "updated_at": "2026-12-01T19:09+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -36,6 +36,14 @@
    "items": [
     {
      "date": "2026-12-01",
+     "time": "17:56",
+     "title": "Treasury yields inch higher as investors await jobs data",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhelhFdjlXa1NFVEY5Z0tMRXVHQVljVlBQVm95TDFtTzAtWExwS3pSMkc0Q3NueDRyNTV0RWV6WUhmcllKd00zNWx3alIxbFlaRjlkSmVZTjZuSi1aNzNuYUtzWnRFWGdCbjBVdWMxY9IBdEFVX3lxTE1VdkZTeVpqdzByNjZrcVJSVWozUHF6WDZOUF9MeDFGd0tSczJOaFZMeFlxell2UUNfYVIyY0N5b0hJSlk0WUhEb1hQVUdwdEV3TnFTV1FPUnRfZVJTem9NaWhoeTVTSjRaVzl0dm11TS1VSHBi?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-01",
      "time": "05:03",
      "title": "Bond traders are betting on more Fed rate hikes beyond December",
      "src": "MarketWatch",
@@ -48,14 +56,6 @@
      "title": "Bill Ackman: \"U.S. Stocks to Rally at Year-End; Expects December Rate Hike\"",
      "src": "아시아경제",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XeGxaV2NRbklESzExNTlvbVJzZkVoampRMGEzSFNnNTl2YnRYbS1xY0pFRWJqRHM5UjNudWwybzMyLXdNRW9lUG5aWS1vdmlVbWd1eG1VTktEaWFqdTAta1JTTHc?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-11-30",
-     "time": "19:16",
-     "title": "10-year Treasury yield steady on final November trading day as markets await jobs data",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxUG1KVlh2UkduSjB5X0oxX1BkeUVibXota292a2FDY1Q3aEYtM3RFQkxCRkVvcHNaWmNZNlM2aWp0ZzRxSHFianBiY1h4WlMwaXc5UnhtZUZ5T0l4U1RzdjNkWnRTNGNZUWNTcXRxd9IBdEFVX3lxTE0tXy13MV9RR1RzUTJQN1lwbUh4eWxKT3lWdW5FaGYzNVhMNEZPb0FFYnlxOHhpSTdXbGNXNVY3djVoNjUwbU1FNy1RUkFzY3NDTVhQeEk5X0dfVXgxaGppa2htX2xZZzc5MTAxQTItd0d1bHE1?oc=5",
      "priority": false
     }
    ]
@@ -75,7 +75,7 @@
      "date": "2026-11-27",
      "time": "15:59",
      "title": "Indonesia Arrests Three Over Trades in Stock Scrutinized by MSCI",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUl9XaERjZ1Z6MmVhQUhoYWdyUjNfN2RsdGRGbFVXX0dpOUxnM1lwb3pLQmFlSExtLVE4SVFQSnlTclV6Nm5rNEpLWS1tdGp1eHM5cVBUbGw2dm5MM1hrS3FoTTZjMFU0RDlnTi05dHFtWDFkbldHRXFKVUVUWi1MSW9ZN2pJV3JtaWhHeHBlV3p2dmh1b3ZaMmVXaDl2czEwOThlbENIOUVFR19qMFlVZXlNVU1YUQ?oc=5",
      "priority": true
     },
@@ -122,27 +122,27 @@
    "label": "일본",
    "items": [
     {
-     "date": "2026-11-30",
-     "time": "18:08",
-     "title": "Nikkei 225 Reclaims 60,000 As Chip Stocks Rally And Kioxia Soars 12%, Shrugging Off Hawkish Bank Of Japan Talk",
-     "src": "International Business Times Australia",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMVhZVVJUaDRCdWx4X1c3OVdPZVc3Nzdudm00QXh0eGU1ZnQtSzJkM192b090VnBnendDaGJPR0VwUE9UdTY4UHNOSVlnNWdJWmpMeHFCd2FEZjEtQmZmRTAxdTVhQWJOdUJzdXVVR1owNEdhY1llbkVUUGhqWkVLR2ROZ3VybEFpMlJ5eQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-11-30",
-     "time": "15:18",
-     "title": "BOJ’s Ueda Gives Speech That Reinforces December Rate Hike View",
+     "date": "2026-12-01",
+     "time": "16:45",
+     "title": "BOJ Officials Are Said to See High Chance of December Rate Hike",
      "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWp6RWVzZlJDcjQzVUtDcm1jVnZGMVoyUUFqakxNbFc5OTJXMW9IZmxYMHA2OVNfakpuMkR5VGsxMDFMWHVQcXBCMmRMOHhLZTUzVktvOE1BckduSHlpandkWHdfc1d5U1pRUk9tdTN4YWxwSnMtcEdiUXJiOGpkOG1TdVM0M252QkdqZ0ZiM1NfWmFic1lveWJlTnNNdXJocG5KeEN6c051NmtFMXlZV29FTEs?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQek5jVEhYV2cyc2NwOGhTWVdFOXBKM1AtOHo4OC1ZMmJjZUV1WmhuUVVIM2I0ak1MX1JUWTYxR0hDcmlSUjU0eHFLNTdSOVBMMVM5bFprN3VsQ3NObXpEc1lxcnpHQjd1Q29ESmZ3dmszTnZHd3lUSEhXWnNtUDNEaEdUTFNlVWpIWmlqazI2S1pheDNzUEF5ZDR0aHdQMVhtSVRFSi1pRjl1Wi1aS1ZBRUk0a0huU3BDdC1zMU9UZHJZYURBQVdIUjBqZ0xDb1A0TGtCbXVfdw?oc=5",
      "priority": false
     },
     {
-     "date": "2026-11-30",
-     "time": "14:36",
-     "title": "Bank of Japan’s Ueda speech reinforces December rate hike bets",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYjNDSXF3X2t2ZUo0dmExTmJyZFJZdDAtMnhUQkVnZVZrblg5eUVSZC1GOGdSTFNySU85UmtObWtUdDlLS1Y5WlZRY0VQY18wN1VoWUFKUm45bVdhTG5fcWxQeE56V0dGcUdJMkhaS2tDWnFjNzZrVmhsWlNMX3pOYTdUVGl0ZWcyV1laN2c1QXhFUWYzcGFCTVlOZmdUSDJBS0J4WXdRWm9uOHk0amVCSGdrWFNwRHVkUzkwUlFqWUZObFk?oc=5",
+     "date": "2026-12-01",
+     "time": "13:06",
+     "title": "Japan’s Nikkei rises as tech stocks rally; Nvidia hearing in focus",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcmNEVUZNamhtdXZvWDlFSGlhbFJxako4Y2pSTEZHN2dVTjdnSWJTdnJEZk92X3gxWVdQREVaczEtQ1c5YUVhTEZVdW1kZEltWkkwWlVXQmVyZ0JXNDU5RXpiSnNRNml2MlNyQjJIdk42N0FBSm84SDM2d2QtdjE0NUs0ZVRqSFlKcVdwZ09qM1dOaFRDWFBSRjcyYXlELTVRdU1RbGJ5bDZUZnRFQ0QtN2pTN0xFNUx3N2NlQW1FWFBmQkdlalhCTDhhdkkxTEswR0cyWnA0b0TSAd4BQVVfeXFMTlUtTHNoYW43Wml1TWprZFJseWp6a2NjOG1DdFFmU1F5OUh5TnVMY2tWQ2hVaktkNW5VNWdtc3JwaEhfd3RzaUFBbjRtYlpTVE40eGdwYW5odFk0QjViRlo2N3doRkdXRTFoZ09wVURJcTdlaklUZWUweWR3emdQd1VMS0E4MDFzX18yRUh6b3BJZGZuV2QwOGl5Z0NaOFU2dTBGUzRkNUNremtzbVFMcTZXLU55eEVVS2hIODdWbXE5dVZ0RDhhaUxaZkFLR2VkLTdBOC1TdUpfVGY0NDNR?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-01",
+     "time": "10:18",
+     "title": "BOJ Sets Sights on 31-Year-High Rate... 1.5% Possible This Month",
+     "src": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51UGpLdUg1SzctblNQQnA1Rnl0RGpEU0JRbmFkbHg2TjNmdkRsckItdktRRzNpelNqNmVybW5aRjZ3MWRra1VZcnVqT3MtbjBVTXlza3BLZHMzQ1hOQWd6bXJrT1dFR0RjQkt0aG1fWHk0U0RQV21j?oc=5",
      "priority": false
     }
    ]
@@ -151,27 +151,27 @@
    "label": "중국·홍콩",
    "items": [
     {
+     "date": "2026-12-01",
+     "time": "15:04",
+     "title": "China, Hong Kong stocks lose steam as investors seek more stimulus",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVTVqRENOdk9oeW5ocGVBQ09ER0I0LVZUVkg2a2lLVzM3R0l2YnZlTEMxTld3UjVKcUNtS0J3UENCbFZLTkpHT3IzRWVpLTZyNWFpUDdQMVJ4bW5XZl96clpFV01JNkg5RlZhdFFiUjMtVG1VUFF3TGNNQ1FwQ0h2UDFGMlZsMlBiWGlRNTVjWUhteGs0d2FCZ1M4eFNPT0EtZ2VIck5BdG45c1BMYkdlYjI4NFNWZkNSOGNwZkFmUGV5ampsMEJmeDlRNUZlenMxNU55dU1fU0oyYjM3a0d1bjhwZENIZ9IB3wFBVV95cUxNQzJYTFZXOERGZzRGdlViMWFLTElUdjN6cFNqeTQ2eUZBSlljYXpxRXZCcUpUV3FFNTFyQXpLQ0h2QXUycTJuOUdXV01oTm14c2gyN1NvbWdScHVCU2hzcmY5S3RoOXozTHA0RE9rWUF5UFk1Q0czSzJwdHNHVHZPZnotVFByWVdvMi0wb0xmZ0dRNUp0VWJzWVREUFhJZ215YldJVjM2NHZZNk83SjlFQW1TNVQxd3BQcUtqSTc2ZVpnOEUxdUZyT2EwSXNjNUNsY3hSMlVxQ3N0RnZ4SVR3?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-01",
+     "time": "13:45",
+     "title": "China’s push for state investors to buy stocks highlights Beijing’s market concerns",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcnlxZzZTb1JKR2oteDVPY2dZOVhIbkUwbTljZ0R6Ukh4bV9PTm9WN1hUSjJqU0UyelN4aElORjdialJIb0NuM05nMGhONWVkczJsLTdTODZHUDgyWVZhOFFWbE81UFJnNl85blR6WVVXWHB5ekdVaGlyZmtsRmVJbWNGcXgzdi1JWW1zOEx0Um8wX0tpcEFKMnA2MG16Nm9TZ29SaDYzV2RVclEtYjBrakdCX25rRDliOGlhZEFPd05ZbHRjekRFcE5xaWtXYnhvb0xDZXZLR3laMWpFZ1lCaFJuZ1REeFl6TXlHUDZSb2JzYkRkZlY0M2JZLUZZOVFpTnJXUWNB0gGGAkFVX3lxTE1yeXFnNlNvUkpHai14NU9jZ1k5WEhuRTBtOWNnRHpSSHhtX09Ob1Y3WFRKMmpTRTJ6U3hoSU5GN2JqUkhvQ24zTmcwaE41ZWRzMmwtN1M4NkdQODJZVmE4UVZsTzVQUmc2XzluVHpZVVdYcHl6R1VoaXJma2xGZUltY0ZxeDN2LUlZbXM4THRSbzBfS2lwQUoycDYwbXo2b1Nnb1JoNjNXZFVyUS1iMGtqR0JfbmtEOWI4aWFkQU93TllsdGN6REVwTnFpa1dieG9vTENldktHeVoxakVnWUJoUm5nVER4WXpNeUdQNlJvYnNiRGRmVjQzYlktRlk5UWlOcldRY0E?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-11-30",
      "time": "16:11",
      "title": "Chinese banks to cut rate on interbank demand deposits: Reuters",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWl9ZRHgxZVRtRlhBeE9xMHNKRS1KRGxMRE90cms0X0xPeEZUY1l1WWhxclJTUEJabFN2UDFVU2NySjNHbi1vVy02WlQzS0JORElVaWxBZ0otLTlOcU5fWDU5RmpnWkV0MVhhY0tFMjZ0VFpycl9TNE96WlNQN0pxaTNXbFVZV18wOW5ranJR0gGOAUFVX3lxTE5aX1lEeDFlVG1GWEF4T3Ewc0pFLUpEbExET3RyazRfTE94RlRjWXVZaHFyUlNQQlpsU3ZQMVVTY3JKM0duLW9XLTZaVDNLQk5ESVVpbEFnSi0tOU5xTl9YNTlGamdaRXQxWGFjS0UyNnRUWnJyX1M0T3paU1A3SnFpM1dsVVlXXzA5bmtqclE?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-11-30",
-     "time": "14:45",
-     "title": "Chinese banks to cut rate on interbank demand deposits, sources say",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVlNMUdHV3FNOTF4M3gzeV9ZRHNKT2hzemd3UnVRendUUFlqMzV5Tk9fUmpXMjhXdGpZc0x0WlNMcDN5S3o4c09tVENJY0ZEcWFUTk0yVmF1QkxESTZJU2Z3eUdUUFlLYzRJYVlIYzIxYUR2Y2NHcGY0Z1M4Tnc1a2Rpa1RhakRsMzZKZnZla0lCblZ6bG9VM0F6OXNHSlIzakVGOA?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-11-29",
-     "time": "14:11",
-     "title": "Binance to offer trading in over 1,000 Hong Kong stocks, ETFs from Dec 1",
-     "src": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVmRhNUtJWkZMODktMlNBR0hWQURrTmx6ck5MRmllV3hhcjZlbEduTGlvcUw3cjF0N3pfYmM5YllpTTYtSzZwcjBVekVUdWttT3JtdUFibGliNDRlVnVDVDBSVGtGOWtMNGJHVUJVRzl6cnF0eVcwRFhfQjg5UlU1cTJlT2JhRVZkLTVDMVNIUWJhb3M1ZzNrcG4zSDBTSjMzNzlUVFNhR1FzWlFRU0dDY0ZGRWhxN0VOMXRfV1Rab2w3aG5jUUV4Y3VjNVZ0dTVmaHpVa3FhVFdDVm1BRHR4cFV30gHnAUFVX3lxTFBlbTc5Q0w1MXVsZF9YUGpLeWpUTDRNbjQ3bU9wUWFLcDJXSnh0ekxUc2ozSm5KVXpfcFowSmpLTGZaZVBibXlNSXFuc2doMGw4by1kNmRZNDV1a0cyOWN5MEdfUVp1Slo3UV9PNnZrZ3lSZWdPQjFPU3pvZ0Jrc1RPT0t6T3VmSkpjSVp0a0VNUDFvTW16U0pzMXo1ckhQYWdKTU9GMGV0S3JGSGpLai1jNFhRdUtGQzA1b01aUWZDbUpLN1NUSHRBNGgyem9YekkxcXRxZGxWMlhSV2FqQkdBNzU5Ui15bw?oc=5",
      "priority": false
     }
    ]
@@ -226,10 +226,10 @@
     },
     {
      "date": "2026-12-01",
-     "time": "02:01",
-     "title": "The case for a 50 bps rate hike by RBI as inflation pressures intensify",
+     "time": "18:49",
+     "title": "M&M shares tank 4%, turn top Sensex loser after Nov auto sales disappoint",
      "src": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeF8ySlJDWWpIZ2VIXy15dE9fLUIzYWJYRnFEUUtlaWlUYVY5Z1FiU1hSNXR0RHBpcGxXelI1Z3R5QWtDTnpuVmdzaElUanNRVHUzUW1yaVNnQUE2b0p4azRTYVYyc0hlMTVrOGFPSVJvVE1vdTNWQkg3Y1NTaTc1SW1vYmxHZ0IyVzdVb1BlY3Z2MzJrcDBmNFRpN0NHa1AxNGtpamRxMHo1TWk2bzVfTVhwU2pLbnJxcXB6b1IzUmRLZW5QU003Umgwb050andjd1FOdDNDdlDSAd4BQVVfeXFMTXZqNXhjWHF2Rl9PdHUyNll6RkZjQlFXNGhzZkV1dGtJUi1iZ2I0RldpT25qcGlrVmJzVDhLUDBPbUYtY1IyV0dsb01hWFhGMTZjb1o5VjMtZXpMYmR5OTV3ZUNYcUxHaHkyRmktcHhDNXVPSGY2YS1rSlh3RU53ekRDS3pXNXpHNmFuZUdmSTZQM01qZTBCdlA0SV9aTXRQdGs4UjlSMm9kN3NpUWdpRHRzNjJSN0hwTU55cmI5Tnl6TTRIQkc0N2dOZW02bDhlTDlZaHU4b0ExUk9WMnh3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVG9YOW9EQ1FiamJ0Ry1zRm9xT2lRZFUybkRLN2Y3SFZjcFdhUVNERUI4MzY0aE1mY2x1LUNyeVVfS1I0T0t5ek1Pb2tOT2NFS1ZDQVpwU092ZDNVQmFUczl3Y251cVd6XzJUWjdESDliNlB6ZFBiZTFNOGpRQm9oVGo3aG42ckFoazNNNE5OM2Zkc0Y5ZjhDVnFYNzB6b1BUZWVzakx1Smw1TEpmdmlaNzNrUHNTd29YZUlVSXQzY2h5bEhIZ0l4Qzd0WDNfTXppWG9FOdIB2gFBVV95cUxNazYyVWlFSTRybzNzVWtuMmFkQWFHOF9vbkRoc1lHVWVxYkljNy1SQjdsQ3dMc2o1ZERVU3pIVzFtcW1vREQ5bHJ5blZkekVHWGpyMXI1bkFDQjhRV25nelhsUTY5U3VQdXNhMGp6UWVtYkFnZTRSTlNvN29GaGFleUNyQ0RsaXVrUVdwRDU2WndjR1ZOOTMtT0N1Z2prTWJVVElhbXZLaHo5R1E1TmdEZkg4b0NJemZyQ3ZsUVBkYkRvdm56Ml92WmVRZ3J6VGpFV0J5MkdwbW90UQ?oc=5",
      "priority": false
     }
    ]

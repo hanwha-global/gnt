@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T14:16+09:00",
+ "updated_at": "2026-12-01T19:07+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -342,9 +342,9 @@
     "src": "CNBC Indonesia",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOak9SZERyVmNxWFdhY3VZVV94MEhBeFlGN1RPSUVLbDM4MmlOX2NuNXQ1SUl5OThpRnF2NGlLTnlCRHFzOTJaMWN2Z3JUenZPdk0yYUt6ZVNoc1p5ZC1KLWtyZjI0b2ctNldtX3BqT2s5U202NnA5NUhSaVJYbnVKbmx4Wjd4TGhwZmJKdU1VU2RHbWxuai1tTFY2QVhEQS1qeGVONWI1OVZBMy13UVlOb2JJUWNNNUdfVGNlOGxyMTlTYW9ua3fSAcsBQVVfeXFMTm9wUS01MEFVX1VUY2FKZm5oT3hFWXA2b1ZtRTZIejFNQVJXRURLbGIxZGFqUlJxOGRveGpQYTBoYVpmZGJDc3NUWGV6dXpvaElrNkFIUHJCRTZSVlVWOWRVMDJJaXhuTmgyamFUVEtTanNCXzJJUFNIWmdpRDFFVF9mYnBWRktjUnY2U2JfZGItVGdzWHNRT1RlT19oWTQ0TmlGQTNsUFFUT1A5VEp5NTBKT3JhRXg5TzJ0ZnhqbGNjXy14LUlOc1dvajQ?oc=5",
     "site": "www.cnbcindonesia.com",
-    "title_ko": "혁신 강화, 미래에셋증권 인도네시아가 이 상을 수상했습니다!",
     "foreign": true,
-    "lang": "id"
+    "lang": "id",
+    "title_ko": "혁신 강화, 미래에셋증권 인도네시아가 이 상을 수상했습니다!"
    },
    {
     "date": "2026-08-27",
@@ -431,9 +431,9 @@
     "src": "Vietstock",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSlNNcXNCOVZ5cWVMTjkyZTlNZHNWR0ZLcC1iYkJITW1qTFFSUVFQdm9CUVdMUkFJdlhzMnZoQWNLbHN6UFVYRGlLa2hUay04M0NxZDdNQVY2cWNBb1RTUFBBRDlhVjg5cGJ5TkxFTTVwRWtHZEc3Z1JfNWV6OWVBWUlrR0tDQkpHdTFVN2dkMnU0VUJQVFNtZnBpOENlcEZFbzlvU2hZMVgtLXh5V2VtYmdSRVpoc3VYdExMVzNoc3Fob3NaSlFGVm1EVHNlZw?oc=5",
     "site": "vietstock.vn",
-    "title_ko": "신한증권 VINASTALK - 올인원 증권 투자 및 정보 플랫폼 출시",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "신한증권 VINASTALK - 올인원 증권 투자 및 정보 플랫폼 출시"
    },
    {
     "date": "2025-12-25",
@@ -536,9 +536,9 @@
     "src": "kontan.co.id",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1dwbUZDMno1WVlOSzBfRUtWakFwejdMRGZHaWZyUmEtSEJsZENGY29RZUZwVU9xV0U2ZE9Vc2FFT09kYWVETVlHc0h6cjlMWDlKdExYWUhtRWFqWUFWNHl0c1lzd3pyd0NDeWJ6QURrY3NPc2lBRlF1amo4eGtCMjBWVUpFR1ZjdHo4OV96b1V0MWJ1cmZWZndESjF2bDRvYWdNRHExU0hLaEJRT29uaGw0VTRmcXZN0gGyAUFVX3lxTFB6V0RXSnVLcGNJTl8xWlV2WTdXNG10akZ3N3VSUkRvS2VGaEZad1A3WE5kcExnbERyOXZrUTdUSmRMUTB1ck1lVmlKVG1GeXQ0OG5OV2tLVjVKbDdiTXRjRTRvNG5UWExRMDF1aHBLWDB5NDNXWHk1T0ZZeDg1ZjdtX3YwODI1aEtiMG9Ua1FsVHhCeFpPZ1hNOEJub1ZRWlJQMXJ2RkZaNkhvSjBHZUZVSWc?oc=5",
     "site": "keuangan.kontan.co.id",
+    "title_ko": "BSI 이익은 2026년 3분기까지 IDR 6조 1300억에 달합니다. 키움증권에 따르면 다음과 같습니다.",
     "foreign": true,
-    "lang": "id",
-    "title_ko": "BSI 이익은 2026년 3분기까지 IDR 6조 1300억에 달합니다. 키움증권에 따르면 다음과 같습니다."
+    "lang": "id"
    },
    {
     "date": "2026-09-08",
@@ -609,6 +609,16 @@
   ],
   "하나증권|베트남": [
    {
+    "date": "2026-12-01",
+    "title": "VinaCapital và Chứng khoán BIDV hợp tác phân phối chứng chỉ quỹ mở",
+    "src": "baodautu",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkc3S1pieVVjXzBiS3dnNkNGLVNkR2pQYzF3ZWRXT211Y2N1N1lORHJDQkUxWllaV3pvNmdkcS1ybG85UFVhSExZd0t4ZVlaX2tsWmdwcGh2c2dBX29aMDFicjRLSjdtSGNWUU5zcXUtVloycjZMR2FLSGZCbXloZHdYVWpvRXRucnUwbnB4Y2xkNjlqRjF4RWZISE8tZks5?oc=5",
+    "site": "baodautu.vn",
+    "foreign": true,
+    "lang": "vi",
+    "title_ko": "VinaCapital과 BIDV Securities는 오픈 엔드 펀드 증서를 배포하기 위해 협력하고 있습니다"
+   },
+   {
     "date": "2026-10-31",
     "title": "BSC - Hana Securities Cooperation: Imprint in connecting the Vietnam - Korea capital market",
     "src": "Laodong.vn",
@@ -638,23 +648,13 @@
    },
    {
     "date": "2026-04-22",
-    "title": "ĐHCĐ Chứng khoán BIDV (BSI): Mục tiêu lợi nhuận 700 tỷ đồng, nâng quy mô vốn lên 11.000 tỷ đồng",
-    "src": "Tin nhanh chứng khoán",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTjdfZXljM2RvdDd2NXJUNWNCTFVTNElBaXRoNHhRNFAtVUF0dTZrOW1LT1ZkMUdndmtZMFBXeE13OWk3SEJseHlXWWxOSTI0eE52VnlMclEta1Y4TnpseDZVRi1GaXg0d0ZaYk1ZZUg0RHBGclV6eUlEYUNzTS1JbzRUTG96Z2d3a3BfSlQ2WERuNkxTTjdxbm1rckdlUDNRSUF3Tk0xRUduUE53a3RHTEZNbGRTVFNWN21oSExxSDM2eE16Q21acUZDRnVuN0h3cEQxc09Wc9IB0wFBVV95cUxQUGlaVnhyamF0UThCTnNFZEpxS0oyYTdJcWV0NzlLNXh2TEUteDJxSWE4ZlRaRmdNX2JMTUk3ZFpVNVBNQ2h2Z1NoSU5IRlFnS21lamhjMzJlMnp6MTI3UlVTZXAxbjhaYkFiUGFfQW5VQjJZV0MtUl93MkpiaUkxWDY5NV82dWpfa24zNFBzLVhjcWxueEM0Z3otWVNsX0JPQVN0Rl82Tm82czlGakMzWnc1akdwanc5MThFWlhiblhLTXNoTjFIR3hzTXVRaWo5Ynlz?oc=5",
-    "site": "www.tinnhanhchungkhoan.vn",
+    "title": "ĐHĐCĐ Chứng khoán BIDV (BSC): Mục tiêu lợi nhuận 700 tỷ năm 2026, quyết tâm nâng quy mô vốn gấp đôi lên 11.000 tỷ đồng",
+    "src": "CafeF",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQW8xeDFQUW10d1pvcWpXVERBdzdrTi1rOTQ3NHJnazZ2elRPRjU2Z1RxQWoxUW55RHdGc2VOZDJLX2FaUUhINU1NNnBtdFhsUHM2eVpIOUFPN0JtNHFLOE9yM0pSZHFZR0hmTWxrZW40Z20zZTlLTkpjZnRQdGMxYzE1VW5ROE9mTG1HblVCWWpBWl84NkJWUHJqVjVSVS10a0ZISlplRmhKd2RzVExEejVqMXdfSmNnbTVNeXpfOUV5X1hqQnlYc2R6QzNIUmJIZ2NQdXJ6d2pfR2QwTHlUeVRSX0cyc2Fn?oc=5",
+    "site": "cafef.vn",
     "foreign": true,
     "lang": "vi",
-    "title_ko": "BIDV 증권(BSI) 주주총회: 이익 목표 7,000억 VND, 자본 규모를 11조 VND로 증가"
-   },
-   {
-    "date": "2026-04-01",
-    "title": "Chứng khoán BIDV (BSI) lên kế hoạch lãi trước thuế kỷ lục 700 tỷ đồng",
-    "src": "Tin nhanh chứng khoán",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORmhsVlIzVzlsUHBRTVZHS0ItUnlvcjVKSVZNQUJ2a2pUVjhrN2cxbjA0YzhLenJ0aUtjVjN1bS1kanR0dUl0MVYtSHdLQ1dHWjVyWVR2OGtJWHVIQVdGUEFGbXJjODFBZnJUOVVST2hmTzJ3Z2dpY2JOVEtoTmtRbk9Pa0FYWXdFa0psZTdKQmNPWHRja1QyZkp3N0pRbGNDakxSazIyVXBHTXd0Vlh5N0JfNFFDV29D0gG0AUFVX3lxTE5Ocm5kamxMN3NrQTQ4MlU4cE1pTjNTVV9tRzc0Z1p0cGszdW9iZnlHU2ZjbGVqTnNrbmo4ejNmZjVmaXRkeDNVTG43dVhMemFtUTJZTHZVWDhqaXc2QlliWVg2aFBRUnFvTlhmMXVDX1lrdzh0NXdFZjkzcmlpaVNTNnlqT3hhQ3U5S1E0dS01anRTVmdremFBbEJBNWp4a3pCZ0RNOUMzS0JxQll2eU1QODRxUQ?oc=5",
-    "site": "www.tinnhanhchungkhoan.vn",
-    "foreign": true,
-    "lang": "vi",
-    "title_ko": "BIDV 증권(BSI)은 세전 이익 7,000억 동을 기록할 계획입니다"
+    "title_ko": "BIDV 증권(BSC) 정가총회: 2026년 이익 목표 7,000억, 자본 규모를 11조 VND로 두 배로 조정"
    }
   ],
   "한국투자증권|미국": [
