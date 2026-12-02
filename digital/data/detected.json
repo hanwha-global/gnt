@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:20:57+00:00",
+ "updated": "2026-12-02T17:12:59+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,8 +66,26 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
+    {
+     "date": "2026-12-02",
+     "title": "가상자산시장 시세조종 혐의자 수사기관 통보",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGQxSUFjQTNJaTRNaW54SDZFVlUtZkxRdERHNmtwQnVRVjNZYU5HT0ZBQkdiNzltV0cxbGtwU3hTeWJFQ1BUU1NEV2VYUHgtaUlnMkp4Q0sxLTRzcHFFdFRiQmVKQXNlVm53QVc4b2dYdEdBMTgzLU5obmk2QmhYZjRVTW5IOEtDWEFrLVN3?oc=5",
+     "src": "금융위원회",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "26년 제1차 ｢가상자산위원회｣ 개최",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VSN3FHbXdLMjVDX0JBQnR3d0hUSThuRG94U1NzbjJDUVVHbWgzQkxfamdYdk1sQ2c4dm9FSzl2c043ZUdaaXJOWDRCZlBMT1BqbWQyRHRwZ01UX3V6MHVoX1Q2RTlTa21kZE81bTEzQ1Q1SVRZOXhUaFhFOEdJbEdaZER5X2h6MWdPQ2xsclBhWUtyUG1HNEhjc1czMzJQTG0w?oc=5",
+     "src": "금융위원회",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-11-30",
      "title": "온라인을 통한 신종 미신고 가상자산 영업에 적극 대응하겠습니다. - FIU, 12.1(화) 「신종 가상자산 영업행위 대응 관련 민간 전문가 간담회」 개최",
@@ -79,9 +97,9 @@
      ]
     },
     {
-     "date": "2026-11-28",
-     "title": "26년 제1차 ｢가상자산위원회｣ 개최",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXZWYkJCLVBYVVJwRC02Y0I0Q01VT09HMVpzSDVRQnUxdnd0dFVfM21IS05LZWhiUDBzbXVKRkRYdG11YVB4a2ZDbkxld1oyV2ZwWXhlZ3A0YTd4cHB2M0dHRFh3VWxaNjUzbkp3NWdXM1ZFUEN0YXlNcmR3MG9yeW9zcnYyS3RaZkJnX3pTSHVFbjBpTG8zZ0NoYVAyMWhpS0FpTEhR?oc=5",
+     "date": "2026-11-27",
+     "title": "“디지털자산플랫폼운영자의 주식 소유 제한 예외와 관련하여 구체적 사항은 정해진 바 없습니",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcmVaaHREWktRdm9DZDZwemE2cXZ2bW1tcWkwQ3Fvd2Via0F3eWgtUWxJUGZicHZ5cGd3akVqcXRJQUFrMU5RWlpOdFJ6SktWeTF1ajRTTWZKSkRaUzJVaEZCdTNoMzJRMFZHOWMwUzA4XzhLNEZMQjZheXlLVTY5ZGs1aVJMQ1RrV2pIdHdB?oc=5",
      "src": "금융위원회",
      "topics": [
       "general"
@@ -92,15 +110,6 @@
      "title": "\"디지털자산플랫폼운영자의 주식 소유 제한 예외와 관련하여 구체적 사항은 정해진 바 없습니다\" - 11.27일, 한국경제, 서울경제, 머니투데이 기사에 대한 정부입장 설명",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWmdiYzd6UlZmLVBEOU5oaEhOZVd0RkZGMXpjcE5IYUhNekF4SXVLV1M1UzdUQ1F1Q3dMVmdqOW5NaXVIVDRMSm1wYlRVeVFlQ19VazdWbmRJQmVUTUNwOEJyV1k5cm5VVTR3S3RjblNON21rWDI4X3BDU09vSHNsQjNBVGhXZTQ3RGZFbnJPWQ?oc=5",
      "src": "대한민국 정책브리핑",
-     "topics": [
-      "general"
-     ]
-    },
-    {
-     "date": "2026-11-27",
-     "title": "“디지털자산플랫폼운영자의 주식 소유 제한 예외와 관련하여 구체적 사항은 정해진 바 없습니",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcmVaaHREWktRdm9DZDZwemE2cXZ2bW1tcWkwQ3Fvd2Via0F3eWgtUWxJUGZicHZ5cGd3akVqcXRJQUFrMU5RWlpOdFJ6SktWeTF1ajRTTWZKSkRaUzJVaEZCdTNoMzJRMFZHOWMwUzA4XzhLNEZMQjZheXlLVTY5ZGs1aVJMQ1RrV2pIdHdB?oc=5",
-     "src": "금융위원회",
      "topics": [
       "general"
      ]
@@ -436,7 +445,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-11-27",
@@ -541,15 +550,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-12-01",
@@ -563,7 +572,7 @@
     {
      "date": "2026-11-19",
      "title": "Guardian Tokenised Collateral Framework",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPd3hqT0NJNEVQX1RqZWM4TVdaYU9wQ2VMRWFEdnRsRlFDT1pUMEpjX3NSRUlLVEJhT0FfaTk1OWljaGVDY2s2eFFXRmx5TEkxbFZ0MFJVT0w4Z3NVY3pLNnRkRjdLRzRnMi15U3BRWmdXSFFZd2gyMkE5YzRxWVhCNS1CUDRLWHJQSEhqVGQ0TkZ4cHJjZWkyRVpacmlyc1ZhZF9qRnNxWC1MNWl4cDRHYVpMODNnR0pjTXNKYS1YSEpHekVWX0hWZ01va2Z4TUM0d3QxRHVVY0J2TGZDUW1laHhBaDQ1RzI2WENoTTl4UGJpLTBPTUpzdXc0UDJMUklZcktydQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGUyUWloQW14RDdxQXA4dk1VUXk2MUZwZW9DV291OGhHSm9nSW55MjVSRGJEdF9fXzBTWFlneWYyQWctRzZoXzhrUUVxY29kbDgtZTlUZXNsZFdRaTJ0LXhOMGNMOVQtc0tQaXZISEw4ZkJPY0FQcHRNSmVtRnlyN2RyekVVWi1TcFBsRnBPeGhqWGo1NGljVDZoazRHQ0VCZ1d2OUNkZDJJWHNvdHVpWlpB?oc=5",
      "src": "Monetary Authority of Singapore",
      "topics": [
       "sto"
@@ -608,7 +617,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-11-12",
@@ -622,7 +631,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-10-28",
@@ -636,8 +645,44 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
+    {
+     "date": "2026-12-02",
+     "title": "Article 80 Reception and transmission of orders for crypto-assets on behalf of clients",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzNVNE1PYnNvOFg2Z3lKWWYwODFVWW9NNmMxVWxBdDUxaHJ5Z1VQeVo0NnZvVkNLcGkwcXhBRmRZVXJIT0ZaNC1jaTVRZVE2Q3U1NlZIdE1YWWdWbUotZGZXTjZ3Qk5xRXhVU3JodWZTLTI0RXdwd2lRMEtDRUhJY2dqbDJ2V2doUi1UN3ExYWhSc2ZvNXBfajRkYmktVFRFanVEUWhQa082ZkRkSnYtSnZPLVh4ZXNfN1BoUzVYNzRrTVph?oc=5",
+     "src": "| European Securities and Markets Authority",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "title": "Article 118 EBA crypto-asset committee",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZkstU1FuQUFaT19LQS1BVjB6QWplMVg0ZnF6WkVGRkhyc3NHRzA5QWM1bTVCd2ZyY3FTdDNmalVzY29SOXV1akZLZHVGZXhmRm9wd2VBQnU4bGZtYTNacEYxRklDOFB3QVpiczNnMGZnYThLdnVQMm1GUGlOUDZmeXFPVnBDMlVGcWFRVE15Tmt1eGl3Mk1NV1RkMVN4dzNKa1JvcWFTSXZVVW5lVTAtNlphRFRFYS0wZmVPQQ?oc=5",
+     "src": "| European Securities and Markets Authority",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "title": "REPORT ON STABLECOIN MARKET DEVELOPMENTS",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRUtnX29PaVdZU1JVQjk4YTNtZnJqQkVrZWNIZ3NMWTBqREgxY21hRUxsWnluSUM3QTI4d05sVUkycG1GcjB0NzRuYmRaeElyM2JXdmZZX3RDWlh3UzVpcFByMjdyUHZtbjBFcmwwdUR6S1htdXVBZGVLTWtOb1ZHWFZqSkhYSmZVelJJcEFOSkNNQ1VSLXViU3lUU09raWxHSWtSd2dtcW1VMkM5eWozalhzSnJKRUJ6aEdrbDRLbzRZY1VZMXdfaTZ3ZGRLVjFfNHNWT3BaRi1QQ1U?oc=5",
+     "src": "European Banking Authority",
+     "topics": [
+      "stable"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "title": "The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSWZDQVU2UzlwLUU5TUpURGhmV2w3emUzWjhLa20xQ2cxTVV1T3M3UG5GR3QtQkc4ZjkyY19ZeVlqMWZueVNKZnh4aVVfRlNhbnNHYWNqNnNKc0ZkSjFXT2hKX1NiWkVOeHBIUjhpY2tYbU1rQ3QzdTR1Nm9SWldTcmNjdFl2LVUwT2xZSmVmRWVkUTNuZ2xRbUExVnJ0MG5ka05kWkdrS3lsSHJjVTNlZmZ3dVlEQmFsaDh0dDRrdFdkbHZ5NWRqLS1FbnlUN0x4OGVHblhWbnZJR3k5Yk1zeTRHVXZsNENrT1JEOVVCZTY5TkEyTG5V?oc=5",
+     "src": "European Banking Authority",
+     "topics": [
+      "stable"
+     ]
+    },
     {
      "date": "2026-11-26",
      "title": "Expert roundtable on tokenisation of financial markets",
@@ -645,6 +690,15 @@
      "src": "finance.ec.europa.eu",
      "topics": [
       "sto"
+     ]
+    },
+    {
+     "date": "2026-11-25",
+     "title": "The EBA examines the use of stablecoins, including EMTs, in decentralised finance",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT2dRZ251ZHVvY3prS013bVpYV21RNEZkQjdCV2FhLVBEWFFVRUx3RlprdTVwc25mM1RfUlp6TFU2TEhpelFpYTdxTTNKTGNhaEVMMFhMSTQwbWdDWTE2ZHdLcHZsRGRyVjZ2S19xcVZUakZ1ZVBlbmZKRGM1YmJJNGFxdkRhSnJrTEV4a2REb29EbnZhTTUxdGpiQlUxSmdfMXFPaExTa2V5VEdGS2h1UEVwRWhLdzVGdTBXSVk4akQ0aTdDTXJBYQ?oc=5",
+     "src": "European Banking Authority",
+     "topics": [
+      "stable"
      ]
     },
     {
@@ -767,7 +821,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-11-30",
@@ -970,8 +1024,17 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
+    {
+     "date": "2026-12-02",
+     "title": "LCQ8: Accounting and auditing of virtual assets",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SZHM0b2hmU01zWmNyUFUwWGVzWUJmdVBCWHpLVm1SNUhpWEZZWTU5TGFGQ0dMM0FrUDNOc3JNVHllSFJFdWpnQ2t4NnRiWm1Kbm1maXRjZ1RFNDVIZm9IV0Z3ZG9EVFR3bFRkR3dud1AtQQ?oc=5",
+     "src": "www.info.gov.hk",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-11-26",
      "title": "Launch of CMU Digital Asset Platform",
