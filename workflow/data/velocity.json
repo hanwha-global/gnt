@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T10:43:32+00:00",
+ "updated_at": "2026-12-02T17:22:59+00:00",
  "brokercheck": {
   "crd": "126588",
   "name": "VELOCITY CLEARING, LLC",
@@ -60,7 +60,7 @@
     "position": "CO PRESIDENT"
    }
   ],
-  "checked": "2026-12-01",
+  "checked": "2026-12-03",
   "sros": [
    {
     "name": "FINRA",
@@ -151,8 +151,8 @@
    }
   },
   "disc_latest": "2025-09-30",
-  "sros_checked": "2026-11-26",
-  "types_checked": "2026-11-26"
+  "sros_checked": "2026-12-03",
+  "types_checked": "2026-12-03"
  },
  "edgar": {
   "filings": [
@@ -280,7 +280,7 @@
     "auto": false
    }
   ],
-  "checked": "2026-12-01",
+  "checked": "2026-12-03",
   "former_names": [
    {
     "name": "QUANTEX CLEARING, LLC",
@@ -309,7 +309,7 @@
   "excess": 114879691.0,
   "required": 10352954.0,
   "audited": false,
-  "checked": "2026-12-01"
+  "checked": "2026-12-03"
  },
  "peers": {
   "date": "2026-06-30",
@@ -719,7 +719,7 @@
  },
  "dart": {
   "corp_code": "00113058",
-  "checked": "2026-12-01",
+  "checked": "2026-12-03",
   "unit": "백만원",
   "periods": [
    {
@@ -1124,6 +1124,6 @@
    "lang": "en"
   }
  ],
- "news_checked": "2026-12-01",
+ "news_checked": "2026-12-03",
  "errors": []
 }

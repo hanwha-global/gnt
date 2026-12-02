@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:43:17+00:00",
+ "updated": "2026-12-02T17:22:42+00:00",
  "keep_days": 180,
  "official_domains": {
   "KR": [
@@ -66,11 +66,11 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-11-05",
@@ -87,7 +87,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-11-12",
@@ -110,7 +110,7 @@
    ]
   },
   "SG": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-10-20",
@@ -127,7 +127,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-11-27",
@@ -156,7 +156,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-11-11",
@@ -197,12 +197,18 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": []
   },
   "HK": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
+    {
+     "date": "2026-12-02",
+     "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism Webinar Materials",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeDFZejhPbTlNTGhqaUJDemZ6djlYTzlpYUpRQ3VabzlwODFocVRKTUV2QllnSE5Kc21yNDBJNFpYbDhJZEZlbWJkc0VTN1ozQ2Y4Tl90U0pCZmNSTVZYYWJzYmFzVHVFQXBnSGVfX2tuNTc1LTBGTy0yN2pacHdFclM0TQ?oc=5",
+     "src": "Securities & Futures Commission of Hong Kong"
+    },
     {
      "date": "2026-11-27",
      "title": "Liquor Licensing Board to meet on Tuesday",
@@ -213,12 +219,6 @@
      "date": "2026-11-27",
      "title": "WikiFX – Best SFC Regulated Forex Brokers",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hNzVSNFR0V2pfZzQ1TUhhX2c2Q0d2eERzLVdLemZWNE1vWjczR3R5NENXc196c3loNlBPN2JDNFpSel9NM0xUTUJDcmJHdw?oc=5",
-     "src": "Securities & Futures Commission of Hong Kong"
-    },
-    {
-     "date": "2026-11-26",
-     "title": "Circular to Licensed Corporations, SFC-licensed Virtual Asset Service Providers and Associated Entities - Anti-Money Laundering / Counter-Financing of Terrorism United Nations Sanctions (Libya) Regulation 2019",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xdEYxa2MyOU1aQTJrVENYX01IUXRrei1oS1gwdHc4OGQ0MFRWdkdUaUtjZ0xIdS0zVjVURWd6emhBNFl4NG16MHFTQUpmYVFheFdtNnZFbGFXaU1NOW5XSE5aVGZMakJjXzhUSHpsR2l4SWpWdUpDZm5NV19XUQ?oc=5",
      "src": "Securities & Futures Commission of Hong Kong"
     },
     {
@@ -260,7 +260,7 @@
    ]
   },
   "CN": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-11-16",
@@ -271,11 +271,11 @@
    ]
   },
   "GB": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": []
   },
   "IN": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-11-17",
@@ -286,11 +286,11 @@
    ]
   },
   "MN": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": []
   },
   "BR": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-11-29",
@@ -589,7 +589,7 @@
    ]
   },
   "TH": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": [
     {
      "date": "2026-11-15",
@@ -600,7 +600,7 @@
    ]
   },
   "KH": {
-   "auto_checked": "2026-12-01",
+   "auto_checked": "2026-12-02",
    "items": []
   }
  }
