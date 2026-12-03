@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:12:59+00:00",
+ "updated": "2026-12-03T21:18:42+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-02",
+   "auto_checked": "2026-12-03",
    "items": [
     {
      "date": "2026-12-02",
@@ -445,7 +445,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-02",
+   "auto_checked": "2026-12-03",
    "items": [
     {
      "date": "2026-11-27",
@@ -550,15 +550,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-02",
+   "auto_checked": "2026-12-03",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-02",
+   "auto_checked": "2026-12-03",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-02",
+   "auto_checked": "2026-12-03",
    "items": [
     {
      "date": "2026-12-01",
@@ -617,7 +617,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-02",
+   "auto_checked": "2026-12-03",
    "items": [
     {
      "date": "2026-11-12",
@@ -631,7 +631,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-02",
+   "auto_checked": "2026-12-03",
    "items": [
     {
      "date": "2026-10-28",
@@ -645,8 +645,17 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-02",
+   "auto_checked": "2026-12-03",
    "items": [
+    {
+     "date": "2026-12-03",
+     "title": "Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now, the EBA Innovation Trends Factsheet shows",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSDZDZkE2Y29fQlpjRFVSRERtakNJUk1FS3ZFR0ppYlVXeGprcld3ZkRxbHdzRmRPOVMxZTF3cTFadGZXQjI1T2c3SUpwUnllUTM1VnNLNXhCSFdzUDhPeWd6d21QNE5NWDVxVzU2X2RtV2xsNWdNYmRKblBrQktaNW5ENDVVbmRTZmYtZVFaWlpNVHYzVmhPbEwzVGgteWs1cnp5cHJFVUVKZ1dUUVFLZHRMTFVRRXp6OUQ1dXAyLTBBQVhncnBkRV9xRjBtYkpvVVVPQjRvU1JZeWhMZHEtQjVuZHhxUGpMeWtCWExUTEhpMlFQ?oc=5",
+     "src": "European Banking Authority",
+     "topics": [
+      "sto"
+     ]
+    },
     {
      "date": "2026-12-02",
      "title": "Article 80 Reception and transmission of orders for crypto-assets on behalf of clients",
@@ -821,8 +830,17 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-02",
+   "auto_checked": "2026-12-03",
    "items": [
+    {
+     "date": "2026-12-01",
+     "title": "token; communion \"Crieff PC\"",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzMk00a0E5Y0x3WnE5ekRZQ0dMQ0hiT01TZ3BBc1dEMEhLa3I4WUc4SzlQZ1VDUUs4c09BUGlaVG1NM3dNZ2I3TVhBOWduS2wwem5VSEo0Mi10VE92TmtkVHMwdjd1N0pGdDE2c0lENVRqUDlvWlhJd01qUGVDUjQ?oc=5",
+     "src": "Falkirk Council",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-11-30",
      "title": "DIGITAL ASSET HUB LTD",
@@ -1024,12 +1042,12 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-02",
+   "auto_checked": "2026-12-03",
    "items": [
     {
      "date": "2026-12-02",
      "title": "LCQ8: Accounting and auditing of virtual assets",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SZHM0b2hmU01zWmNyUFUwWGVzWUJmdVBCWHpLVm1SNUhpWEZZWTU5TGFGQ0dMM0FrUDNOc3JNVHllSFJFdWpnQ2t4NnRiWm1Kbm1maXRjZ1RFNDVIZm9IV0Z3ZG9EVFR3bFRkR3dud1AtQQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qWWM1TG41WXNaazZMQXJUTlp2dldkQW9mRG9ocnRRM0g2STVPMEREWUdfSi1tYkdIZEkxYTcxc2ZiaXN4bkRzNzdmMVhrZkdPT3RYLVNfa3o1RUxGMEJiN0dPa0tOdExhSGFXbmptVXVYR2c?oc=5",
      "src": "www.info.gov.hk",
      "topics": [
       "general"
@@ -1047,7 +1065,7 @@
     {
      "date": "2026-11-20",
      "title": "Virtual Asset Services Legislation (Amendment) Bill 2026 gazetted",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vZjhHSlNYTkpBaE1KRVl6U29VcEctcXhSQms4a3FsWkFXQnpxUGVKd1VFLWxJV3JfSEkzZFY1b2xlVjg4cGZ5bXZPZjVhYklrc0YwcmNUT29tS21qeUNFMjRnTjlkM0pPM0hkam1id2djb0E?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GVmNITVY5TU1EVzhoT1N5dHl1WGR6X005Uk4zWUNHeThpUTRtaHN0WTVZa0ZTM2gxdGtpN3A4REw3RTMtTHJZb3U4c28xWmZ1TVU0YlpuZ2VJbjF6aFE5a0syR2UxWlVudHJuZXNmczZQdw?oc=5",
      "src": "www.info.gov.hk",
      "topics": [
       "general"
