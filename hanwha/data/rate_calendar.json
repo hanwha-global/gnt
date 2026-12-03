@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "중앙은행 공식 일정 페이지를 매일 자동으로 읽는다. '보조'는 공식 페이지를 읽지 못해 공표 일정을 옮겨 적은 목록. 결과는 정책금리 월말 값 변화로 자동 표시.",
  "banks": {
   "US": {
@@ -23,8 +23,8 @@
    "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
   },
   "CA": {
-   "source": "공식",
-   "count": 5,
+   "source": "보조",
+   "count": 1,
    "url": "https://www.bankofcanada.ca/press/upcoming-events/"
   },
   "KR": {
@@ -89,7 +89,7 @@
    "bank": "CA",
    "name": "캐나다 BoC",
    "note": "",
-   "source": "공식"
+   "source": "보조"
   },
   {
    "date": "2026-12-10",
@@ -145,13 +145,6 @@
    "bank": "JP",
    "name": "일본 BOJ",
    "note": "1/21~22",
-   "source": "공식"
-  },
-  {
-   "date": "2027-01-27",
-   "bank": "CA",
-   "name": "캐나다 BoC",
-   "note": "",
    "source": "공식"
   },
   {
@@ -226,13 +219,6 @@
   },
   {
    "date": "2027-04-28",
-   "bank": "CA",
-   "name": "캐나다 BoC",
-   "note": "",
-   "source": "공식"
-  },
-  {
-   "date": "2027-04-28",
    "bank": "JP",
    "name": "일본 BOJ",
    "note": "4/27~28",
@@ -265,13 +251,6 @@
    "name": "중국 LPR",
    "note": "매월 20일(휴일이면 다음 영업일)",
    "source": "규칙"
-  },
-  {
-   "date": "2027-05-24",
-   "bank": "CA",
-   "name": "캐나다 BoC",
-   "note": "",
-   "source": "공식"
   },
   {
    "date": "2027-06-10",
@@ -314,13 +293,6 @@
    "name": "중국 LPR",
    "note": "매월 20일(휴일이면 다음 영업일)",
    "source": "규칙"
-  },
-  {
-   "date": "2027-07-21",
-   "bank": "CA",
-   "name": "캐나다 BoC",
-   "note": "",
-   "source": "공식"
   },
   {
    "date": "2027-07-22",
