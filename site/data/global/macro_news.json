@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T11:46+09:00",
+ "updated_at": "2026-12-03T19:28+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -36,26 +36,26 @@
    "items": [
     {
      "date": "2026-12-03",
+     "time": "19:07",
+     "title": "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmlhTmJZZWFsN21IcnhIcTNuQnYzTHJaT1djSndUWVB3N1p3T3pmNEdRVjFhd0VhQ1lFenlWdFhnMk5rdzR3cGhCRGF4WmtGVDctd0tnaHRUVVp4NS1tYVA4V2hhQ0ItdzhoU1AwQ0F6Mm5ESm5pUEVhZXd6OExRTmRyQzhsazZoUzhXY0pmYU5qTGpvd0hhTHJsU01QQzl3VXFOSGJmaDBqc25iVXBMM19ha3k4VE1L?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-03",
+     "time": "18:48",
+     "title": "Treasury yields ease as traders look ahead to jobs data, Fed's rates decision",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42YUdGS3VxbmZLWUt4Z21tR2JtMXRQZ1hwRWZEcFZiRTZnOHctUWZEaGtQOEt6ZmtfRmUtOWpPZzlJNktKRlZQWHZVVGtTcDRKUmJiMGJJZFNfYm5YZkt3dGRkRkM4cWd1VzhhRnZqSdIBdEFVX3lxTFB3R2FLSVU0bHg1bjdMc0VJUERHZHNlX2JNUllQYjdfMEtyYXRuYTVhUG95b2x2TkNZQzdoU19LMW93MXpxNlVLcHNCOTdwS3JvRzRQZE1XYUdOX3Z3ZVRyOWxsS0ZZT0x4Vi15ZEdlZGZacHpi?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-03",
      "time": "05:40",
      "title": "美 국채금리 이틀째 상승…10년물 5% 상회, 고용지표 주목",
      "src": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWczg5Q0NHMEs5TlJqenpsY1BRMTk5VmMtM29qMEJfU1dZQkdINTFURzh5RE1sY3BSV2FpTGxoOXRUMjlsZ1RJZWJiZ1VxNi1XTXpLN2hUcFY?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-03",
-     "time": "01:18",
-     "title": "The Fed is expected to hike rates this month. Should you try for a mortgage ahead of that?",
-     "src": "MarketWatch",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbjRMaG1pRGlncUVzekRpWkNJMGdORi1BSEdvYTRoX2FFM3J3b2lJUTdBNzc5X3JnZHdneGFmYmdGS3psaktCc0I5SG9zOUxnNUItbHVScGhaMlVkRE9iWHhCLVN2SGJTeEVjdDNWc1Q4ZmIzUmpwalFFS0RKd0pMeUlaRFVDQkt3dUVhQmlpYk56b2hTRHFqX05vdVdqUFMzR202RG5SWXFBSWRCZFNTVWZlR1phUnd2Mkl1bS16cXhvbC1ZUEU5cFNfTQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-03",
-     "time": "00:06",
-     "title": "Gold price prediction: How US Fed FOMC meeting outcome will impact precious metal rates? Right time to buy now?",
-     "src": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdEhuaG9kYWlRU3Z4Z0hjWGg5bktGMkIxRU5zSGNaczJjNTM0UzFabGNlSWNZRnFyMEdMMWZ0WV9OVXVuZUctUjcwTkhNQ3NOYjcxbUdmeGtIU3ExcTN3TzVvbmwzVW9LUnIzalVuLXVlSkx5V3FablRXQnpuNUh2azVYbUJDbDdydHIxazBITy05YnFGV1l6c0pOblJzQ1NDT1pKbGpPR2FYZjhTMmZ6b0xqSGtmd3FpWFFvMFRUOXhWbFNBMF9BM05RR0FhS0p2QlIyOGJVZjRVWUtWdWJGSEQySlRpcGI3LW1CY1JRZW04c3ctVl9uNGNpenFsMkVzSUlUbUJ5aEFzd9IBjwJBVV95cUxNNHRTX0l3OFJ0aklzMjJwNk8weGFpcHQ5RXFValNnU3lZOHlpTWJDOFVKc2w4ZEgwNU5PSEZPdzJTWjFHLUlQNnZ1UDM4dkRLdzk1YlludThleWJpamNja1ZsLWlKWHJkaGxXNW1uWnEzWnhnZDBMaGlpWTZkQkR0NF8xTkg5WHotcXpDaFhOLUtXSUVzVG5MZzFoamtVUUhpaXYySTJ1RTRiMzFRcXU3UVN5cm0zTHBpa1FLRXA3R1ktR0VEMzNZZXJfNV84c0FPaU5qWUgyWV9rZTFDczFWWDB1eUFpSnVyT2dNN213TzNVRzc3ZUtjc18xTG0tcU44NmhVNk9hYmwwTDVUQmdj?oc=5",
      "priority": false
     }
    ]
@@ -63,6 +63,14 @@
   "ID": {
    "label": "인도네시아",
    "items": [
+    {
+     "date": "2026-12-03",
+     "time": "09:00",
+     "title": "Watch Indonesian Business Chief Confident of Avoiding MSCI Cut",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPelF3clZyOFA1TnpPbmJvaUYzWlg2c0lSYnFLZE9IR1g2UDVzSFlIYVljbFNmLVFhVU15alQtM1picWViZ2ZzQ2tmZWZwMS02VHZfXzdwMGQ2SzNKLVBfd2hzVTBNVHVLRHo1VVZVLUFNMzZ4azVMVS1qTWJIUjFRV2lyNDkwV2JyNGlNWnJXbzMzMjVMOVI2a1otSDJETTEwRnlSbHhLTWoyZVpBdXhuRA?oc=5",
+     "priority": true
+    },
     {
      "date": "2026-11-28",
      "time": "22:53",
@@ -78,14 +86,6 @@
      "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUl9XaERjZ1Z6MmVhQUhoYWdyUjNfN2RsdGRGbFVXX0dpOUxnM1lwb3pLQmFlSExtLVE4SVFQSnlTclV6Nm5rNEpLWS1tdGp1eHM5cVBUbGw2dm5MM1hrS3FoTTZjMFU0RDlnTi05dHFtWDFkbldHRXFKVUVUWi1MSW9ZN2pJV3JtaWhHeHBlV3p2dmh1b3ZaMmVXaDl2czEwOThlbENIOUVFR19qMFlVZXlNVU1YUQ?oc=5",
      "priority": true
-    },
-    {
-     "date": "2026-11-26",
-     "time": "18:23",
-     "title": "Rupiah hits new low as dollar strengthens, MSCI fears mount",
-     "src": "The Jakarta Post",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbDFvTTlmLVRweXc1d3lOOElVZ1pyWHhRak5wRms5OTl3MUNmOU1jTzFKMnpqTkVfMGdxSmRDb0ZNRlZ6UnFsRHN4SzgteTF4SFk2OURWMkxaaTYtVHNLSGdmdTg5SWRodTJXd2ctOVBrTkt3amtHaE9ldEt2N3lQTGlPOU41bUoxTmpXUHFYRWN5c01CdTRYRnNabmFPeXlLWVhfc1ZBSmxqUGNsQXJhZGJEX0k2QzdZT3FQNks1OTRTc05zd1RKYUpyYkQwM0dUaDktbnNSWGI0MXVHeVhyNURGemJvRkU?oc=5",
-     "priority": true
     }
    ]
   },
@@ -95,17 +95,17 @@
     {
      "date": "2026-11-30",
      "time": "17:58",
-     "title": "KB Securities Vietnam: Additional U.S. Tariffs on Vietnam Likely to Be Set at 20%",
+     "title": "KB증권 베트남 \"미국의 대베트남 추가 관세, 실제 적용 수준은 20% 가능성 높아\"",
      "src": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scWJ0VXJjU1AyMTh2ZDVoSU9OUnFYRWFZTnA5RFRXanpHOXd0c0U4SzlFQWZIUmpubGZiSzBFcVlhbXViZklMMUpKb1RtaDdBakozaVVCTzY?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ucXh6UTZ2WjZGYnMxVUZiN3VxMXhiM2ZaS3NQcDZWT3ZDMFdneGwyejJEYmpJbUJxelI2WDNaLS1xV2g4VG8wWXlMbmhTSXFyZzcwdW1uSENRQQ?oc=5",
      "priority": false
     },
     {
      "date": "2026-11-30",
      "time": "17:58",
-     "title": "KB증권 베트남 \"미국의 대베트남 추가 관세, 실제 적용 수준은 20% 가능성 높아\"",
+     "title": "KB Securities Vietnam: Additional U.S. Tariffs on Vietnam Likely to Be Set at 20%",
      "src": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ucXh6UTZ2WjZGYnMxVUZiN3VxMXhiM2ZaS3NQcDZWT3ZDMFdneGwyejJEYmpJbUJxelI2WDNaLS1xV2g4VG8wWXlMbmhTSXFyZzcwdW1uSENRQQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scWJ0VXJjU1AyMTh2ZDVoSU9OUnFYRWFZTnA5RFRXanpHOXd0c0U4SzlFQWZIUmpubGZiSzBFcVlhbXViZklMMUpKb1RtaDdBakozaVVCTzY?oc=5",
      "priority": false
     },
     {
@@ -122,6 +122,14 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-03",
+     "time": "13:19",
+     "title": "Japan’s 10-Year Bond Sale Demand In-Line With 12-Month Average",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFQyM1I1dzRCbGxiVVRKeTlxMnFhT01zdTFkamJQWF9Iend1UW9DamlxdnVRLWdzZnhaYXBlMjFQRnNiam9ZT1RWOXd2Zm1UN3AzWkhsdS15aU9PWWs0dTZ5VDZyZm5OQTFPSDBXdkdVRENteUFXTnVhTWVIOEJ4SGsyNHpiNEdYS3gzenhmbGQ1OVhUclVuV2Y3Y1BjV1NyaG5zekxPVWNqMlNWQWhEam5aRQ?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-02",
      "time": "19:34",
      "title": "BOJ faces pressure to accelerate rate hikes as weak yen fuels inflation",
@@ -136,14 +144,6 @@
      "src": "파이낸셜뉴스",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UOW1YOVZpWW9INGwydV9xZTBHbE5xakJsVnEyXzBMcDBkbi1RalhQT1VPVFFqMEd6TjROVzJTZU4wS0oxd0xIcWxSYXRqaHFXZ3JoUms3dGo?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-02",
-     "time": "14:48",
-     "title": "Analysis:Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
-     "src": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVGtrengxem84dW96VVNEbUhmRWlWakVKQjFKNHdhblNHT0R3NWtseERJTG9XajJLOGQ1LU1FdDFwSW95Z2RwUUM5d25nQkQxVDVwbFFGbjlXR2tkeTl6OWNlOEV2eVNSZzFTTElCd1pKR2Y2R2NER2NiUndJUTFka0RiNk9RSkd4M25SYTkzN3NKOUp6TXU5NGp3eE01ZjRZcDZkWHNqZ3FDOUtsZDBrQVhheEkyQ05velRKd3hac0k4RHdHTnFFRFRET3RncWJqNkUxWA?oc=5",
-     "priority": false
     }
    ]
   },
@@ -151,27 +151,27 @@
    "label": "중국·홍콩",
    "items": [
     {
+     "date": "2026-12-03",
+     "time": "15:24",
+     "title": "Chinese stocks steady as rally fades; investors weigh growth concerns, US rates",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaDhza3FORzhaejJ5YkZDS3VoUjRWeWRiZHp2Y25rUVRERVJjeVVybC15SlZzSHVyNFR3X040cUdRbk8wanVXYVFjQUhac2c3NThiZzZDZFpDSVNOc1BMRzJ1S0UzbHFtb1VGOXpUQURFcDFEekhlalZtNlVnOTJ4TjBZbXVkZFdLVmgtSlkyZmhLZDV6cHpHMVdxRmZRWHIwTld0dFlxSFdfS2htSVRldHh3MkZGdmZnRzN2dGhSQU9xOXg3RGFTMl9pbHlCSU9DcU5jNHJuRFJwSFUxM1Q3STZpQ2liRkVfMEHSAe8BQVVfeXFMTXdrZy14NzRFYnJmQnY5ckYwU3lxZkpCb0FJVlVRZmtxbHNEdFNndU9FM2NtM280bUhzMmpRNThabjgxdVkyNjRWRHptcmxQOXpWRWw3YTh5WTNwUk1obHhhTHRsMmI3U1Y3Y3NIUU03LVl1LXlLSGY1T3hQc2p4bm5hVkNGRjBmX1lkaC1NazNyVWpnekFYU0h3UnJOeWRxWFlNUDhJaVZId3ZwZmJHWl9VVzFlTjZxdEFYR0VHX3FUR1h4ZE9vMThBemNJNEM0M0JXY2V5RTBHLTFpVTZPc3QtaWQ0RTdfZlRkNFlZV28?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-03",
+     "time": "14:00",
+     "title": "Mainland Chinese investors put net US$1.5b into Hong Kong stocks amid AI rout",
+     "src": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWHFhRUVmZzdPTFBCZFhyRWhJUURjT0o1Vlg4Ul82ZjZLTkVLRlBPM29qY2ZrUEplUWVTTzdISWR0ekFWUnM2N3I2ay1MOXdIWmxVa0xxYjRmVlJGYnBxbG5IamItUi1MZXV0WFlCclNMUzZEaEFZUmtVQXlRd1dMbkJMZEhuWG1FVW1UUDJGdWhXYTYxNTJmVzEtN0d1RzRkaDlvbXljNHA2aE9ZaFI1ZFdSNHFjRTk4cC05dWpSSnJZN2drOGJjSDk5ajNidzM5Z1HSAdIBQVVfeXFMTktiR0JDUkcybjZJcXM0NENkYTd6RjI1dlpxVlJSQjNqOFczSFB4T3pLR0NlWVJCaGVsMExYR0FFY0IyYl9EYmJma3l2dDFPcVl2eVc0VFl3elZiWjh3eHFPb01JNGVMRS1SMVlUdEtYQ3BzckotaDlxVTJjbGo4ZUMwRjVtQ21uYVdCdGFjNFNkSmI3eVpyLVJqVktQWU1LQ1dGWUVLLVEwdlhXMEhDelFKOHV1RkhYSU5jS01FdTZjbWZyTmR0bnFfeFdublpUY2Vn?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-01",
      "time": "20:21",
      "title": "Hong Kong stocks face bumpy start to 2027 before gains speed up, Goldman says",
      "src": "South China Morning Post",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdm5XeTYyT2I1dnNXN2JRNE55ZXdoX1ZRRUtudkxucWZNTjdsMWd2emF3N29YUFBoNW1IM0NIcW5uSHFMQkpTRW14dm1kd1JPQTZuZ19iWXRONlRjeDhIUVJqbzltQXZlTUFTc0haUG5WUFNRZFRqUkxUUUtVd1hnenA2eml5cFFna3R2eG83UHU5YkRveHVuVDktajhENHdJZkRoVU9Tc2lVby1ra3piSl83YkpZZ3Bt0gG4AUFVX3lxTE00VWstOG1Uam5QdUQtdk1MS1AzdFlxbF9HeUxJTEZKZEpYTHlkV1g1QnVvbWhrSkQySU9FTXF3bEsyMXppMVRiYk5NcDdVVFBpVnFoNWRsU2tkNVdSeTFoazFRejMwNEJhMGUtenRjVnBCc3QxZnNDWkN2anJURGVUWmdnTGRUMUlyLVZNZ2ZfdDB3bVEzdGVtVEdUOUx0bElZbHJJd2w5cnpTZ19jcGlrb2w2NkxQSm8?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-01",
-     "time": "15:04",
-     "title": "China, Hong Kong stocks lose steam as investors seek more stimulus",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVTVqRENOdk9oeW5ocGVBQ09ER0I0LVZUVkg2a2lLVzM3R0l2YnZlTEMxTld3UjVKcUNtS0J3UENCbFZLTkpHT3IzRWVpLTZyNWFpUDdQMVJ4bW5XZl96clpFV01JNkg5RlZhdFFiUjMtVG1VUFF3TGNNQ1FwQ0h2UDFGMlZsMlBiWGlRNTVjWUhteGs0d2FCZ1M4eFNPT0EtZ2VIck5BdG45c1BMYkdlYjI4NFNWZkNSOGNwZkFmUGV5ampsMEJmeDlRNUZlenMxNU55dU1fU0oyYjM3a0d1bjhwZENIZ9IB3wFBVV95cUxNQzJYTFZXOERGZzRGdlViMWFLTElUdjN6cFNqeTQ2eUZBSlljYXpxRXZCcUpUV3FFNTFyQXpLQ0h2QXUycTJuOUdXV01oTm14c2gyN1NvbWdScHVCU2hzcmY5S3RoOXozTHA0RE9rWUF5UFk1Q0czSzJwdHNHVHZPZnotVFByWVdvMi0wb0xmZ0dRNUp0VWJzWVREUFhJZ215YldJVjM2NHZZNk83SjlFQW1TNVQxd3BQcUtqSTc2ZVpnOEUxdUZyT2EwSXNjNUNsY3hSMlVxQ3N0RnZ4SVR3?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-01",
-     "time": "13:45",
-     "title": "China’s push for state investors to buy stocks highlights Beijing’s market concerns",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcnlxZzZTb1JKR2oteDVPY2dZOVhIbkUwbTljZ0R6Ukh4bV9PTm9WN1hUSjJqU0UyelN4aElORjdialJIb0NuM05nMGhONWVkczJsLTdTODZHUDgyWVZhOFFWbE81UFJnNl85blR6WVVXWHB5ekdVaGlyZmtsRmVJbWNGcXgzdi1JWW1zOEx0Um8wX0tpcEFKMnA2MG16Nm9TZ29SaDYzV2RVclEtYjBrakdCX25rRDliOGlhZEFPd05ZbHRjekRFcE5xaWtXYnhvb0xDZXZLR3laMWpFZ1lCaFJuZ1REeFl6TXlHUDZSb2JzYkRkZlY0M2JZLUZZOVFpTnJXUWNB0gGGAkFVX3lxTE1yeXFnNlNvUkpHai14NU9jZ1k5WEhuRTBtOWNnRHpSSHhtX09Ob1Y3WFRKMmpTRTJ6U3hoSU5GN2JqUkhvQ24zTmcwaE41ZWRzMmwtN1M4NkdQODJZVmE4UVZsTzVQUmc2XzluVHpZVVdYcHl6R1VoaXJma2xGZUltY0ZxeDN2LUlZbXM4THRSbzBfS2lwQUoycDYwbXo2b1Nnb1JoNjNXZFVyUS1iMGtqR0JfbmtEOWI4aWFkQU93TllsdGN6REVwTnFpa1dieG9vTENldktHeVoxakVnWUJoUm5nVER4WXpNeUdQNlJvYnNiRGRmVjQzYlktRlk5UWlOcldRY0E?oc=5",
      "priority": false
     }
    ]
