@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T02:00+09:00",
+ "updated_at": "2026-12-03T11:46+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -36,6 +36,14 @@
    "items": [
     {
      "date": "2026-12-03",
+     "time": "05:40",
+     "title": "美 국채금리 이틀째 상승…10년물 5% 상회, 고용지표 주목",
+     "src": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWczg5Q0NHMEs5TlJqenpsY1BRMTk5VmMtM29qMEJfU1dZQkdINTFURzh5RE1sY3BSV2FpTGxoOXRUMjlsZ1RJZWJiZ1VxNi1XTXpLN2hUcFY?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-03",
      "time": "01:18",
      "title": "The Fed is expected to hike rates this month. Should you try for a mortgage ahead of that?",
      "src": "MarketWatch",
@@ -48,14 +56,6 @@
      "title": "Gold price prediction: How US Fed FOMC meeting outcome will impact precious metal rates? Right time to buy now?",
      "src": "Livemint",
      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdEhuaG9kYWlRU3Z4Z0hjWGg5bktGMkIxRU5zSGNaczJjNTM0UzFabGNlSWNZRnFyMEdMMWZ0WV9OVXVuZUctUjcwTkhNQ3NOYjcxbUdmeGtIU3ExcTN3TzVvbmwzVW9LUnIzalVuLXVlSkx5V3FablRXQnpuNUh2azVYbUJDbDdydHIxazBITy05YnFGV1l6c0pOblJzQ1NDT1pKbGpPR2FYZjhTMmZ6b0xqSGtmd3FpWFFvMFRUOXhWbFNBMF9BM05RR0FhS0p2QlIyOGJVZjRVWUtWdWJGSEQySlRpcGI3LW1CY1JRZW04c3ctVl9uNGNpenFsMkVzSUlUbUJ5aEFzd9IBjwJBVV95cUxNNHRTX0l3OFJ0aklzMjJwNk8weGFpcHQ5RXFValNnU3lZOHlpTWJDOFVKc2w4ZEgwNU5PSEZPdzJTWjFHLUlQNnZ1UDM4dkRLdzk1YlludThleWJpamNja1ZsLWlKWHJkaGxXNW1uWnEzWnhnZDBMaGlpWTZkQkR0NF8xTkg5WHotcXpDaFhOLUtXSUVzVG5MZzFoamtVUUhpaXYySTJ1RTRiMzFRcXU3UVN5cm0zTHBpa1FLRXA3R1ktR0VEMzNZZXJfNV84c0FPaU5qWUgyWV9rZTFDczFWWDB1eUFpSnVyT2dNN213TzNVRzc3ZUtjc18xTG0tcU44NmhVNk9hYmwwTDVUQmdj?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-02",
-     "time": "22:49",
-     "title": "Fed to raise interest rates this month and again early next year",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
      "priority": false
     }
    ]
@@ -155,7 +155,7 @@
      "time": "20:21",
      "title": "Hong Kong stocks face bumpy start to 2027 before gains speed up, Goldman says",
      "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNFVrLThtVGpuUHVELXZNTEtQM3RZcWxfR3lMSUxGSmRKWEx5ZFdYNUJ1b21oa0pEMklPRU1xd2xLMjF6aTFUYmJOTXA3VVRQaVZxaDVkbFNrZDVXUnkxaGsxUXozMDRCYTBlLXp0Y1ZwQnN0MWZzQ1pDdmpyVERlVFpnZ0xkVDFJci1WTWdmX3Qwd21RM3RlbVRHVDlMdGxJWWxySXdsOXJ6U2dfY3Bpa29sNjZMUEpv0gG4AUFVX3lxTE00VWstOG1Uam5QdUQtdk1MS1AzdFlxbF9HeUxJTEZKZEpYTHlkV1g1QnVvbWhrSkQySU9FTXF3bEsyMXppMVRiYk5NcDdVVFBpVnFoNWRsU2tkNVdSeTFoazFRejMwNEJhMGUtenRjVnBCc3QxZnNDWkN2anJURGVUWmdnTGRUMUlyLVZNZ2ZfdDB3bVEzdGVtVEdUOUx0bElZbHJJd2w5cnpTZ19jcGlrb2w2NkxQSm8?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdm5XeTYyT2I1dnNXN2JRNE55ZXdoX1ZRRUtudkxucWZNTjdsMWd2emF3N29YUFBoNW1IM0NIcW5uSHFMQkpTRW14dm1kd1JPQTZuZ19iWXRONlRjeDhIUVJqbzltQXZlTUFTc0haUG5WUFNRZFRqUkxUUUtVd1hnenA2eml5cFFna3R2eG83UHU5YkRveHVuVDktajhENHdJZkRoVU9Tc2lVby1ra3piSl83YkpZZ3Bt0gG4AUFVX3lxTE00VWstOG1Uam5QdUQtdk1MS1AzdFlxbF9HeUxJTEZKZEpYTHlkV1g1QnVvbWhrSkQySU9FTXF3bEsyMXppMVRiYk5NcDdVVFBpVnFoNWRsU2tkNVdSeTFoazFRejMwNEJhMGUtenRjVnBCc3QxZnNDWkN2anJURGVUWmdnTGRUMUlyLVZNZ2ZfdDB3bVEzdGVtVEdUOUx0bElZbHJJd2w5cnpTZ19jcGlrb2w2NkxQSm8?oc=5",
      "priority": false
     },
     {
@@ -163,7 +163,7 @@
      "time": "15:04",
      "title": "China, Hong Kong stocks lose steam as investors seek more stimulus",
      "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYVJ4TXp3YmVpdEVtcEZYRTlmM0JJSDFtcmUwMFM0Nk5leEhuQzM5ZXBIY3VzU3VBdW1pd2Fub05UTnFJeE85WUJYQ21PeW1aZWJKSzhDdUR2NnFlaGJrQjUwRXBhYTY3VHlVblFFaDJpRzhRR3F0Z3psWXplaWxKV3o0Vk9OMi1YMldvd2JLNU5zc2Z5aVZDQWh4ZzJnZElNSGVEUno0N0dXOEZ2N3daaHRQRDFLaGVNQTEwaFFGU1dueklxdldBVnZYRWh3UEw3YjJMZGJpOVlMZ9IB3wFBVV95cUxNQzJYTFZXOERGZzRGdlViMWFLTElUdjN6cFNqeTQ2eUZBSlljYXpxRXZCcUpUV3FFNTFyQXpLQ0h2QXUycTJuOUdXV01oTm14c2gyN1NvbWdScHVCU2hzcmY5S3RoOXozTHA0RE9rWUF5UFk1Q0czSzJwdHNHVHZPZnotVFByWVdvMi0wb0xmZ0dRNUp0VWJzWVREUFhJZ215YldJVjM2NHZZNk83SjlFQW1TNVQxd3BQcUtqSTc2ZVpnOEUxdUZyT2EwSXNjNUNsY3hSMlVxQ3N0RnZ4SVR3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVTVqRENOdk9oeW5ocGVBQ09ER0I0LVZUVkg2a2lLVzM3R0l2YnZlTEMxTld3UjVKcUNtS0J3UENCbFZLTkpHT3IzRWVpLTZyNWFpUDdQMVJ4bW5XZl96clpFV01JNkg5RlZhdFFiUjMtVG1VUFF3TGNNQ1FwQ0h2UDFGMlZsMlBiWGlRNTVjWUhteGs0d2FCZ1M4eFNPT0EtZ2VIck5BdG45c1BMYkdlYjI4NFNWZkNSOGNwZkFmUGV5ampsMEJmeDlRNUZlenMxNU55dU1fU0oyYjM3a0d1bjhwZENIZ9IB3wFBVV95cUxNQzJYTFZXOERGZzRGdlViMWFLTElUdjN6cFNqeTQ2eUZBSlljYXpxRXZCcUpUV3FFNTFyQXpLQ0h2QXUycTJuOUdXV01oTm14c2gyN1NvbWdScHVCU2hzcmY5S3RoOXozTHA0RE9rWUF5UFk1Q0czSzJwdHNHVHZPZnotVFByWVdvMi0wb0xmZ0dRNUp0VWJzWVREUFhJZ215YldJVjM2NHZZNk83SjlFQW1TNVQxd3BQcUtqSTc2ZVpnOEUxdUZyT2EwSXNjNUNsY3hSMlVxQ3N0RnZ4SVR3?oc=5",
      "priority": false
     },
     {
@@ -171,7 +171,7 @@
      "time": "13:45",
      "title": "China’s push for state investors to buy stocks highlights Beijing’s market concerns",
      "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVUdyUTJkcUlZczRkZEpkVXRqT2hDMGhMbWJoNG00cnRCYzZpMEJURVVNYnVsRVZLNHpuLVpobEhuUktRSEhJNzZ4Uk8tb2tuWl9VOUNhVDBaN3BCM3F3NFgzbHlXdzlvV3NuU1hMRWJZR25fZ0pXTmxuYTRtOVp0M1BReFZqLTR1TnFzLUtRN3JpNDhTQ3BZQ185bVgzQTNfVmNMN3RqRUxnZHpIY1FicHpoM19McE9hRExKM3NzOWg3SXdtY3Y5TnpRYko1bEZkTFM2MVZjN3VQNklGMDRvVkVDUk1xVjNPb3Y2YncyU3puczE4bnM0U1VBVnpFano10gGGAkFVX3lxTE1yeXFnNlNvUkpHai14NU9jZ1k5WEhuRTBtOWNnRHpSSHhtX09Ob1Y3WFRKMmpTRTJ6U3hoSU5GN2JqUkhvQ24zTmcwaE41ZWRzMmwtN1M4NkdQODJZVmE4UVZsTzVQUmc2XzluVHpZVVdYcHl6R1VoaXJma2xGZUltY0ZxeDN2LUlZbXM4THRSbzBfS2lwQUoycDYwbXo2b1Nnb1JoNjNXZFVyUS1iMGtqR0JfbmtEOWI4aWFkQU93TllsdGN6REVwTnFpa1dieG9vTENldktHeVoxakVnWUJoUm5nVER4WXpNeUdQNlJvYnNiRGRmVjQzYlktRlk5UWlOcldRY0E?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcnlxZzZTb1JKR2oteDVPY2dZOVhIbkUwbTljZ0R6Ukh4bV9PTm9WN1hUSjJqU0UyelN4aElORjdialJIb0NuM05nMGhONWVkczJsLTdTODZHUDgyWVZhOFFWbE81UFJnNl85blR6WVVXWHB5ekdVaGlyZmtsRmVJbWNGcXgzdi1JWW1zOEx0Um8wX0tpcEFKMnA2MG16Nm9TZ29SaDYzV2RVclEtYjBrakdCX25rRDliOGlhZEFPd05ZbHRjekRFcE5xaWtXYnhvb0xDZXZLR3laMWpFZ1lCaFJuZ1REeFl6TXlHUDZSb2JzYkRkZlY0M2JZLUZZOVFpTnJXUWNB0gGGAkFVX3lxTE1yeXFnNlNvUkpHai14NU9jZ1k5WEhuRTBtOWNnRHpSSHhtX09Ob1Y3WFRKMmpTRTJ6U3hoSU5GN2JqUkhvQ24zTmcwaE41ZWRzMmwtN1M4NkdQODJZVmE4UVZsTzVQUmc2XzluVHpZVVdYcHl6R1VoaXJma2xGZUltY0ZxeDN2LUlZbXM4THRSbzBfS2lwQUoycDYwbXo2b1Nnb1JoNjNXZFVyUS1iMGtqR0JfbmtEOWI4aWFkQU93TllsdGN6REVwTnFpa1dieG9vTENldktHeVoxakVnWUJoUm5nVER4WXpNeUdQNlJvYnNiRGRmVjQzYlktRlk5UWlOcldRY0E?oc=5",
      "priority": false
     }
    ]
