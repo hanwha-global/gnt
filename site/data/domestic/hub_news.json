@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T01:58+09:00",
+ "updated_at": "2026-12-04T06:07+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -8,10 +8,10 @@
   "KB증권|베트남": [
    {
     "date": "2026-11-17",
-    "title": "KB증권 베트남법인 계좌서 '비정상 출금' 사고…현지 당국 조사",
-    "src": "연합인포맥스",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjVmdLbzVrcGtCczBERkw0eTgzSjBabTRzUVhOUm5vRmROYWwyRktGMnNLcnVoRTdjVE5iYTVTM2R1NFVHRlJwU2I2NmlJc0tQZHNEY1ZnOHJBbW9odzdaRFM4MnB2dGxFZ2FKcEZHVk8?oc=5",
-    "site": "news.einfomax.co.kr"
+    "title": "KB증권 베트남법인 계좌서 ’비정상적 출금’ 사고",
+    "src": "연합뉴스TV",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vMFRvYnAzR0tFcU14UXhyaXJUUEZZTmxCSmNwOXNZQW5JSmpNWDdKeEhkSDBHTzVhVEJWdUFManhsd3U3cTdyMklHMjYyMkRxX195ZUlkT2ZSQm4tRFJXd0tWeVg0bmc?oc=5",
+    "site": "www.yonhapnewstv.co.kr"
    },
    {
     "date": "2026-10-23",
@@ -349,9 +349,9 @@
     "src": "CNBC Indonesia",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOak9SZERyVmNxWFdhY3VZVV94MEhBeFlGN1RPSUVLbDM4MmlOX2NuNXQ1SUl5OThpRnF2NGlLTnlCRHFzOTJaMWN2Z3JUenZPdk0yYUt6ZVNoc1p5ZC1KLWtyZjI0b2ctNldtX3BqT2s5U202NnA5NUhSaVJYbnVKbmx4Wjd4TGhwZmJKdU1VU2RHbWxuai1tTFY2QVhEQS1qeGVONWI1OVZBMy13UVlOb2JJUWNNNUdfVGNlOGxyMTlTYW9ua3fSAcsBQVVfeXFMTm9wUS01MEFVX1VUY2FKZm5oT3hFWXA2b1ZtRTZIejFNQVJXRURLbGIxZGFqUlJxOGRveGpQYTBoYVpmZGJDc3NUWGV6dXpvaElrNkFIUHJCRTZSVlVWOWRVMDJJaXhuTmgyamFUVEtTanNCXzJJUFNIWmdpRDFFVF9mYnBWRktjUnY2U2JfZGItVGdzWHNRT1RlT19oWTQ0TmlGQTNsUFFUT1A5VEp5NTBKT3JhRXg5TzJ0ZnhqbGNjXy14LUlOc1dvajQ?oc=5",
     "site": "www.cnbcindonesia.com",
+    "title_ko": "혁신 강화, 미래에셋증권 인도네시아가 이 상을 수상했습니다!",
     "foreign": true,
-    "lang": "id",
-    "title_ko": "혁신 강화, 미래에셋증권 인도네시아가 이 상을 수상했습니다!"
+    "lang": "id"
    },
    {
     "date": "2026-08-27",
@@ -470,11 +470,12 @@
    },
    {
     "date": "2026-02-04",
-    "title": "Shinhan Sekuritas Pernah Menjadi Penjamin IPO DADA",
-    "src": "Bloomberg Technoz",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkRISDNjUWZiVFJTcXhhTnFWVFhfVFNLMHpJMkFuN2ZJZUNZeWRieVFRV3pQVjlEMWhWT1g2Q0NQemZnWnFvU0dUT25sVnAwdVlZZF9DRGd2TFNrSXVHT3JNUTdrdWxFRFc3S1hWVlRwOWVmUWlOQW8zLTdwdGZWcVVBcml6dHZ1eXBjRFlMel9EMlZTNnhPUXZiZnp0TXBfdHFV?oc=5",
-    "site": "www.bloombergtechnoz.com",
-    "foreign": true
+    "title": "Dugaan Shinhan Sekuritas Goreng Saham PIPA, OJK: Kami Sedang Melakukan Pengumpulan Data",
+    "src": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVRGYVBsaXVEUWhTZjhvR2ZhaHJxZ1FRR2E1cjBBdFVETDJIeWp0Nk5kQ2hnbmpSTmpjREp2ZnVTdi1pcUVKVm10ellJdGl6Q1U3OHktVHRpZlhnUG9MMlNRMC1haHFSWUlpVFhjYWN1YWZ3Sk93Sm1xazl3cXpuUnJOaW9ndFFqVWNPXzlRVGpIRGkwWVZGQVhNZTl0OHpmdEJDb25BRDItcHlTRDd4c3ZVaWM3blFxWlNj?oc=5",
+    "site": "money.kompas.com",
+    "foreign": true,
+    "lang": "id"
    }
   ],
   "신한투자증권|홍콩": [
@@ -515,13 +516,6 @@
     "src": "연합인포맥스",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oWGVVWHRYTy1tQ2JaQ3ZiNWk5Ul9OOXJ4OVV3ZXdSYWV5blhwX3FhWm9KWWM0VURrTlNnZFRRREp0ZzdjX0FEZXNZcU9jWDRYU3RCVXh2NlhCVkc5d3pFS3ZINzhCWUpRcWFEVDdndkY?oc=5",
     "site": "news.einfomax.co.kr"
-   },
-   {
-    "date": "2025-12-03",
-    "title": "글로벌로 뻗는 MTS…토스·키움·넥스트, 美·日 진출 '러시'",
-    "src": "전자신문",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92MV9IUndZYW5TSk1hXzhoTk15MVI5NGFsY193dXRHTGY3aDh5Q1F6UmlISkZ1emQ1YWFGZDMwUmhQYktlblFMNi1ZX2ZZdw?oc=5",
-    "site": "www.etnews.com"
    }
   ],
   "키움증권|싱가포르": [
@@ -625,7 +619,7 @@
    {
     "date": "2026-12-01",
     "title": "VinaCapital và Chứng khoán BIDV hợp tác phân phối chứng chỉ quỹ mở",
-    "src": "baodautu",
+    "src": "Baodautu.vn",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkc3S1pieVVjXzBiS3dnNkNGLVNkR2pQYzF3ZWRXT211Y2N1N1lORHJDQkUxWllaV3pvNmdkcS1ybG85UFVhSExZd0t4ZVlaX2tsWmdwcGh2c2dBX29aMDFicjRLSjdtSGNWUU5zcXUtVloycjZMR2FLSGZCbXloZHdYVWpvRXRucnUwbnB4Y2xkNjlqRjF4RWZISE8tZks5?oc=5",
     "site": "baodautu.vn",
     "foreign": true,
