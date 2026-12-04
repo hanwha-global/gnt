@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T19:48+09:00",
+ "updated_at": "2026-12-05T02:13+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -35,6 +35,14 @@
    "label": "미국",
    "items": [
     {
+     "date": "2026-12-05",
+     "time": "00:18",
+     "title": "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
+     "src": "Barron's",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVFDUF9neHZnVmN3MDlXc2VHN2NYNUtrVlVIN3gxbUM4ZDFnX3RxR1JENG5HZkdRY1h3X1dVSUp2OGJITEk5Qm5DQTBvYU51dGQwU091enNTLXhKNGotcUp6X0xWSExSMXhua1Z2WWhjODJRWDlXWXdIbGJkdzdDV21nREZSTmM2MEE?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-04",
      "time": "19:12",
      "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
@@ -45,17 +53,9 @@
     {
      "date": "2026-12-04",
      "time": "18:51",
-     "title": "Treasury yields move lower as investors await jobs data",
+     "title": "10-year Treasury yield slides after unexpected November decline in jobs",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIRmJMdHdqRXBXUGxqQ0ZOa2d2NC1FSFJzVXRjTzdvTmlYOFhZM1hXaGFYd3d4QXdRakFYNGJaeUxuREhNZmJYVWlTV1gyUUdhQWNpaW0zd3pJbkp3TkFWN1NwaDhDVWZkSEVzWjA2VdIBdEFVX3lxTE16ME1ocHNacXZWSU5KM2RNQWFZTGI3NWRBR2VfdDVUY2tZWWk2Z3hKSnZPVEc0ckhkODhnWXN6MG5CdzlnRE16QVN5MURDdUJNU1JVWndPcW1aQ3IzdjZrUG1wUUNYVWx1alZJYUhmN0tGblJT?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-04",
-     "time": "10:56",
-     "title": "[다음 주 경제일정] 美 연준 FOMC 결과에 모든 시선…금리인상 가능성·점도표·워시 발언 주목",
-     "src": "SBS Biz",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qZHdFdlZveVBBdENOZTFKTS16b3htOTNma2ZwOE9PY1E5TFdfY2kxOVNDVUVjZnl6SXNabWpFdFB5UzVJMV84aGYzcGJkak5HUmNn0gFYQVVfeXFMTlNaMHlnS3BmVUNfbDJ6enpNNFdaV1FFNElPRlIwSWNDeUhIVHI5LWtMWWt5eFVyVXB3eDFqVzFjUGNLM2ZNZERjZE1xN25EVFVZMEsyREdHVg?oc=5",
      "priority": false
     }
    ]
@@ -123,26 +123,26 @@
    "items": [
     {
      "date": "2026-12-04",
+     "time": "22:31",
+     "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
+     "src": "MarketWatch",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-04",
+     "time": "14:50",
+     "title": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
+     "src": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGFhajNSTEk3SThGeUV5NlY4VVNwMXBBcWg3bFNtZ05RMDIxV0J0bWQ0a3VvQnpmUEF2bjhVT0ZkeG4wWEt5WlI2ek5BYTloREJzT3NWV0xoOG5hOUptOU1pTjR6Vm04amx4cF8teWVrcHEtS2x0azBaRS02NG8wNklkamJJT2pZTEdtekc1N2dpalRVMjdwLVE3Z05kdHdjR1RMeFBpbldySnRhc2ItRFREOA?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-04",
      "time": "13:00",
      "title": "Japan bond yields extend weekly gains on weak auction, fiscal concerns",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTnJpaG5PUXYzRS1NRnhLNnh0QTJRRjVIZlJQWEtQbEZjYkwwUW9IQS1GNnpHTEliN1ctbkNwWF96ZmhwbWhwUno4ZWNPZ1didjRCd0RlOGVmU01fa0NjUmxmQm9KVWo2ODktdGFJNUdIU1MyQmFPTDl6RmRSb3J1VDNNZjdSekx0SHZwRVRQc0U3bE5CSzI0RThlamo5RTU2Vi16RVlZdk1iR25taF9pbl9KRld4N00yT0NoUzZsNkJZdFhLb3dNQkNESnJrWmtLVHVZX1F4TUF6MXdPdUo40gHkAUFVX3lxTE9YYXc5VGYzQWxHMmZiTmFzd3Z4YWNxV1EyTW42M3VWSDNKT3UxWVVFdFpaR3NGT01JRWU3amREeTIxSXZPWUxqSjgwZGJfZ0Nxc0l4cU44YU1qemwwa1FBVzB3dVVOM3V0ajdZR2IyalhVQ2t4Smt3TWstS1VPVDFfOGhpX1dULUN2eHNZVy1QRmFpVDlkay1hb25FR0lGMXEybmNhVTJjcHdRTURXSG9BcTlSZkppeGxxRFBEZmxud2hFb0dPa0c0aDAxdGJMR3g0bzIwS1FEUG5iV3ZYeDg1MmJQTg?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-03",
-     "time": "13:19",
-     "title": "Japan’s 10-Year Bond Sale Demand In-Line With 12-Month Average",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFQyM1I1dzRCbGxiVVRKeTlxMnFhT01zdTFkamJQWF9Iend1UW9DamlxdnVRLWdzZnhaYXBlMjFQRnNiam9ZT1RWOXd2Zm1UN3AzWkhsdS15aU9PWWs0dTZ5VDZyZm5OQTFPSDBXdkdVRENteUFXTnVhTWVIOEJ4SGsyNHpiNEdYS3gzenhmbGQ1OVhUclVuV2Y3Y1BjV1NyaG5zekxPVWNqMlNWQWhEam5aRQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-02",
-     "time": "19:34",
-     "title": "BOJ faces pressure to accelerate rate hikes as weak yen fuels inflation",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOTQ0Qi00RW41S01XaldSYXhpVjlLNGdHLXBnUjVwcVpEVWlqRjNNX0JYMllJamlOWG42S2JablcwcWVUS1YyOUVGcHpnMFBrLWJRVjVpdjFyZHFaNklCSEVxQk53VEZoMWlwOUl3TkRkNm91U1Z1azROMjF1aGxXUGI0dUZzUjg0TzZKR3VhWEtzRnIydThqaklOYmRKMDJBMFhFdThrVF9iM0s1dDRsZHlCOUNOT1JfcXN4cUhkNE5lVHR5a1lWYU5FdUtKOER6TEpaTUZ1SjQ3eENucWVIUlpuZTd6S1BSbjdob0NBMzVJOEXSAfgBQVVfeXFMT0xWcGJ5cm1VaFNQNG9ncU0ySzZyMHJqLWxEdFkzdEFXakNWbDE0LVhCeXRaaTE1UXdSMDFieTZrb3VHTzJDTmVjXzBvdDhfLTE3dVBKRExHTmdKa3BIeFM0RkRvRkRTbW5uMEQ1YUlLNjVWOHdmOW9CVllNc3R2MTA1ZEFnaXJhb3MwbmlIQlJsczFiOFhiZGJLemdScGJ3U0t4TTRwTDNJeFlNalNyc3d4YVNVRGtEeUM0eml3Wi1CM1ZZVHQwbFJmR0ktOF85MWplT0xvYW15Mk9CNl9tSjgtaC0xWHZKYWZFTVJ0UlFBNkFENzE1UFI?oc=5",
      "priority": false
     }
    ]

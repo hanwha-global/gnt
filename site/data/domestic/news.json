@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T19:48+09:00",
+ "updated_at": "2026-12-05T02:13+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -620,6 +620,16 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
+   "title": "Operator of South Korea's Toss app to buy online Japanese brokerage Cheer",
+   "src": "Nikkei Asia",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVFqWE9GT2NzcGE5MThEeWlyTGVkZS1xYUtNLVN5ZFlvVmJNN2tmVEdERnRwbnZWX242OTNqbkdfN1VyU0ZyWWZZZzh3Tk5YR0pKNmctdzJQb290ek8zTFJBX1A1eVZDcUs0UlFETXJPZ2NRRGNQa2pUb3ZFNE43WGktcFFCRzJ1eE1maFVnUXZHdmNnN01ZRk9RdWpFV3pIbnY2ci1jN2JFWEJudEtJRm9lZzJkYV9vMVRKUDRn?oc=5",
+   "site": "asia.nikkei.com",
+   "firms": [],
+   "foreign": true
+  },
+  {
+   "date": "2026-10-30",
+   "time": "16:00",
    "title": "日 'NISA 머니무브' 정조준한 미래에셋증권, 산코證 품고 해외 12개국 깃발 꽂았다 [국경 넘는 K증권]",
    "src": "이투데이",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBazQtTnR6V2luVFRia2cxQ1JkcUprT2dJVFhybFA0ZXNJYm5lMlVhenFXR3RSWEE0a0ZaZWRBYTRIZFdsRUpiSTU4MHQtU014c0J4MQ?oc=5",
@@ -638,16 +648,6 @@
    "firms": [
     "키움증권"
    ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
-   "title": "Operator of South Korea's Toss app to buy online Japanese brokerage Cheer",
-   "src": "Nikkei Asia",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVFqWE9GT2NzcGE5MThEeWlyTGVkZS1xYUtNLVN5ZFlvVmJNN2tmVEdERnRwbnZWX242OTNqbkdfN1VyU0ZyWWZZZzh3Tk5YR0pKNmctdzJQb290ek8zTFJBX1A1eVZDcUs0UlFETXJPZ2NRRGNQa2pUb3ZFNE43WGktcFFCRzJ1eE1maFVnUXZHdmNnN01ZRk9RdWpFV3pIbnY2ci1jN2JFWEJudEtJRm9lZzJkYV9vMVRKUDRn?oc=5",
-   "site": "asia.nikkei.com",
-   "firms": [],
-   "foreign": true
   },
   {
    "date": "2026-10-30",
@@ -780,10 +780,10 @@
   {
    "date": "2026-10-29",
    "time": "16:00",
-   "title": "미래에셋, 日 산코증권 품는다…글로벌 시장 영토 확장(종합)",
-   "src": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNcFJkQ1lqWTFMbTUwbjhEZkF5dHFQbEwzOGUycklMNktvVTBhd2lDX016V1hPdlUwc2ZwemJlQTFfdW9NRDI2WmNPWUhaWDNyUnZneWRoS1RvXzDSAWBBVV95cUxPckFxUXAzN2RLUVhKSllGX1oyOThLVWl4ZDY0eEo4U2Q4OTJxakJPeXpYb1lSNnktbTd2MlFqWGR1UDhMS1R3ZGk5amNZaGc1VXJ5dFBaaEdRWEwwRmxOUHc?oc=5",
-   "site": "www.yna.co.kr",
+   "title": "미래에셋증권, 日 산코증권 인수…글로벌 성장동력 확보",
+   "src": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SZEhQVThRbkxOMnRiRkVITHBWWXFxUVRvUTZSVjBfaVEtaGtwTjBhWHpzVkpWM196QU5RdnRyeUJieGNmbm4zRlFRR0sxdw?oc=5",
+   "site": "www.etnews.com",
    "firms": [
     "미래에셋증권"
    ]
@@ -791,10 +791,10 @@
   {
    "date": "2026-10-29",
    "time": "16:00",
-   "title": "미래에셋, 日 산코증권 인수…일본 금융시장 공략 본격화",
-   "src": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aVGlYNWxOcVl0YlAxVWlZSGpQZDNDOHR1ZWlZXzdsQnFvM3pPUlBqNl92WTBPSG9ESmZwSDQ0Q3V2QTdQUkdTMkw2M0VESE5PQy1uNzl4NFlvdw?oc=5",
-   "site": "www.hankyung.com",
+   "title": "미래에셋증권, 일본 산코증권 인수…“일본 사업 기반 확보”",
+   "src": "경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13MGZvb1hJSGpGNjVJb29NV2c2WnVqZVVtcHowdDd6amtYcE9rcm1zY19YYkRlWVlKOEFDRUJtU21adEV3UGRPTmlzNFFsclpSX3JRRVJBUy1DQdIBX0FVX3lxTFBBLU1ROVhtUDI2M09KVVVzWVRnQVM4d2JZcU5tOWFUeXJ4UUtqdlFWX3RES3JBNk9hUktlb00wSU9Ocmd3SzZET2ZvNXhRdTFVZW1pdzJORi10N3dxN1A4?oc=5",
+   "site": "www.khan.co.kr",
    "firms": [
     "미래에셋증권"
    ]
