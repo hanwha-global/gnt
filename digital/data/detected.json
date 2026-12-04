@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:18:42+00:00",
+ "updated": "2026-12-04T10:54:15+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-03",
+   "auto_checked": "2026-12-04",
    "items": [
     {
      "date": "2026-12-02",
@@ -445,7 +445,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-03",
+   "auto_checked": "2026-12-04",
    "items": [
     {
      "date": "2026-11-27",
@@ -550,15 +550,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-03",
+   "auto_checked": "2026-12-04",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-03",
+   "auto_checked": "2026-12-04",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-03",
+   "auto_checked": "2026-12-04",
    "items": [
     {
      "date": "2026-12-01",
@@ -617,7 +617,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-03",
+   "auto_checked": "2026-12-04",
    "items": [
     {
      "date": "2026-11-12",
@@ -631,8 +631,17 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-03",
+   "auto_checked": "2026-12-04",
    "items": [
+    {
+     "date": "2026-11-25",
+     "title": "FSRA CONSOLIDATED LIST OF ACCEPTED FIAT-REFERENCED TOKENS",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTNwRDh2eFVzY00zb3dILU1sa3A4bFJiNUZETWl0QnJpNFlvUUE2UzVoM1drbk9fWlBsNVRoVElGREd5cEIxcVl2OG5zUm9BeVN3eUZ4bWlBbmE1dnlrTG1BN2kwSEdsWk51SG11eEtOdnExN2lnZTBqX0dFTlV4eUpEeHlIRFZ5V3JQQzhIM0RWMGkzdk43MlU2MA?oc=5",
+     "src": "ADGM",
+     "topics": [
+      "stable"
+     ]
+    },
     {
      "date": "2026-10-28",
      "title": "ADGM Becomes the Region's First International Financial Centre to Publish Dedicated Crypto Mining Guidance",
@@ -645,7 +654,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-03",
+   "auto_checked": "2026-12-04",
    "items": [
     {
      "date": "2026-12-03",
@@ -722,7 +731,7 @@
     {
      "date": "2026-11-24",
      "title": "Introduction to the ECB Token Reference Model - a framework for standardisation discussions",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQU3R0aHdiRTJnOEJMNEJqaGEza1F6ZHQ1am5ZaXRVZXRTaEF2NHc5a1BlZmktaDNod1J4bklqUlhhM0pGaFZCSlhNNXBuVGVTdWZqbnJZUHQ4YzFaYi01c0JrOVFDb3o5YWRrTGVRNTBCX1NIU3ZRVUNjYw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlJNQWxqUjlsTEJXUEtDY2tTRnF5bkhicmdrNXFnMWx3OXJzWnFONWxWbzZwZ0JjX0NsOXBxWWtTZlBFbG1qZjFJYUY1QUd2alM4VHFISjJnWDZyNmdoRGZwcVFlOGgwXzVIN0s5Y3I0SE5jWHpwZGNFWXRXaDVNYU4xWV81c1dyZm1EY1A2WHVOOUVMME5YNDJOM0NxSDBhV0gtbDhYOA?oc=5",
      "src": "European Central Bank",
      "topics": [
       "general"
@@ -830,7 +839,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-03",
+   "auto_checked": "2026-12-04",
    "items": [
     {
      "date": "2026-12-01",
@@ -873,6 +882,15 @@
      "title": "Visual design of automatic access control system tokens: a user guide",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQN3pYMFZLYnlFRHFjYW5Cbkt1b1hzcnNvUmhwUEVqVTI2UnNqblYxT2RCaE50S2FvRXQ3S3pmUHU5TWJXS0x6MUs3c1BGZm9uMGluRGtad21tQjl6TXJ0c1dubk94bzVKejh3blJ5LWh2dTdVWnJ2MEVVTjBVZndURlZacDh3ckY5dVFpcjlVNGZGMHljVFh5TE5yWDJuUVFjM203X3plOWtuandTOU8teTkwNjhCSXo4c1RFZExXOW1UMFZUbFlGbU9ILXJTN2NNSDM1YVk4S2lCSUNHUFFNSjJiMENveHExdnhYZXlsSjR0NHBWNVhDRA?oc=5",
      "src": "National Protective Security Authority | NPSA",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "title": "Notice to exporters 2026/25: Cryptographic OIELs will be discontinued",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZFBBUDZrbmlXeEZDNU1taVhrSmhTWm9HankzYWJXck50N2NvOGVlejhmTzVHdDRiUkNMamZleEI3UjZ3MWxFenVIYWJfN2hjeGp0RlZ4bWlGaUNxQ3VHdk41SlNDb0o4NGI4VlNhWVNuYXdXVlYzN0gzU01YR29hY3MxMC1IMnhDV0JRdlZCYXpXRGpRcEoybXhYdzNtWC1YblBQdGhqRTIxX05mbkZPMUU2M0RrSktqcEJZcldMOWNoMGpuLUZTaFRWTXpVZHhmQ0RkLXlOZnFDb0Q5YTQ5Nnhqb3hfRGdOX1pTbEhoM09yRUswZlY3aTQxYXh4WWJZd0E2SHdBNm9xdw?oc=5",
+     "src": "GOV.UK",
      "topics": [
       "general"
      ]
@@ -1042,7 +1060,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-03",
+   "auto_checked": "2026-12-04",
    "items": [
     {
      "date": "2026-12-02",
