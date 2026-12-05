@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:54:15+00:00",
+ "updated": "2026-12-05T03:16:30+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-12-02",
@@ -84,6 +84,15 @@
      "src": "금융위원회",
      "topics": [
       "general"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "title": "온라인을 통한 신종 미신고 가상자산 영업에 적극 대응하겠습니다.",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2lSYnFfakllMml4OTU2VzFVWXpfTkZWUkNqY1lHdGk1VGlXQWs4NE56b3lpb0g3R0FQdkc4R1cxNXFvVTN0THBiMEZQUXpKbUxVMTllcWR3VmtnaDdZbDNwc2JHZ2cwMFp3LUczN1U0dEFMN3c3ZGhOWHdZMXJ4MGpEeGdvWjRKcXR5ck9R?oc=5",
+     "src": "금융위원회",
+     "topics": [
+      "vasp"
      ]
     },
     {
@@ -445,7 +454,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-11-27",
@@ -550,21 +559,21 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-12-01",
      "title": "Response to Letter “Protect retail crypto investors from cyberattacks” – The Straits Times, 17 November 2026",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPby1LUDROMU1Id3NUMmdwb1phR3R4V09OelVVZEFCY0NjdXA3Mmdka1ZEZmZ1d1ktaU12SUJNcXh0clJQNW9vSTZvc0ZYYUJtZmdZQmhYSEp1MnMwQzc1bFl1RXBqTVg1SmpqWmNTeG9yY0tYeHhGV0JINzl4T1hCNmR4c3Q5aU13bWRDU3c4eUxPeUdtdHpsaWZBejVUbXo1RGxtSkRlcGU5Tm5TWk43NTM4RVd3ZmwwU3c?oc=5",
-     "src": "Monetary Authority of Singapore",
+     "src": "Monetary Authority of Singapore (MAS)",
      "topics": [
       "general"
      ]
@@ -617,7 +626,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-11-12",
@@ -631,7 +640,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-11-25",
@@ -654,7 +663,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-12-03",
@@ -839,7 +848,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-12-01",
@@ -1060,7 +1069,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-12-02",
