@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:59:30+00:00",
+ "updated": "2026-12-05T03:33:34+00:00",
  "keep_days": 180,
  "official_domains": {
   "KR": [
@@ -66,11 +66,11 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-11-05",
@@ -87,7 +87,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-11-12",
@@ -110,7 +110,7 @@
    ]
   },
   "SG": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-10-20",
@@ -127,7 +127,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-12-04",
@@ -156,7 +156,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-11-11",
@@ -197,11 +197,11 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": []
   },
   "HK": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-12-02",
@@ -260,7 +260,7 @@
    ]
   },
   "CN": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-11-16",
@@ -271,11 +271,11 @@
    ]
   },
   "GB": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": []
   },
   "IN": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-11-17",
@@ -286,12 +286,18 @@
    ]
   },
   "MN": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": []
   },
   "BR": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
+    {
+     "date": "2026-12-04",
+     "title": "How to Get North Dakota Real Estate License: Your Step-by-Step Guide - dadosabertos",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYkM1aXBTdm00YVBYQlZ0b0dGR2hCUkZmckdmclhvN3hOLWw0LW1IS3pJZVFLRE1HQ0JRLVpZb3NMbjN3NzN3THFNbHdwQWwwT1VSdUd3WGE3UEtocEFvM3FQZ0pJTjZNXzBkcmJXR2p2SnZCWFVDY1lKaFJyclc0cE9FelZfNDBLM3ZQcDRIQkZzQjg?oc=5",
+     "src": "dadosabertos.pgfn.gov.br"
+    },
     {
      "date": "2026-11-29",
      "title": "Top 4 Esports Betting with Bitcoin Brazil Options Screened for Licenses",
@@ -589,7 +595,7 @@
    ]
   },
   "TH": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": [
     {
      "date": "2026-11-15",
@@ -600,7 +606,7 @@
    ]
   },
   "KH": {
-   "auto_checked": "2026-12-04",
+   "auto_checked": "2026-12-05",
    "items": []
   }
  }
