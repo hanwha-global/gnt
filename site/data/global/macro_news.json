@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T02:13+09:00",
+ "updated_at": "2026-12-05T12:02+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -36,26 +36,26 @@
    "items": [
     {
      "date": "2026-12-05",
-     "time": "00:18",
-     "title": "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
-     "src": "Barron's",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVFDUF9neHZnVmN3MDlXc2VHN2NYNUtrVlVIN3gxbUM4ZDFnX3RxR1JENG5HZkdRY1h3X1dVSUp2OGJITEk5Qm5DQTBvYU51dGQwU091enNTLXhKNGotcUp6X0xWSExSMXhua1Z2WWhjODJRWDlXWXdIbGJkdzdDV21nREZSTmM2MEE?oc=5",
+     "time": "11:00",
+     "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xeXY1aTAzSFFocEdJWV9qQ2xNZjg3SlFZSVlqZUt5SnVkX2Ewc2p5TFhFZkx3UmNGNVR6YmxQVTRlTHQyRmR2c2VVY3dRNWFfRnZaQi1jZEgxQQ?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-04",
-     "time": "19:12",
-     "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdi1mZ1VNZmpwVWJwc1dvbjJEZmJfX0U5bHJReFByNUZDMVdQb2VhMUZpcEtoVVJJRnNVWW0wVk1LVS16eU1BVERpUHppNlFIM0xFMHNVYnNMeDh4VjJ6WGE0dlEtM3R2NXh2OUJqNlA2V0RBQkxoVnZZb3p2UFlpUkN1Tm96aHhlYzNhX01LTHlrLXVkWkxjX2pZcFpObEtXU1dtdHBtNDVLTmhweXdvWW1kcw?oc=5",
+     "date": "2026-12-05",
+     "time": "09:40",
+     "title": "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
+     "src": "서울경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Y2Qzb0RxSWYxc01DN2dsVTU3NkRVZzhGOFVhWDdzc241QnROV0o0YzNtdVBHSENIQmNnNkxtVkF5TURUOE90MS14bXRpSzBhNFE2WV9sd05QQ3hXZHM0bVREOXQ?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-04",
-     "time": "18:51",
-     "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIRmJMdHdqRXBXUGxqQ0ZOa2d2NC1FSFJzVXRjTzdvTmlYOFhZM1hXaGFYd3d4QXdRakFYNGJaeUxuREhNZmJYVWlTV1gyUUdhQWNpaW0zd3pJbkp3TkFWN1NwaDhDVWZkSEVzWjA2VdIBdEFVX3lxTE16ME1ocHNacXZWSU5KM2RNQWFZTGI3NWRBR2VfdDVUY2tZWWk2Z3hKSnZPVEc0ckhkODhnWXN6MG5CdzlnRE16QVN5MURDdUJNU1JVWndPcW1aQ3IzdjZrUG1wUUNYVWx1alZJYUhmN0tGblJT?oc=5",
+     "date": "2026-12-05",
+     "time": "07:55",
+     "title": "Fed rate hike seen next week, with two on tap in 2027",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
      "priority": false
     }
    ]
@@ -139,10 +139,10 @@
     },
     {
      "date": "2026-12-04",
-     "time": "13:00",
-     "title": "Japan bond yields extend weekly gains on weak auction, fiscal concerns",
+     "time": "13:08",
+     "title": "Japan's Nikkei rises for seventh straight session, crosses 62,000 as tech stocks rally",
      "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTnJpaG5PUXYzRS1NRnhLNnh0QTJRRjVIZlJQWEtQbEZjYkwwUW9IQS1GNnpHTEliN1ctbkNwWF96ZmhwbWhwUno4ZWNPZ1didjRCd0RlOGVmU01fa0NjUmxmQm9KVWo2ODktdGFJNUdIU1MyQmFPTDl6RmRSb3J1VDNNZjdSekx0SHZwRVRQc0U3bE5CSzI0RThlamo5RTU2Vi16RVlZdk1iR25taF9pbl9KRld4N00yT0NoUzZsNkJZdFhLb3dNQkNESnJrWmtLVHVZX1F4TUF6MXdPdUo40gHkAUFVX3lxTE9YYXc5VGYzQWxHMmZiTmFzd3Z4YWNxV1EyTW42M3VWSDNKT3UxWVVFdFpaR3NGT01JRWU3amREeTIxSXZPWUxqSjgwZGJfZ0Nxc0l4cU44YU1qemwwa1FBVzB3dVVOM3V0ajdZR2IyalhVQ2t4Smt3TWstS1VPVDFfOGhpX1dULUN2eHNZVy1QRmFpVDlkay1hb25FR0lGMXEybmNhVTJjcHdRTURXSG9BcTlSZkppeGxxRFBEZmxud2hFb0dPa0c0aDAxdGJMR3g0bzIwS1FEUG5iV3ZYeDg1MmJQTg?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTNvMEVXdjBMSzdkRUVZcjVYUlVoU3VxMkxrLWVCajQwU3Jia0VjLVhBYmc1NGl2R1NQRFZJbDBvNHE0bDVneGFZQXcyaGlZc1cxRHI0T3ZYMTNNYmR3WU9xMm90cUdPRFFsZ1JqcHNCTjZEZmVaUE9IVkFZM3RkYTBvbGtpbkRsLWpBakJoaVpJT1M2WFhFcC1Kcm1MWVJaTkNmRUFBblZZSV9tSjA1Nm9KUEs3Qi02b1ljbEtEOUpqN2Y1WEUtX0RoZHFyOUlkREFTNnRZUExQak9FYmloNmFRV3ktbzZEYTM4ZVdnYXlfZ9IB9wFBVV95cUxONllVUjBnc0JVUmZGb1NXQldBNHpzN2NZSTE1TWRaM2I1M2x5MXM4Q2xUaWNmaUZ3bndyaThrZkxlMjBVU3hudkw1S0RsejdlUllURnhYSmUyb08yODh4RmRDY056WGlBRkY2c2QzdTR4WGlwMVYtZGIzWkJkdzdxM29aaFVJaURwN2JMNWpJMy14ZnhxbXRaMUc2dHFGQnlhWUxUUEFSRXJpRkVhWDBlSW1XVWl6ZmdfZ1N0VFpBR1NmN1NQTlM1R2lpTktXQTZkcU1FMjVVbXFqSjJtWkcwRGVGY0oyNGFSdUh6QXVxblc5Wi1KWnM0?oc=5",
      "priority": false
     }
    ]
