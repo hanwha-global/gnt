@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:16:30+00:00",
+ "updated": "2026-12-06T02:55:29+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,8 +66,36 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-05",
+   "auto_checked": "2026-12-06",
    "items": [
+    {
+     "date": "2026-12-05",
+     "title": "(보도설명) 해외 가상자산거래소에서 거래되는 무기한 선물 등이 파생상품으로 과세된다는 보도는 사실이 아닙니다.",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ubm42Z0ZCc2liblhfUmJ5RmREWmt1cTlaY0R6ZHY3NHZ3QjBxdlFoZnZ6UWpIRU0tbXZkZ0xYQVZkMm5KRC12d0ZiYnZSVjhTTHlBTU5GSDRrR0pDeERHMFdrRmtjeG5a?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "vasp",
+      "tax"
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "title": "정부는 가상자산사업자에 대한 해킹사고에 대해 긴밀하고 신속하게 대응하고 있습니다.",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3OEZJWHY4ZmFPcHJRTjJpdWhDY01iYUdoTk5SYktCVklqaTBvQ3A0WWRfdDJOVVJlczBBdWlidnc5TWJ2RUdlUmZyWVZrTl9QZnluUkdEc3paZzJ3NXMtUmJPbGhJajJQ?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "vasp"
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "title": "가상자산 과세 관련 부총리 브리핑 - 보도자료 | 브리핑룸",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLVF5c2JFWXhneXRtNkE3N3g2MFZtQjNSN3k5MWhRUEl4Q3Z3d3VNbmRKX2w1UXJDNjJLeEZuTTFEX0RyWlA1YzZ0Y2xYRnZlcUV5T0lYbWtaTlEycnJ0VEVibGFRWDFaSzJUU21qWFdjVTNGUFNiUG5rdkpjODZZNlRzMFFBc3J5cEczdg?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "tax"
+     ]
+    },
     {
      "date": "2026-12-02",
      "title": "가상자산시장 시세조종 혐의자 수사기관 통보",
@@ -188,15 +216,6 @@
     },
     {
      "date": "2026-11-06",
-     "title": "가상자산 과세 관련 부총리 브리핑 - 보도자료 | 브리핑룸",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qVU5wOWhvcENOQ3FGemhFMkZLSHVIOVA4UzNHRG9mdVdhSTRJZVlBREpiRVNEMWlnRDFHZTFTTkJZSi1uNnZmQU9lUVY5aXJzemFGZnZ1c2ctX0JZbXAxOGw5TzFxeWtPdmRxUE1wdk44emtY?oc=5",
-     "src": "대한민국 정책브리핑",
-     "topics": [
-      "tax"
-     ]
-    },
-    {
-     "date": "2026-11-06",
      "title": "[현지정보] 홍콩달러화 기반 소매용 스테이블코인 최초로 발행",
      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbEpqZE9iampwYWthRHVST0tDdk85b1pvd2hTN0dyVjBWU1ltOTYzVEFLc3NGY0x1Tll1N2VWLVduQmd6Q0o4TVd6T1FtRndLU0U1bndFbktUUzN2ZUVQVS1fMTczaHZtY245UklCRmE4TWtGcnNxd1RRYVd2WEtHeHF6eVVGYjV1NVBZcDlsaExQNVB4QXdaWGxrcmRBc3NSWUcwd1hIckFLcG11b3Z6d3ZoRHVER3JJbUh0clI3LThHSHQ5RWprMW5FV01yMlpDaW1TdUJ3WUVjY0IzNnAyRHFPN1g5SEZ3SVVYTW5La1ZIVUlhZlJRZ0h1dExDLURNeVM5TS1WWkxQUng1T0duMzNHTEMyVEZ0amc?oc=5",
      "src": "bok.or.kr",
@@ -228,25 +247,6 @@
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV2VIekZyYmJBalExUUxYcWQ2YkF6RE1qX3U5ZGxQNVJNd2MySTdyUjBtVDNpdkFDd0VYRVJFcEdvV1h5OWMydWl0REF6V1g0ZFR5SmpTOFI2N0dkclZnamlEa3MwVnZYdW9IcjZHbVRyTjFGbTU0SGlTbFdqVFlVRWRmemt0aldhMm1XNFhIX0pzT2tYZzI2Uk9ha1YyRjk1bzE2U0YtTFBtamVwN0Y0TmJqNGQ4MDRPajNMV3F5ZWtTN1lGLVloaHlvUWw?oc=5",
      "src": "재정경제부",
      "topics": [
-      "tax"
-     ]
-    },
-    {
-     "date": "2026-11-03",
-     "title": "정부는 가상자산사업자에 대한 해킹사고에 대해 긴밀하고 신속하게 대응하고 있습니다.",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVZ5WXlRQkZrTTJBYk9GQW5kcFpjQ0RQR0FZaE12aWFUay12VlhmVGFTM2szWW5wZ0h5TVNCc1FkWV84VkhpV05maWpYaEdfZkM2UEFuUnB2Tl83ck81T3ZiYUtJSWh0U05jUUI3UERfSDZWZllSdFp6anNIY2ZzdVlVcjBvTnJyenUyZTh3?oc=5",
-     "src": "금융위원회",
-     "topics": [
-      "vasp"
-     ]
-    },
-    {
-     "date": "2026-11-03",
-     "title": "(보도설명) 해외 가상자산거래소에서 거래되는 무기한 선물 등이 파생상품으로 과세된다는 보도는 사실이 아닙니다.",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54UGxCeXBkZkU4YUxVd0FydnV5MGh1UXhGZEZnMkQ5WVYwbXpLYjRXNFBYSEVCUGJDMG90WE42UXpyTUNrZW9YWFJIdFZhckR5ODZkV0djNENIYml2ZVo4RXFMYUpfWnpBUXpNalItRQ?oc=5",
-     "src": "대한민국 정책브리핑",
-     "topics": [
-      "vasp",
       "tax"
      ]
     },
@@ -454,7 +454,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-05",
+   "auto_checked": "2026-12-06",
    "items": [
     {
      "date": "2026-11-27",
@@ -559,15 +559,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-05",
+   "auto_checked": "2026-12-06",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-05",
+   "auto_checked": "2026-12-06",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-05",
+   "auto_checked": "2026-12-06",
    "items": [
     {
      "date": "2026-12-01",
@@ -626,7 +626,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-05",
+   "auto_checked": "2026-12-06",
    "items": [
     {
      "date": "2026-11-12",
@@ -640,7 +640,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-05",
+   "auto_checked": "2026-12-06",
    "items": [
     {
      "date": "2026-11-25",
@@ -663,7 +663,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-05",
+   "auto_checked": "2026-12-06",
    "items": [
     {
      "date": "2026-12-03",
@@ -848,7 +848,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-05",
+   "auto_checked": "2026-12-06",
    "items": [
     {
      "date": "2026-12-01",
@@ -1069,12 +1069,12 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-05",
+   "auto_checked": "2026-12-06",
    "items": [
     {
      "date": "2026-12-02",
      "title": "LCQ8: Accounting and auditing of virtual assets",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qWWM1TG41WXNaazZMQXJUTlp2dldkQW9mRG9ocnRRM0g2STVPMEREWUdfSi1tYkdIZEkxYTcxc2ZiaXN4bkRzNzdmMVhrZkdPT3RYLVNfa3o1RUxGMEJiN0dPa0tOdExhSGFXbmptVXVYR2c?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SZHM0b2hmU01zWmNyUFUwWGVzWUJmdVBCWHpLVm1SNUhpWEZZWTU5TGFGQ0dMM0FrUDNOc3JNVHllSFJFdWpnQ2t4NnRiWm1Kbm1maXRjZ1RFNDVIZm9IV0Z3ZG9EVFR3bFRkR3dud1AtQQ?oc=5",
      "src": "www.info.gov.hk",
      "topics": [
       "general"
