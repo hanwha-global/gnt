@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T12:02+09:00",
+ "updated_at": "2026-12-06T11:39+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -35,27 +35,27 @@
    "label": "미국",
    "items": [
     {
-     "date": "2026-12-05",
-     "time": "11:00",
-     "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
-     "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xeXY1aTAzSFFocEdJWV9qQ2xNZjg3SlFZSVlqZUt5SnVkX2Ewc2p5TFhFZkx3UmNGNVR6YmxQVTRlTHQyRmR2c2VVY3dRNWFfRnZaQi1jZEgxQQ?oc=5",
+     "date": "2026-12-06",
+     "time": "09:55",
+     "title": "美 올해 마지막 FOMC에 브로드컴 실적까지…연말 증시 분수령 [한동훈의 위클리 전망대]",
+     "src": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41VXF3VmJETWw2RTlteElmMFlaalFIRWNUUUI5aW1iR2M2dVdNNy13djBONHl5ZUMyZHVMNVlhbFFCZ2ZnS1BNTUFpVEtHODZCUlHSAVNBVV95cUxQbFo1V0NsOTRjOXpqVTdvZDF5d282T053WkdpaE81Q3I5d3h3UHpRc3hoM3g3S2IzdUxneGFWbExYWEJhbEpDQlUwSWM4QzB4bXZrNA?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-05",
-     "time": "09:40",
-     "title": "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
-     "src": "서울경제TV",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Y2Qzb0RxSWYxc01DN2dsVTU3NkRVZzhGOFVhWDdzc241QnROV0o0YzNtdVBHSENIQmNnNkxtVkF5TURUOE90MS14bXRpSzBhNFE2WV9sd05QQ3hXZHM0bVREOXQ?oc=5",
+     "date": "2026-12-06",
+     "time": "09:49",
+     "title": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속",
+     "src": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4waENET1JjcEZLajVjTmRyN1lZc19Qdzd2V3VYVXpMdjZIdVhnay1nWVlLdHF1bU9pcWtTNjZLWWhlVzd5RllqRHBqZkRtdUlmU09zZWhXaDFZRGtTV1hPVmdCeG5EQmc?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-05",
-     "time": "07:55",
-     "title": "Fed rate hike seen next week, with two on tap in 2027",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+     "date": "2026-12-06",
+     "time": "09:03",
+     "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI |",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44NU5zUGEyYWNZdHNrZTJ6T3Rra3lpNmR3NnlHWnNTcG5iZ0YzeElMbnNhVVctbDNycjMtUkFtNzNFSjBNWF9pQWI3N25aM3BIOXhLckpaYjZLZS1nWW9oOHd4LWcyZXRVSVhCSWJfbWFid053?oc=5",
      "priority": false
     }
    ]
@@ -151,6 +151,14 @@
    "label": "중국·홍콩",
    "items": [
     {
+     "date": "2026-12-05",
+     "time": "01:33",
+     "title": "China Tries to Build a Floor Under Its Sliding Stock Market",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFh1NFJKc1FHdlJRNFdlcnJiX2dkMGpqd1BjMllpZC1oTmhScmtYelVZZFMyck5hZktteHM3VE5hYkFGaHdsYjRMNE45N1Y4SGlIc0NkUGdFc19sWW12ODVTNEZkM2lqNlRQRy03bkxrZUhzMlQ2M0tKTXh5YlJkcHVncWdPTm9xdWc1TloxTTFPdi0wYTRob1VaaVY5OTctODMtemRrSWlFN3BCM1R3M3I0SQ?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-04",
      "time": "14:45",
      "title": "China, Hong Kong stocks slip as rally fades, cybersecurity shares buck market fall",
@@ -164,14 +172,6 @@
      "title": "Chinese post-quantum cryptography stocks rally amid bitcoin security sell-off",
      "src": "South China Morning Post",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaG03RWl2TGJpa3FWNkFCT2MtM1JTNnNjMkJqWHEzandOSjZuVmJTX1lnWkdOT2ozcTFhdFczMTZPNHhzZm0wcTBpZjl4YU1RelhsYzkwM0w4Q0NxeGx5bXhha3U1cTFCUHVxOVBNdXNidWZOYkdEMGdPdUJ0SHVCOHZaVC1DWG4yM2NIMlhwVU1DS0Z6Zjh5N2R3ZWhMR2Z3VjZFNHpxemJYU3hHTmhaVTk5V2RZWGdkMlVFYmxUdzFtbWVMN0lVQlVJMjZPNE9WWkx6ejZ4alpVbThKaXNSOdIB4AFBVV95cUxQV1hVMXU3bXVBakJXYWh0SjJCcVVOc1F1NFlnejREV19XVU5FQU5Dbkh2Nk5oN1EwUGQzU0dUMmFLRFpVRmpQaFhlMjFOSy1YTzh0X0NEek85V3FRMmtoWXR6VThrZVRrdDFBYjVqUGREdFM1YUtMOHAwTW5VSnBxZVY5OGZjb1lMR0d0TmZZYmNzdk5PU1g1Z3NxVGRUd0FnUmlJcEhhSzFENi1MdG52TzNGNEpSY1Q0aDI3bXp5TGF6d1UtUURlZDhrb0tNc3lMRXZ0YlJ2OTRoaTdKTmV1eQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-04",
-     "time": "13:33",
-     "title": "China Tries to Build a Floor Under Its Sliding Stock Market",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFh1NFJKc1FHdlJRNFdlcnJiX2dkMGpqd1BjMllpZC1oTmhScmtYelVZZFMyck5hZktteHM3VE5hYkFGaHdsYjRMNE45N1Y4SGlIc0NkUGdFc19sWW12ODVTNEZkM2lqNlRQRy03bkxrZUhzMlQ2M0tKTXh5YlJkcHVncWdPTm9xdWc1TloxTTFPdi0wYTRob1VaaVY5OTctODMtemRrSWlFN3BCM1R3M3I0SQ?oc=5",
      "priority": false
     }
    ]

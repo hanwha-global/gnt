@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T11:59+09:00",
+ "updated_at": "2026-12-06T11:37+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -470,13 +470,13 @@
    },
    {
     "date": "2026-02-04",
-    "title": "Profil & Rekam Jejak Penjaminan IPO Shinhan Sekuritas",
-    "src": "Bloomberg Technoz",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ1dkQXhVbGNmUFdDaVp5Vko2ZURBbURKT1F4Z1YyeGxoNHVhMmFhTF9pU0otZ3FBakk4dXBPcXR2R1NiU0JIc3BFcm9aRHRtendZQW1MQTVFQlM0cU1QTWNic2djV1FJcDBzVnJVR09TaWowWFB4WUNfY3FqMzl3bkVJbXlLcTJUcUZJM19rN0xDQWNidTVCMXpVTDd0bjVNRXBkaw?oc=5",
-    "site": "www.bloombergtechnoz.com",
+    "title": "Fakta-Fakta Penggerebekan Shinhan Sekuritas, Saham PIPA Terlibat",
+    "src": "CNBC Indonesia",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjJ1Nm9mTFhaSDhyWHphc3dXSnFKS212dElSYkVEaXNIakdYaGV1OHBabHFhaEh0YWFuM3VzNXlKNjFmNjJzS1F2MVhkUTlkVmVEMURjcjRoZ29XUnpBNWNPVTh0M3F4RkdJZkNMeXg1YlRBcGlZUk40SFdOc1hCeGp4aVFIX1VYdmdzbjk2T01UdDYwd2xLZWtPcVZpNjJmWHRpdUdCQkV2bG1mcjBqNVNjY1BfaV9kbGhkckh2bUo4bEHSAcgBQVVfeXFMTWlYdWl5UTJWY2dBNkRTaVFyemhoQUlVNWtvWU5SdXpvd1d1N3Jvc3BCaWN4cW03RGk1UVRTQUYtNFdSa3ZrdE93OWloMG82bUN0SkRvVlNxamtPWVRHcWVSLUhCS3RlYTFta3VTMXNBeXNMdS14NFJNY2U0Q1cyb3FWd09zV0tfdWFsOFJaNTNOcjF2azlQYzluc1ZVRDlxci16alJDZmZzeFJlaDEtZU1iTXMyZUY4WERydTlWSk9KcGpMTXpTZlc?oc=5",
+    "site": "www.cnbcindonesia.com",
     "foreign": true,
     "lang": "id",
-    "title_ko": "IPO 인수 프로필 및 실적 신한증권"
+    "title_ko": "신한증권 습격 사실, PIPA 주식 관련"
    }
   ],
   "신한투자증권|홍콩": [
@@ -623,9 +623,9 @@
     "src": "baodautu",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkc3S1pieVVjXzBiS3dnNkNGLVNkR2pQYzF3ZWRXT211Y2N1N1lORHJDQkUxWllaV3pvNmdkcS1ybG85UFVhSExZd0t4ZVlaX2tsWmdwcGh2c2dBX29aMDFicjRLSjdtSGNWUU5zcXUtVloycjZMR2FLSGZCbXloZHdYVWpvRXRucnUwbnB4Y2xkNjlqRjF4RWZISE8tZks5?oc=5",
     "site": "baodautu.vn",
+    "title_ko": "VinaCapital과 BIDV Securities는 오픈 엔드 펀드 증서를 배포하기 위해 협력하고 있습니다",
     "foreign": true,
-    "lang": "vi",
-    "title_ko": "VinaCapital과 BIDV Securities는 오픈 엔드 펀드 증서를 배포하기 위해 협력하고 있습니다"
+    "lang": "vi"
    },
    {
     "date": "2026-10-31",
