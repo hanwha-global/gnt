@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T11:47+09:00",
+ "updated_at": "2026-12-07T14:19+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -793,9 +793,9 @@
     "src": "Vietstock",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa0NnMllnRDJjcWJvZlNXWW8tbkZWNjRILXFmNkt6cGh4OGFvejFOU09RSE5wc3p2NG1rMVZLaDdUek05NHU4SktkRGF3ME1QZ005ZkVBX2tGcW13Wkk0cTdhSDRROGpVWTBRRE0xS2d4bW9tSGc3T0Z0OVVDTFpjVkFzMGhISXNwNm41bGhpN0FPcDhUNkdrQmxuRQ?oc=5",
     "site": "vietstock.vn",
+    "title_ko": "한화 이사회에 최고전략책임자를 지명합니다. 파인트리",
     "foreign": true,
-    "lang": "vi",
-    "title_ko": "한화 이사회에 최고전략책임자를 지명합니다. 파인트리"
+    "lang": "vi"
    }
   ],
   "한화투자증권|싱가포르": [

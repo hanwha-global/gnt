@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T11:50+09:00",
+ "updated_at": "2026-12-07T14:21+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -23,10 +23,10 @@
     },
     {
      "date": "2026-12-07",
-     "time": "09:58",
-     "title": "코스피, 장중 하락 전환해 5,100대로 밀려…외국인 3천억 순매도",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IcWY0QjVCTVFNN0xkWDUtMm5FS1NlamRLUXFpeHhQTjJwdDh1QmJLODdBYm5oOVBXbkptdVRRcHRnT19pUTdCNU56MGZBXzdpQkVJTXd1Z3BhRUXSAWBBVV95cUxNNmdUbnprWHFlQWI0RVZnX1RTMU5EcnJVSC1lZ2Z0UkhuV2MyZE11cEduM05sX1pCUDAwOURzd0hKalFzcUpFX1hPczM0Qmo1UmFjVmVtdjFhSHhfbzNEdGo?oc=5",
+     "time": "12:57",
+     "title": "AI 악재에 '덜컹덜컹' 코스피 … 외국인 이탈 속 오르락내리락",
+     "src": "뉴데일리 경제",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mX3FWRldmNlN3amJ2dVhMZ0dFdENmU3E1M0xMR0pTUzZydEtDUktmYzlvM3hJZXpPLVhaVmp6UHYzZEhOeU96eHZ3VnhKQ2FaX3pqQVdPT0hKZUt2T1Rwd2hpUzA4QjZVT1B2b2VCb0lua3ZkZUNYV0x4c9IBgAFBVV95cUxQWS1zV1Vnb19Zb2N3cVk4TFNCTDItdE1zeDVvU00xSUpnWnAteDVkSXlhbmtEcVBjVTlZd0dYWVVNOVpXb2FKbVVxeW0xV25HLXZpaEc0OUlTeUJ1S0gxQVA2cHdwU3p6TlBVcE1mSkhUcGJDakE4VnNwdnJTcTZEeg?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-07",
+     "time": "11:15",
+     "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+     "src": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-07",
      "time": "10:54",
@@ -44,18 +52,10 @@
     },
     {
      "date": "2026-12-07",
-     "time": "09:45",
-     "title": "FOMC·네 마녀의 날 겹쳤다 … 엔비디아 불확실성까지 증시 긴장",
-     "src": "뉴데일리 경제",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbUhXTWJndkFpUVNjZzdqYW05cEpBZkJncE5MNS1JM255Vmp4Sk9NMG5IelZ3YUlJejNuaFcxMEItMXlqbl82UnIzTlNPRzJBTld1b3ZJTjlNUVB4dnNKZFMwZ2xNN0hqd1JlSURfT2tSejFTbmJqZ1cyQS1sUDAyYtIBgAFBVV95cUxNbUhXTWJndkFpUVNjZzdqYW05cEpBZkJncE5MNS1JM255Vmp4Sk9NMG5IelZ3YUlJejNuaFcxMEItMXlqbl82UnIzTlNPRzJBTld1b3ZJTjlNUVB4dnNKZFMwZ2xNN0hqd1JlSURfT2tSejFTbmJqZ1cyQS1sUDAyYg?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-07",
-     "time": "09:27",
-     "title": "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes",
-     "src": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+     "time": "10:22",
+     "title": "트럼프 \"금리 높은 건 연준 탓…대폭 내려야\" FOMC 앞두고 압박",
+     "src": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM1U1c0dlWF9lVloxdjgxNXQ5TjBac3BVQTZqMUlud1NKdHRZYXdHU1NHZVhNTzBfdV9uWGJZNl9UdC16emc2MEs1bkFpb21rcWJrQlVndDNGbkw3aVNnSGpCTHlKbE9FZEpaZzE2TlhTVlc5SEI5amdLN3hwUnBvWA?oc=5",
      "priority": false
     }
    ]
