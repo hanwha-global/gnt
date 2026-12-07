@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T11:37+09:00",
+ "updated_at": "2026-12-07T11:47+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -272,10 +272,10 @@
   "미래에셋증권|영국": [
    {
     "date": "2026-12-02",
-    "title": "미래에셋증권 영국 개인투자자 ETF 거래시장 진출, 런던법인 자회사 시장조성자로 합류",
-    "src": "비즈니스포스트",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oLUtVc0JZZFl5N2RJblBZdUh3d3dVT2UwTEcwTDVMSnRfUjZmNklZNTMxRlBOcmhBRkxSOVUxd3hMcno3ODZJREF3NW8yMXhBRThNS2VfVlViZGtVT2JLckk0UHhrNGpTdTZSS2pLT1Rodk0?oc=5",
-    "site": "www.businesspost.co.kr"
+    "title": "미래에셋증권 런던법인, 영국 리테일 ETF 시장 본격 진출",
+    "src": "글로벌이코노믹",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOEVMYTFoUF9Icm95X1p1dy13enVYSWpmM2RrQlZVcmJOTmIxQTR1TW0xeGRBWG92M3lvSzFIeHU2V21ZaGZPWnFZLTlaX1ZOeUlnVzQ0TmRjYS1hSEVRVXExYzFjMlhmRXdSSXc0dmhXcTFtRnJ6VFdjRjMtNENITXJtM2FVWEt3?oc=5",
+    "site": "www.g-enews.com"
    },
    {
     "date": "2026-07-14",
@@ -400,10 +400,10 @@
    },
    {
     "date": "2026-10-28",
-    "title": "미래에셋증권 홍콩법인, 자체 기술로 '달러화 디지털 채권' 발행",
-    "src": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeFN1OEpEdUIwSm5EODlvX2xlVFpTQ05xZjNZVmZyTXI4X2ZVeEVFeEVKMUdjZndoaTN0ZElBTFFmLUZHdDZkd1FYRXczcDNNS1RiTDQ5bmpwUUnSAWBBVV95cUxNY3JWdS11ZnpYM2tra1lmVjRXOHVxZmFUOVZPUnlLRVlaR0hHWENnajFKWlFWWnJEa2J6Vlc4NFpkMnRIV3ctVW1ESGhOM1lHckEybkZxcUxQMEJNTThZSWs?oc=5",
-    "site": "www.yna.co.kr"
+    "title": "미래에셋증권 홍콩법인, 국내 금융사 해외법인 최초 美 달러 디지털 채권 발행",
+    "src": "매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMeWhvVnE1QW9tM0ZMb3J6Z3dyRHFVZzNLWkhldXVjcHkwVkpLNVFvRzJ0ZUJnNExDV0NlRGtJSGVTaXFGYnppNkxLRno3anNSaUE?oc=5",
+    "site": "stock.mk.co.kr"
    },
    {
     "date": "2026-04-16",
@@ -470,13 +470,11 @@
    },
    {
     "date": "2026-02-04",
-    "title": "Fakta-Fakta Penggerebekan Shinhan Sekuritas, Saham PIPA Terlibat",
-    "src": "CNBC Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjJ1Nm9mTFhaSDhyWHphc3dXSnFKS212dElSYkVEaXNIakdYaGV1OHBabHFhaEh0YWFuM3VzNXlKNjFmNjJzS1F2MVhkUTlkVmVEMURjcjRoZ29XUnpBNWNPVTh0M3F4RkdJZkNMeXg1YlRBcGlZUk40SFdOc1hCeGp4aVFIX1VYdmdzbjk2T01UdDYwd2xLZWtPcVZpNjJmWHRpdUdCQkV2bG1mcjBqNVNjY1BfaV9kbGhkckh2bUo4bEHSAcgBQVVfeXFMTWlYdWl5UTJWY2dBNkRTaVFyemhoQUlVNWtvWU5SdXpvd1d1N3Jvc3BCaWN4cW03RGk1UVRTQUYtNFdSa3ZrdE93OWloMG82bUN0SkRvVlNxamtPWVRHcWVSLUhCS3RlYTFta3VTMXNBeXNMdS14NFJNY2U0Q1cyb3FWd09zV0tfdWFsOFJaNTNOcjF2azlQYzluc1ZVRDlxci16alJDZmZzeFJlaDEtZU1iTXMyZUY4WERydTlWSk9KcGpMTXpTZlc?oc=5",
-    "site": "www.cnbcindonesia.com",
-    "foreign": true,
-    "lang": "id",
-    "title_ko": "신한증권 습격 사실, PIPA 주식 관련"
+    "title": "Shinhan Sekuritas Pernah Menjadi Penjamin IPO DADA",
+    "src": "Bloomberg Technoz",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkRISDNjUWZiVFJTcXhhTnFWVFhfVFNLMHpJMkFuN2ZJZUNZeWRieVFRV3pQVjlEMWhWT1g2Q0NQemZnWnFvU0dUT25sVnAwdVlZZF9DRGd2TFNrSXVHT3JNUTdrdWxFRFc3S1hWVlRwOWVmUWlOQW8zLTdwdGZWcVVBcml6dHZ1eXBjRFlMel9EMlZTNnhPUXZiZnp0TXBfdHFV?oc=5",
+    "site": "www.bloombergtechnoz.com",
+    "foreign": true
    }
   ],
   "신한투자증권|홍콩": [
@@ -620,12 +618,12 @@
    {
     "date": "2026-12-01",
     "title": "VinaCapital và Chứng khoán BIDV hợp tác phân phối chứng chỉ quỹ mở",
-    "src": "baodautu",
+    "src": "Baodautu.vn",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkc3S1pieVVjXzBiS3dnNkNGLVNkR2pQYzF3ZWRXT211Y2N1N1lORHJDQkUxWllaV3pvNmdkcS1ybG85UFVhSExZd0t4ZVlaX2tsWmdwcGh2c2dBX29aMDFicjRLSjdtSGNWUU5zcXUtVloycjZMR2FLSGZCbXloZHdYVWpvRXRucnUwbnB4Y2xkNjlqRjF4RWZISE8tZks5?oc=5",
     "site": "baodautu.vn",
-    "title_ko": "VinaCapital과 BIDV Securities는 오픈 엔드 펀드 증서를 배포하기 위해 협력하고 있습니다",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "VinaCapital과 BIDV Securities는 오픈 엔드 펀드 증서를 배포하기 위해 협력하고 있습니다"
    },
    {
     "date": "2026-10-31",
@@ -657,13 +655,13 @@
    },
    {
     "date": "2026-04-22",
-    "title": "ĐHCĐ Chứng khoán BIDV (BSI): Mục tiêu lợi nhuận 700 tỷ đồng, nâng quy mô vốn lên 11.000 tỷ đồng",
-    "src": "Tin nhanh chứng khoán",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTjdfZXljM2RvdDd2NXJUNWNCTFVTNElBaXRoNHhRNFAtVUF0dTZrOW1LT1ZkMUdndmtZMFBXeE13OWk3SEJseHlXWWxOSTI0eE52VnlMclEta1Y4TnpseDZVRi1GaXg0d0ZaYk1ZZUg0RHBGclV6eUlEYUNzTS1JbzRUTG96Z2d3a3BfSlQ2WERuNkxTTjdxbm1rckdlUDNRSUF3Tk0xRUduUE53a3RHTEZNbGRTVFNWN21oSExxSDM2eE16Q21acUZDRnVuN0h3cEQxc09Wc9IB0wFBVV95cUxQUGlaVnhyamF0UThCTnNFZEpxS0oyYTdJcWV0NzlLNXh2TEUteDJxSWE4ZlRaRmdNX2JMTUk3ZFpVNVBNQ2h2Z1NoSU5IRlFnS21lamhjMzJlMnp6MTI3UlVTZXAxbjhaYkFiUGFfQW5VQjJZV0MtUl93MkpiaUkxWDY5NV82dWpfa24zNFBzLVhjcWxueEM0Z3otWVNsX0JPQVN0Rl82Tm82czlGakMzWnc1akdwanc5MThFWlhiblhLTXNoTjFIR3hzTXVRaWo5Ynlz?oc=5",
-    "site": "www.tinnhanhchungkhoan.vn",
+    "title": "ĐHĐCĐ Chứng khoán BIDV (BSC): Mục tiêu lợi nhuận 700 tỷ năm 2026, quyết tâm nâng quy mô vốn gấp đôi lên 11.000 tỷ đồng",
+    "src": "CafeF",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQW8xeDFQUW10d1pvcWpXVERBdzdrTi1rOTQ3NHJnazZ2elRPRjU2Z1RxQWoxUW55RHdGc2VOZDJLX2FaUUhINU1NNnBtdFhsUHM2eVpIOUFPN0JtNHFLOE9yM0pSZHFZR0hmTWxrZW40Z20zZTlLTkpjZnRQdGMxYzE1VW5ROE9mTG1HblVCWWpBWl84NkJWUHJqVjVSVS10a0ZISlplRmhKd2RzVExEejVqMXdfSmNnbTVNeXpfOUV5X1hqQnlYc2R6QzNIUmJIZ2NQdXJ6d2pfR2QwTHlUeVRSX0cyc2Fn?oc=5",
+    "site": "cafef.vn",
     "foreign": true,
     "lang": "vi",
-    "title_ko": "BIDV 증권(BSI) 주주총회: 이익 목표 7,000억 VND, 자본 규모를 11조 VND로 증가"
+    "title_ko": "BIDV 증권(BSC) 정가총회: 2026년 이익 목표 7,000억, 자본 규모를 11조 VND로 두 배로 조정"
    }
   ],
   "한국투자증권|미국": [

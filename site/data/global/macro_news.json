@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T11:39+09:00",
+ "updated_at": "2026-12-07T11:50+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,12 +22,12 @@
      "priority": true
     },
     {
-     "date": "2026-11-06",
-     "time": "17:00",
-     "title": "MSCI 회장 “한국 MSCI 선진국 지수 편입, 예상보다 더 빠를 수 있다”",
-     "src": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5acHlieHlEMzRVQ2YzbFBJaGVFYkdDVEZOUVg0WUgyaDdHdm9mSUFXUzRtaFJhd1BBOUxuSDJfTHNWWFpWdFNYV1o4Yzg0NWxkVnc?oc=5",
-     "priority": true
+     "date": "2026-12-07",
+     "time": "09:58",
+     "title": "코스피, 장중 하락 전환해 5,100대로 밀려…외국인 3천억 순매도",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IcWY0QjVCTVFNN0xkWDUtMm5FS1NlamRLUXFpeHhQTjJwdDh1QmJLODdBYm5oOVBXbkptdVRRcHRnT19pUTdCNU56MGZBXzdpQkVJTXd1Z3BhRUXSAWBBVV95cUxNNmdUbnprWHFlQWI0RVZnX1RTMU5EcnJVSC1lZ2Z0UkhuV2MyZE11cEduM05sX1pCUDAwOURzd0hKalFzcUpFX1hPczM0Qmo1UmFjVmVtdjFhSHhfbzNEdGo?oc=5",
+     "priority": false
     }
    ]
   },
@@ -35,27 +35,27 @@
    "label": "미국",
    "items": [
     {
-     "date": "2026-12-06",
-     "time": "09:55",
-     "title": "美 올해 마지막 FOMC에 브로드컴 실적까지…연말 증시 분수령 [한동훈의 위클리 전망대]",
-     "src": "서울경제",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41VXF3VmJETWw2RTlteElmMFlaalFIRWNUUUI5aW1iR2M2dVdNNy13djBONHl5ZUMyZHVMNVlhbFFCZ2ZnS1BNTUFpVEtHODZCUlHSAVNBVV95cUxQbFo1V0NsOTRjOXpqVTdvZDF5d282T053WkdpaE81Q3I5d3h3UHpRc3hoM3g3S2IzdUxneGFWbExYWEJhbEpDQlUwSWM4QzB4bXZrNA?oc=5",
+     "date": "2026-12-07",
+     "time": "10:54",
+     "title": "트럼프 “금리 너무 높은 건 연준 잘못…대폭 인하 필요”",
+     "src": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LQzZkQTE4aERXNm1qZEVkUzJBeDBhRi1EVFNqUk9BelJ2NGMxNzZ4NmF2MThCR0h4THUtakRKalFRTHk3WG5EbllLdDl1ampDWmc?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-06",
-     "time": "09:49",
-     "title": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속",
-     "src": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4waENET1JjcEZLajVjTmRyN1lZc19Qdzd2V3VYVXpMdjZIdVhnay1nWVlLdHF1bU9pcWtTNjZLWWhlVzd5RllqRHBqZkRtdUlmU09zZWhXaDFZRGtTV1hPVmdCeG5EQmc?oc=5",
+     "date": "2026-12-07",
+     "time": "09:45",
+     "title": "FOMC·네 마녀의 날 겹쳤다 … 엔비디아 불확실성까지 증시 긴장",
+     "src": "뉴데일리 경제",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbUhXTWJndkFpUVNjZzdqYW05cEpBZkJncE5MNS1JM255Vmp4Sk9NMG5IelZ3YUlJejNuaFcxMEItMXlqbl82UnIzTlNPRzJBTld1b3ZJTjlNUVB4dnNKZFMwZ2xNN0hqd1JlSURfT2tSejFTbmJqZ1cyQS1sUDAyYtIBgAFBVV95cUxNbUhXTWJndkFpUVNjZzdqYW05cEpBZkJncE5MNS1JM255Vmp4Sk9NMG5IelZ3YUlJejNuaFcxMEItMXlqbl82UnIzTlNPRzJBTld1b3ZJTjlNUVB4dnNKZFMwZ2xNN0hqd1JlSURfT2tSejFTbmJqZ1cyQS1sUDAyYg?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-06",
-     "time": "09:03",
-     "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI |",
-     "src": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44NU5zUGEyYWNZdHNrZTJ6T3Rra3lpNmR3NnlHWnNTcG5iZ0YzeElMbnNhVVctbDNycjMtUkFtNzNFSjBNWF9pQWI3N25aM3BIOXhLckpaYjZLZS1nWW9oOHd4LWcyZXRVSVhCSWJfbWFid053?oc=5",
+     "date": "2026-12-07",
+     "time": "09:27",
+     "title": "Gold Steadies as Traders Assess Fed’s Appetite for Rate Hikes",
+     "src": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
      "priority": false
     }
    ]
@@ -122,27 +122,27 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-06",
+     "time": "18:20",
+     "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmVJdUlPdENtcjJxWHJSajhmemxhRTBEeVA0VGRLN0lQQXk5LVhHV2FkWnJ4OXRJck5LX21uU3FzS0ZFc1YweWhvNlR6S0Rlcm9LRFE5cVZjeEtrQ3RuT0Rua3F5ZnZxQWlKQWpiek95aFQybU5Zcno4bldYYmxoY0dEY2V2cUlhbFc2WUNaMWNJcmc1SWtUbzAxeWR6TXJELWhBdXBYZmRCMHNfV1dBZHpETWZ5VVpxc3c?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-06",
+     "time": "17:37",
+     "title": "Bank of Japan tells Japan government it plans to raise rate to 1.5% next week: Kyodo",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWpUcHpRZjFwejFnRHBHSDNtNm9QeFp2d1QzTU16elpxM1RXeXRGQy1mYUtmX1pTcV9ZdkxFNjdsZVkyQUZRM3BtZURiZVlWdUFZUjRtZjZFVE40OWZPMGptdVJMY2twdHBkR3Q0SENZdXdMaDZYVWg0Z2c2bjF5cm50Wk82ajlEaUk4OWY4bUlCWEs2MmZydjRKRU9wNW0yQ0ZTRmdGZVlCMVlUUjhOb0FZd3pUS25TZWdQTU9KLVpVZw?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-04",
      "time": "22:31",
      "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
      "src": "MarketWatch",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-04",
-     "time": "14:50",
-     "title": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
-     "src": "CNA",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGFhajNSTEk3SThGeUV5NlY4VVNwMXBBcWg3bFNtZ05RMDIxV0J0bWQ0a3VvQnpmUEF2bjhVT0ZkeG4wWEt5WlI2ek5BYTloREJzT3NWV0xoOG5hOUptOU1pTjR6Vm04amx4cF8teWVrcHEtS2x0azBaRS02NG8wNklkamJJT2pZTEdtekc1N2dpalRVMjdwLVE3Z05kdHdjR1RMeFBpbldySnRhc2ItRFREOA?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-04",
-     "time": "13:08",
-     "title": "Japan's Nikkei rises for seventh straight session, crosses 62,000 as tech stocks rally",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTNvMEVXdjBMSzdkRUVZcjVYUlVoU3VxMkxrLWVCajQwU3Jia0VjLVhBYmc1NGl2R1NQRFZJbDBvNHE0bDVneGFZQXcyaGlZc1cxRHI0T3ZYMTNNYmR3WU9xMm90cUdPRFFsZ1JqcHNCTjZEZmVaUE9IVkFZM3RkYTBvbGtpbkRsLWpBakJoaVpJT1M2WFhFcC1Kcm1MWVJaTkNmRUFBblZZSV9tSjA1Nm9KUEs3Qi02b1ljbEtEOUpqN2Y1WEUtX0RoZHFyOUlkREFTNnRZUExQak9FYmloNmFRV3ktbzZEYTM4ZVdnYXlfZ9IB9wFBVV95cUxONllVUjBnc0JVUmZGb1NXQldBNHpzN2NZSTE1TWRaM2I1M2x5MXM4Q2xUaWNmaUZ3bndyaThrZkxlMjBVU3hudkw1S0RsejdlUllURnhYSmUyb08yODh4RmRDY056WGlBRkY2c2QzdTR4WGlwMVYtZGIzWkJkdzdxM29aaFVJaURwN2JMNWpJMy14ZnhxbXRaMUc2dHFGQnlhWUxUUEFSRXJpRkVhWDBlSW1XVWl6ZmdfZ1N0VFpBR1NmN1NQTlM1R2lpTktXQTZkcU1FMjVVbXFqSjJtWkcwRGVGY0oyNGFSdUh6QXVxblc5Wi1KWnM0?oc=5",
      "priority": false
     }
    ]
@@ -246,19 +246,19 @@
      "priority": true
     },
     {
+     "date": "2026-12-01",
+     "time": "08:31",
+     "title": "S&P Dow Jones, MSCI set to redraw global index classifications in 2028",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlJ4VVZTejRqTldESnMxaFVncEpnNmpLeHhJS2xabmxfbjB2aFEzRUNLc2NKMW1RN3hRZkdWenlqY3J0dVFHb1luTE9mdmpPd2gyRnM3OTVoOHdBTDJsNTBkSWlqLUhUaUI5dEF2cXFtVzNFcXJiWWQ0Q0NVY09hMVVyUjBkaGstUzVHdW90WUNmdnVPMjNUSUJtQXFaMktDTmJRR0ZCYWg3RjdBMEVGUmNSUQ?oc=5",
+     "priority": true
+    },
+    {
      "date": "2026-11-26",
      "time": "17:36",
      "title": "Rupiah Sinks to Record Low of Rp 18,400 Amid MSCI Concerns",
      "src": "Jakarta Globe",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0FPQW55TjIyYXhpV1h6aUJXbS02c0NCTXZnbzR1b3V3TVgzX000YU1iQUpobFNVeFMtYmpFUnNWR21OaWRPVlRjbE1CTWdnd2RrbXVPTUZaLW9OMXJNT3RvQXNiYVNlUFpLRFVOaHlZd3VxS0JCRmREM0R6RWU4b2ZZQk9GWkx6OVAwWlc1MmlyU3lz?oc=5",
-     "priority": true
-    },
-    {
-     "date": "2026-11-25",
-     "time": "18:47",
-     "title": "Indonesian Stocks Fall as MSCI Uncertainty, US Tariff Threats Rattle Investors",
-     "src": "Jakarta Globe",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdHJYODQwYWpDMnVxMEg0WlZvSm95dk5uVGoxM05wWW9YMjdHQ21EQUxYVzA4QTRZX3BUc2M1Z05oaUhnZmY2THE5RkE4U1J4bGlHeEpWYzNZNF8yY3QzOEU4TW9PbVRGRUxCUVBqdFlJbnotc3Q1aFVuODFTMldnNmVvSVZ4MWZHOUZrLVN5dlY1S0NFMnhvaXkxeWFVeER2X013R05yMG1yMnhLRDhR?oc=5",
      "priority": true
     }
    ]

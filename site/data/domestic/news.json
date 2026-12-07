@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T11:39+09:00",
+ "updated_at": "2026-12-07T11:49+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -180,9 +180,21 @@
    ]
   },
   {
+   "date": "2026-12-03",
+   "time": "17:12",
+   "title": "조각투자 넘어 MMF까지…키움·NH證 손잡고 토큰증권 진출",
+   "src": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTRlFuaUV6WU82UTh4YUY4bllFUHY5U3gzNkF4LVJ4RnpyUVJPSE12YkRlRlhRSlVCdHJzRDNfSzYtSEZzTzdjQk5HUHcyT1M2M05Pb2dzN1hlTXNjM2lR?oc=5",
+   "site": "www.news1.kr",
+   "firms": [
+    "키움증권",
+    "NH투자증권"
+   ]
+  },
+  {
    "date": "2026-12-01",
    "title": "VinaCapital và Chứng khoán BIDV hợp tác phân phối chứng chỉ quỹ mở",
-   "src": "baodautu",
+   "src": "Baodautu.vn",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkc3S1pieVVjXzBiS3dnNkNGLVNkR2pQYzF3ZWRXT211Y2N1N1lORHJDQkUxWllaV3pvNmdkcS1ybG85UFVhSExZd0t4ZVlaX2tsWmdwcGh2c2dBX29aMDFicjRLSjdtSGNWUU5zcXUtVloycjZMR2FLSGZCbXloZHdYVWpvRXRucnUwbnB4Y2xkNjlqRjF4RWZISE8tZks5?oc=5",
    "site": "baodautu.vn",
    "title_ko": "VinaCapital과 BIDV Securities는 오픈 엔드 펀드 증서를 배포하기 위해 협력하고 있습니다",
@@ -780,21 +792,10 @@
   {
    "date": "2026-10-29",
    "time": "16:00",
-   "title": "미래에셋, 日 산코증권 인수…일본 금융시장 공략 본격화",
-   "src": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aVGlYNWxOcVl0YlAxVWlZSGpQZDNDOHR1ZWlZXzdsQnFvM3pPUlBqNl92WTBPSG9ESmZwSDQ0Q3V2QTdQUkdTMkw2M0VESE5PQy1uNzl4NFlvdw?oc=5",
-   "site": "www.hankyung.com",
-   "firms": [
-    "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-29",
-   "time": "16:00",
-   "title": "미래에셋증권, 일본 산코증권 인수…“일본 사업 기반 확보”",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13MGZvb1hJSGpGNjVJb29NV2c2WnVqZVVtcHowdDd6amtYcE9rcm1zY19YYkRlWVlKOEFDRUJtU21adEV3UGRPTmlzNFFsclpSX3JRRVJBUy1DQdIBX0FVX3lxTFBBLU1ROVhtUDI2M09KVVVzWVRnQVM4d2JZcU5tOWFUeXJ4UUtqdlFWX3RES3JBNk9hUktlb00wSU9Ocmd3SzZET2ZvNXhRdTFVZW1pdzJORi10N3dxN1A4?oc=5",
-   "site": "www.khan.co.kr",
+   "title": "미래에셋, 日 산코증권 품는다…글로벌 시장 영토 확장(종합)",
+   "src": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNcFJkQ1lqWTFMbTUwbjhEZkF5dHFQbEwzOGUycklMNktvVTBhd2lDX016V1hPdlUwc2ZwemJlQTFfdW9NRDI2WmNPWUhaWDNyUnZneWRoS1RvXzDSAWBBVV95cUxPckFxUXAzN2RLUVhKSllGX1oyOThLVWl4ZDY0eEo4U2Q4OTJxakJPeXpYb1lSNnktbTd2MlFqWGR1UDhMS1R3ZGk5amNZaGc1VXJ5dFBaaEdRWEwwRmxOUHc?oc=5",
+   "site": "www.yna.co.kr",
    "firms": [
     "미래에셋증권"
    ]
