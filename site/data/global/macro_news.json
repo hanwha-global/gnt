@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T22:54+09:00",
+ "updated_at": "2026-12-08T07:00+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -35,27 +35,27 @@
    "label": "미국",
    "items": [
     {
-     "date": "2026-12-07",
-     "time": "21:41",
-     "title": "“금리 너무 높다” 트럼프 압박 통할까…美경제학자들 예측은?",
-     "src": "헤럴드경제",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xMEFkd3lHaHhjOXBoX2pCZWZMbXRSdzhrdTljaFBCX0szSHFnS242U3RmUTZRaWcwSVgybGdlQ1huX05tT3B6Zy1UM0JaMWV0ZzJva1d3?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-07",
-     "time": "19:15",
+     "date": "2026-12-08",
+     "time": "06:00",
      "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
      "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-07",
-     "time": "18:54",
-     "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+     "date": "2026-12-08",
+     "time": "05:42",
+     "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
      "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMRUNILUd0TXpubExuNk1yS01PVTNSczlZWW51dW9NclBzdmV1UEZnTFVfaTFVeTRIZVU1SjBqZEk1NnVqQzMwNGlDR0dRdWh5Q1M2V3lVa2FscXMzdmppamQyckZHVDMzV2RGSzJ6TdIBdEFVX3lxTE9lUDRqZVlzWGVYdUZYc3Y4ell5MXpPVmFkRmJKcG45c2pfMjFINnNzaFBMSi1QN1lYV2R6WEZvT1FHNzg2cnBiWkxxS0ZPbW1GRkJtWEktNVV2dU9FbW1WQjItX1ZMYjBBZWlKczY3enNjMEEy?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-08",
+     "time": "04:12",
+     "title": "Gold retreats from over two-week high, Fed rate decision in focus",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
      "priority": false
     }
    ]
