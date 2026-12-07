@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "note": "중앙은행 공식 일정 페이지를 매일 자동으로 읽는다. '보조'는 공식 페이지를 읽지 못해 공표 일정을 옮겨 적은 목록. 결과는 정책금리 월말 값 변화로 자동 표시.",
  "banks": {
   "US": {
@@ -14,7 +14,7 @@
   },
   "UK": {
    "source": "공식",
-   "count": 10,
+   "count": 9,
    "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
   },
   "JP": {
@@ -49,13 +49,6 @@
   }
  },
  "events": [
-  {
-   "date": "2026-11-05",
-   "bank": "UK",
-   "name": "영국 BoE",
-   "note": "MPR 발표",
-   "source": "공식"
-  },
   {
    "date": "2026-11-18",
    "bank": "ID",
