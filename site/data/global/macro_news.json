@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T14:21+09:00",
+ "updated_at": "2026-12-07T22:54+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -23,10 +23,10 @@
     },
     {
      "date": "2026-12-07",
-     "time": "12:57",
-     "title": "AI 악재에 '덜컹덜컹' 코스피 … 외국인 이탈 속 오르락내리락",
-     "src": "뉴데일리 경제",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mX3FWRldmNlN3amJ2dVhMZ0dFdENmU3E1M0xMR0pTUzZydEtDUktmYzlvM3hJZXpPLVhaVmp6UHYzZEhOeU96eHZ3VnhKQ2FaX3pqQVdPT0hKZUt2T1Rwd2hpUzA4QjZVT1B2b2VCb0lua3ZkZUNYV0x4c9IBgAFBVV95cUxQWS1zV1Vnb19Zb2N3cVk4TFNCTDItdE1zeDVvU00xSUpnWnAteDVkSXlhbmtEcVBjVTlZd0dYWVVNOVpXb2FKbVVxeW0xV25HLXZpaEc0OUlTeUJ1S0gxQVA2cHdwU3p6TlBVcE1mSkhUcGJDakE4VnNwdnJTcTZEeg?oc=5",
+     "time": "16:11",
+     "title": "코스피, 외국인·기관 매도에 5300 회복 실패…삼전닉스 1%대 하락",
+     "src": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeUxBSDhPTkE2cWcwZERHeXkweUxPNXFPeFhOekltN2JUeHpfV2VCV3RBanRyNloydExTUjNSSTB4cEx5UjNyZGJqbmp2ay1raWc?oc=5",
      "priority": false
     }
    ]
@@ -36,26 +36,26 @@
    "items": [
     {
      "date": "2026-12-07",
-     "time": "11:15",
+     "time": "21:41",
+     "title": "“금리 너무 높다” 트럼프 압박 통할까…美경제학자들 예측은?",
+     "src": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xMEFkd3lHaHhjOXBoX2pCZWZMbXRSdzhrdTljaFBCX0szSHFnS242U3RmUTZRaWcwSVgybGdlQ1huX05tT3B6Zy1UM0JaMWV0ZzJva1d3?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-07",
+     "time": "19:15",
      "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-07",
-     "time": "10:54",
-     "title": "트럼프 “금리 너무 높은 건 연준 잘못…대폭 인하 필요”",
-     "src": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LQzZkQTE4aERXNm1qZEVkUzJBeDBhRi1EVFNqUk9BelJ2NGMxNzZ4NmF2MThCR0h4THUtakRKalFRTHk3WG5EbllLdDl1ampDWmc?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-07",
-     "time": "10:22",
-     "title": "트럼프 \"금리 높은 건 연준 탓…대폭 내려야\" FOMC 앞두고 압박",
-     "src": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM1U1c0dlWF9lVloxdjgxNXQ5TjBac3BVQTZqMUlud1NKdHRZYXdHU1NHZVhNTzBfdV9uWGJZNl9UdC16emc2MEs1bkFpb21rcWJrQlVndDNGbkw3aVNnSGpCTHlKbE9FZEpaZzE2TlhTVlc5SEI5amdLN3hwUnBvWA?oc=5",
+     "time": "18:54",
+     "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMRUNILUd0TXpubExuNk1yS01PVTNSczlZWW51dW9NclBzdmV1UEZnTFVfaTFVeTRIZVU1SjBqZEk1NnVqQzMwNGlDR0dRdWh5Q1M2V3lVa2FscXMzdmppamQyckZHVDMzV2RGSzJ6TdIBdEFVX3lxTE9lUDRqZVlzWGVYdUZYc3Y4ell5MXpPVmFkRmJKcG45c2pfMjFINnNzaFBMSi1QN1lYV2R6WEZvT1FHNzg2cnBiWkxxS0ZPbW1GRkJtWEktNVV2dU9FbW1WQjItX1ZMYjBBZWlKczY3enNjMEEy?oc=5",
      "priority": false
     }
    ]
@@ -103,17 +103,17 @@
     {
      "date": "2026-11-30",
      "time": "17:58",
-     "title": "KB증권 베트남 \"미국의 대베트남 추가 관세, 실제 적용 수준은 20% 가능성 높아\"",
+     "title": "KB Securities Vietnam: Additional U.S. Tariffs on Vietnam Likely to Be Set at 20%",
      "src": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ucXh6UTZ2WjZGYnMxVUZiN3VxMXhiM2ZaS3NQcDZWT3ZDMFdneGwyejJEYmpJbUJxelI2WDNaLS1xV2g4VG8wWXlMbmhTSXFyZzcwdW1uSENRQQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scWJ0VXJjU1AyMTh2ZDVoSU9OUnFYRWFZTnA5RFRXanpHOXd0c0U4SzlFQWZIUmpubGZiSzBFcVlhbXViZklMMUpKb1RtaDdBakozaVVCTzY?oc=5",
      "priority": false
     },
     {
      "date": "2026-11-30",
      "time": "17:58",
-     "title": "KB Securities Vietnam: Additional U.S. Tariffs on Vietnam Likely to Be Set at 20%",
+     "title": "KB증권 베트남 \"미국의 대베트남 추가 관세, 실제 적용 수준은 20% 가능성 높아\"",
      "src": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scWJ0VXJjU1AyMTh2ZDVoSU9OUnFYRWFZTnA5RFRXanpHOXd0c0U4SzlFQWZIUmpubGZiSzBFcVlhbXViZklMMUpKb1RtaDdBakozaVVCTzY?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ucXh6UTZ2WjZGYnMxVUZiN3VxMXhiM2ZaS3NQcDZWT3ZDMFdneGwyejJEYmpJbUJxelI2WDNaLS1xV2g4VG8wWXlMbmhTSXFyZzcwdW1uSENRQQ?oc=5",
      "priority": false
     }
    ]
@@ -121,6 +121,14 @@
   "JP": {
    "label": "일본",
    "items": [
+    {
+     "date": "2026-12-07",
+     "time": "17:03",
+     "title": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQXZPYXJMamltcnl6bFN4TkRWaExFdG1Vd3RVY3VzN0ZDZmt6RHBNajdBb3RIenVZRHlFd3Q5cmRESG1jSVdac1pWQ2RmV3hTVGl6MzFWN1ZNUS1QM3VrMktVZ1ZkRzZBcmVYTzNOOTlfMEtoaDZrakU1YjRRNmppZUV4bk43RVVXdndhcjlLTDh1WFlOalNxaW9zcEgwbElfdmV6Y2ZUS3Rxeno4UnJjc0hR?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-06",
      "time": "18:20",
@@ -136,20 +144,20 @@
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWpUcHpRZjFwejFnRHBHSDNtNm9QeFp2d1QzTU16elpxM1RXeXRGQy1mYUtmX1pTcV9ZdkxFNjdsZVkyQUZRM3BtZURiZVlWdUFZUjRtZjZFVE40OWZPMGptdVJMY2twdHBkR3Q0SENZdXdMaDZYVWg0Z2c2bjF5cm50Wk82ajlEaUk4OWY4bUlCWEs2MmZydjRKRU9wNW0yQ0ZTRmdGZVlCMVlUUjhOb0FZd3pUS25TZWdQTU9KLVpVZw?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-04",
-     "time": "22:31",
-     "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
-     "src": "MarketWatch",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcURpMHVmYS01cWdtWVFWY1N6eURxYU5ldFhZcDF6VVotU29CNk1iX08wRWNIMHNrUFJNNV9Ma01xbzBhdW9CVjdidkZ4N240SzBCSTd0WWN4OW9iejdzX2FWSnZoSG5NOUIyZ1oxa3dudVg2d0U5UWMzQ2FNX0k3MmtpQ01iT2Z4QTVUTDYtQXJsWFhhWEc3NmotdXpRSmVhQllvTVhkV3c4bGtfWkE1eTJMZy1qOEhpVjFvRlR4dzJobDk5S0hzbGRwa0VPcDdBUXU5azI0ZTJqUQ?oc=5",
-     "priority": false
     }
    ]
   },
   "CN": {
    "label": "중국·홍콩",
    "items": [
+    {
+     "date": "2026-12-07",
+     "time": "17:00",
+     "title": "Chinese funds slash valuations of Hong Kong stocks suspended by watchdog",
+     "src": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRnBoQ3FneEFUdTZ0X2tyUXNSaGIwZGw3eFpZTEZYZXhVd0VCOEZ5Ql9wUFJsWnR1WC1hdkN5SE9sajBLTFdTZjJYRGUwUEhKLXRtdFMzUmZ0OUJ5c3NGQkZTUGhwZEFHQW8tNGVwMDAxQ0lNQ095Ti13Rk52eWFhX3BlTVV6SzJsUnE2RUpObXJVWmhsMmdkeGNkRlk3S1hRaHBwdzMwMTZ5ZnJHejJfU3owb2pmd3AwdGU5T9IBvAFBVV95cUxOejl0Nk1OUjcwRmpGdzMxNHRRT3ViZjZzRTRrNGVOZFplczQwZ0J0eDNoTUVUdGV2N1VtdUozNEFzczRqaVh6TTBnYW01MjRiSTl2YmpCY2JHcWVoVzVhQkhYZVhJcjVBVExaVDl3UExhTVNWblhPcXlkUThwTU1oME1MZEVnZUFjeEtCVUZOVjA5QldjUWZCNWhUOG1nNkdjS1hLdW9WZTgycFI2RnRNMXlIejFndFVJUmVrRg?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-05",
      "time": "01:33",
@@ -164,14 +172,6 @@
      "title": "China, Hong Kong stocks slip as rally fades, cybersecurity shares buck market fall",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMEhHXzBWZUZzMEdtNzhtS2tmcVVjeUtTb0FPcGZpSTNZeWY2UG83T2Q0NzhvMHpkV1hZSDVtblZDVy0wb004MzVOMlJCT0Y2RV9sM0l6dmczWnBteE50bmJPZlh3Y3RpWlpMUlJCcjdiZUpDZGFlQ3pzcFVxMTBUdUQxVkFlUWZEWE90Z2hfd2JqTUN3ZWlLcExyZ0JiZGNsbjZOd2JYVXpkTjdVejRFWmM5dzFkSnZkZTJpUWlpbXZrT1VwSm03Q3AycWhGOXo1bG5US2FjVW80MThjRElwTFBFSnpxN2hSejlfY2F30gHzAUFVX3lxTE0yWmc4cVJVbkVjbEp1ZjRLeV9hbzExa3AyQ0FSMDBsZ2VGTFRBSWt1aEs1aElXQjdIZVZLTlhTTzRFVTJNaVMxYnBNZ2JsNHpaZE9LR1hVTjNOV2hucEswZ0FWbHFwRGRCUEs0eTIzOU45UjR1bTJjUzZqUm9rNllnTjFHY0ZHUjlTLUpUQnJHOC1xQnVQSGh6WUw1LVVqZ1VGSmZsanhZZ2RITjZZSF9CSE9Xc0JOVklJdlN0TUR2WVpPZDJOOXJ5ZTRWbDVMNzBHam5UZUdqZHBsTWJ4bzRnNzBxaEVwakNTN2ZHdGlRdFNOWQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-04",
-     "time": "14:34",
-     "title": "Chinese post-quantum cryptography stocks rally amid bitcoin security sell-off",
-     "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaG03RWl2TGJpa3FWNkFCT2MtM1JTNnNjMkJqWHEzandOSjZuVmJTX1lnWkdOT2ozcTFhdFczMTZPNHhzZm0wcTBpZjl4YU1RelhsYzkwM0w4Q0NxeGx5bXhha3U1cTFCUHVxOVBNdXNidWZOYkdEMGdPdUJ0SHVCOHZaVC1DWG4yM2NIMlhwVU1DS0Z6Zjh5N2R3ZWhMR2Z3VjZFNHpxemJYU3hHTmhaVTk5V2RZWGdkMlVFYmxUdzFtbWVMN0lVQlVJMjZPNE9WWkx6ejZ4alpVbThKaXNSOdIB4AFBVV95cUxQV1hVMXU3bXVBakJXYWh0SjJCcVVOc1F1NFlnejREV19XVU5FQU5Dbkh2Nk5oN1EwUGQzU0dUMmFLRFpVRmpQaFhlMjFOSy1YTzh0X0NEek85V3FRMmtoWXR6VThrZVRrdDFBYjVqUGREdFM1YUtMOHAwTW5VSnBxZVY5OGZjb1lMR0d0TmZZYmNzdk5PU1g1Z3NxVGRUd0FnUmlJcEhhSzFENi1MdG52TzNGNEpSY1Q0aDI3bXp5TGF6d1UtUURlZDhrb0tNc3lMRXZ0YlJ2OTRoaTdKTmV1eQ?oc=5",
      "priority": false
     }
    ]
