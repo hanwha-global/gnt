@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:00+09:00",
+ "updated_at": "2026-12-08T16:16+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -157,6 +157,17 @@
   "fca.org.uk"
  ],
  "items": [
+  {
+   "date": "2026-12-08",
+   "time": "10:40",
+   "title": "'홍콩 개미 들어오나'…'리테일 최강자' 키움증권, 외국인통합계좌 진출 |",
+   "src": "연합인포맥스",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nbzFHTHJ2WGFxdnB1TjFNdzh1b0FNaERhSGNOTXYyYy1uQlB1dy1uNUE5eG5mQ2s5TFl4WFo4dWxMT09xRnNXOFRBZzJqaWVhb1NWRWVFUG5QbXJkUzJlQ2R0enJ5RU9oaC1qdTI2RTVEYUVE?oc=5",
+   "site": "news.einfomax.co.kr",
+   "firms": [
+    "키움증권"
+   ]
+  },
   {
    "date": "2026-12-04",
    "time": "15:42",
@@ -785,17 +796,6 @@
    "src": "매일경제",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWVh6ckZteDhDZGp6SEFDUzBDakR6RDBPLTIyM1VWS24wdktPd0lnSTRPWlJheUJ2Q2Q5RzZQX1pmdGhtcDlmS3Y5UXdrTmNhaEE?oc=5",
    "site": "www.mk.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-29",
-   "time": "16:00",
-   "title": "미래에셋, 日 산코증권 품는다…글로벌 시장 영토 확장(종합)",
-   "src": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNcFJkQ1lqWTFMbTUwbjhEZkF5dHFQbEwzOGUycklMNktvVTBhd2lDX016V1hPdlUwc2ZwemJlQTFfdW9NRDI2WmNPWUhaWDNyUnZneWRoS1RvXzDSAWBBVV95cUxPckFxUXAzN2RLUVhKSllGX1oyOThLVWl4ZDY0eEo4U2Q4OTJxakJPeXpYb1lSNnktbTd2MlFqWGR1UDhMS1R3ZGk5amNZaGc1VXJ5dFBaaEdRWEwwRmxOUHc?oc=5",
-   "site": "www.yna.co.kr",
    "firms": [
     "미래에셋증권"
    ]

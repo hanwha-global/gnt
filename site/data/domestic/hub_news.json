@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T14:19+09:00",
+ "updated_at": "2026-12-08T16:14+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -46,9 +46,9 @@
     "src": "Thời báo Tài chính Việt Nam",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDczWl9KdldYaHl1WjZ1MElTTjFVbm1xVVZud01fX0RSeF9LLUtGXzZlUDFVMHlZTllZcXVVekdhQnd6MFdBbWpiRnJTM1JZUkNvc0htSzlEQ3RZNmNuWHlJRG9IMFItTjU2T1BwXzh0dVpFMmdQR3pyY0k4RWRSeklnVjF1NHZUTVdNMEpJZllXVUlROGx5cUtISkZyaG92UG1PcW9TUUhnNXFXXzlqQjkyMUJZTUlrQTlfVHZOUm9CWGV1dXpKeW1B?oc=5",
     "site": "thoibaotaichinhvietnam.vn",
-    "title_ko": "대출 대출 대출은 거의 8조 9,000억 VND로 증가했으며, KB 증권 베트남은 이자가 15% 이상 증가했다고 보고했습니다",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "대출 대출 대출은 거의 8조 9,000억 VND로 증가했으며, KB 증권 베트남은 이자가 15% 이상 증가했다고 보고했습니다"
    }
   ],
   "KB증권|인도네시아": [
@@ -566,6 +566,15 @@
     "title_ko": "개인 투자자들이 주식 거래의 51.1%를 통제하며, 키움증권 활성 고객에게 집중하세요",
     "foreign": true,
     "lang": "id"
+   }
+  ],
+  "키움증권|홍콩": [
+   {
+    "date": "2026-12-08",
+    "title": "'홍콩 개미 들어오나'…'리테일 최강자' 키움증권, 외국인통합계좌 진출 |",
+    "src": "연합인포맥스",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nbzFHTHJ2WGFxdnB1TjFNdzh1b0FNaERhSGNOTXYyYy1uQlB1dy1uNUE5eG5mQ2s5TFl4WFo4dWxMT09xRnNXOFRBZzJqaWVhb1NWRWVFUG5QbXJkUzJlQ2R0enJ5RU9oaC1qdTI2RTVEYUVE?oc=5",
+    "site": "news.einfomax.co.kr"
    }
   ],
   "토스증권|미국": [

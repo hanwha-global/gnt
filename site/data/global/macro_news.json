@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:00+09:00",
+ "updated_at": "2026-12-08T16:16+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,11 +22,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-07",
-     "time": "16:11",
-     "title": "코스피, 외국인·기관 매도에 5300 회복 실패…삼전닉스 1%대 하락",
-     "src": "매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeUxBSDhPTkE2cWcwZERHeXkweUxPNXFPeFhOekltN2JUeHpfV2VCV3RBanRyNloydExTUjNSSTB4cEx5UjNyZGJqbmp2ay1raWc?oc=5",
+     "date": "2026-12-08",
+     "time": "15:58",
+     "title": "[증시-마감] 외국인 1조원 '팔자'에도 코스피 2% 반등…코스닥도 3%↑",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41U3BHSkRoQ3ZlYmx3SmxabkFpb3F6OXFoVi1YbGx1SjhaUTZadHQwMHhzZXhCdlo1S3FrRF9BeW5CS251YWI3ZXptTnJtMl9EcC1sV3ZCa1JhM0tkSjRabU9lNE5vVk82NW81SUczbjY?oc=5",
      "priority": false
     }
    ]
@@ -36,26 +36,26 @@
    "items": [
     {
      "date": "2026-12-08",
-     "time": "06:00",
-     "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+     "time": "12:19",
+     "title": "S&P500 선물, 기술주 약세·FOMC 경계감 속 하락…美 국채금리↓",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YUUZnOWR5U0FRNm0xUnpQLW93Wlh6NF9oNHpyX3BPWDl5WFVOWGwxY0V2M2l4Q1RCZnNlVE16OXpPWjNyWFNNWG5hWXhVaGtjWEkzRmdhNmJubVFNNW4yR2x5Zzl3MDZHd1kwaEE3Ty0?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-08",
+     "time": "11:14",
+     "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
      "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-08",
-     "time": "05:42",
-     "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-08",
-     "time": "04:12",
-     "title": "Gold retreats from over two-week high, Fed rate decision in focus",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
+     "time": "11:08",
+     "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3MyS3FNb2V4VWtWMk9nWm1WaElDR0lfSllZRWx4WHdEcWpQbFNfR1J4NnBnMF9TMFpMN2ItNW01YndqREFGNVgyRmhqVWc3RGotX1pfTUpMNk81ZllwZjFnYmxSSkxsRzFLSFdVYVpCYUFPcjNnN0hkWDhhZTlEWjdmb1BLSlR3dHZueGktUnZPNEN4XzZYYzc3SS0yLTY4bm5scDdSQTlBNlVfRERmYXEwS2I?oc=5",
      "priority": false
     }
    ]
@@ -81,10 +81,10 @@
     },
     {
      "date": "2026-11-27",
-     "time": "15:59",
-     "title": "Indonesia Arrests Three Over Trades in Stock Scrutinized by MSCI",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUl9XaERjZ1Z6MmVhQUhoYWdyUjNfN2RsdGRGbFVXX0dpOUxnM1lwb3pLQmFlSExtLVE4SVFQSnlTclV6Nm5rNEpLWS1tdGp1eHM5cVBUbGw2dm5MM1hrS3FoTTZjMFU0RDlnTi05dHFtWDFkbldHRXFKVUVUWi1MSW9ZN2pJV3JtaWhHeHBlV3p2dmh1b3ZaMmVXaDl2czEwOThlbENIOUVFR19qMFlVZXlNVU1YUQ?oc=5",
+     "time": "22:53",
+     "title": "Indonesia arrests three over trades in stock scrutinised by MSCI",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcVU1UDlrTkh6eXU1VkJXYjd2RXNrUEJiTlpqTzY0ZnJET0hpRi1wM1VYMEJJdTRZT0ZwVVhWSjhWbWZWbDg0TXZ5U0NMaHNtSG5YMjYyVmExR1Z6MFVFVDNfWjM3MF9Na0RYZWIzdm1rU0hyWjFuLXFmZ3NZMXNwRzIxWW5hUzZ1M3c1MDVPX1UxdWc2eGFwLUZtdUx3Z1hzei1aNVA5b1BONGdONGJSTQ?oc=5",
      "priority": true
     }
    ]
@@ -151,6 +151,14 @@
    "label": "중국·홍콩",
    "items": [
     {
+     "date": "2026-12-08",
+     "time": "09:00",
+     "title": "China’s tax crackdown to weigh on Hong Kong stock market in 2027: Morgan Stanley",
+     "src": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbG03dlBubEdPSlp0ckhpODhhdVlUWXh6SGR1bFBqcnpGeDVieUJnMEhuLXkyM2xxd3FSZTdqWVVyZjlUUm5yNkg5MHM1bjVNN2J6VEdiX1pqRnJtT1hZWVlNb05obDNGMUJKQkdwdm1GTVdReHZwMWJwX1J6V1FCMUZuN1hpa1R3Y0hyZTMzM1lBc1BvV2lPWmhiUDhZcUxKcGN0WXJlQ0dNQTZUU2JDOS14emxVU0dQOXp4ZDE3dzXSAcABQVVfeXFMTllYWUdGeXB5ZE5DZnp6bG80SWNjZXVLWS00cGVUQlplLVc1MDJEZGFSeWRkVkJnb1B3V3FvbkF6clhLbERua0NJME9BRkQ4eUZYNkxaMWd6R0dGdk13Sl83QnZVTTdvRzNyeVhxcl84YlR5LUpsT2N2SUJycU9qWTBxdDg4cUVybHA1Mm9KWXZNem1VdC1LUmYydUxkZ0I5RkxYOE9nRkZCcEtGRHRSM2wzaTlBUHdBVzRFdjdsZlF4?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-07",
      "time": "17:00",
      "title": "Chinese funds slash valuations of Hong Kong stocks suspended by watchdog",
@@ -164,14 +172,6 @@
      "title": "China Tries to Build a Floor Under Its Sliding Stock Market",
      "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFh1NFJKc1FHdlJRNFdlcnJiX2dkMGpqd1BjMllpZC1oTmhScmtYelVZZFMyck5hZktteHM3VE5hYkFGaHdsYjRMNE45N1Y4SGlIc0NkUGdFc19sWW12ODVTNEZkM2lqNlRQRy03bkxrZUhzMlQ2M0tKTXh5YlJkcHVncWdPTm9xdWc1TloxTTFPdi0wYTRob1VaaVY5OTctODMtemRrSWlFN3BCM1R3M3I0SQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-04",
-     "time": "14:45",
-     "title": "China, Hong Kong stocks slip as rally fades, cybersecurity shares buck market fall",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMEhHXzBWZUZzMEdtNzhtS2tmcVVjeUtTb0FPcGZpSTNZeWY2UG83T2Q0NzhvMHpkV1hZSDVtblZDVy0wb004MzVOMlJCT0Y2RV9sM0l6dmczWnBteE50bmJPZlh3Y3RpWlpMUlJCcjdiZUpDZGFlQ3pzcFVxMTBUdUQxVkFlUWZEWE90Z2hfd2JqTUN3ZWlLcExyZ0JiZGNsbjZOd2JYVXpkTjdVejRFWmM5dzFkSnZkZTJpUWlpbXZrT1VwSm03Q3AycWhGOXo1bG5US2FjVW80MThjRElwTFBFSnpxN2hSejlfY2F30gHzAUFVX3lxTE0yWmc4cVJVbkVjbEp1ZjRLeV9hbzExa3AyQ0FSMDBsZ2VGTFRBSWt1aEs1aElXQjdIZVZLTlhTTzRFVTJNaVMxYnBNZ2JsNHpaZE9LR1hVTjNOV2hucEswZ0FWbHFwRGRCUEs0eTIzOU45UjR1bTJjUzZqUm9rNllnTjFHY0ZHUjlTLUpUQnJHOC1xQnVQSGh6WUw1LVVqZ1VGSmZsanhZZ2RITjZZSF9CSE9Xc0JOVklJdlN0TUR2WVpPZDJOOXJ5ZTRWbDVMNzBHam5UZUdqZHBsTWJ4bzRnNzBxaEVwakNTN2ZHdGlRdFNOWQ?oc=5",
      "priority": false
     }
    ]
