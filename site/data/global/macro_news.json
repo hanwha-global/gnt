@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:16+09:00",
+ "updated_at": "2026-12-08T23:43+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -23,10 +23,10 @@
     },
     {
      "date": "2026-12-08",
-     "time": "15:58",
-     "title": "[증시-마감] 외국인 1조원 '팔자'에도 코스피 2% 반등…코스닥도 3%↑",
-     "src": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41U3BHSkRoQ3ZlYmx3SmxabkFpb3F6OXFoVi1YbGx1SjhaUTZadHQwMHhzZXhCdlo1S3FrRF9BeW5CS251YWI3ZXptTnJtMl9EcC1sV3ZCa1JhM0tkSjRabU9lNE5vVk82NW81SUczbjY?oc=5",
+     "time": "16:28",
+     "title": "코스피, 2% 올라 3거래일 만에 반등…외국인 1.1조 순매도",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85MGhXcGFVRjJ3RGdjSmY5NHRvYmsxWThUTHVhZUREdm1TUFp0RUJuZG1lQ0JDRzJ3S2dNcXBsTUlTaU5DTTFsR25VU1ZUQQ?oc=5",
      "priority": false
     }
    ]
@@ -36,23 +36,23 @@
    "items": [
     {
      "date": "2026-12-08",
-     "time": "12:19",
-     "title": "S&P500 선물, 기술주 약세·FOMC 경계감 속 하락…美 국채금리↓",
-     "src": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YUUZnOWR5U0FRNm0xUnpQLW93Wlh6NF9oNHpyX3BPWDl5WFVOWGwxY0V2M2l4Q1RCZnNlVE16OXpPWjNyWFNNWG5hWXhVaGtjWEkzRmdhNmJubVFNNW4yR2x5Zzl3MDZHd1kwaEE3Ty0?oc=5",
+     "time": "21:36",
+     "title": "Gold steady ahead of Fed rate call, US inflation data",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-08",
-     "time": "11:14",
-     "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
+     "time": "20:10",
+     "title": "美 기준금리 인상 수순…AI 반도체 실적에 주목",
+     "src": "연합뉴스 한민족센터",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01LWwyRVZzUEszTDEzMmFVUF9MM0NTQ24xV2duZUJDdktYQnczQ1UtSzhZZE1KNkNlejlxZ0NtaUVMSC1qTkZmM0FMeFpfZS1LaHo0RldhZ3RuZE1IbVM0NlBQRU1pc2lzUFBaUXpTWkZINFZZ?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-08",
-     "time": "11:08",
+     "time": "19:29",
      "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
      "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3MyS3FNb2V4VWtWMk9nWm1WaElDR0lfSllZRWx4WHdEcWpQbFNfR1J4NnBnMF9TMFpMN2ItNW01YndqREFGNVgyRmhqVWc3RGotX1pfTUpMNk81ZllwZjFnYmxSSkxsRzFLSFdVYVpCYUFPcjNnN0hkWDhhZTlEWjdmb1BLSlR3dHZueGktUnZPNEN4XzZYYzc3SS0yLTY4bm5scDdSQTlBNlVfRERmYXEwS2I?oc=5",
@@ -122,6 +122,14 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-08",
+     "time": "17:14",
+     "title": "Japan's Q3 GDP contraction widens on weak exports, inventories",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdktveG9CZWlSWjAwdWFmRVpHdVdTOFpSV1JlRGVWa1pWRjhjSDlSQmlPWERJUkE3QmEzMnYyeG5JTkF1Q2RRV2lzcDVaS0FQajNTUWlrV1JFOEZMSFNOSkVCV1F1NlR0ZlJjRzlpOFU3UGQ0cDJBS1FaVHZ5U1FFSHZYT1liUnNRbXAzeWRMbG9rVFlsaW9Ccg?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-07",
      "time": "17:03",
      "title": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
@@ -136,20 +144,20 @@
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmVJdUlPdENtcjJxWHJSajhmemxhRTBEeVA0VGRLN0lQQXk5LVhHV2FkWnJ4OXRJck5LX21uU3FzS0ZFc1YweWhvNlR6S0Rlcm9LRFE5cVZjeEtrQ3RuT0Rua3F5ZnZxQWlKQWpiek95aFQybU5Zcno4bldYYmxoY0dEY2V2cUlhbFc2WUNaMWNJcmc1SWtUbzAxeWR6TXJELWhBdXBYZmRCMHNfV1dBZHpETWZ5VVpxc3c?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-06",
-     "time": "17:37",
-     "title": "Bank of Japan tells Japan government it plans to raise rate to 1.5% next week: Kyodo",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWpUcHpRZjFwejFnRHBHSDNtNm9QeFp2d1QzTU16elpxM1RXeXRGQy1mYUtmX1pTcV9ZdkxFNjdsZVkyQUZRM3BtZURiZVlWdUFZUjRtZjZFVE40OWZPMGptdVJMY2twdHBkR3Q0SENZdXdMaDZYVWg0Z2c2bjF5cm50Wk82ajlEaUk4OWY4bUlCWEs2MmZydjRKRU9wNW0yQ0ZTRmdGZVlCMVlUUjhOb0FZd3pUS25TZWdQTU9KLVpVZw?oc=5",
-     "priority": false
     }
    ]
   },
   "CN": {
    "label": "중국·홍콩",
    "items": [
+    {
+     "date": "2026-12-08",
+     "time": "09:00",
+     "title": "China’s tax crackdown could weigh on Hong Kong 2027 stock market: Morgan Stanley",
+     "src": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbG03dlBubEdPSlp0ckhpODhhdVlUWXh6SGR1bFBqcnpGeDVieUJnMEhuLXkyM2xxd3FSZTdqWVVyZjlUUm5yNkg5MHM1bjVNN2J6VEdiX1pqRnJtT1hZWVlNb05obDNGMUJKQkdwdm1GTVdReHZwMWJwX1J6V1FCMUZuN1hpa1R3Y0hyZTMzM1lBc1BvV2lPWmhiUDhZcUxKcGN0WXJlQ0dNQTZUU2JDOS14emxVU0dQOXp4ZDE3dzXSAcABQVVfeXFMTllYWUdGeXB5ZE5DZnp6bG80SWNjZXVLWS00cGVUQlplLVc1MDJEZGFSeWRkVkJnb1B3V3FvbkF6clhLbERua0NJME9BRkQ4eUZYNkxaMWd6R0dGdk13Sl83QnZVTTdvRzNyeVhxcl84YlR5LUpsT2N2SUJycU9qWTBxdDg4cUVybHA1Mm9KWXZNem1VdC1LUmYydUxkZ0I5RkxYOE9nRkZCcEtGRHRSM2wzaTlBUHdBVzRFdjdsZlF4?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-08",
      "time": "09:00",
@@ -164,14 +172,6 @@
      "title": "Chinese funds slash valuations of Hong Kong stocks suspended by watchdog",
      "src": "South China Morning Post",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRnBoQ3FneEFUdTZ0X2tyUXNSaGIwZGw3eFpZTEZYZXhVd0VCOEZ5Ql9wUFJsWnR1WC1hdkN5SE9sajBLTFdTZjJYRGUwUEhKLXRtdFMzUmZ0OUJ5c3NGQkZTUGhwZEFHQW8tNGVwMDAxQ0lNQ095Ti13Rk52eWFhX3BlTVV6SzJsUnE2RUpObXJVWmhsMmdkeGNkRlk3S1hRaHBwdzMwMTZ5ZnJHejJfU3owb2pmd3AwdGU5T9IBvAFBVV95cUxOejl0Nk1OUjcwRmpGdzMxNHRRT3ViZjZzRTRrNGVOZFplczQwZ0J0eDNoTUVUdGV2N1VtdUozNEFzczRqaVh6TTBnYW01MjRiSTl2YmpCY2JHcWVoVzVhQkhYZVhJcjVBVExaVDl3UExhTVNWblhPcXlkUThwTU1oME1MZEVnZUFjeEtCVUZOVjA5QldjUWZCNWhUOG1nNkdjS1hLdW9WZTgycFI2RnRNMXlIejFndFVJUmVrRg?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-05",
-     "time": "01:33",
-     "title": "China Tries to Build a Floor Under Its Sliding Stock Market",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFh1NFJKc1FHdlJRNFdlcnJiX2dkMGpqd1BjMllpZC1oTmhScmtYelVZZFMyck5hZktteHM3VE5hYkFGaHdsYjRMNE45N1Y4SGlIc0NkUGdFc19sWW12ODVTNEZkM2lqNlRQRy03bkxrZUhzMlQ2M0tKTXh5YlJkcHVncWdPTm9xdWc1TloxTTFPdi0wYTRob1VaaVY5OTctODMtemRrSWlFN3BCM1R3M3I0SQ?oc=5",
      "priority": false
     }
    ]
