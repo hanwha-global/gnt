@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:19:07+00:00",
+ "updated": "2026-12-08T07:34:50+00:00",
  "keep_days": 180,
  "official_domains": {
   "KR": [
@@ -66,11 +66,11 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-11-05",
@@ -87,7 +87,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-11-12",
@@ -110,7 +110,7 @@
    ]
   },
   "SG": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-10-20",
@@ -127,7 +127,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-12-04",
@@ -156,10 +156,10 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
-     "date": "2026-11-11",
+     "date": "2026-11-30",
      "title": "FIDELITY BROKERAGE SERVICES LLC",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lMGlqTU9IaFdDM1VhdlZlaXhoTlFXNHRVYkVUMjBvQmNOb01TMDZVTEYtYUVtWVZyT2RZejNicmxUbFNackxZOWZWeVJ0U0RQM3M4Njh2cmFFa1Z0WXhCZmVsYlA?oc=5",
      "src": "FINRA"
@@ -197,11 +197,11 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": []
   },
   "HK": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-12-04",
@@ -260,7 +260,7 @@
    ]
   },
   "CN": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-11-16",
@@ -271,11 +271,11 @@
    ]
   },
   "GB": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": []
   },
   "IN": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-11-17",
@@ -286,12 +286,18 @@
    ]
   },
   "MN": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": []
   },
   "BR": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
+    {
+     "date": "2026-12-07",
+     "title": "Xinpu License - Simplify Your Licensing - gad",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01eUtfTFphSnNPQnZnRktXRER2R1NVYThTRkV0bklqWmI4SUt5WmUzdW8xN19wX2djWi1vZjlQazVDZjR4OTJrVlRCQ0RlZU5vekFydXJzTjg1Njg0MzRZbmwzSmh4VjNsM243VTFaSjI?oc=5",
+     "src": "Conselho de Arquitetura e Urbanismo | CAU/BR"
+    },
     {
      "date": "2026-12-04",
      "title": "How to Get North Dakota Real Estate License: Your Step-by-Step Guide - dadosabertos",
@@ -595,7 +601,7 @@
    ]
   },
   "TH": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-11-15",
@@ -606,7 +612,7 @@
    ]
   },
   "KH": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": []
   }
  }
