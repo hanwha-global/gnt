@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:58:02+00:00",
+ "updated": "2026-12-08T07:23:11+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,8 +66,17 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
+    {
+     "date": "2026-12-07",
+     "title": "“금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털산업의",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEZDZ0R2ZkQ4SjNKcF9hYUJxcnV2TmlwTGJHTEZ0YkFHWlktZy1xZU5tMW8ydmNadDdLd1NjRkYzUkl6OUJHTmNseW5ybU8tWVRtQktIVDJNV3RBR0czVW9mWFYybjZIQVNuaVg1MkpubGd1VzBhTWFBWDI5em1qZ2MxUEYzV0lVLUs4a2t3?oc=5",
+     "src": "금융위원회",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-05",
      "title": "(보도설명) 해외 가상자산거래소에서 거래되는 무기한 선물 등이 파생상품으로 과세된다는 보도는 사실이 아닙니다.",
@@ -454,7 +463,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-11-27",
@@ -559,21 +568,21 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-12-01",
      "title": "Response to Letter “Protect retail crypto investors from cyberattacks” – The Straits Times, 17 November 2026",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPby1LUDROMU1Id3NUMmdwb1phR3R4V09OelVVZEFCY0NjdXA3Mmdka1ZEZmZ1d1ktaU12SUJNcXh0clJQNW9vSTZvc0ZYYUJtZmdZQmhYSEp1MnMwQzc1bFl1RXBqTVg1SmpqWmNTeG9yY0tYeHhGV0JINzl4T1hCNmR4c3Q5aU13bWRDU3c4eUxPeUdtdHpsaWZBejVUbXo1RGxtSkRlcGU5Tm5TWk43NTM4RVd3ZmwwU3c?oc=5",
-     "src": "Monetary Authority of Singapore (MAS)",
+     "src": "Monetary Authority of Singapore",
      "topics": [
       "general"
      ]
@@ -626,7 +635,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-11-12",
@@ -640,12 +649,12 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-11-25",
      "title": "FSRA CONSOLIDATED LIST OF ACCEPTED FIAT-REFERENCED TOKENS",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTNwRDh2eFVzY00zb3dILU1sa3A4bFJiNUZETWl0QnJpNFlvUUE2UzVoM1drbk9fWlBsNVRoVElGREd5cEIxcVl2OG5zUm9BeVN3eUZ4bWlBbmE1dnlrTG1BN2kwSEdsWk51SG11eEtOdnExN2lnZTBqX0dFTlV4eUpEeHlIRFZ5V3JQQzhIM0RWMGkzdk43MlU2MA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWt3RW5oQlZZRmE0T01YMkw2Z0k2Y09iLXl4VjREVVhMMENsSlR0TFlhcVFHelJ2STZtQ0pGWWhiZmotcFV3emhJdlVpSmRIUS1NdFZyYTNpY0ItVVA4MUZzWTZwV3hFb0d0WHkyQkxuQXdfNVR0S3RaZzBhZFMybjhXaEJiUnU3ckZZX2xkY3NuamdvQnBlY19SejJtT2hRWGc?oc=5",
      "src": "ADGM",
      "topics": [
       "stable"
@@ -663,8 +672,17 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
+    {
+     "date": "2026-12-07",
+     "title": "Lead IT Solution Architect for Distributed Ledger Technology (DLT)",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQy1mMG4weGVLTVVPSGRJZmJocmIzZ0FUTElRd2FLLU9MbExHQUk4VHVETzd6dXMyRDEzNkYxVE1rYXJ4b3E3b2dBZjh0NUlYdFFmeFJpTWs2ZGlpMTdqN1VhLThfZ0dza2c5WU5IYTVMZ1E1QVNWT19hekU5eTFTa3F1NTlqM3dBVFhzRmhFaDlnMll2dkQyOU5GRUdHQVBtUlR6QzZHb212ejltcGdxODJTTFF5Z083?oc=5",
+     "src": "Job Search | European Central Bank",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-03",
      "title": "Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now, the EBA Innovation Trends Factsheet shows",
@@ -741,6 +759,15 @@
      "date": "2026-11-24",
      "title": "Introduction to the ECB Token Reference Model - a framework for standardisation discussions",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZlJNQWxqUjlsTEJXUEtDY2tTRnF5bkhicmdrNXFnMWx3OXJzWnFONWxWbzZwZ0JjX0NsOXBxWWtTZlBFbG1qZjFJYUY1QUd2alM4VHFISjJnWDZyNmdoRGZwcVFlOGgwXzVIN0s5Y3I0SE5jWHpwZGNFWXRXaDVNYU4xWV81c1dyZm1EY1A2WHVOOUVMME5YNDJOM0NxSDBhV0gtbDhYOA?oc=5",
+     "src": "European Central Bank",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-11-24",
+     "title": "ECB proposes framework for working with market participants on DLT standardisation",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mSlRtT2pwOGJxM1pTRlhVdlYxT3lwR2hjWUxkQ1V6dVRNLVd4cVJ3aGJjLXhHcldDWk5SbVlkODN1YWtSc3JIWjQ4OEFBdC1sd2xWR2E3MlB1YjBnb0djR1NpbG50aVpwbjVzanBzQXBwWjZ4Y3p5VVdGa2FlZw?oc=5",
      "src": "European Central Bank",
      "topics": [
       "general"
@@ -848,8 +875,44 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
+    {
+     "date": "2026-12-07",
+     "title": "The Tokenisation Roadmap - December 2026",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnd5RFpTUU1Wek16U0ZQOVBTVXJqMmRmNFpDUUdDZ0xVWjVEVS1RNmlWMDg1NUxjdk40cnBGeXFTSnBjRkhXY1pabnh1Qy1ZeklSRi1zaEF0NVZnc3I2WFh0UjBfdG9JZjNTMkVBTjN0dzhCeXpkVmFqSXBXc2pUYlU4TVhOOV9vdVdILUZ5aVJFd3ZHYkw3Ni1ESQ?oc=5",
+     "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "sto"
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzNldklibkZxYWJ0WmtheGh6WXI4WkZSQmhjZi1IS3FhekxXRmtoVnlMcm9OWGFHT0xuR0Zoa0J6OVMySURZX3hBeU5zTE8wSm9KUFFYM1Bsc2xkUmdWOUJ2SGZLUm5zbnUzcWI2VTZjcjdpb1hidEl3b2Q3X3Z2LTBEekhFUHlIdmpHQnVHbndHMGlqakdTdzZqY3hBaUVLbHJxVER3?oc=5",
+     "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "sto"
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "title": "Tokenisation Roadmap: our plan for wholesale markets",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNklBVHFwaS11ZUNGMjUtRkZwTmc4Y0VsYzhoLTVhem9qVnBEdVBTX0tfY21aV2JMMzBxZjJpM0Q3Sl9jMl9TMzJiRDFKQ2wwSEtWVFFjTmplWGctN2JkSjR2eDc5TV9SbXMwU05BWFh4SURtLTRfc2JZMm1rSXdKZS1aSmh5Q3A0ZFZxUXBxSEZsLWRldS1sRnVPZ1JwQ1pOMmZrdXRn?oc=5",
+     "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "sto"
+     ]
+    },
+    {
+     "date": "2026-12-03",
+     "title": "Cryptographic agility: part of your PQC migration",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkRmNWwyWTdBTkF1S2l5aW55cHR4TXZpc1RqcS1BY2h3MGc4OXJLdmNPWnZ5WllGY1BYNkU4WDdZQ3ozYzlVV0k3X0JYaFh2UnFBdmI0MTI2ZWFGS3ZrTUVmT2xhdF9wYWkzYUJkQUdrTno5TmZ1VVZlQklvUDlqcEw4bjA?oc=5",
+     "src": "National Cyber Security Centre",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "token; communion \"Crieff PC\"",
@@ -1069,7 +1132,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-07",
+   "auto_checked": "2026-12-08",
    "items": [
     {
      "date": "2026-12-02",
