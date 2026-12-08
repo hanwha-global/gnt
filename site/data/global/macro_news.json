@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T23:43+09:00",
+ "updated_at": "2026-12-09T05:41+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -35,27 +35,27 @@
    "label": "미국",
    "items": [
     {
-     "date": "2026-12-08",
-     "time": "21:36",
-     "title": "Gold steady ahead of Fed rate call, US inflation data",
+     "date": "2026-12-09",
+     "time": "04:34",
+     "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3MyS3FNb2V4VWtWMk9nWm1WaElDR0lfSllZRWx4WHdEcWpQbFNfR1J4NnBnMF9TMFpMN2ItNW01YndqREFGNVgyRmhqVWc3RGotX1pfTUpMNk81ZllwZjFnYmxSSkxsRzFLSFdVYVpCYUFPcjNnN0hkWDhhZTlEWjdmb1BLSlR3dHZueGktUnZPNEN4XzZYYzc3SS0yLTY4bm5scDdSQTlBNlVfRERmYXEwS2I?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-09",
+     "time": "01:42",
+     "title": "Gold steadies as traders brace for Fed's final rate decision of the year",
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-08",
-     "time": "20:10",
-     "title": "美 기준금리 인상 수순…AI 반도체 실적에 주목",
-     "src": "연합뉴스 한민족센터",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01LWwyRVZzUEszTDEzMmFVUF9MM0NTQ24xV2duZUJDdktYQnczQ1UtSzhZZE1KNkNlejlxZ0NtaUVMSC1qTkZmM0FMeFpfZS1LaHo0RldhZ3RuZE1IbVM0NlBQRU1pc2lzUFBaUXpTWkZINFZZ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-08",
-     "time": "19:29",
-     "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3MyS3FNb2V4VWtWMk9nWm1WaElDR0lfSllZRWx4WHdEcWpQbFNfR1J4NnBnMF9TMFpMN2ItNW01YndqREFGNVgyRmhqVWc3RGotX1pfTUpMNk81ZllwZjFnYmxSSkxsRzFLSFdVYVpCYUFPcjNnN0hkWDhhZTlEWjdmb1BLSlR3dHZueGktUnZPNEN4XzZYYzc3SS0yLTY4bm5scDdSQTlBNlVfRERmYXEwS2I?oc=5",
+     "date": "2026-12-09",
+     "time": "01:25",
+     "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2JmUXA3SHB6YVF4QldGTjBhRkVMeElZZktDWlpEU0gxcERCV0ZLaGFfTFZvR1dSYV9idHdHZEw1UmtTYy1QTDdTeUhmbkgtc183OXBfSHZIeGphRV93VU80LWVEQ19JYkg1ZEpUOVVmZEdMWXBSRWE0dEo0SXBZMmZR0gGHAUFVX3lxTE5CbnI5WjRfeF9BOS1DdDlWa1h2SzF5Y1VOUUEyTHZsSlFwdUtVRWFIOF9FQ0R2WDhDQXNRSzNRNUtCa1d5RWIweGVmQWNkQTVMWmhuZ01uQndHc0lseEdDd0FXNW1sdUJvYm0xMzZsNmV4dE5pdzd4clhoZDJ2YkRXLVIzVWtBVQ?oc=5",
      "priority": false
     }
    ]
@@ -130,19 +130,19 @@
      "priority": false
     },
     {
+     "date": "2026-12-08",
+     "time": "13:15",
+     "title": "Japan's Nikkei falls as tech stocks track Wall Street weakness",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWkF4aWZIQjNXTkRWQW5URXZUQlpFWGpGbXdiY1NQUkFveUpTX1lNc2VFNWJtOHdHMzFUd3VxR3Z0MzVUYzdHQ0ZHQzZ1dDhXWThzQV9ZYkFkRzRteEgzbk5xUmg4M00yWlQ0WXRsaDN5VXNwSmtDaWR1Njh5V2FMUk4zY2NFdzJVOVhvZk9yaWkxbGI2UjZubTJ0dm1wa0pXM1Vxa19nT1V0YkxURkxPQUhDT0wwWHY3dTdZOGFxZElQTU5KYnAxSk4ya0RwSlNPbTBjT9IB2gFBVV95cUxQZmNLbHRzWWF6QVJQSXlYczhSNkc2Mkx2aXNleHFYdVYzazRtTkdpbk1vTjlKV19fMDFCRzYxZVEtY3dWeGRUY1RTX2o4bUlralhDTHotWUNwcmpEdmpJZ0c0ai1kdW5ueUxCQ3lMaU1Ec3pyeUowT2lrc09VV3R5V0pZRE9FZ2E5azUtdVc4RU5TTE5vVjRuUFllZ0tTLWFLQTh5VkoyRGxDenh6M1p6cUZ4amRtaElXOXFBOUo4UTlXRl9RQkxvcS1ENFBJMllkSTJ3c2djMDluQQ?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-07",
      "time": "17:03",
      "title": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQXZPYXJMamltcnl6bFN4TkRWaExFdG1Vd3RVY3VzN0ZDZmt6RHBNajdBb3RIenVZRHlFd3Q5cmRESG1jSVdac1pWQ2RmV3hTVGl6MzFWN1ZNUS1QM3VrMktVZ1ZkRzZBcmVYTzNOOTlfMEtoaDZrakU1YjRRNmppZUV4bk43RVVXdndhcjlLTDh1WFlOalNxaW9zcEgwbElfdmV6Y2ZUS3Rxeno4UnJjc0hR?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-06",
-     "time": "18:20",
-     "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmVJdUlPdENtcjJxWHJSajhmemxhRTBEeVA0VGRLN0lQQXk5LVhHV2FkWnJ4OXRJck5LX21uU3FzS0ZFc1YweWhvNlR6S0Rlcm9LRFE5cVZjeEtrQ3RuT0Rua3F5ZnZxQWlKQWpiek95aFQybU5Zcno4bldYYmxoY0dEY2V2cUlhbFc2WUNaMWNJcmc1SWtUbzAxeWR6TXJELWhBdXBYZmRCMHNfV1dBZHpETWZ5VVpxc3c?oc=5",
      "priority": false
     }
    ]

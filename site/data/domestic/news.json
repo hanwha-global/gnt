@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T23:43+09:00",
+ "updated_at": "2026-12-09T05:40+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -643,15 +643,6 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
-   "title": "토스, 日 증권사 340억원에 인수 추진…일본 금융시장 진출",
-   "src": "아주경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HdFRtRFRNeVo0YzFWa2FwMzlvaExZVnBHakYtaVdzRHBrWHQyeTlnMTFwd3M3RkNnTTlfY3VsSTNlQnA1VDJFUVdja1g1aGhiU0ZlcGo4QnphUdIBWEFVX3lxTE5fdGo2d3drYU1YTlVvZlp3ZjE5V2VsaUZRWTNNVmNCd29UcWpGSjhBcEl2cGl0aUU4eHp6b3IydzZhNFN4bWRCVDl1SGxiUTR3NkhKbXRoVUs?oc=5",
-   "site": "www.ajunews.com",
-   "firms": []
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
    "title": "日 'NISA 머니무브' 정조준한 미래에셋증권, 산코證 품고 해외 12개국 깃발 꽂았다 [국경 넘는 K증권]",
    "src": "이투데이",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBazQtTnR6V2luVFRia2cxQ1JkcUprT2dJVFhybFA0ZXNJYm5lMlVhenFXR3RSWEE0a0ZaZWRBYTRIZFdsRUpiSTU4MHQtU014c0J4MQ?oc=5",
@@ -691,6 +682,15 @@
    "firms": [
     "미래에셋증권"
    ]
+  },
+  {
+   "date": "2026-10-30",
+   "time": "16:00",
+   "title": "토스, 日 증권사 340억원에 인수 추진…일본 금융시장 진출",
+   "src": "아주경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HdFRtRFRNeVo0YzFWa2FwMzlvaExZVnBHakYtaVdzRHBrWHQyeTlnMTFwd3M3RkNnTTlfY3VsSTNlQnA1VDJFUVdja1g1aGhiU0ZlcGo4QnphUdIBWEFVX3lxTE5fdGo2d3drYU1YTlVvZlp3ZjE5V2VsaUZRWTNNVmNCd29UcWpGSjhBcEl2cGl0aUU4eHp6b3IydzZhNFN4bWRCVDl1SGxiUTR3NkhKbXRoVUs?oc=5",
+   "site": "www.ajunews.com",
+   "firms": []
   },
   {
    "date": "2026-10-30",
