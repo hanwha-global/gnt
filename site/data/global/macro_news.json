@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T05:41+09:00",
+ "updated_at": "2026-12-09T15:04+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,11 +22,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-08",
-     "time": "16:28",
-     "title": "코스피, 2% 올라 3거래일 만에 반등…외국인 1.1조 순매도",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85MGhXcGFVRjJ3RGdjSmY5NHRvYmsxWThUTHVhZUREdm1TUFp0RUJuZG1lQ0JDRzJ3S2dNcXBsTUlTaU5DTTFsR25VU1ZUQQ?oc=5",
+     "date": "2026-12-09",
+     "time": "10:52",
+     "title": "코스피 '외국인·기관 매도'에 장중 5260선 약세, 코스닥은 720선 약보합",
+     "src": "비즈니스포스트",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LT2NXalZRVmxEc0VYN2Utd3dDWEtKSWVaVVlYSzBFVW5OTVplT0psU01tSDJ1VFRSMkFabWVDblZHaWhLa3pOTmdWSXBKRjdhUWpsOVlSNjRSdmlNY3didklycHVHV0RtalA1YUNKSkdfT3M?oc=5",
      "priority": false
     }
    ]
@@ -36,26 +36,26 @@
    "items": [
     {
      "date": "2026-12-09",
-     "time": "04:34",
-     "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc3MyS3FNb2V4VWtWMk9nWm1WaElDR0lfSllZRWx4WHdEcWpQbFNfR1J4NnBnMF9TMFpMN2ItNW01YndqREFGNVgyRmhqVWc3RGotX1pfTUpMNk81ZllwZjFnYmxSSkxsRzFLSFdVYVpCYUFPcjNnN0hkWDhhZTlEWjdmb1BLSlR3dHZueGktUnZPNEN4XzZYYzc3SS0yLTY4bm5scDdSQTlBNlVfRERmYXEwS2I?oc=5",
+     "time": "14:40",
+     "title": "[김대호 진단] FOMC 금리인상... 그 다음이 문제",
+     "src": "글로벌이코노믹",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmd6RE9uZk9rOGZoTFZDR04xZTNuek5mcERJLVNuVGlMWGhNcFN5NFBhODZFTnFJajNYQVlZLTF5V0I1R1dDeUMzNk5tX2ROdkNrbzRiSzVqS3JfMGhiTjZRS0Fkb3JpM1dYN0JjTDZ2dlR3bi1oRnFZVm50NWpqc0liUQ?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-09",
-     "time": "01:42",
-     "title": "Gold steadies as traders brace for Fed's final rate decision of the year",
+     "time": "13:56",
+     "title": "트럼프, FOMC 금리 결정 앞두고 연준 압박…美금리, 세계에서 가장 낮아야",
+     "src": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vQmREZXZsRzNKVFJhZllDM3p1X2ozQ1hmenFHVk9UdVE0aHM3b2ItWHVKX0g1eklPdGRaeGxwQTRfTWRBRXY2SFh2NzExT0FVdTBrZW82bGNkZ9IBWEFVX3lxTE1XYzdMeHZINTdFenVmVlZxZlNNSTB6TVFvY0FJc0tzdjFYNDBQWWVNZXU3LXU5ejdJcXJHNWlkTEw4eE9yVEwxbGJTS3owRGtQc05uOUtwU28?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-09",
+     "time": "13:48",
+     "title": "IT leads Indian shares higher contrasting Asia slide; Fed decision eyed",
      "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-09",
-     "time": "01:25",
-     "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2JmUXA3SHB6YVF4QldGTjBhRkVMeElZZktDWlpEU0gxcERCV0ZLaGFfTFZvR1dSYV9idHdHZEw1UmtTYy1QTDdTeUhmbkgtc183OXBfSHZIeGphRV93VU80LWVEQ19JYkg1ZEpUOVVmZEdMWXBSRWE0dEo0SXBZMmZR0gGHAUFVX3lxTE5CbnI5WjRfeF9BOS1DdDlWa1h2SzF5Y1VOUUEyTHZsSlFwdUtVRWFIOF9FQ0R2WDhDQXNRSzNRNUtCa1d5RWIweGVmQWNkQTVMWmhuZ01uQndHc0lseEdDd0FXNW1sdUJvYm0xMzZsNmV4dE5pdzd4clhoZDJ2YkRXLVIzVWtBVQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
      "priority": false
     }
    ]
@@ -63,6 +63,14 @@
   "ID": {
    "label": "인도네시아",
    "items": [
+    {
+     "date": "2026-12-09",
+     "time": "12:27",
+     "title": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmFLYTV3bGVtMEY1VDFLTkhYY1BFckZGcXQ2WU4wMUJ6d3VnWWpvZ3UzZC16UnZsWlhueU5uSXJmeUZRZm0tZ1F0RzhaN0FHUW1KQ2NWNERGeDN2LXhqVDZVS3hsY0VTUDdpQktrLWVIanRheHpHLWN6WUZyMzJwV0Ewa2JzNkRuSTVZNmFOWGVzRWpHMzRmRElzYlJPbDVGclg1X2V2eWdYb2RIMTRuSG93?oc=5",
+     "priority": true
+    },
     {
      "date": "2026-12-03",
      "time": "09:00",
@@ -77,14 +85,6 @@
      "title": "JCI Rallies 3.73% as MSCI Reform Hopes Lift Indonesia Stocks",
      "src": "Jakarta Globe",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUU5LVE9JTGtjb2MwV0gyLTkwWkotTk9xcWNGaTJzWEZyQ2xEejdEQTRJUVNaQXp4Nm1oSC1OdmdZZXJ5emVDdWQ1N2ktMS1rZDFzeEZhYkpKTGk5TEtuYVM3V2JEaS1qbzU4bThnbG8tNHk5eVNReUhuS1dQelBNRjB6ODFCRFRkVFJNSTVWRzNMOWZVQ3c?oc=5",
-     "priority": true
-    },
-    {
-     "date": "2026-11-27",
-     "time": "22:53",
-     "title": "Indonesia arrests three over trades in stock scrutinised by MSCI",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcVU1UDlrTkh6eXU1VkJXYjd2RXNrUEJiTlpqTzY0ZnJET0hpRi1wM1VYMEJJdTRZT0ZwVVhWSjhWbWZWbDg0TXZ5U0NMaHNtSG5YMjYyVmExR1Z6MFVFVDNfWjM3MF9Na0RYZWIzdm1rU0hyWjFuLXFmZ3NZMXNwRzIxWW5hUzZ1M3c1MDVPX1UxdWc2eGFwLUZtdUx3Z1hzei1aNVA5b1BONGdONGJSTQ?oc=5",
      "priority": true
     }
    ]
@@ -139,10 +139,10 @@
     },
     {
      "date": "2026-12-07",
-     "time": "17:03",
-     "title": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQXZPYXJMamltcnl6bFN4TkRWaExFdG1Vd3RVY3VzN0ZDZmt6RHBNajdBb3RIenVZRHlFd3Q5cmRESG1jSVdac1pWQ2RmV3hTVGl6MzFWN1ZNUS1QM3VrMktVZ1ZkRzZBcmVYTzNOOTlfMEtoaDZrakU1YjRRNmppZUV4bk43RVVXdndhcjlLTDh1WFlOalNxaW9zcEgwbElfdmV6Y2ZUS3Rxeno4UnJjc0hR?oc=5",
+     "time": "18:38",
+     "title": "Nikkei 225 Today: Japanese Stocks Slip as AI Fears Hit SoftBank While Kioxia Jumps on Massive Buyback Plan",
+     "src": "International Business Times Australia",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV2F0ZEZRWnJ4MHhsMjZhdURpVE1PdUx0VEpPSGlDZ1ZjV2cyZVB0M1ItRTJZcE1McTlJN3pwUmZ1Y2ZJNG13MGtHTnI5SkF6TDFQOUpXZm1VdUl4c1pCLXlIUkc5cWNndFR0VFYzUFpJUXo5RGQtVW1BdjVQWFhja3hKMDE?oc=5",
      "priority": false
     }
    ]
@@ -150,6 +150,14 @@
   "CN": {
    "label": "중국·홍콩",
    "items": [
+    {
+     "date": "2026-12-09",
+     "time": "12:28",
+     "title": "China’s Producer Inflation Cools for First Time in Four Months",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-08",
      "time": "09:00",
@@ -164,14 +172,6 @@
      "title": "China’s tax crackdown to weigh on Hong Kong stock market in 2027: Morgan Stanley",
      "src": "South China Morning Post",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbG03dlBubEdPSlp0ckhpODhhdVlUWXh6SGR1bFBqcnpGeDVieUJnMEhuLXkyM2xxd3FSZTdqWVVyZjlUUm5yNkg5MHM1bjVNN2J6VEdiX1pqRnJtT1hZWVlNb05obDNGMUJKQkdwdm1GTVdReHZwMWJwX1J6V1FCMUZuN1hpa1R3Y0hyZTMzM1lBc1BvV2lPWmhiUDhZcUxKcGN0WXJlQ0dNQTZUU2JDOS14emxVU0dQOXp4ZDE3dzXSAcABQVVfeXFMTllYWUdGeXB5ZE5DZnp6bG80SWNjZXVLWS00cGVUQlplLVc1MDJEZGFSeWRkVkJnb1B3V3FvbkF6clhLbERua0NJME9BRkQ4eUZYNkxaMWd6R0dGdk13Sl83QnZVTTdvRzNyeVhxcl84YlR5LUpsT2N2SUJycU9qWTBxdDg4cUVybHA1Mm9KWXZNem1VdC1LUmYydUxkZ0I5RkxYOE9nRkZCcEtGRHRSM2wzaTlBUHdBVzRFdjdsZlF4?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-07",
-     "time": "17:00",
-     "title": "Chinese funds slash valuations of Hong Kong stocks suspended by watchdog",
-     "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRnBoQ3FneEFUdTZ0X2tyUXNSaGIwZGw3eFpZTEZYZXhVd0VCOEZ5Ql9wUFJsWnR1WC1hdkN5SE9sajBLTFdTZjJYRGUwUEhKLXRtdFMzUmZ0OUJ5c3NGQkZTUGhwZEFHQW8tNGVwMDAxQ0lNQ095Ti13Rk52eWFhX3BlTVV6SzJsUnE2RUpObXJVWmhsMmdkeGNkRlk3S1hRaHBwdzMwMTZ5ZnJHejJfU3owb2pmd3AwdGU5T9IBvAFBVV95cUxOejl0Nk1OUjcwRmpGdzMxNHRRT3ViZjZzRTRrNGVOZFplczQwZ0J0eDNoTUVUdGV2N1VtdUozNEFzczRqaVh6TTBnYW01MjRiSTl2YmpCY2JHcWVoVzVhQkhYZVhJcjVBVExaVDl3UExhTVNWblhPcXlkUThwTU1oME1MZEVnZUFjeEtCVUZOVjA5QldjUWZCNWhUOG1nNkdjS1hLdW9WZTgycFI2RnRNMXlIejFndFVJUmVrRg?oc=5",
      "priority": false
     }
    ]

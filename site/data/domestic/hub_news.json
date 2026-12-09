@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T16:14+09:00",
+ "updated_at": "2026-12-09T15:01+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -630,9 +630,9 @@
     "src": "Baodautu.vn",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkc3S1pieVVjXzBiS3dnNkNGLVNkR2pQYzF3ZWRXT211Y2N1N1lORHJDQkUxWllaV3pvNmdkcS1ybG85UFVhSExZd0t4ZVlaX2tsWmdwcGh2c2dBX29aMDFicjRLSjdtSGNWUU5zcXUtVloycjZMR2FLSGZCbXloZHdYVWpvRXRucnUwbnB4Y2xkNjlqRjF4RWZISE8tZks5?oc=5",
     "site": "baodautu.vn",
+    "title_ko": "VinaCapital과 BIDV Securities는 오픈 엔드 펀드 증서를 배포하기 위해 협력하고 있습니다",
     "foreign": true,
-    "lang": "vi",
-    "title_ko": "VinaCapital과 BIDV Securities는 오픈 엔드 펀드 증서를 배포하기 위해 협력하고 있습니다"
+    "lang": "vi"
    },
    {
     "date": "2026-10-31",
@@ -792,9 +792,9 @@
     "src": "Vietstock",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTJGRmdKYllEM2xocDdFZ3BySENvMGI0RzFYLVBrT0M1eUtBY0VGTElSR1RQM0RGUVVuMmkzVEFLaXR2RVNsQW9PaEtVSmtCWXZpazNGbEhDNWhRM2tHWUNZZmFQMk5faHpGM0NVNXFGNDdCdUMzSDI1emJrVkc2bHI2NzRpVWZW?oc=5",
     "site": "vietstock.vn",
+    "title_ko": "파인트리증권 새 회장이 있습니다",
     "foreign": true,
-    "lang": "vi",
-    "title_ko": "파인트리증권 새 회장이 있습니다"
+    "lang": "vi"
    },
    {
     "date": "2026-04-12",
@@ -826,5 +826,8 @@
    }
   ]
  },
- "errors": []
+ "errors": [
+  "\"KB Securities\" US (en, 1825일): HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif;",
+  "\"NH Investment & Securities\" US (en, 365일): HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial,"
+ ]
 }

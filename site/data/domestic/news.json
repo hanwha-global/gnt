@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T05:40+09:00",
+ "updated_at": "2026-12-09T15:04+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -157,6 +157,17 @@
   "fca.org.uk"
  ],
  "items": [
+  {
+   "date": "2026-12-09",
+   "time": "08:50",
+   "title": "NH투자증권 \"아로마티카, 글로벌 확대.. 내년 영업익 호조\"",
+   "src": "글로벌이코노믹",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcFpfNjc4MHdsc2F3Tlk4aVlqaVV0aWRENjFWdkRxcWxCNUFxU2Y1TzkwTjNiRW11T2ZON2Rub2FzZU5VcnFoZlJQeE12WlZ0RTVTUDJvZF9xNlhiN1RYLVpxZmc3NTJaU21VdG5fd3NyclBfdVJxVXg5WDBVYXF0UnU0eFM?oc=5",
+   "site": "www.g-enews.com",
+   "firms": [
+    "NH투자증권"
+   ]
+  },
   {
    "date": "2026-12-08",
    "time": "10:40",
@@ -785,17 +796,6 @@
    "src": "동아일보",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GYUJ1cmpoYmNVUWU0RzB1QjRMR3prQ2w1LUZQUUh4aHVOS1Y1R1d3bVF2ZFNUUk1uZ2RHR1U5NEZVd05DeXBqMGZhTmg1M19OVDhoRDNGVGNESkJiOVN2YmFUWTBDd9IBZkFVX3lxTE9GYUJ1cmpoYmNVUWU0RzB1QjRMR3prQ2w1LUZQUUh4aHVOS1Y1R1d3bVF2ZFNUUk1uZ2RHR1U5NEZVd05DeXBqMGZhTmg1M19OVDhoRDNGVGNESkJiOVN2YmFUWTBDdw?oc=5",
    "site": "www.donga.com",
-   "firms": [
-    "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-29",
-   "time": "16:00",
-   "title": "미래에셋, 日 산코증권 인수…현지 리테일 시장 진출",
-   "src": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWVh6ckZteDhDZGp6SEFDUzBDakR6RDBPLTIyM1VWS24wdktPd0lnSTRPWlJheUJ2Q2Q5RzZQX1pmdGhtcDlmS3Y5UXdrTmNhaEE?oc=5",
-   "site": "www.mk.co.kr",
    "firms": [
     "미래에셋증권"
    ]
