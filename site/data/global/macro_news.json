@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T02:05+09:00",
+ "updated_at": "2026-12-10T08:35+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,11 +22,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-09",
-     "time": "16:50",
-     "title": "코스피, 1%대 하락…외국인·기관 ’팔자’",
-     "src": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56NC1td0hFMVlZZEtKbVFJcnk5dU52MjZBUXZmVjZGb2pCSldQMTFwYkk3alJzWVVZOGdHdWNHNnVaaTFqUnlNMFcyckwzMHhMbkZIS0ZlMWpjaTFlZmtBT19hdld2WHM?oc=5",
+     "date": "2026-12-10",
+     "time": "06:49",
+     "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sdFNXYVRHZG93TzBjQi1PUWhrZVFLQTIzTV93SEU4dUVvblRoa0ltQmVjZnJRZ0ZPRGJIVkgwN1ZRQm9iUGJPOWFjbFRuRmZZa1A2WnVSZkdjekHSAWBBVV95cUxPZkZpMmsybW9naVVQS3BoT2xfWVVSYjN5STZkMG41SDlheHJQRHFBaTM1R2lEc2pUWW1TUXVlcXJfZVE2dmVBQko4MTdQMWJwNW9Db2FWUk9SSW1RNUs4c2g?oc=5",
      "priority": false
     }
    ]
@@ -36,26 +36,26 @@
    "items": [
     {
      "date": "2026-12-10",
-     "time": "00:44",
-     "title": "미 국채가, 트럼프 금리 인하 압박 속 강세…FOMC 대기",
-     "src": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZdTQwZFZFSm5fcVp2T1oxN3JyWXdfdjdEUlpVZ1NDZklKZmNhMHlaZXZrMGR5SUlnWkNzZEtsRUVFeUFjMDdVSFN6RkdfWEdPN0FvQ2tJandZdGZ3TmQyQnZ1dnBiSmRRZmdxYURsOFI?oc=5",
+     "time": "08:12",
+     "title": "내일 새벽 FOMC·엔비디아·브로드컴 '빅데이'…내년 금리 인상 2번이면 매파적[오미주]",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRXo4TTVtbGxnOTdPWjVPaHVndFdhTEZTMGtseHc5OWFzcFhWcXZUQW8xWWhyZ1h1dWwyXy10ZHd5d2ljMUV3eGFpN2dpaWc5bVVZYXBaLXFBLUFFSVJENWtuN0gzUE9j0gFuQVVfeXFMT3BvVmhkQ01BdnlOM1IzcXkxSjBsTHRWaE9famg5MV8ydE03aG5lM2hfbjZRQmwwUkd0VW9GdTRfVmZsVVhOVzVLVWdDcVhmSVVJbzJJOFhuZXhTVXk3Tm9hdmlwVE1VVUNhTzJRYlE?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-10",
-     "time": "00:02",
-     "title": "South African rand steady in buildup to Fed rate decision",
+     "time": "08:00",
+     "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
      "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU1djcWdGQWFXOVVrcWNfVnFYYmF2dHJ2c213Rlh6dWQxNG8yZFFaLWowY3JZNTlTUXBSZVlDS2p3aXhjWjQzU1pGeWExR2VRTWdQYkRqM1I3aWdVMDFFYU5WME5URGVTdWtjb1pxdml5U1JpYUNoaDRMdlJ2N2V5U0FzaWVKS3BRRHk0bjQyWXBGV1kzdHpYaUFMNDd0dVh3bmIwUTZnLWtJeWpyUDk4QXpRSnNwdngteXpJYkhlcw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-09",
-     "time": "23:49",
-     "title": "뉴욕증시, FOMC 대기하며 하락 출발",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84VTlUYUVrNU5VMWR6VnVQMGpTblpFa0VScFR1TEg2OVZ2UDR5YzZ3MjZ3c1lIaWVhbm1QeUZJNDJ0MmVKVktzNDNkQS1HSmRRa1pDZUp0ZjJQa3fSAWBBVV95cUxOanlraDhSMllUS3BlR2NQVjVNV1gzRnFlOW03aTIzN3ozcU1ielhieUpRT09fTWlkallPc1NHdFVxaGhMZ05yZGVVMC1uV2pjd2REeVRtMkk0M3NhR0pvd1A?oc=5",
+     "date": "2026-12-10",
+     "time": "07:52",
+     "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+     "src": "AP News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
      "priority": false
     }
    ]
@@ -122,6 +122,14 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-10",
+     "time": "07:06",
+     "title": "BOJ to raise rates in December and twice more to reach 2% next year",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-09",
      "time": "17:34",
      "title": "BOJ's Ueda vows to keep raising rates, focus on inflation risks",
@@ -136,14 +144,6 @@
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmdHVmk5Ukk1RGo5NFM2RlQ1Sml4V1hnUzVUam84SnJfcXdqSXplcDdRYVV0VmF1TkdUTWVpTnRFZ3BuNFdFSXc2eEMtWmlDVUJOMG45ZXRUMmV6VGw2cDByLW9DcDBPZHZrLW5xXzNobklIdlFqdGQ5cl9La2FISkg2Z1Fxa1RaY0czM3NaWDFTcVNxbFBYd1BzYUNkUXJfQ0NxZXduX2FCbUtGV2JtdEh6Z0Vkem9WTU5WLXpn?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-08",
-     "time": "17:14",
-     "title": "Japan's Q3 GDP contraction widens on weak exports, inventories",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdktveG9CZWlSWjAwdWFmRVpHdVdTOFpSV1JlRGVWa1pWRjhjSDlSQmlPWERJUkE3QmEzMnYyeG5JTkF1Q2RRV2lzcDVaS0FQajNTUWlrV1JFOEZMSFNOSkVCV1F1NlR0ZlJjRzlpOFU3UGQ0cDJBS1FaVHZ5U1FFSHZYT1liUnNRbXAzeWRMbG9rVFlsaW9Ccg?oc=5",
-     "priority": false
     }
    ]
   },
@@ -154,7 +154,7 @@
      "date": "2026-12-09",
      "time": "17:28",
      "title": "China’s Producer Inflation Cools for First Time in Four Months",
-     "src": "Bloomberg.com",
+     "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
      "priority": false
     },
@@ -163,7 +163,7 @@
      "time": "15:19",
      "title": "Tech over stimulus: why China may delay pro-business pivot until after congress",
      "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSzFMZ1JoaHpLQUozTUFOcHJiTEQzQjdFWWVzb2s2NF8zOGNENDVwaU4xU1BObEVmdXkxcU13M09MamZ1NWlRZFBwdnpOMWpJaF9JYXdGamJULWtnOFhIQmhUM2RwbXFXcGJZOTMyUGp3VHdWY1BEZ1A5RWo1em9sYTdrY2Y1anRzTlV5N1dXQlBReU1nQmxra1JpUVlRX3FDS3JySFVlWm1LVkJzS0NRZWNSak9wQmlzRy11TU51WV9CZ1UyU3Ftb3BHOU81bkt1R0VyZXBYUVrSAdgBQVVfeXFMTUsxTGdSaGh6S0FKM01BTnByYkxEM0I3RVllc29rNjRfMzhjRDQ1cGlOMVNQTmxFZnV5MXFNdzNPTGpmdTVpUWRQcHZ6TjFqSWhfSWF3RmpiVC1rZzhYSEJoVDNkcG1xV3BiWTkzMlBqd1R3VmNQRGdQOUVqNXpvbGE3a2NmNWp0c05VeTdXV0JQUXlNZ0Jsa2tSaVFZUV9xQ0tyckhVZVptS1ZCc0tDUWVjUmpPcEJpc0ctdU1OdVlfQmdVMlNxbW9wRzlPNW5LdUdFcmVwWFFa?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR3hhdlZUTkZSRHBDVkFTV0hSM2RZVWh4dWhyUnZIaU8xRGFKVThMTkdLY3BrZzlFUGdqTnVOM2xLclE4ei1jS3VxVC05RGF0SW9vZ2t4YXd4V25kNDBjbFI0SU54Z0t3RWZTT1FCS21XanpkMzNvQmV2czJld3dlOTNjMEFuZFBVR28wLVlBR19TbXJfb3lDd0NVMjcwUEdIR0JkQlVGNFh0RzYxQWJodDNYMDI1aTA2a05OTGRtaVVtUDB3NC1IR2J6Y0lTZ2FGX2pjQXlHMFbSAdgBQVVfeXFMTUsxTGdSaGh6S0FKM01BTnByYkxEM0I3RVllc29rNjRfMzhjRDQ1cGlOMVNQTmxFZnV5MXFNdzNPTGpmdTVpUWRQcHZ6TjFqSWhfSWF3RmpiVC1rZzhYSEJoVDNkcG1xV3BiWTkzMlBqd1R3VmNQRGdQOUVqNXpvbGE3a2NmNWp0c05VeTdXV0JQUXlNZ0Jsa2tSaVFZUV9xQ0tyckhVZVptS1ZCc0tDUWVjUmpPcEJpc0ctdU1OdVlfQmdVMlNxbW9wRzlPNW5LdUdFcmVwWFFa?oc=5",
      "priority": false
     },
     {

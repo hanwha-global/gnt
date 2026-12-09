@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T02:05+09:00",
+ "updated_at": "2026-12-10T08:35+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -157,6 +157,18 @@
   "fca.org.uk"
  ],
  "items": [
+  {
+   "date": "2026-12-10",
+   "time": "07:57",
+   "title": "신한투자증권 “의류, 이상고온·소비 위축 성장 둔화…해외 진출 기업 주목”",
+   "src": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FUElhMVk0THExckJTdUxXZi1XM24zRmJCUUpObk5nRW9Vb05XUzBaOWYxOGZuZm5DMVhBSmp1UTR0YWdFUVFNb2lrT3pVUHRnTmhTSg?oc=5",
+   "site": "www.etoday.co.kr",
+   "firms": [
+    "한국투자증권",
+    "신한투자증권"
+   ]
+  },
   {
    "date": "2026-12-09",
    "time": "08:50",
@@ -785,17 +797,6 @@
    "src": "머니투데이",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93SjZFeDdlUFhyaFJPd2stajVYV29YVFUwUExpRXV4ai1NLVVjWDdFd1k0Tm84aWV3SlN1NHFPMmtLb3hjVXN1cTRYdjBXaWxzcklNZkdUMUh2Y2FBRHRoUzVpbmlPcHE30gFuQVVfeXFMT0VPdHhFNkhnRXBUa1FwRThrVW1VSy16MXVReTJwYTFuQVFGYURaekgwUm5kZFRqclFzU2Jrb25hOWVtZnA0clAxTW9jdVNpYkdjbVhIN1ZjUlJVREt3TV9BR1JpNWlMMFVBSVgwYmc?oc=5",
    "site": "www.mt.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-29",
-   "time": "16:33",
-   "title": "미래에셋증권, 日 산코증권 인수…현지 리테일 사업까지 확장",
-   "src": "동아일보",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GYUJ1cmpoYmNVUWU0RzB1QjRMR3prQ2w1LUZQUUh4aHVOS1Y1R1d3bVF2ZFNUUk1uZ2RHR1U5NEZVd05DeXBqMGZhTmg1M19OVDhoRDNGVGNESkJiOVN2YmFUWTBDd9IBZkFVX3lxTE9GYUJ1cmpoYmNVUWU0RzB1QjRMR3prQ2w1LUZQUUh4aHVOS1Y1R1d3bVF2ZFNUUk1uZ2RHR1U5NEZVd05DeXBqMGZhTmg1M19OVDhoRDNGVGNESkJiOVN2YmFUWTBDdw?oc=5",
-   "site": "www.donga.com",
    "firms": [
     "미래에셋증권"
    ]
