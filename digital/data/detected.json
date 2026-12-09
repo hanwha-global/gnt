@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:23:11+00:00",
+ "updated": "2026-12-09T06:20:50+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,8 +66,26 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-08",
+   "auto_checked": "2026-12-09",
    "items": [
+    {
+     "date": "2026-12-08",
+     "title": "“금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털자산업",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IM1gzVTgyb2JhcmxmdU92Q283SlBUODI3MnlYU1EwWWQtbDNRc2VuNm5Rbnh0eGVlQ0oyWklaZzNIVU5PYTdrUWFuRmQ5Y2x2TXFfa2ViRVQ3LWQ2YmhURGNZYzYzbHM?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "title": "블록체인은 코인만을 위한 기술일까?",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qYzZZeUpMSHoyZjMtWnJtQ1haQ3M4dVdfSGgtX1V3RDY4dElJeU1ZT2ZIcWFEeHduNDJLZkpNR2tMcFhBX21tbEMwbHBuaUx5bUg5WTlTMGNtcWw0MkxYTVluSzExR3BjVkE?oc=5",
+     "src": "정책브리핑",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-07",
      "title": "“금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털산업의",
@@ -463,8 +481,35 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-08",
+   "auto_checked": "2026-12-09",
    "items": [
+    {
+     "date": "2026-12-08",
+     "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX1dvWjlHM19aMEpkYlRhM0V1Y2RqZm4xWG82VDNGSkl2NzlaYjktMzFCajFjVHEwd0N4ajdEQXdqdmwzYWd4LXNNcnRSRnJaMTBxRU4xR2NCc2FWMzRKWnVRVERxa2luMWctcHlEZFNEM1JnTF8tVlI1U2t1SldDRXV4X2YyQmVqMkhMd3ZqZDVscmo3MUdGTDQ0MHlYUGNMck1BM0xHNjBFTXN1RDJqVTNMV0lvMlFUbGtEeWxCMFFRZ21wcHZ0SHBaQmpxVVN2Z01YS09PUVBzdw?oc=5",
+     "src": "SEC.gov",
+     "topics": [
+      "broker"
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "title": "Statement on Proposed Amendments to Broker-Dealer Financial Responsibility Rules as Applied to Crypto Assets",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUZWdm9tb21mQ1JZaV9tbUwyQmExenRoVTJhcWFHTmN5ZVo2OUdUSGEtYVpaVFdPbGpkcnR1X0lTLTg3alo4dWhhSnoxM2FObmpCX2NlVFlIeUZ1OUt4RXVJTkhBRUF2NGpwODlLRTJoY2U3VUx0aWlaTzZ0bmFfNXA3WGVIZXlwdUt0ejEyV0Zqd29lRUdnMzc0NWNocW1pQVI2YlRrQkV2NGFrYVl5eWhJakR2ellreDRBakdmdkktWUNmUUxLZXp2dEYzUElEbTk4OVhUUjFTMUFFS0JKZzhUUTR3SWtjaWRZQzdiUTk?oc=5",
+     "src": "SEC.gov",
+     "topics": [
+      "broker"
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "title": "Remarks at the Blockchain Association Policy Summit",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2VnazhmNUdBd19Fc2pLRFFTUW5WLVQ3Q2M4eXo3UFM2SkNmdzdpZEtIbFJtV2FOTjRxSThNT0JEajRVTjI5ZXk1OGpuSGZoNTZqOV9FWG1zaVBHUUFKcHhxcWFXYTZaVXR5c240ejE5UFhaZ2Vsd0ZQZURTSVhYUHdWLUR4c3hLYWpWUlkyajJqMldaZHRnTQ?oc=5",
+     "src": "SEC.gov",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-11-27",
      "title": "Digital Token Identifier Foundation, Rowan Varrall - FR-2026-0033-01-C56",
@@ -568,15 +613,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-08",
+   "auto_checked": "2026-12-09",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-08",
+   "auto_checked": "2026-12-09",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-08",
+   "auto_checked": "2026-12-09",
    "items": [
     {
      "date": "2026-12-01",
@@ -635,7 +680,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-08",
+   "auto_checked": "2026-12-09",
    "items": [
     {
      "date": "2026-11-12",
@@ -649,7 +694,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-08",
+   "auto_checked": "2026-12-09",
    "items": [
     {
      "date": "2026-11-25",
@@ -672,7 +717,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-08",
+   "auto_checked": "2026-12-09",
    "items": [
     {
      "date": "2026-12-07",
@@ -875,17 +920,8 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-08",
+   "auto_checked": "2026-12-09",
    "items": [
-    {
-     "date": "2026-12-07",
-     "title": "The Tokenisation Roadmap - December 2026",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnd5RFpTUU1Wek16U0ZQOVBTVXJqMmRmNFpDUUdDZ0xVWjVEVS1RNmlWMDg1NUxjdk40cnBGeXFTSnBjRkhXY1pabnh1Qy1ZeklSRi1zaEF0NVZnc3I2WFh0UjBfdG9JZjNTMkVBTjN0dzhCeXpkVmFqSXBXc2pUYlU4TVhOOV9vdVdILUZ5aVJFd3ZHYkw3Ni1ESQ?oc=5",
-     "src": "Financial Conduct Authority | FCA",
-     "topics": [
-      "sto"
-     ]
-    },
     {
      "date": "2026-12-07",
      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
@@ -899,6 +935,15 @@
      "date": "2026-12-07",
      "title": "Tokenisation Roadmap: our plan for wholesale markets",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNklBVHFwaS11ZUNGMjUtRkZwTmc4Y0VsYzhoLTVhem9qVnBEdVBTX0tfY21aV2JMMzBxZjJpM0Q3Sl9jMl9TMzJiRDFKQ2wwSEtWVFFjTmplWGctN2JkSjR2eDc5TV9SbXMwU05BWFh4SURtLTRfc2JZMm1rSXdKZS1aSmh5Q3A0ZFZxUXBxSEZsLWRldS1sRnVPZ1JwQ1pOMmZrdXRn?oc=5",
+     "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "sto"
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "title": "The Tokenisation Roadmap - December 2026",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcEFZMzd2WkY0UkdFRF8yc21RVXNoUXZ5QVJSbmdBdzJmWGpCMGhlc0NfS0VsMnF0NlQtblViRlZMbFExcE5sRnBVZklza2RxaHlqZDVKdWg1aFB2X0ZweXRUempvMEZIdmtJREs3UEJZLVNNTXljX0VxQ3pzTzhYelVmN0VaTHI4bjE2S1FkVV9GVnZENmtnWi1kQjE?oc=5",
      "src": "Financial Conduct Authority | FCA",
      "topics": [
       "sto"
@@ -1132,7 +1177,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-08",
+   "auto_checked": "2026-12-09",
    "items": [
     {
      "date": "2026-12-02",
