@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:38:00+00:00",
+ "updated": "2026-12-10T10:18:57+00:00",
  "keep_days": 180,
  "official_domains": {
   "KR": [
@@ -66,11 +66,18 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-09",
-   "items": []
+   "auto_checked": "2026-12-10",
+   "items": [
+    {
+     "date": "2026-12-08",
+     "title": "외국 금융기관의 외국환업무에 관한 지침",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSlotRDNkTWdYYXRHYUthYjlMbEVRMXFJS09ncU9Ld0cwWmlLaXZjQTV5a1NnaWhHYTVGNjZwcVdTenZtTElkRl9BMndKTWx0eUVVTmVjbUlQOEswb2ZhM1kyVmpyRFpad2hYSUNqazhGM0Q3dU96XzdQVktPbUR2d0JDc1JuXzBjaXVBZnh5V3M?oc=5",
+     "src": "재정경제부"
+    }
+   ]
   },
   "VN": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-11-05",
@@ -87,8 +94,14 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
+    {
+     "date": "2026-12-09",
+     "title": "The Enactment of A Life Insurance Business License In Accordance With The Name Change of PT PFI Mega Life Insurance to PT Mega Life Insurance",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcTVjZ2Jmek5iWlB1QVFOc1RadGdWVGZ5SUlSN21zY0JOMml3aHNlSVZYVWNHUk0xNTI3bDV6SW1ncXQtcGg0QTQ2dE5VZnJ2U0c0YnpBVVBtZGRvXy01SDdFSExGSVozS3RhMUxDdlI4dUpfakRqak4zNXF6UXYxcl9JR0kxbnJzRjZFdGMxX21iUm1BRU12Y2xoeU00MjBSMG1aU0VDNA?oc=5",
+     "src": "OJK"
+    },
     {
      "date": "2026-11-12",
      "title": "Licensing of Financial Sector Technological Innovation, Digital Financial Asset, and Crypto Asset",
@@ -110,7 +123,7 @@
    ]
   },
   "SG": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-10-20",
@@ -127,7 +140,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-12-07",
@@ -156,8 +169,14 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
+    {
+     "date": "2026-12-08",
+     "title": "Proposed rule: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QWY0RVlRdGRUN3gxaGx0anNWbmxIN2N4LU1IdWVqSk14aHF2a1JYMWxDbGR0akoyT2sxMHVWaC16RWZ3U0dmNHdROWNjczQwTFBsbEQ5WFlodnh5YzYwbHM0TmtRRG9IZ1cw?oc=5",
+     "src": "SEC.gov"
+    },
     {
      "date": "2026-11-30",
      "title": "FIDELITY BROKERAGE SERVICES LLC",
@@ -197,11 +216,11 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": []
   },
   "HK": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-12-04",
@@ -260,7 +279,7 @@
    ]
   },
   "CN": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-11-16",
@@ -271,11 +290,11 @@
    ]
   },
   "GB": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": []
   },
   "IN": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-11-17",
@@ -286,12 +305,24 @@
    ]
   },
   "MN": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": []
   },
   "BR": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
+    {
+     "date": "2026-12-09",
+     "title": "Reduced Minimum Deposit Casinos for UK Players: More Secure Choices With UKGC Licensing",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeFpDYXBzVzRVNm92M3BlalY0ZXRhSlU3c01sTzBYY2NZUl9UdlVIdm9NMG9PbTNPWFFoSVlNcWFTaTd0anV6NTAwRnEwa3FlTm9YZ2wzaHBGbk5RY2ExSmRzNHpsRE5Ic1dUbDFqX0R4RWxVSUhjbzNZVGlGRFZBTHlqX1JPQnFaellpMmRKU29zN2RxbDlsb2Y1TkJTeTdQbVJXSzNZMTJuSHh1ekx6RExIRUZzMkdVZnZyNi1jbm5Hd2RXZjM4?oc=5",
+     "src": "Prefeitura de Remigio"
+    },
+    {
+     "date": "2026-12-09",
+     "title": "Casino License Requirements: Your Guide to Compliance - dadosabertos",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWpHc1ZNYTJXVFJPUEJCVG1EUmJFT3dVbmRKc1hzUWN3YjZ5b3ppZ1owVVkxcjBnYU9QY2xtTzViNmhtUEFiT1JSWUhfLWlsSHlmT2p1dzFNN0UtLVdpUEVTYmJMNzQ5WFlwUW9LWXFETnM3aG9PV1Jab2xHcGJ4M1VTU2tocXVKY2w3SnlR?oc=5",
+     "src": "dadosabertos.pgfn.gov.br"
+    },
     {
      "date": "2026-12-07",
      "title": "Xinpu License - Simplify Your Licensing - gad",
@@ -607,7 +638,7 @@
    ]
   },
   "TH": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-11-15",
@@ -618,7 +649,7 @@
    ]
   },
   "KH": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": []
   }
  }
