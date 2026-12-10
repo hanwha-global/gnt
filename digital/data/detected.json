@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:20:50+00:00",
+ "updated": "2026-12-10T10:06:58+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-12-08",
@@ -107,20 +107,20 @@
     },
     {
      "date": "2026-12-04",
-     "title": "정부는 가상자산사업자에 대한 해킹사고에 대해 긴밀하고 신속하게 대응하고 있습니다.",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3OEZJWHY4ZmFPcHJRTjJpdWhDY01iYUdoTk5SYktCVklqaTBvQ3A0WWRfdDJOVVJlczBBdWlidnc5TWJ2RUdlUmZyWVZrTl9QZnluUkdEc3paZzJ3NXMtUmJPbGhJajJQ?oc=5",
-     "src": "대한민국 정책브리핑",
-     "topics": [
-      "vasp"
-     ]
-    },
-    {
-     "date": "2026-12-04",
      "title": "가상자산 과세 관련 부총리 브리핑 - 보도자료 | 브리핑룸",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLVF5c2JFWXhneXRtNkE3N3g2MFZtQjNSN3k5MWhRUEl4Q3Z3d3VNbmRKX2w1UXJDNjJLeEZuTTFEX0RyWlA1YzZ0Y2xYRnZlcUV5T0lYbWtaTlEycnJ0VEVibGFRWDFaSzJUU21qWFdjVTNGUFNiUG5rdkpjODZZNlRzMFFBc3J5cEczdg?oc=5",
      "src": "대한민국 정책브리핑",
      "topics": [
       "tax"
+     ]
+    },
+    {
+     "date": "2026-12-04",
+     "title": "정부는 가상자산사업자에 대한 해킹사고에 대해 긴밀하고 신속하게 대응하고 있습니다.",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3OEZJWHY4ZmFPcHJRTjJpdWhDY01iYUdoTk5SYktCVklqaTBvQ3A0WWRfdDJOVVJlczBBdWlidnc5TWJ2RUdlUmZyWVZrTl9QZnluUkdEc3paZzJ3NXMtUmJPbGhJajJQ?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "vasp"
      ]
     },
     {
@@ -481,7 +481,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-12-08",
@@ -498,6 +498,26 @@
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUZWdm9tb21mQ1JZaV9tbUwyQmExenRoVTJhcWFHTmN5ZVo2OUdUSGEtYVpaVFdPbGpkcnR1X0lTLTg3alo4dWhhSnoxM2FObmpCX2NlVFlIeUZ1OUt4RXVJTkhBRUF2NGpwODlLRTJoY2U3VUx0aWlaTzZ0bmFfNXA3WGVIZXlwdUt0ejEyV0Zqd29lRUdnMzc0NWNocW1pQVI2YlRrQkV2NGFrYVl5eWhJakR2ellreDRBakdmdkktWUNmUUxLZXp2dEYzUElEbTk4OVhUUjFTMUFFS0JKZzhUUTR3SWtjaWRZQzdiUTk?oc=5",
      "src": "SEC.gov",
      "topics": [
+      "broker"
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "title": "Fact Sheet - Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SeFhOUkNsWGhPR2NJWHMwOG5OTnhkOWRYNEY1MUVLNDVzbi0yUmxqbXR4alB0VFhISms2WEl5b0hycEZBSXdIMzhLSGxRanhUV3dnR0J1RFRnVnJSUV9j?oc=5",
+     "src": "SEC.gov",
+     "topics": [
+      "sto",
+      "broker"
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "title": "Proposed rule: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QWY0RVlRdGRUN3gxaGx0anNWbmxIN2N4LU1IdWVqSk14aHF2a1JYMWxDbGR0akoyT2sxMHVWaC16RWZ3U0dmNHdROWNjczQwTFBsbEQ5WFlodnh5YzYwbHM0TmtRRG9IZ1cw?oc=5",
+     "src": "SEC.gov",
+     "topics": [
+      "sto",
       "broker"
      ]
     },
@@ -613,15 +633,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-12-01",
@@ -680,7 +700,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-11-12",
@@ -694,8 +714,17 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
+    {
+     "date": "2026-12-09",
+     "title": "ADGM’s FSRA Advances Digital Asset Framework Through Key 2026 Regulatory Reforms",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY09fMzBQeldYZ0wweExrNTFISU5sSTJua3lBcHJ5RS1kSmlqelNJSGZsbGF6NVQzSkFCWmtZYTkwZG94eFdNWk9DdHNWeFlFMGEwQ0JZSUtCS0htUHJZRWJ5Zm9IQkpXQlg2V2pnMzdETjJPYU1sWXBGakNsbmVJVVpVVTRqNDhTekVkMGM3RHI3Z2F2NHdIS0gyM3oyZURoZTVWcWJza2pOZlFhVDVCdHVuemRVM0dheWlEWQ?oc=5",
+     "src": "ADGM",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-11-25",
      "title": "FSRA CONSOLIDATED LIST OF ACCEPTED FIAT-REFERENCED TOKENS",
@@ -717,8 +746,17 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
+    {
+     "date": "2026-12-09",
+     "title": "Commission publishes summaries of consultation feedback on crypto-asset rules",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVUxRUDZPbjdOM2FiVmJQNGxkaTBxRjJlcTJMQjRMcjNjaFhOT1dMY1J6c0xCVVRkQjJFS19iajZsV3FLaDV5QS1RemRtQ0VNSlVkSkR0VUVGOGdMdElrUzRyenliR3dUbEgzZzkzT0xsWHVOYUE5WVJPTlFRUjduRndWZWJEMVZ5TUU4WVFEam12WUNlaHUtRGhnU0ZXd1BXQlJYdXBkNTdhdTJrWE02eHpoUlJLUmZYT0Jj?oc=5",
+     "src": "finance.ec.europa.eu",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-07",
      "title": "Lead IT Solution Architect for Distributed Ledger Technology (DLT)",
@@ -920,8 +958,17 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
+    {
+     "date": "2026-12-10",
+     "title": "Crypto - FCA",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3hMTTBzRVBlc1UzaEZZUDFhVGpsZ0M3QW8tN1VTbmh3V3JHa2lQZmFlTGY2THBxZFhTbXk1dUZyRGxCend4blVaZlNfZnpZY3BPVHNUSDBEU2d1NFB0eERVZHBDc3VJb3JRa0dCWl84b2lRbTFDTndHWjQ5M1FIUTNvOFprVGYxLUpaWjZUN3BEcVRMYnFLVA?oc=5",
+     "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-07",
      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
@@ -943,7 +990,7 @@
     {
      "date": "2026-12-07",
      "title": "The Tokenisation Roadmap - December 2026",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcEFZMzd2WkY0UkdFRF8yc21RVXNoUXZ5QVJSbmdBdzJmWGpCMGhlc0NfS0VsMnF0NlQtblViRlZMbFExcE5sRnBVZklza2RxaHlqZDVKdWg1aFB2X0ZweXRUempvMEZIdmtJREs3UEJZLVNNTXljX0VxQ3pzTzhYelVmN0VaTHI4bjE2S1FkVV9GVnZENmtnWi1kQjE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUnd5RFpTUU1Wek16U0ZQOVBTVXJqMmRmNFpDUUdDZ0xVWjVEVS1RNmlWMDg1NUxjdk40cnBGeXFTSnBjRkhXY1pabnh1Qy1ZeklSRi1zaEF0NVZnc3I2WFh0UjBfdG9JZjNTMkVBTjN0dzhCeXpkVmFqSXBXc2pUYlU4TVhOOV9vdVdILUZ5aVJFd3ZHYkw3Ni1ESQ?oc=5",
      "src": "Financial Conduct Authority | FCA",
      "topics": [
       "sto"
@@ -1046,15 +1093,6 @@
      "src": "Financial Conduct Authority | FCA",
      "topics": [
       "broker"
-     ]
-    },
-    {
-     "date": "2026-11-05",
-     "title": "Crypto - FCA",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3hMTTBzRVBlc1UzaEZZUDFhVGpsZ0M3QW8tN1VTbmh3V3JHa2lQZmFlTGY2THBxZFhTbXk1dUZyRGxCend4blVaZlNfZnpZY3BPVHNUSDBEU2d1NFB0eERVZHBDc3VJb3JRa0dCWl84b2lRbTFDTndHWjQ5M1FIUTNvOFprVGYxLUpaWjZUN3BEcVRMYnFLVA?oc=5",
-     "src": "Financial Conduct Authority | FCA",
-     "topics": [
-      "general"
      ]
     },
     {
@@ -1177,7 +1215,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-09",
+   "auto_checked": "2026-12-10",
    "items": [
     {
      "date": "2026-12-02",
