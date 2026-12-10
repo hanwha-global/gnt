@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T08:35+09:00",
+ "updated_at": "2026-12-10T18:56+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -23,10 +23,10 @@
     },
     {
      "date": "2026-12-10",
-     "time": "06:49",
-     "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sdFNXYVRHZG93TzBjQi1PUWhrZVFLQTIzTV93SEU4dUVvblRoa0ltQmVjZnJRZ0ZPRGJIVkgwN1ZRQm9iUGJPOWFjbFRuRmZZa1A2WnVSZkdjekHSAWBBVV95cUxPZkZpMmsybW9naVVQS3BoT2xfWVVSYjN5STZkMG41SDlheHJQRHFBaTM1R2lEc2pUWW1TUXVlcXJfZVE2dmVBQko4MTdQMWJwNW9Db2FWUk9SSW1RNUs4c2g?oc=5",
+     "time": "15:58",
+     "title": "“오늘은 5400선 넘나 했는데, 역시나”…외국인 매도에 밀린 코스피",
+     "src": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uRXJ6T0VVZUJPYjhPQ3NrUmUyNk1EVGk3V09FVnE5V1B0UUU1ZXRfTi1lSXFEcFZXU0Jmb19UQjRJZWNZUnRnaHg1UDdCSUVvbnc?oc=5",
      "priority": false
     }
    ]
@@ -36,26 +36,26 @@
    "items": [
     {
      "date": "2026-12-10",
-     "time": "08:12",
-     "title": "내일 새벽 FOMC·엔비디아·브로드컴 '빅데이'…내년 금리 인상 2번이면 매파적[오미주]",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRXo4TTVtbGxnOTdPWjVPaHVndFdhTEZTMGtseHc5OWFzcFhWcXZUQW8xWWhyZ1h1dWwyXy10ZHd5d2ljMUV3eGFpN2dpaWc5bVVZYXBaLXFBLUFFSVJENWtuN0gzUE9j0gFuQVVfeXFMT3BvVmhkQ01BdnlOM1IzcXkxSjBsTHRWaE9famg5MV8ydE03aG5lM2hfbjZRQmwwUkd0VW9GdTRfVmZsVVhOVzVLVWdDcVhmSVVJbzJJOFhuZXhTVXk3Tm9hdmlwVE1VVUNhTzJRYlE?oc=5",
+     "time": "18:11",
+     "title": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zRExXeGVpYTZzcWFRNG1SX2lxUVd6amtnaFpWcmo2T0liT1lqUGh2eUp3dWNEWjREYkc5YTgwNGQ0Y0dCeE0zd0dWNFUtUFd5Z2xvN3cxM3o0dw?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-10",
-     "time": "08:00",
-     "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+     "time": "17:18",
+     "title": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SZURIMkhEMXF1QldodEluU2xmMERtSUVEOXVfWWFxbXctYVRXbzNPbnJxR0pyRWM3ajVwY2RWMmxRMGRkYnlkRUFVZTJCbi0yTWdITERXTHQyenM?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-10",
-     "time": "07:52",
-     "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
-     "src": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+     "time": "15:38",
+     "title": "[FOMC 금리 인상] 美 금리 인상에 한미 금리차 1%포인트…한은 내년 추가 인상 유력",
+     "src": "아주경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5TWlDeUsyVktnMWFwWE5WekxVYTFxSk93YjRRdWUzZ09IcDloVEdKR1lldkRVTTg0Z3FTb3BoRmZDQ21qQmFGTjUzeDRYNUpNY2ZJTkFiRkhGd9IBWEFVX3lxTE9vRzhoVlFYOTRiNEdMSW9DVVo0dkRDaVNwYW5ZcTJMMVFJNUJ6ZEJwd3pTTk9RdWFnS01hcVVVQ1JtQklWT1BXLUxtUXV6Uk9Eb2RJVlBuLWY?oc=5",
      "priority": false
     }
    ]
@@ -63,6 +63,14 @@
   "ID": {
    "label": "인도네시아",
    "items": [
+    {
+     "date": "2026-12-10",
+     "time": "16:48",
+     "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
+     "priority": true
+    },
     {
      "date": "2026-12-09",
      "time": "15:35",
@@ -77,14 +85,6 @@
      "title": "Watch Indonesian Business Chief Confident of Avoiding MSCI Cut",
      "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPelF3clZyOFA1TnpPbmJvaUYzWlg2c0lSYnFLZE9IR1g2UDVzSFlIYVljbFNmLVFhVU15alQtM1picWViZ2ZzQ2tmZWZwMS02VHZfXzdwMGQ2SzNKLVBfd2hzVTBNVHVLRHo1VVZVLUFNMzZ4azVMVS1qTWJIUjFRV2lyNDkwV2JyNGlNWnJXbzMzMjVMOVI2a1otSDJETTEwRnlSbHhLTWoyZVpBdXhuRA?oc=5",
-     "priority": true
-    },
-    {
-     "date": "2026-11-28",
-     "time": "22:53",
-     "title": "JCI Rallies 3.73% as MSCI Reform Hopes Lift Indonesia Stocks",
-     "src": "Jakarta Globe",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUU5LVE9JTGtjb2MwV0gyLTkwWkotTk9xcWNGaTJzWEZyQ2xEejdEQTRJUVNaQXp4Nm1oSC1OdmdZZXJ5emVDdWQ1N2ktMS1rZDFzeEZhYkpKTGk5TEtuYVM3V2JEaS1qbzU4bThnbG8tNHk5eVNReUhuS1dQelBNRjB6ODFCRFRkVFJNSTVWRzNMOWZVQ3c?oc=5",
      "priority": true
     }
    ]
@@ -123,26 +123,26 @@
    "items": [
     {
      "date": "2026-12-10",
-     "time": "07:06",
-     "title": "BOJ to raise rates in December and twice more to reach 2% next year",
+     "time": "16:34",
+     "title": "U.S. Rate Hike Leaves Japan Stocks Searching for Direction as Nikkei Misses 60,000",
+     "src": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOeWh3NTFVeVk3aVJGcVZCVHRQQnI1YUxmd3Fsa0hJVkRzNXVCMkpvX3h1VzBia0FvazR5d3VzRXA4ZE5RY3hmT19hWi1CSUt5WGhnNF84bGw?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-10",
+     "time": "15:16",
+     "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDBWdGp0bzZlWWNZaUlLckdvMkl5MENCR1RaT2ZJZlZZam9pV25LZzJwaFZtS1h3bDBhWm5Nb3g3R2x1U3diN2d3OWF0aHhNOU5ueTFmd3JhZmk2Ykx1VXVGQk9jSE9ia2hwaHFyeG5QVElHTnZ3X3RuNUFWdkVCdHB5YnB4eVNHUUNCVU9GYllaVXFtWVhhUXlqNjJEOU9UamZ5NFkzeFhrMHhhVzI4?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-10",
+     "time": "14:22",
+     "title": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll",
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-09",
-     "time": "17:34",
-     "title": "BOJ's Ueda vows to keep raising rates, focus on inflation risks",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcDZwa0pydUhtODRDanlGRXFOVDVTT1lINXEwaDJERkI4eC1uYy1CWHYxdzJfWFRlOTVlcjRyeVpSNkVBM2VnOWZEckkxYWdLZklsby1ZYmpKVTh0T2dyRVJCWWR3YWlLTmVWVTdWUnRFRWJoNndOM2JPRHNVWmw5U2ZhcHdLeFRSZjlIczhqTW0tbElxdVdjMUV2enpZd1VDMFczV3NtUDE?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-09",
-     "time": "17:33",
-     "title": "BOJ seen raising rates to 2% by September, ex-central bank executive says",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmdHVmk5Ukk1RGo5NFM2RlQ1Sml4V1hnUzVUam84SnJfcXdqSXplcDdRYVV0VmF1TkdUTWVpTnRFZ3BuNFdFSXc2eEMtWmlDVUJOMG45ZXRUMmV6VGw2cDByLW9DcDBPZHZrLW5xXzNobklIdlFqdGQ5cl9La2FISkg2Z1Fxa1RaY0czM3NaWDFTcVNxbFBYd1BzYUNkUXJfQ0NxZXduX2FCbUtGV2JtdEh6Z0Vkem9WTU5WLXpn?oc=5",
      "priority": false
     }
    ]
@@ -154,7 +154,7 @@
      "date": "2026-12-09",
      "time": "17:28",
      "title": "China’s Producer Inflation Cools for First Time in Four Months",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
      "priority": false
     },
@@ -167,11 +167,11 @@
      "priority": false
     },
     {
-     "date": "2026-12-08",
-     "time": "09:00",
-     "title": "China’s tax crackdown could weigh on Hong Kong 2027 stock market: Morgan Stanley",
-     "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbG03dlBubEdPSlp0ckhpODhhdVlUWXh6SGR1bFBqcnpGeDVieUJnMEhuLXkyM2xxd3FSZTdqWVVyZjlUUm5yNkg5MHM1bjVNN2J6VEdiX1pqRnJtT1hZWVlNb05obDNGMUJKQkdwdm1GTVdReHZwMWJwX1J6V1FCMUZuN1hpa1R3Y0hyZTMzM1lBc1BvV2lPWmhiUDhZcUxKcGN0WXJlQ0dNQTZUU2JDOS14emxVU0dQOXp4ZDE3dzXSAcABQVVfeXFMTllYWUdGeXB5ZE5DZnp6bG80SWNjZXVLWS00cGVUQlplLVc1MDJEZGFSeWRkVkJnb1B3V3FvbkF6clhLbERua0NJME9BRkQ4eUZYNkxaMWd6R0dGdk13Sl83QnZVTTdvRzNyeVhxcl84YlR5LUpsT2N2SUJycU9qWTBxdDg4cUVybHA1Mm9KWXZNem1VdC1LUmYydUxkZ0I5RkxYOE9nRkZCcEtGRHRSM2wzaTlBUHdBVzRFdjdsZlF4?oc=5",
+     "date": "2026-12-09",
+     "time": "10:40",
+     "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ1FTNThEY0RkaVl3LTJzZDdDVF8wX1NERHNvNlNzTWotU3ptblZtQTJIUm9BZFI0Z0hfMnJEZWNBOE5CREJyTmxuRlFLMHFWcFoyUlgxLTU0QXNJbFBhVnBlUnNnNEdaR2dqaGM5dkZGRl9VTGNZTlZyR1RJTFVmbUFBZ3cxVHRtazZjOXlB?oc=5",
      "priority": false
     }
    ]
@@ -238,6 +238,14 @@
    "label": "글로벌",
    "items": [
     {
+     "date": "2026-12-10",
+     "time": "16:48",
+     "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
+     "priority": true
+    },
+    {
      "date": "2026-12-01",
      "time": "13:18",
      "title": "S&P Dow Jones, MSCI to overhaul global index classifications from 2028",
@@ -251,14 +259,6 @@
      "title": "S&P Dow Jones, MSCI set to redraw global index classifications in 2028",
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlJ4VVZTejRqTldESnMxaFVncEpnNmpLeHhJS2xabmxfbjB2aFEzRUNLc2NKMW1RN3hRZkdWenlqY3J0dVFHb1luTE9mdmpPd2gyRnM3OTVoOHdBTDJsNTBkSWlqLUhUaUI5dEF2cXFtVzNFcXJiWWQ0Q0NVY09hMVVyUjBkaGstUzVHdW90WUNmdnVPMjNUSUJtQXFaMktDTmJRR0ZCYWg3RjdBMEVGUmNSUQ?oc=5",
-     "priority": true
-    },
-    {
-     "date": "2026-11-26",
-     "time": "17:36",
-     "title": "Rupiah Sinks to Record Low of Rp 18,400 Amid MSCI Concerns",
-     "src": "Jakarta Globe",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0FPQW55TjIyYXhpV1h6aUJXbS02c0NCTXZnbzR1b3V3TVgzX000YU1iQUpobFNVeFMtYmpFUnNWR21OaWRPVlRjbE1CTWdnd2RrbXVPTUZaLW9OMXJNT3RvQXNiYVNlUFpLRFVOaHlZd3VxS0JCRmREM0R6RWU4b2ZZQk9GWkx6OVAwWlc1MmlyU3lz?oc=5",
      "priority": true
     }
    ]

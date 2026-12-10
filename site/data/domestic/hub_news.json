@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T15:01+09:00",
+ "updated_at": "2026-12-10T18:53+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -272,10 +272,10 @@
   "미래에셋증권|영국": [
    {
     "date": "2026-12-02",
-    "title": "미래에셋증권 런던법인, 영국 리테일 ETF 시장 본격 진출",
-    "src": "글로벌이코노믹",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOEVMYTFoUF9Icm95X1p1dy13enVYSWpmM2RrQlZVcmJOTmIxQTR1TW0xeGRBWG92M3lvSzFIeHU2V21ZaGZPWnFZLTlaX1ZOeUlnVzQ0TmRjYS1hSEVRVXExYzFjMlhmRXdSSXc0dmhXcTFtRnJ6VFdjRjMtNENITXJtM2FVWEt3?oc=5",
-    "site": "www.g-enews.com"
+    "title": "[게시판] 미래에셋 런던법인, 英리테일 ETF 시장 유동성 공급",
+    "src": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xejROQUZFM2JHOFhCbUhHV3F1Q2lRV0tIcGd4RGU3OEpuaUxSUmU4Tk9VUzZCNVdTdHhXa0lFTENJWGVMVkNzbHNrYzZsbkh0NEdXYjREbVFnRVXSAWBBVV95cUxNWVY4M0x0dXhkT2huWk9hZDVnYkRhM20wZHZaWUVZbi05UzBuSGlyc296YXZISGNxSjNuUTF4Y2NHNUl4RnJWWVpma1VPaUlNTlFrS1hrRXAxdmxDYVBkWmE?oc=5",
+    "site": "www.yna.co.kr"
    },
    {
     "date": "2026-07-14",
@@ -400,10 +400,10 @@
    },
    {
     "date": "2026-10-28",
-    "title": "미래에셋증권 홍콩법인, 국내 금융사 해외법인 최초 美 달러 디지털 채권 발행",
-    "src": "매일경제 마켓",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMeWhvVnE1QW9tM0ZMb3J6Z3dyRHFVZzNLWkhldXVjcHkwVkpLNVFvRzJ0ZUJnNExDV0NlRGtJSGVTaXFGYnppNkxLRno3anNSaUE?oc=5",
-    "site": "stock.mk.co.kr"
+    "title": "미래에셋증권 홍콩법인, 자체 기술로 '달러화 디지털 채권' 발행",
+    "src": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeFN1OEpEdUIwSm5EODlvX2xlVFpTQ05xZjNZVmZyTXI4X2ZVeEVFeEVKMUdjZndoaTN0ZElBTFFmLUZHdDZkd1FYRXczcDNNS1RiTDQ5bmpwUUnSAWBBVV95cUxNY3JWdS11ZnpYM2tra1lmVjRXOHVxZmFUOVZPUnlLRVlaR0hHWENnajFKWlFWWnJEa2J6Vlc4NFpkMnRIV3ctVW1ESGhOM1lHckEybkZxcUxQMEJNTThZSWs?oc=5",
+    "site": "www.yna.co.kr"
    },
    {
     "date": "2026-04-16",
@@ -664,13 +664,13 @@
    },
    {
     "date": "2026-04-22",
-    "title": "ĐHĐCĐ Chứng khoán BIDV (BSC): Mục tiêu lợi nhuận 700 tỷ năm 2026, quyết tâm nâng quy mô vốn gấp đôi lên 11.000 tỷ đồng",
-    "src": "CafeF",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQW8xeDFQUW10d1pvcWpXVERBdzdrTi1rOTQ3NHJnazZ2elRPRjU2Z1RxQWoxUW55RHdGc2VOZDJLX2FaUUhINU1NNnBtdFhsUHM2eVpIOUFPN0JtNHFLOE9yM0pSZHFZR0hmTWxrZW40Z20zZTlLTkpjZnRQdGMxYzE1VW5ROE9mTG1HblVCWWpBWl84NkJWUHJqVjVSVS10a0ZISlplRmhKd2RzVExEejVqMXdfSmNnbTVNeXpfOUV5X1hqQnlYc2R6QzNIUmJIZ2NQdXJ6d2pfR2QwTHlUeVRSX0cyc2Fn?oc=5",
-    "site": "cafef.vn",
+    "title": "ĐHCĐ Chứng khoán BIDV (BSI): Mục tiêu lợi nhuận 700 tỷ đồng, nâng quy mô vốn lên 11.000 tỷ đồng",
+    "src": "Tin nhanh chứng khoán",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTjdfZXljM2RvdDd2NXJUNWNCTFVTNElBaXRoNHhRNFAtVUF0dTZrOW1LT1ZkMUdndmtZMFBXeE13OWk3SEJseHlXWWxOSTI0eE52VnlMclEta1Y4TnpseDZVRi1GaXg0d0ZaYk1ZZUg0RHBGclV6eUlEYUNzTS1JbzRUTG96Z2d3a3BfSlQ2WERuNkxTTjdxbm1rckdlUDNRSUF3Tk0xRUduUE53a3RHTEZNbGRTVFNWN21oSExxSDM2eE16Q21acUZDRnVuN0h3cEQxc09Wc9IB0wFBVV95cUxQUGlaVnhyamF0UThCTnNFZEpxS0oyYTdJcWV0NzlLNXh2TEUteDJxSWE4ZlRaRmdNX2JMTUk3ZFpVNVBNQ2h2Z1NoSU5IRlFnS21lamhjMzJlMnp6MTI3UlVTZXAxbjhaYkFiUGFfQW5VQjJZV0MtUl93MkpiaUkxWDY5NV82dWpfa24zNFBzLVhjcWxueEM0Z3otWVNsX0JPQVN0Rl82Tm82czlGakMzWnc1akdwanc5MThFWlhiblhLTXNoTjFIR3hzTXVRaWo5Ynlz?oc=5",
+    "site": "www.tinnhanhchungkhoan.vn",
     "foreign": true,
     "lang": "vi",
-    "title_ko": "BIDV 증권(BSC) 정가총회: 2026년 이익 목표 7,000억, 자본 규모를 11조 VND로 두 배로 조정"
+    "title_ko": "BIDV 증권(BSI) 주주총회: 이익 목표 7,000억 VND, 자본 규모를 11조 VND로 확대"
    }
   ],
   "한국투자증권|미국": [
@@ -826,8 +826,5 @@
    }
   ]
  },
- "errors": [
-  "\"KB Securities\" US (en, 1825일): HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif;",
-  "\"NH Investment & Securities\" US (en, 365일): HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial,"
- ]
+ "errors": []
 }
