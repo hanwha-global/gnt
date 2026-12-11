@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T03:38+09:00",
+ "updated_at": "2026-12-11T10:46+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,11 +22,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-10",
-     "time": "22:37",
-     "title": "반도체주 훈풍에 코스피 반등…외국인은 5일째 매도",
-     "src": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMb1FSMTZ4QU1adDdWWGc0UGw2dkh2Rjd1VmpRMHJvdlBnQy1yTUZuYjdBNmRtLTl5WUxLMHhuTE5IZnA2TTJIUERveFZkMTR6dzRTOHBZcGtPRnVoWHMwZWtuTHJOYWM?oc=5",
+     "date": "2026-12-11",
+     "time": "00:17",
+     "title": "'미 금리 인상' 한국과 격차 더 벌어져…코스피 '외국인 이탈' 우려",
+     "src": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wTkFLbFp5NGtCOXIxSl9XNVhLcUJPQUZXWUpaOUJKZ3Z2RGhOSThaWXBac0V5eGotV096MHVHM0l3Q3V0N1FkVlhSNkdPRWZzeTBmZXVUQTZ6ajRxMUZ3?oc=5",
      "priority": false
     }
    ]
@@ -36,26 +36,26 @@
    "items": [
     {
      "date": "2026-12-11",
-     "time": "01:17",
-     "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
-     "src": "MarketWatch",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYmc3LXhULU4yd2ZuN1RuV2UtcXBEQkJHanoxenJONzlod25zUEhwZFYweEJ2NFdxZUFVemtqZUN1aEF6UG9pNms3RnFtVmZaNGtMTXJ5Rk9KSVRyWmRnUVJVcHZSdWp0RkdKLTdNTHB4TFQwTjNyY3Q2WlpjTUhCM0Q2Qnh6eTc1aXAzaWc3aTBoY2dkWkFFRklxenZadmlwaGRFTmNQOUN0TWxPVy1sczRyQW0tSDhJalRuQWttZU9kYjktcmhDRTk0LUhuOHprMm5tQkJKaFZNcTZDM29fSWVsZVM3VzM1N3VZOG1TQm9Ddw?oc=5",
+     "time": "09:27",
+     "title": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zRExXeGVpYTZzcWFRNG1SX2lxUVd6amtnaFpWcmo2T0liT1lqUGh2eUp3dWNEWjREYkc5YTgwNGQ0Y0dCeE0zd0dWNFUtUFd5Z2xvN3cxM3o0dw?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-11",
-     "time": "00:27",
-     "title": "미 달러화 상승…연준 매파적 금리 인상에 DXY 104.8선 후반 |",
-     "src": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwV2xYa3lSSUF1ZEpDY19qWFNfTFVXQVRTd0J3Q1lTNXZPWmdTNzBWU2ptOWg4cThHZGFyTlVzLXd2SlVGUllUbEdSVm10Y0JCY1hWQWJOQ2VRM0hNcUR0OWtFRzVLZVRiQjdiUmdRX04tNGsx?oc=5",
+     "time": "06:35",
+     "title": "美 기준금리 0.25%p 인상…내년에도 최소 두차례 더 올린다(상보)",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hTlFoVWh4c1kyeDR6Nk5tMDFsaXpMa05SZE9qcEExZUNIdkYtNG9lcUcwclBpTFFtUGt3Qm1SSFBYSEdheURQamVzUE02cHFyMHdidVdlWTBTNVJfVWJkbEUyV1hVYUdQ0gFuQVVfeXFMTWdremRsNzFVcWVudTNPeGxORkxiYUgyLUMySm9DczZ0LW5GanNOcDY2d3phOVRjaG1FSnNXNlZGM1kzcjl0QUQ3QjNSWVVpck40YXRvVzlTMTJEN012Y0h6d05WZE1QbnFEdTFvakE?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-10",
-     "time": "18:21",
-     "title": "10-year Treasury yield rises after CPI report shows sticky inflation",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5",
+     "date": "2026-12-11",
+     "time": "02:37",
+     "title": "美 연준, 내년 최소 두 차례 금리 인상 예고…\"동결 가능성도\"-LS",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9raGNqTWpDVmhMc3FSQlhxOGdZT0hldUhLd2lCejd3eDYxb3hIamdYMmpNWHkycHRSVDJuMzVHUDNRalVaVENrMGRKNG4xTDBsRHh1bmJ6M2d6bGpwdkM2OWxJWEpIckpF0gFuQVVfeXFMTjRrZlRMQlhBMWE1a01QanptemFyZWdqa2Z5N3poNzZabVNIQWNMSlg2a3pGZ1dXLWJPUGdzWWx3aWdjSE9EV3ZaemZ0Sk00bDRqZGozVDE0VXk5S3htRkYxY0UyQk1LS3Jrckg1cFE?oc=5",
      "priority": false
     }
    ]
@@ -122,6 +122,14 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-11",
+     "time": "06:00",
+     "title": "BOJ Watchers Expect Rate Hikes in Both December and March",
+     "src": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2VtZmxKNW1VNjVNM1lEaENhb3BxUi02TVFIZ0JHaFZ6RVBxdzRTN3d6WkxhdUxKdjFXVm9xaFNkdVdaR0paMXZMb1pUaWRvTVV1TkFaczMwdExxWE9HT0lsa0F2N0ZvbjQyNUVXSno5OVF0RWI4akZOb21iTGltdkhYOWpFQVQzZDl0b2FyVF9YaXNJVHdTZFIya0hUMUVVUk50QzRSZFcwYTNK?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-10",
      "time": "16:34",
      "title": "Japan Stocks Lack Direction After Fed Rate Hike: Nikkei Misses 60,000",
@@ -136,14 +144,6 @@
      "src": "파이낸셜뉴스",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOeWh3NTFVeVk3aVJGcVZCVHRQQnI1YUxmd3Fsa0hJVkRzNXVCMkpvX3h1VzBia0FvazR5d3VzRXA4ZE5RY3hmT19hWi1CSUt5WGhnNF84bGw?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-10",
-     "time": "15:16",
-     "title": "Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDBWdGp0bzZlWWNZaUlLckdvMkl5MENCR1RaT2ZJZlZZam9pV25LZzJwaFZtS1h3bDBhWm5Nb3g3R2x1U3diN2d3OWF0aHhNOU5ueTFmd3JhZmk2Ykx1VXVGQk9jSE9ia2hwaHFyeG5QVElHTnZ3X3RuNUFWdkVCdHB5YnB4eVNHUUNCVU9GYllaVXFtWVhhUXlqNjJEOU9UamZ5NFkzeFhrMHhhVzI4?oc=5",
-     "priority": false
     }
    ]
   },
@@ -151,8 +151,8 @@
    "label": "중국·홍콩",
    "items": [
     {
-     "date": "2026-12-10",
-     "time": "23:03",
+     "date": "2026-12-11",
+     "time": "08:00",
      "title": "China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit",
      "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFJUV2dEM0pHcHUwUl96Y0NsSmZMRXZsTmpqZjY1ZEFzLUVHNW9WSkhhd0E2WGhnYkxmZTZ3Mk9GR0ttYWFPYmRMakl1TVA0bHNXRVJoeXNTZlVESXFjZnFLRzJoN1Q4cW5GckNMZ3lUWjlGQUFhWFZucXBoR3RDUnRKMlR3LWhrQmZSaFZvTVZhX0xETldzNmZYYXlJNXJrVDNDQlFTSnFiSW14aElCVQ?oc=5",
@@ -247,7 +247,7 @@
     },
     {
      "date": "2026-12-01",
-     "time": "13:18",
+     "time": "17:00",
      "title": "S&P Dow Jones, MSCI to overhaul global index classifications from 2028",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSTFDTklfYm1hVUJ0RHNjTDhNNExLUmFjUUplcWxGaDVBRjdveGJDQ2M4UE1VelpneXFNa2RvOUVnb2hhZ2FTS21EelVJQVJXQ21IdWZiaFB4b0VOc0tFY0NjTGRkVDVIRTBTdk0weW9rZm1YcWZpVllEWWNHamsxZ0JrQU9kcU90ZXF2c1NjSVJJa3U1WU1PQWJGaWJpRDZ6bzc5THRCZGZVbzFFRVNud1Nja2xhaEppN0xsVWhuU05JVEhKNEYtMmtpa2NfZ3UxemxDcGxaeHh0UElZb0M5S1NWcGx5SDcwUnVqeGtOQdIB9AFBVV95cUxNZU5keFcwVGpFc05PcGV6OXluX2pfVHJfX2ZvdDVrSmJ3VVc4N0tOeXRWY194bF9XWVo1RmtKYlVuUVZ2ZHhPbWJxcjNoTjg4MU1xd1lxWlUxVW5RdGlzVGxRci1FMmc4MEtDN0pHTnJSY1ItY1RBRXgyZDZCRld3QXhacjVWa2g4SDcxbTRqWjJxLXN6ZWcwUkR4aWhsZ0M4M3F2TGp6aWNTckZkZ29lWTRZenN2Mkh5UzNKT3NyT1FGUGlxUUNjN3NwSUdrOXNJTkdiZ0lIdHl3Y0QxQ09lTEFMcldqWmVTbWVOM2ZZR2d0NC1Q?oc=5",
