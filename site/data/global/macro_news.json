@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:06+09:00",
+ "updated_at": "2026-12-12T04:54+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,11 +22,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-11",
-     "time": "16:48",
-     "title": "외국인 팔자에 코스피 ’뚝’…5,060선 마감",
-     "src": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0b2JPUDdQN3NhV1dQelZiV0FXTFMyZ2RpTEUxUVlrd2VuTC1yT054RXdoLXAzaG9LdG5lakwtUlNER0dZMEp5TmtfeFBjek85LW0xQUNJYWlEYi0zUEJfWTIzLXotYU0?oc=5",
+     "date": "2026-12-12",
+     "time": "00:44",
+     "title": "‘AI 부채 공포’에 코스피 5% 급락… 외국인 2.7조 팔아치워",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeHhBM056Qmo4LU9tZE84M3pDaVMxS3RVV05lamtpWGFNZlozVEZ3bFlQdTZaZ3N4YzBSUnYyRy1pNFhUaEJEeEJucmQ4V2F3ZHRnSmdoV0pCM202R1R6WVV1Um54ZkNTRVlWdWhuYjhkMUpBOWNsb25aaVlPLS05NTB1dkdya1ZxWk44?oc=5",
      "priority": false
     }
    ]
@@ -35,27 +35,27 @@
    "label": "미국",
    "items": [
     {
+     "date": "2026-12-12",
+     "time": "02:00",
+     "title": "What the 10-year Treasury yield is telling us about interest rates in 2027",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnNwRVBoajJXc1EtN3hRdnFtUks4NHB1UWlfcGdKYi1hR3pMMHVTdDhxNXJ2aXdtRnRFeVNzRVBiM2NLUmdIS01sUXd6bkQyVFdWOGxScXhRc1dHWE1sOTdmT3ZQalZabUFWNm1abERiTG5SU1BWSVA2bGZWeFhYT0NUXzNXUUFEaFlibUNNb3RndzNCbHhyLVRjczlVWlJENDRuMFBYTDU3N08wemlOaw?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-12",
+     "time": "01:48",
+     "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-11",
      "time": "18:46",
      "title": "코스피 운명쥔 매운맛 美 FOMC…그래도 시장은 \"금리인상 두 번이면 끝\"[주末머니]",
      "src": "아시아경제",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmUjltNGhyNjFxMlR3MEE5bUdEX3ZiSFI2ZkVfR0hwUFA1REZFNXM3cUZrX3BnX2Mzb3NZSEdkdGZrcXFHYzA1Q1VqZVFpRmY4UWEzTGIzbXRlTldjOHlpNw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-11",
-     "time": "09:27",
-     "title": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
-     "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zRExXeGVpYTZzcWFRNG1SX2lxUVd6amtnaFpWcmo2T0liT1lqUGh2eUp3dWNEWjREYkc5YTgwNGQ0Y0dCeE0zd0dWNFUtUFd5Z2xvN3cxM3o0dw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-11",
-     "time": "06:35",
-     "title": "美 기준금리 0.25%p 인상…내년에도 최소 두차례 더 올린다(상보)",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hTlFoVWh4c1kyeDR6Nk5tMDFsaXpMa05SZE9qcEExZUNIdkYtNG9lcUcwclBpTFFtUGt3Qm1SSFBYSEdheURQamVzUE02cHFyMHdidVdlWTBTNVJfVWJkbEUyV1hVYUdQ0gFuQVVfeXFMTWdremRsNzFVcWVudTNPeGxORkxiYUgyLUMySm9DczZ0LW5GanNOcDY2d3phOVRjaG1FSnNXNlZGM1kzcjl0QUQ3QjNSWVVpck40YXRvVzlTMTJEN012Y0h6d05WZE1QbnFEdTFvakE?oc=5",
      "priority": false
     }
    ]
@@ -123,6 +123,14 @@
    "items": [
     {
      "date": "2026-12-11",
+     "time": "13:39",
+     "title": "Japan's Nikkei falls over 3% as global tech selloff deepens; AI stocks slide",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYTRHdm45SGwxUTZWTXROcU4xbndQUXlkT0p5TGxqTWhZSy1jcjRDWFhFQ0wtNmxyV0p3VDlTTkNLenJqRVJYMXotY3c3eG1EOFktaXpRczlUdzlBamM3QXl0WnQ0TVQ1S0t0VzlGTWl4QkFJZTExV25OMzZnMjlkNDFlWmFUMTZTUzhNcEhtZ2dZc0pXc0FTT3ZmNl9Bc0pNZjlBeFNRYnhINFVkbXRqTkZaRF9GOGdBMUo5N2FweVpLamgwS0FtaFFIcjBjN2R3dy0xcWxpWEpCdVdDNkdQcHMwbVbSAeoBQVVfeXFMTnB0YnNqekRpd1RXQ2w0UTB1V3FSajZmbG9taS1CZ2lNeFo0S01FdUtPTURzd29RbzJ3Ml9TZGRuNVFVSFY0c0Q0cUE0MUFfN21SOTZNT0tqeUpOUlZ4M0prU202dTZ1MXJMOElJbkl6emFqc2tFX1pDMTJDV0IxcHRsLUxPY3NxYnk5bEJvZXhhV2JOOHZ5TUF4Ymkwd0dJT2Ntb1E4eURYR28xaUpwYVp4QWVESVNsZ3dGeDA4OGRBdjVnVG5QclNIMlFkaHBlR29vYWRxVHlBM1pKU2tLRGpOcVBpdVREWjRn?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-11",
      "time": "12:38",
      "title": "BOJ Releases Wage Survey Results That Support Further Rate Hikes",
      "src": "Bloomberg.com",
@@ -135,14 +143,6 @@
      "title": "BOJ Watchers Expect Rate Hikes in Both December and March",
      "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2VtZmxKNW1VNjVNM1lEaENhb3BxUi02TVFIZ0JHaFZ6RVBxdzRTN3d6WkxhdUxKdjFXVm9xaFNkdVdaR0paMXZMb1pUaWRvTVV1TkFaczMwdExxWE9HT0lsa0F2N0ZvbjQyNUVXSno5OVF0RWI4akZOb21iTGltdkhYOWpFQVQzZDl0b2FyVF9YaXNJVHdTZFIya0hUMUVVUk50QzRSZFcwYTNK?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-10",
-     "time": "16:34",
-     "title": "Japan Stocks Lack Direction After Fed Rate Hike: Nikkei Misses 60,000",
-     "src": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOeWh3NTFVeVk3aVJGcVZCVHRQQnI1YUxmd3Fsa0hJVkRzNXVCMkpvX3h1VzBia0FvazR5d3VzRXA4ZE5RY3hmT19hWi1CSUt5WGhnNF84bGw?oc=5",
      "priority": false
     }
    ]
@@ -180,6 +180,14 @@
    "label": "싱가포르",
    "items": [
     {
+     "date": "2026-12-11",
+     "time": "19:26",
+     "title": "Singapore stocks extend decline alongside regional indices; STI down 2.7%",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQnN5S2llMWZxbE5raGYyTVVTVG1RY1lZUXRmQTE3OGhxYUwwM20zal9IVkxacWRRRExxNWM1LXhRcVpqZEE1ZlNqRnJYSmM5YktydkhIY3hMTEExNDh5bzNUclJyMEtVdmMwcERCVzFzUEhVUGRTRURvZzY2LVJTb1d1RmEwQ09wY3NXa2dJVi1GT3Zfbkx5XzZFX1M1a196TDJMWnNjUXhtYi02V1ZjTG9RcVg3TjYweXBsOUJacw?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-09",
      "time": "19:28",
      "title": "Singapore stocks fall as banks slip further; STI drops 0.7%",
@@ -193,14 +201,6 @@
      "title": "Singapore stocks fall further as banks close lower; STI down 1.3%",
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR0hEczMxRDF6aVZ4WVNrM042ZHFEbFZfaTZOTXpZV0RhV0J6QzY2WVFPSHE5aUY3SUZfZkRMV1dmMEluV1RfbmpTdzZmOHE4LUEwV1lmMlN0MXR6Q19WMDlCQy1ydlpmVHpDalRtdGdoX19KcVgwQTA2R0l3bzNoVWtNYW80WjdOQkJveXVlVlNmQlhYNW5DckJBNkpKaWZVc293YURJSUtvOGlnVEtwUg?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-04",
-     "time": "19:30",
-     "title": "Singapore stocks fall amid regional downturn; STI down 0.1%",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYUJyMGhUR1VnRjJwNmdUcVlFYnJjMzBoRTlqRXBzZVB3S0IwX2dMaVFTTTdWajc1TzV0S2FVTjJYMGYwaE5FWGJuQnpnLXlaZkRVZTJWSmVud3hWcXViZ3JaTzZURDQxTGw0QjdVVEtfNDZWTEtfRG9ZNTRrMUY5TmowdHl1b0NjU20wc1RzZ1VRU3NtSDd0NU5GVTBNVUJ3Y1ZYREUyTXBwdXF3?oc=5",
      "priority": false
     }
    ]
@@ -217,12 +217,12 @@
      "priority": true
     },
     {
-     "date": "2026-11-11",
-     "time": "17:00",
-     "title": "MSCI adds four Indian stocks to flagship global index in November review",
+     "date": "2026-12-11",
+     "time": "19:32",
+     "title": "Indian shares log weekly gains as lower crude offsets US rate woes",
      "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2JLY091dUN4WGdnbWpzMnNJUGxqSm1hVVNmWGs0RDZpcUFHa0dUZHBPcWxoVC1tUW1NMmo3SVY0NzZkaGY0TDN3UW1BNU1OVS1kTkJEbHl4aW1kWUxXNEVkVGVGdVR6R1dXUlFKQVNYZU9abklQVnJUUW9UdVM4NEJnZV9nM2V5R1dCZGh5QzNPb0FldlhuSVZiMmljLWRMNzAxTFd4SlJTa3dnSE9qQWppcXc?oc=5",
-     "priority": true
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenJOMEd1SU1BVjdJTzAtVWV5RUV3RFhIeFRvQnNCd3JjSmlfcXVIUjZtcm8tTzNsLWR0bnUtbmRqWXpYVzRsUTFtOC1Ia3kxZ19TR203dXZyaTlZeEZYb0ZOaHFqM0lmTnBFRGl6OEpCTlZ3c0tWQmItNGpnMVV0Tm03TEYxcVpCYWtNbi1WWTVGV25peGxzTEhMV2NUdXV3U0VDQWpMMEJpRFpIR3YtQ3FIb1FPb0lQbUF3?oc=5",
+     "priority": false
     },
     {
      "date": "2026-12-11",
