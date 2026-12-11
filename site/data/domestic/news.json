@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T10:46+09:00",
+ "updated_at": "2026-12-11T20:06+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -157,6 +157,17 @@
   "fca.org.uk"
  ],
  "items": [
+  {
+   "date": "2026-12-11",
+   "time": "15:11",
+   "title": "한투금융, 카디프생명 인수 계약…숙원 ‘생명보험업’ 진출",
+   "src": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzbXhvWFQ4UTdGV3Byekxsbm02OFRveU9qWXlvaUZ3eDlFNU91NVZNZm5LcHQ4M3NITURPOEFoNGhkLVVBQzdRTE9iYUdkV2Jnd1E?oc=5",
+   "site": "stock.mk.co.kr",
+   "firms": [
+    "한국투자증권"
+   ]
+  },
   {
    "date": "2026-12-10",
    "time": "07:57",
@@ -572,6 +583,15 @@
   {
    "date": "2026-11-02",
    "time": "17:00",
+   "title": "Korean financial firms are buying into Japan's brokerage market",
+   "src": "The Korea Times",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVdjT01aeVpjUTJ5cmFlVnlpN3JydjdLVHpQNzl4RnNaOFBSNC1DYWJpa3AzR1Y3UDJaaWd2cmZDSzQ3eEdMZElQRk01UjI2SXhBU0xRY1BGa3EyMTNzbDhGdm9QVl95TWNLWE80S0lod2VVcHZpbFhvMHU4Yk54R0k3RnBrclE5dUdmeEdSQ05VU2JhSUZtX19DM2d4ODRTSV8wVkRuZVFDc0pGeE9yWnJoaFptY21raDNyX1RNYmoyQkXSAcgBQVVfeXFMT0FSYkpqQk9taEI1QUdERFBEWExnMy1Sd19GTmhyeUw5QXF2MHJaUmc1bkI4elo3WjhCMTZ0YmNOdUZjVjFzVEY3U01Oa3ZTNjJ5MHlhTTJ3N0Vvb2lKM2ZXS05vUDRDN3E5ZUplSGVHYzdHM19ITW1URzNUX1pJSmlValdPeWE2emh1clRMVnhSLWhiYjZHX2h3VHNQeFBTMnNDR0lVRUx4Z0thZzNFQmE5SWdxb0pxVzVpTVJpaG04OGtOSFJlQ0M?oc=5",
+   "site": "www.koreatimes.co.kr",
+   "firms": []
+  },
+  {
+   "date": "2026-11-02",
+   "time": "17:00",
    "title": "미래에셋·토스, 日 시장 정조준…해외 리테일 경쟁 '후끈'",
    "src": "글로벌이코노믹",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWhCeUlxdUxuR2Z5czNLX3d2TnQxUm1WM1hNWmZEQTExRlRTNW1pOWQtaXZzbk9UaFhhLTZRTUlVWExyblIzWnV2dHE1d0dkYmpyakNHTjNZb0pDQ2NHZDJuRmxERmRIT0xfQjVsX1R2V2pldXZIc1V4SnRVaDNINHhBRGVLekg1?oc=5",
@@ -579,15 +599,6 @@
    "firms": [
     "미래에셋증권"
    ]
-  },
-  {
-   "date": "2026-11-02",
-   "time": "17:00",
-   "title": "Korean financial firms are buying into Japan's brokerage market",
-   "src": "The Korea Times",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVdjT01aeVpjUTJ5cmFlVnlpN3JydjdLVHpQNzl4RnNaOFBSNC1DYWJpa3AzR1Y3UDJaaWd2cmZDSzQ3eEdMZElQRk01UjI2SXhBU0xRY1BGa3EyMTNzbDhGdm9QVl95TWNLWE80S0lod2VVcHZpbFhvMHU4Yk54R0k3RnBrclE5dUdmeEdSQ05VU2JhSUZtX19DM2d4ODRTSV8wVkRuZVFDc0pGeE9yWnJoaFptY21raDNyX1RNYmoyQkXSAcgBQVVfeXFMT0FSYkpqQk9taEI1QUdERFBEWExnMy1Sd19GTmhyeUw5QXF2MHJaUmc1bkI4elo3WjhCMTZ0YmNOdUZjVjFzVEY3U01Oa3ZTNjJ5MHlhTTJ3N0Vvb2lKM2ZXS05vUDRDN3E5ZUplSGVHYzdHM19ITW1URzNUX1pJSmlValdPeWE2emh1clRMVnhSLWhiYjZHX2h3VHNQeFBTMnNDR0lVRUx4Z0thZzNFQmE5SWdxb0pxVzVpTVJpaG04OGtOSFJlQ0M?oc=5",
-   "site": "www.koreatimes.co.kr",
-   "firms": []
   },
   {
    "date": "2026-11-01",
@@ -666,23 +677,21 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
+   "title": "토스, 日 증권사 340억원에 인수 추진…일본 금융시장 진출",
+   "src": "아주경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HdFRtRFRNeVo0YzFWa2FwMzlvaExZVnBHakYtaVdzRHBrWHQyeTlnMTFwd3M3RkNnTTlfY3VsSTNlQnA1VDJFUVdja1g1aGhiU0ZlcGo4QnphUdIBWEFVX3lxTE5fdGo2d3drYU1YTlVvZlp3ZjE5V2VsaUZRWTNNVmNCd29UcWpGSjhBcEl2cGl0aUU4eHp6b3IydzZhNFN4bWRCVDl1SGxiUTR3NkhKbXRoVUs?oc=5",
+   "site": "www.ajunews.com",
+   "firms": []
+  },
+  {
+   "date": "2026-10-30",
+   "time": "16:00",
    "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
    "src": "비즈니스포스트",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
    "site": "www.businesspost.co.kr",
    "firms": [
     "키움증권"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
-   "title": "日 'NISA 머니무브' 정조준한 미래에셋증권, 산코證 품고 해외 12개국 깃발 꽂았다 [국경 넘는 K증권]",
-   "src": "이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBazQtTnR6V2luVFRia2cxQ1JkcUprT2dJVFhybFA0ZXNJYm5lMlVhenFXR3RSWEE0a0ZaZWRBYTRIZFdsRUpiSTU4MHQtU014c0J4MQ?oc=5",
-   "site": "www.etoday.co.kr",
-   "firms": [
-    "미래에셋증권"
    ]
   },
   {
@@ -709,11 +718,13 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
-   "title": "토스, 日 증권사 340억원에 인수 추진…일본 금융시장 진출",
-   "src": "아주경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HdFRtRFRNeVo0YzFWa2FwMzlvaExZVnBHakYtaVdzRHBrWHQyeTlnMTFwd3M3RkNnTTlfY3VsSTNlQnA1VDJFUVdja1g1aGhiU0ZlcGo4QnphUdIBWEFVX3lxTE5fdGo2d3drYU1YTlVvZlp3ZjE5V2VsaUZRWTNNVmNCd29UcWpGSjhBcEl2cGl0aUU4eHp6b3IydzZhNFN4bWRCVDl1SGxiUTR3NkhKbXRoVUs?oc=5",
-   "site": "www.ajunews.com",
-   "firms": []
+   "title": "日 'NISA 머니무브' 정조준한 미래에셋증권, 산코證 품고 해외 12개국 깃발 꽂았다 [국경 넘는 K증권]",
+   "src": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBazQtTnR6V2luVFRia2cxQ1JkcUprT2dJVFhybFA0ZXNJYm5lMlVhenFXR3RSWEE0a0ZaZWRBYTRIZFdsRUpiSTU4MHQtU014c0J4MQ?oc=5",
+   "site": "www.etoday.co.kr",
+   "firms": [
+    "미래에셋증권"
+   ]
   },
   {
    "date": "2026-10-30",
@@ -789,17 +800,6 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ROTZZbkpJUmdNQTFDNVYwaG5kWjVxakVJN3dUNEdmWEhBT3lrSExIWl9EVWlyQi1PQUpnbFhBQ1FKQ2trYmlvN0xWd3RBc05paGc?oc=5",
    "site": "stock.mk.co.kr",
    "firms": []
-  },
-  {
-   "date": "2026-10-29",
-   "time": "16:58",
-   "title": "미래에셋증권, 日 산코증권 인수…글로벌 사업 확장 노린다",
-   "src": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93SjZFeDdlUFhyaFJPd2stajVYV29YVFUwUExpRXV4ai1NLVVjWDdFd1k0Tm84aWV3SlN1NHFPMmtLb3hjVXN1cTRYdjBXaWxzcklNZkdUMUh2Y2FBRHRoUzVpbmlPcHE30gFuQVVfeXFMT0VPdHhFNkhnRXBUa1FwRThrVW1VSy16MXVReTJwYTFuQVFGYURaekgwUm5kZFRqclFzU2Jrb25hOWVtZnA0clAxTW9jdVNpYkdjbVhIN1ZjUlJVREt3TV9BR1JpNWlMMFVBSVgwYmc?oc=5",
-   "site": "www.mt.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
   }
  ],
  "errors": []

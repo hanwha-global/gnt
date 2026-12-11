@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T10:46+09:00",
+ "updated_at": "2026-12-11T20:06+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -23,10 +23,10 @@
     },
     {
      "date": "2026-12-11",
-     "time": "00:17",
-     "title": "'미 금리 인상' 한국과 격차 더 벌어져…코스피 '외국인 이탈' 우려",
-     "src": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wTkFLbFp5NGtCOXIxSl9XNVhLcUJPQUZXWUpaOUJKZ3Z2RGhOSThaWXBac0V5eGotV096MHVHM0l3Q3V0N1FkVlhSNkdPRWZzeTBmZXVUQTZ6ajRxMUZ3?oc=5",
+     "time": "16:48",
+     "title": "외국인 팔자에 코스피 ’뚝’…5,060선 마감",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0b2JPUDdQN3NhV1dQelZiV0FXTFMyZ2RpTEUxUVlrd2VuTC1yT054RXdoLXAzaG9LdG5lakwtUlNER0dZMEp5TmtfeFBjek85LW0xQUNJYWlEYi0zUEJfWTIzLXotYU0?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-11",
+     "time": "18:46",
+     "title": "코스피 운명쥔 매운맛 美 FOMC…그래도 시장은 \"금리인상 두 번이면 끝\"[주末머니]",
+     "src": "아시아경제",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmUjltNGhyNjFxMlR3MEE5bUdEX3ZiSFI2ZkVfR0hwUFA1REZFNXM3cUZrX3BnX2Mzb3NZSEdkdGZrcXFHYzA1Q1VqZVFpRmY4UWEzTGIzbXRlTldjOHlpNw?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-11",
      "time": "09:27",
@@ -49,14 +57,6 @@
      "src": "머니투데이",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hTlFoVWh4c1kyeDR6Nk5tMDFsaXpMa05SZE9qcEExZUNIdkYtNG9lcUcwclBpTFFtUGt3Qm1SSFBYSEdheURQamVzUE02cHFyMHdidVdlWTBTNVJfVWJkbEUyV1hVYUdQ0gFuQVVfeXFMTWdremRsNzFVcWVudTNPeGxORkxiYUgyLUMySm9DczZ0LW5GanNOcDY2d3phOVRjaG1FSnNXNlZGM1kzcjl0QUQ3QjNSWVVpck40YXRvVzlTMTJEN012Y0h6d05WZE1QbnFEdTFvakE?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-11",
-     "time": "02:37",
-     "title": "美 연준, 내년 최소 두 차례 금리 인상 예고…\"동결 가능성도\"-LS",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9raGNqTWpDVmhMc3FSQlhxOGdZT0hldUhLd2lCejd3eDYxb3hIamdYMmpNWHkycHRSVDJuMzVHUDNRalVaVENrMGRKNG4xTDBsRHh1bmJ6M2d6bGpwdkM2OWxJWEpIckpF0gFuQVVfeXFMTjRrZlRMQlhBMWE1a01QanptemFyZWdqa2Z5N3poNzZabVNIQWNMSlg2a3pGZ1dXLWJPUGdzWWx3aWdjSE9EV3ZaemZ0Sk00bDRqZGozVDE0VXk5S3htRkYxY0UyQk1LS3Jrckg1cFE?oc=5",
-     "priority": false
     }
    ]
   },
@@ -67,7 +67,7 @@
      "date": "2026-12-10",
      "time": "16:48",
      "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
      "priority": true
     },
@@ -123,9 +123,17 @@
    "items": [
     {
      "date": "2026-12-11",
+     "time": "12:38",
+     "title": "BOJ Releases Wage Survey Results That Support Further Rate Hikes",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3NYLXhuNzc0Q2hMcXVCb1lvaHlqSjAwMnlNeF9aZElfZDd3a2dITmh6VTAyN0ZlU0JXaVdubzN4clBVWVJSQkk2TkVWcHVWWmVtM01hX05iR0NhOGV3bXROMlZBc0QxWEo2Uk1UVEFDR1lGSzl5b2RxUUUwTnlaLU9MWm04NmJKcHdXbG9aUE8wTjJ0NDFCVFBvczlZSDlVSHpkYkg0THZCb2RueGlObDR2TGRKZw?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-11",
      "time": "06:00",
      "title": "BOJ Watchers Expect Rate Hikes in Both December and March",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2VtZmxKNW1VNjVNM1lEaENhb3BxUi02TVFIZ0JHaFZ6RVBxdzRTN3d6WkxhdUxKdjFXVm9xaFNkdVdaR0paMXZMb1pUaWRvTVV1TkFaczMwdExxWE9HT0lsa0F2N0ZvbjQyNUVXSno5OVF0RWI4akZOb21iTGltdkhYOWpFQVQzZDl0b2FyVF9YaXNJVHdTZFIya0hUMUVVUk50QzRSZFcwYTNK?oc=5",
      "priority": false
     },
@@ -133,14 +141,6 @@
      "date": "2026-12-10",
      "time": "16:34",
      "title": "Japan Stocks Lack Direction After Fed Rate Hike: Nikkei Misses 60,000",
-     "src": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOeWh3NTFVeVk3aVJGcVZCVHRQQnI1YUxmd3Fsa0hJVkRzNXVCMkpvX3h1VzBia0FvazR5d3VzRXA4ZE5RY3hmT19hWi1CSUt5WGhnNF84bGw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-10",
-     "time": "16:34",
-     "title": "U.S. Rate Hike Leaves Japan Stocks Searching for Direction as Nikkei Misses 60,000",
      "src": "파이낸셜뉴스",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOeWh3NTFVeVk3aVJGcVZCVHRQQnI1YUxmd3Fsa0hJVkRzNXVCMkpvX3h1VzBia0FvazR5d3VzRXA4ZE5RY3hmT19hWi1CSUt5WGhnNF84bGw?oc=5",
      "priority": false
@@ -152,26 +152,26 @@
    "items": [
     {
      "date": "2026-12-11",
+     "time": "14:50",
+     "title": "China stocks fall as AI financing concerns trigger fresh Asia selloff",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT3EtOVptSm1MZlNiUFdIYmdzSEdzTEZXUGE3dHRBaG5VdnFQanlfZzJjbk1lcFkwLUZOeWdCYWJEVDh3R0VhUXp0VHdxSE5HWlVtMnR6WGRZRnhoUVQwODlzWUlNTFp5OHZVR2E3M3JQUVdwNlFwMlJYbWVteERuT1N0bjkzZFdZa21LSmZEcUZ3OTZtenoxUFUxdFJxaGs4dTc0TXBLTVhUanVIMksxaVB2NXIzWTRIOGR0Y093QXVXSUk1QzJyS1A1azZSQnVUUmpWYWJmTFZRa0pveWJz0gHkAUFVX3lxTFA0TC14MmNPa1lOcUI5cy1pZ0pGVkhaR0ZZQThoZXA2UTh0M0t2cnJqWUZNNVFYY3NFYzgwSTJUS0t5cHRqaFdpWXRDekhQZGJvd2tPUFl1bGZ5WUZNdENuVnpqUkhPMzNpX2lzWTRwcG1yZUV0SkVOZDJJNnlqeUJLMUk4eEpHbTRjaWZVVkhFN1Z3c0ZlUVpsdE9SSmVDX0RKT2x4ZWt2M2dUY2pxVTAwNmZzaUFmNEp4UGwtQi0wcFBKZWs2TS1sOWUxRHgxNEFLUFo0Yk1HMkZpU3FiOUxTTkZKdQ?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-11",
+     "time": "11:09",
+     "title": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
+     "src": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZDczMlhxTGo0bUxpa2c1SkpmNzRSUjJSUFZpQVZKSjVwSVlWU25TbjFFcVhHNlJjTjJWcTUwbWRNb0tkS3l1a01SS2t0Y0E5bUllalRJSExEVDFha2VEa19jZlQwdEZibFpTWkZVVmg3elNqQzg5VTlRb3J1MjBpT2Q5VUh5M0xOYjJrLTZnYVNsU3hncm1VTGYtMGhKSnBwNXBoLUU1dHB0dmdybzdGZU9UUDhHc1RWalU4dEhfRk13dl9YOFNhTFcySWNnZEhkUnfSAdIBQVVfeXFMTUVVV1U0ZlRuLW5HY2pvMnJYczVWeWpacWFpQjZNbDlhMTVzX1RkU2Z6d1UwNWZtd1NoUENBOWhoRWVkQ3Q0Y2FDZmRCTFJjalZTcktzVlBnbHJHdzZsUGJ2YmF0NGkxbHd4cDZwMVBHbXhxblRIdFJ2dnR1Yk1uMXJxeGlncFRENXZ0RGhDcDZ5Z3ZWWkFyWVdOWVctSG9WNGJuMGtHRFVIaE5zTncxWUpkQjNsYjBaU3ZINlZ3NGNVRUhVdWQwTVJrVTc0WjQtZHpB?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-11",
      "time": "08:00",
      "title": "China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit",
      "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFJUV2dEM0pHcHUwUl96Y0NsSmZMRXZsTmpqZjY1ZEFzLUVHNW9WSkhhd0E2WGhnYkxmZTZ3Mk9GR0ttYWFPYmRMakl1TVA0bHNXRVJoeXNTZlVESXFjZnFLRzJoN1Q4cW5GckNMZ3lUWjlGQUFhWFZucXBoR3RDUnRKMlR3LWhrQmZSaFZvTVZhX0xETldzNmZYYXlJNXJrVDNDQlFTSnFiSW14aElCVQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-09",
-     "time": "17:28",
-     "title": "China’s Producer Inflation Cools for First Time in Four Months",
-     "src": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-09",
-     "time": "15:19",
-     "title": "Tech over stimulus: why China may delay pro-business pivot until after congress",
-     "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR3hhdlZUTkZSRHBDVkFTV0hSM2RZVWh4dWhyUnZIaU8xRGFKVThMTkdLY3BrZzlFUGdqTnVOM2xLclE4ei1jS3VxVC05RGF0SW9vZ2t4YXd4V25kNDBjbFI0SU54Z0t3RWZTT1FCS21XanpkMzNvQmV2czJld3dlOTNjMEFuZFBVR28wLVlBR19TbXJfb3lDd0NVMjcwUEdIR0JkQlVGNFh0RzYxQWJodDNYMDI1aTA2a05OTGRtaVVtUDB3NC1IR2J6Y0lTZ2FGX2pjQXlHMFbSAdgBQVVfeXFMTUsxTGdSaGh6S0FKM01BTnByYkxEM0I3RVllc29rNjRfMzhjRDQ1cGlOMVNQTmxFZnV5MXFNdzNPTGpmdTVpUWRQcHZ6TjFqSWhfSWF3RmpiVC1rZzhYSEJoVDNkcG1xV3BiWTkzMlBqd1R3VmNQRGdQOUVqNXpvbGE3a2NmNWp0c05VeTdXV0JQUXlNZ0Jsa2tSaVFZUV9xQ0tyckhVZVptS1ZCc0tDUWVjUmpPcEJpc0ctdU1OdVlfQmdVMlNxbW9wRzlPNW5LdUdFcmVwWFFa?oc=5",
      "priority": false
     }
    ]
@@ -188,19 +188,19 @@
      "priority": false
     },
     {
+     "date": "2026-12-07",
+     "time": "19:17",
+     "title": "Singapore stocks fall further as banks close lower; STI down 1.3%",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR0hEczMxRDF6aVZ4WVNrM042ZHFEbFZfaTZOTXpZV0RhV0J6QzY2WVFPSHE5aUY3SUZfZkRMV1dmMEluV1RfbmpTdzZmOHE4LUEwV1lmMlN0MXR6Q19WMDlCQy1ydlpmVHpDalRtdGdoX19KcVgwQTA2R0l3bzNoVWtNYW80WjdOQkJveXVlVlNmQlhYNW5DckJBNkpKaWZVc293YURJSUtvOGlnVEtwUg?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-04",
      "time": "19:30",
      "title": "Singapore stocks fall amid regional downturn; STI down 0.1%",
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYUJyMGhUR1VnRjJwNmdUcVlFYnJjMzBoRTlqRXBzZVB3S0IwX2dMaVFTTTdWajc1TzV0S2FVTjJYMGYwaE5FWGJuQnpnLXlaZkRVZTJWSmVud3hWcXViZ3JaTzZURDQxTGw0QjdVVEtfNDZWTEtfRG9ZNTRrMUY5TmowdHl1b0NjU20wc1RzZ1VRU3NtSDd0NU5GVTBNVUJ3Y1ZYREUyTXBwdXF3?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-04",
-     "time": "12:27",
-     "title": "As Nvidia slips, US and Singapore chip stocks make a comeback",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVDNIajhsaWNmdTF4dWxpemVTZU9fTThZcERrRzd3T2NXWm9yREpSZTVpN3J6RUpTT1FhX05OLXN1czBERzlFeGpJcTF6bGJZTkludXBpQXFYdWVaNmRjeE4wYmc0blZuMzUtdHVsbUsxVTNJOFpWRjRmY3ZwWHV6N0tBaXJTQmRZQ3phNTMyMlRsRjY3OWRGNy1MVUdJaUVuUmtmNzEtbnJfdw?oc=5",
      "priority": false
     }
    ]
@@ -225,11 +225,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-10",
-     "time": "15:38",
-     "title": "India's BSE suspends trading in shares of cash-strapped SpiceJet",
+     "date": "2026-12-11",
+     "time": "13:41",
+     "title": "Indian shares muted as lower crude offsets US rate woes; AI unwind drags Asia",
      "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUJxZ0FDemI2emF6Q1pCRVRyMGFnbUFvODdTcDZOQVZWZkZ6Zks3aVJzeTVTUjAxNTJKeFhvQ1VHNTBjR3Myb1lOczlsaW9oVUpYRlZOdnZTZmM0Z20tR2VFVmVPeWYtanZGc216cDNZVmN4ZFZEd3VLWW5DUGJnYjdycEJ4alctQnFqUzRFeGpod1l0aFpIaGw1MUo5U2habmpiU1FINVU?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenJOMEd1SU1BVjdJTzAtVWV5RUV3RFhIeFRvQnNCd3JjSmlfcXVIUjZtcm8tTzNsLWR0bnUtbmRqWXpYVzRsUTFtOC1Ia3kxZ19TR203dXZyaTlZeEZYb0ZOaHFqM0lmTnBFRGl6OEpCTlZ3c0tWQmItNGpnMVV0Tm03TEYxcVpCYWtNbi1WWTVGV25peGxzTEhMV2NUdXV3U0VDQWpMMEJpRFpIR3YtQ3FIb1FPb0lQbUF3?oc=5",
      "priority": false
     }
    ]
@@ -241,7 +241,7 @@
      "date": "2026-12-10",
      "time": "16:48",
      "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
      "priority": true
     },

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T18:53+09:00",
+ "updated_at": "2026-12-11T20:04+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -543,9 +543,9 @@
     "src": "kontan.co.id",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1dwbUZDMno1WVlOSzBfRUtWakFwejdMRGZHaWZyUmEtSEJsZENGY29RZUZwVU9xV0U2ZE9Vc2FFT09kYWVETVlHc0h6cjlMWDlKdExYWUhtRWFqWUFWNHl0c1lzd3pyd0NDeWJ6QURrY3NPc2lBRlF1amo4eGtCMjBWVUpFR1ZjdHo4OV96b1V0MWJ1cmZWZndESjF2bDRvYWdNRHExU0hLaEJRT29uaGw0VTRmcXZN0gGyAUFVX3lxTFB6V0RXSnVLcGNJTl8xWlV2WTdXNG10akZ3N3VSUkRvS2VGaEZad1A3WE5kcExnbERyOXZrUTdUSmRMUTB1ck1lVmlKVG1GeXQ0OG5OV2tLVjVKbDdiTXRjRTRvNG5UWExRMDF1aHBLWDB5NDNXWHk1T0ZZeDg1ZjdtX3YwODI1aEtiMG9Ua1FsVHhCeFpPZ1hNOEJub1ZRWlJQMXJ2RkZaNkhvSjBHZUZVSWc?oc=5",
     "site": "keuangan.kontan.co.id",
-    "title_ko": "BSI 이익은 2026년 3분기까지 IDR 6조 1300억에 달합니다. 키움증권에 따르면 다음과 같습니다.",
     "foreign": true,
-    "lang": "id"
+    "lang": "id",
+    "title_ko": "BSI 이익은 2026년 3분기까지 IDR 6조 1300억에 달합니다. 키움증권에 따르면 다음과 같습니다."
    },
    {
     "date": "2026-09-08",
