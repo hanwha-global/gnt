@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:06:58+00:00",
+ "updated": "2026-12-11T11:21:17+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,12 +66,30 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-10",
+   "auto_checked": "2026-12-11",
    "items": [
+    {
+     "date": "2026-12-11",
+     "title": "\"금융위원회는 심도있는 논의와 검토를 거쳐 이용자 보호 및 디지털자산업 신뢰 제고를 위한 「디지털자산법」 입법 추진 방안을 마련하였습니다\" - 12.10일, 조선일보 기사에 대한 설명",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TQlBVckM0WDkxdUhyMl80TEtqQ2xmN1Z6YXc3Ujk1WUVBVnREbFZEenRRaFlWUlRoUXNPMEpUd1lmYy1GTGxiZnVGQUNVNi1xOHp0RndNZUxoMnpvRTNuNnh5eHpDWXFuMjVSdFk2VQ?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-08",
      "title": "“금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털자산업",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IM1gzVTgyb2JhcmxmdU92Q283SlBUODI3MnlYU1EwWWQtbDNRc2VuNm5Rbnh0eGVlQ0oyWklaZzNIVU5PYTdrUWFuRmQ5Y2x2TXFfa2ViRVQ3LWQ2YmhURGNZYzYzbHM?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "title": "\"금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털자산업의 혁신과 이용자 보호에 관한 법률안」 입법 추진 방안을 마련하였습니다\"",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BUlIzNUxvQ2JnOTBtOTB1clFObXYza0RTLXp1ckpGR25XN0VsMjJ4T3dsVnJqNzlndVpmX0RtY2s3MnotLVhCLVVWNGF6NkFQVkJ4cm9aYTVuUHJYY3A5emFiYXB6MVl2?oc=5",
      "src": "대한민국 정책브리핑",
      "topics": [
       "general"
@@ -481,7 +499,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-10",
+   "auto_checked": "2026-12-11",
    "items": [
     {
      "date": "2026-12-08",
@@ -503,6 +521,15 @@
     },
     {
      "date": "2026-12-08",
+     "title": "Remarks at the Blockchain Association Policy Summit",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2VnazhmNUdBd19Fc2pLRFFTUW5WLVQ3Q2M4eXo3UFM2SkNmdzdpZEtIbFJtV2FOTjRxSThNT0JEajRVTjI5ZXk1OGpuSGZoNTZqOV9FWG1zaVBHUUFKcHhxcWFXYTZaVXR5c240ejE5UFhaZ2Vsd0ZQZURTSVhYUHdWLUR4c3hLYWpWUlkyajJqMldaZHRnTQ?oc=5",
+     "src": "SEC.gov",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-08",
      "title": "Fact Sheet - Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SeFhOUkNsWGhPR2NJWHMwOG5OTnhkOWRYNEY1MUVLNDVzbi0yUmxqbXR4alB0VFhISms2WEl5b0hycEZBSXdIMzhLSGxRanhUV3dnR0J1RFRnVnJSUV9j?oc=5",
      "src": "SEC.gov",
@@ -519,15 +546,6 @@
      "topics": [
       "sto",
       "broker"
-     ]
-    },
-    {
-     "date": "2026-12-08",
-     "title": "Remarks at the Blockchain Association Policy Summit",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2VnazhmNUdBd19Fc2pLRFFTUW5WLVQ3Q2M4eXo3UFM2SkNmdzdpZEtIbFJtV2FOTjRxSThNT0JEajRVTjI5ZXk1OGpuSGZoNTZqOV9FWG1zaVBHUUFKcHhxcWFXYTZaVXR5c240ejE5UFhaZ2Vsd0ZQZURTSVhYUHdWLUR4c3hLYWpWUlkyajJqMldaZHRnTQ?oc=5",
-     "src": "SEC.gov",
-     "topics": [
-      "general"
      ]
     },
     {
@@ -633,15 +651,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-10",
+   "auto_checked": "2026-12-11",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-10",
+   "auto_checked": "2026-12-11",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-10",
+   "auto_checked": "2026-12-11",
    "items": [
     {
      "date": "2026-12-01",
@@ -700,7 +718,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-10",
+   "auto_checked": "2026-12-11",
    "items": [
     {
      "date": "2026-11-12",
@@ -714,7 +732,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-10",
+   "auto_checked": "2026-12-11",
    "items": [
     {
      "date": "2026-12-09",
@@ -746,7 +764,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-10",
+   "auto_checked": "2026-12-11",
    "items": [
     {
      "date": "2026-12-09",
@@ -958,7 +976,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-10",
+   "auto_checked": "2026-12-11",
    "items": [
     {
      "date": "2026-12-10",
@@ -967,6 +985,15 @@
      "src": "Financial Conduct Authority | FCA",
      "topics": [
       "general"
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "title": "Economic Secretary to the Treasury speech at UK Policy Series: The Roadmap to Tokenised Markets",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdXhub0xPRV9OZmJNN3FvQjdZbF9BbDZkMWtyekRnTEstMUFiWDctWXFCUmlZZzk2c2tPV19qUm9sY2s1SGE2T3A3Q1J2WGFzV19RRGgwaTVoa0NEY29NS0w0ZkQzYThYT0p2QUtFd3MxNjhueVJZNXp1bWsxMkpXcFlLcmNJT3EwdHlDV2Fqc0RIaDZFZzhjSzA5X0JabGotUXhmZkF6ZXRQcU1xay1BT1RILUFqWmNOZEM1UGpDM0hlaXpnYlVSUDJHME9QQQ?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "sto"
      ]
     },
     {
@@ -1215,7 +1242,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-10",
+   "auto_checked": "2026-12-11",
    "items": [
     {
      "date": "2026-12-02",
