@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:21:17+00:00",
+ "updated": "2026-12-12T11:40:16+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-11",
+   "auto_checked": "2026-12-12",
    "items": [
     {
      "date": "2026-12-11",
@@ -88,8 +88,8 @@
     },
     {
      "date": "2026-12-08",
-     "title": "\"금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털자산업의 혁신과 이용자 보호에 관한 법률안」 입법 추진 방안을 마련하였습니다\"",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BUlIzNUxvQ2JnOTBtOTB1clFObXYza0RTLXp1ckpGR25XN0VsMjJ4T3dsVnJqNzlndVpmX0RtY2s3MnotLVhCLVVWNGF6NkFQVkJ4cm9aYTVuUHJYY3A5emFiYXB6MVl2?oc=5",
+     "title": "블록체인은 코인만을 위한 기술일까?",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qYzZZeUpMSHoyZjMtWnJtQ1haQ3M4dVdfSGgtX1V3RDY4dElJeU1ZT2ZIcWFEeHduNDJLZkpNR2tMcFhBX21tbEMwbHBuaUx5bUg5WTlTMGNtcWw0MkxYTVluSzExR3BjVkE?oc=5",
      "src": "대한민국 정책브리핑",
      "topics": [
       "general"
@@ -97,9 +97,9 @@
     },
     {
      "date": "2026-12-08",
-     "title": "블록체인은 코인만을 위한 기술일까?",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qYzZZeUpMSHoyZjMtWnJtQ1haQ3M4dVdfSGgtX1V3RDY4dElJeU1ZT2ZIcWFEeHduNDJLZkpNR2tMcFhBX21tbEMwbHBuaUx5bUg5WTlTMGNtcWw0MkxYTVluSzExR3BjVkE?oc=5",
-     "src": "정책브리핑",
+     "title": "\"금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털자산업의 혁신과 이용자 보호에 관한 법률안」 입법 추진 방안을 마련하였습니다\"",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BUlIzNUxvQ2JnOTBtOTB1clFObXYza0RTLXp1ckpGR25XN0VsMjJ4T3dsVnJqNzlndVpmX0RtY2s3MnotLVhCLVVWNGF6NkFQVkJ4cm9aYTVuUHJYY3A5emFiYXB6MVl2?oc=5",
+     "src": "대한민국 정책브리핑",
      "topics": [
       "general"
      ]
@@ -499,8 +499,17 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-11",
+   "auto_checked": "2026-12-12",
    "items": [
+    {
+     "date": "2026-12-10",
+     "title": "Final Rulemaking to Establish GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQlc4a1dveTVjTlFwN3BTNVBad1h2ZWVaTF9CS0RCLUk3U1dBUk4zRTNja241d1pRYXQ2ckYzX3phWmpWSTI0Y1dnaFdnWS1FdkRPb285Z3NoYmlBWUVBTHY3ZmdQNzV5NWg3b1FtTWpxOG03ZGpKOU9vWUUtcUYxTnZMakNRQ2piYk1nankzS0JNRlpmMUdLUHZBelM5akp0dHh4dlhLV0NBSUVyVVZEZzBfYkVRZw?oc=5",
+     "src": "Federal Deposit Insurance Corporation (FDIC) (.gov)",
+     "topics": [
+      "stable"
+     ]
+    },
     {
      "date": "2026-12-08",
      "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
@@ -651,15 +660,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-11",
+   "auto_checked": "2026-12-12",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-11",
+   "auto_checked": "2026-12-12",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-11",
+   "auto_checked": "2026-12-12",
    "items": [
     {
      "date": "2026-12-01",
@@ -718,7 +727,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-11",
+   "auto_checked": "2026-12-12",
    "items": [
     {
      "date": "2026-11-12",
@@ -732,8 +741,26 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-11",
+   "auto_checked": "2026-12-12",
    "items": [
+    {
+     "date": "2026-12-11",
+     "title": "CBUAE and UAE Cyber Security Council Strengthen Financial Sector Readiness for Post-Quantum Cryptography",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTEwM2QzeHVPMHpNTWowVUhyUGdhb0tDN24zdUVLSmp2ZW5WM202ejFFNTkzaTJEcDlqcHZhbmpOZmVObnVWbC1idUFSRzFoRlJnSHEwclVCLXhxeEc2OUJ3bldnWGdxVUpfSmtxM0kxT0Rvc05Xem1XY2ZnV3FTaFd2WDhOVHJrLUJqZ2Q0c1owSUpKXy1yM3ZsY1gzVUExaTNpRGZMbVQ4NEdINGk4dnFWZEFPeXJmcU1rQVFoUW9iems0R0lobTRn?oc=5",
+     "src": "مصرف الإمارات العربية المتحدة المركزي",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "title": "5th Edition of Global Financial Regulators Summit Convenes Over 60 Representatives to Discuss Tokenization and Related Cross-Border Regulations",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZllWM1lVbGVyYU5DWGFaRnREVG9rSnRHLWt4a0wwOWNhZlhVZVl1TDY2ZEhCRXR3WW5HNGZySTBCVmhzS1ZJMnl4NkRTTlFnZEV5UlAtZUQ1elBrRUtkMFpFWlE5djRhODhLYjlGckFYcXdNYllFaVRTamhtdzRUZnVmOXZZcTVmbnlBWjZ3UExTcE43YWJLLVJOZUpjU1gyQVg4VDRlZzdTWGJwdHFKNzgxcktYaEh0bmFYWGdzbDZLWk55ZkpPMGEtWkNCWFpnRENVeHJ0MDM5ckdVQnpiRzdDelh5NFZ3aUdnczRsZ0dEZWdQVUpKZnRRLWFrMEZDeW1yNzI1cFVhem5yaFpYSmxB?oc=5",
+     "src": "ADGM",
+     "topics": [
+      "sto"
+     ]
+    },
     {
      "date": "2026-12-09",
      "title": "ADGM’s FSRA Advances Digital Asset Framework Through Key 2026 Regulatory Reforms",
@@ -764,12 +791,21 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-11",
+   "auto_checked": "2026-12-12",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "Making stablecoins stable(r): can regulation help? - Tirupam Goel, Ulf Lewrick and Isha Agarwal",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYlhIcnpiMUNxeF9sNHJlTFlwQkFzUkZPZzVkcXFkNTg3NVNKeV8wc2FqUWJPZm1iWnI0c3hCTEFjaFhxSDQwRkRZTnZQelJPT0t2am5WcW81LXE2XzNsbVppd1lCU3p2OEVpT0x6eGNFQTJERHdRNzJ4cXRLNEdQSkxXbk5IdS1jNFJseXdTVUlkdDdHdzN3Nk1LbmozdTh6Y0dJU1hrTWhsRXFEbEVVdzNVTmZ2WW9DbFpsSnRnZGRfYUM4MVVUUVRRcHJDd1EwY2xoQkJEc3NiZW16TVE?oc=5",
+     "src": "European Banking Authority",
+     "topics": [
+      "stable"
+     ]
+    },
     {
      "date": "2026-12-09",
      "title": "Commission publishes summaries of consultation feedback on crypto-asset rules",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVUxRUDZPbjdOM2FiVmJQNGxkaTBxRjJlcTJMQjRMcjNjaFhOT1dMY1J6c0xCVVRkQjJFS19iajZsV3FLaDV5QS1RemRtQ0VNSlVkSkR0VUVGOGdMdElrUzRyenliR3dUbEgzZzkzT0xsWHVOYUE5WVJPTlFRUjduRndWZWJEMVZ5TUU4WVFEam12WUNlaHUtRGhnU0ZXd1BXQlJYdXBkNTdhdTJrWE02eHpoUlJLUmZYT0Jj?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3FWSHU5YkxYbkxPU3pmSFRwQzlLU2s4SEpoai1SR01sanBuZGZhWjl1RDdTanlRWWZjZHVNdlNxSTVYcUstbjdJZDZBMVZRUmdVaU9zWDBFdGJTbHpzTkI0bTlGbG9pLVR0NzR6OXdJQ2FVS3ZzQm40bzdDcTJzVGVVd24yRTBsdWZJc0dNa3gzMDhuOENHWXJMdW93NmVMZkhkd1NETGRjMDJuanUzZFFmNVFtcXVpX0xN?oc=5",
      "src": "finance.ec.europa.eu",
      "topics": [
       "general"
@@ -813,8 +849,8 @@
     },
     {
      "date": "2026-12-01",
-     "title": "REPORT ON STABLECOIN MARKET DEVELOPMENTS",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRUtnX29PaVdZU1JVQjk4YTNtZnJqQkVrZWNIZ3NMWTBqREgxY21hRUxsWnluSUM3QTI4d05sVUkycG1GcjB0NzRuYmRaeElyM2JXdmZZX3RDWlh3UzVpcFByMjdyUHZtbjBFcmwwdUR6S1htdXVBZGVLTWtOb1ZHWFZqSkhYSmZVelJJcEFOSkNNQ1VSLXViU3lUU09raWxHSWtSd2dtcW1VMkM5eWozalhzSnJKRUJ6aEdrbDRLbzRZY1VZMXdfaTZ3ZGRLVjFfNHNWT3BaRi1QQ1U?oc=5",
+     "title": "The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSWZDQVU2UzlwLUU5TUpURGhmV2w3emUzWjhLa20xQ2cxTVV1T3M3UG5GR3QtQkc4ZjkyY19ZeVlqMWZueVNKZnh4aVVfRlNhbnNHYWNqNnNKc0ZkSjFXT2hKX1NiWkVOeHBIUjhpY2tYbU1rQ3QzdTR1Nm9SWldTcmNjdFl2LVUwT2xZSmVmRWVkUTNuZ2xRbUExVnJ0MG5ka05kWkdrS3lsSHJjVTNlZmZ3dVlEQmFsaDh0dDRrdFdkbHZ5NWRqLS1FbnlUN0x4OGVHblhWbnZJR3k5Yk1zeTRHVXZsNENrT1JEOVVCZTY5TkEyTG5V?oc=5",
      "src": "European Banking Authority",
      "topics": [
       "stable"
@@ -822,8 +858,8 @@
     },
     {
      "date": "2026-12-01",
-     "title": "The EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSWZDQVU2UzlwLUU5TUpURGhmV2w3emUzWjhLa20xQ2cxTVV1T3M3UG5GR3QtQkc4ZjkyY19ZeVlqMWZueVNKZnh4aVVfRlNhbnNHYWNqNnNKc0ZkSjFXT2hKX1NiWkVOeHBIUjhpY2tYbU1rQ3QzdTR1Nm9SWldTcmNjdFl2LVUwT2xZSmVmRWVkUTNuZ2xRbUExVnJ0MG5ka05kWkdrS3lsSHJjVTNlZmZ3dVlEQmFsaDh0dDRrdFdkbHZ5NWRqLS1FbnlUN0x4OGVHblhWbnZJR3k5Yk1zeTRHVXZsNENrT1JEOVVCZTY5TkEyTG5V?oc=5",
+     "title": "REPORT ON STABLECOIN MARKET DEVELOPMENTS",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRUtnX29PaVdZU1JVQjk4YTNtZnJqQkVrZWNIZ3NMWTBqREgxY21hRUxsWnluSUM3QTI4d05sVUkycG1GcjB0NzRuYmRaeElyM2JXdmZZX3RDWlh3UzVpcFByMjdyUHZtbjBFcmwwdUR6S1htdXVBZGVLTWtOb1ZHWFZqSkhYSmZVelJJcEFOSkNNQ1VSLXViU3lUU09raWxHSWtSd2dtcW1VMkM5eWozalhzSnJKRUJ6aEdrbDRLbzRZY1VZMXdfaTZ3ZGRLVjFfNHNWT3BaRi1QQ1U?oc=5",
      "src": "European Banking Authority",
      "topics": [
       "stable"
@@ -976,7 +1012,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-11",
+   "auto_checked": "2026-12-12",
    "items": [
     {
      "date": "2026-12-10",
@@ -1242,7 +1278,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-11",
+   "auto_checked": "2026-12-12",
    "items": [
     {
      "date": "2026-12-02",
