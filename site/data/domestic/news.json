@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T10:44+09:00",
+ "updated_at": "2026-12-12T20:25+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -204,11 +204,11 @@
   },
   {
    "date": "2026-12-04",
-   "time": "15:42",
+   "time": "17:00",
    "title": "NH證, 인도 ‘초이스 증권’ 지분 32.2% 확보",
-   "src": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oVmc5NHdudjVtZkhnbUpvRmt2MHkxSUNoZUkxM2N2TS1GRkNPWGJDeWxVand5MWhObF85UXdXcUlHOXE2aTVTQXlxU3BvcURQb1E?oc=5",
-   "site": "stock.mk.co.kr",
+   "src": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjb1p3VE0xV0xaTElyd2JhZWo0cW9Ja3JybTlVeGlDalh5aF9tUUVub3Y2VUZkZ0t5aWo1am1hNlRQYU5WNGNpYXl5N2wxR3E1ZGc?oc=5",
+   "site": "www.mk.co.kr",
    "firms": [
     "NH투자증권"
    ]
@@ -686,23 +686,23 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
-   "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
-   "src": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
-   "site": "www.businesspost.co.kr",
-   "firms": [
-    "키움증권"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
    "title": "日 'NISA 머니무브' 정조준한 미래에셋증권, 산코證 품고 해외 12개국 깃발 꽂았다 [국경 넘는 K증권]",
    "src": "이투데이",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBazQtTnR6V2luVFRia2cxQ1JkcUprT2dJVFhybFA0ZXNJYm5lMlVhenFXR3RSWEE0a0ZaZWRBYTRIZFdsRUpiSTU4MHQtU014c0J4MQ?oc=5",
    "site": "www.etoday.co.kr",
    "firms": [
     "미래에셋증권"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "time": "16:00",
+   "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
+   "src": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
+   "site": "www.businesspost.co.kr",
+   "firms": [
+    "키움증권"
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T20:04+09:00",
+ "updated_at": "2026-12-12T20:23+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -46,9 +46,9 @@
     "src": "Thời báo Tài chính Việt Nam",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDczWl9KdldYaHl1WjZ1MElTTjFVbm1xVVZud01fX0RSeF9LLUtGXzZlUDFVMHlZTllZcXVVekdhQnd6MFdBbWpiRnJTM1JZUkNvc0htSzlEQ3RZNmNuWHlJRG9IMFItTjU2T1BwXzh0dVpFMmdQR3pyY0k4RWRSeklnVjF1NHZUTVdNMEpJZllXVUlROGx5cUtISkZyaG92UG1PcW9TUUhnNXFXXzlqQjkyMUJZTUlrQTlfVHZOUm9CWGV1dXpKeW1B?oc=5",
     "site": "thoibaotaichinhvietnam.vn",
+    "title_ko": "대출 대출 대출은 거의 8조 9,000억 VND로 증가했으며, KB 증권 베트남은 이자가 15% 이상 증가했다고 보고했습니다",
     "foreign": true,
-    "lang": "vi",
-    "title_ko": "대출 대출 대출은 거의 8조 9,000억 VND로 증가했으며, KB 증권 베트남은 이자가 15% 이상 증가했다고 보고했습니다"
+    "lang": "vi"
    }
   ],
   "KB증권|인도네시아": [
@@ -445,9 +445,9 @@
     "src": "Vietstock",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSlNNcXNCOVZ5cWVMTjkyZTlNZHNWR0ZLcC1iYkJITW1qTFFSUVFQdm9CUVdMUkFJdlhzMnZoQWNLbHN6UFVYRGlLa2hUay04M0NxZDdNQVY2cWNBb1RTUFBBRDlhVjg5cGJ5TkxFTTVwRWtHZEc3Z1JfNWV6OWVBWUlrR0tDQkpHdTFVN2dkMnU0VUJQVFNtZnBpOENlcEZFbzlvU2hZMVgtLXh5V2VtYmdSRVpoc3VYdExMVzNoc3Fob3NaSlFGVm1EVHNlZw?oc=5",
     "site": "vietstock.vn",
+    "title_ko": "신한증권 VINASTALK - 올인원 증권 투자 및 정보 플랫폼 출시",
     "foreign": true,
-    "lang": "vi",
-    "title_ko": "신한증권 VINASTALK - 올인원 증권 투자 및 정보 플랫폼 출시"
+    "lang": "vi"
    },
    {
     "date": "2025-12-25",
@@ -571,9 +571,9 @@
   "키움증권|홍콩": [
    {
     "date": "2026-12-08",
-    "title": "'홍콩 개미 들어오나'…'리테일 최강자' 키움증권, 외국인통합계좌 진출 |",
+    "title": "'홍콩 개미 들어오나'…'리테일 최강자' 키움증권, 외국인통합계좌 진출",
     "src": "연합인포맥스",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nbzFHTHJ2WGFxdnB1TjFNdzh1b0FNaERhSGNOTXYyYy1uQlB1dy1uNUE5eG5mQ2s5TFl4WFo4dWxMT09xRnNXOFRBZzJqaWVhb1NWRWVFUG5QbXJkUzJlQ2R0enJ5RU9oaC1qdTI2RTVEYUVE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GRGNsZDhnckpQUHVteC1DakNidElMZldRdEtlWU9TX3Y3TGlYNTZiTWxuTzNNWlV2X0EteXhQdU1nZFhxWHNwRHdPclZxVGEwT1ZGMkhLMjdTemJZc0NuR0E1U0gzLWh1eXpZNzlfVWg?oc=5",
     "site": "news.einfomax.co.kr"
    }
   ],
@@ -617,10 +617,10 @@
   "하나증권|미국": [
    {
     "date": "2026-09-17",
-    "title": "하나증권 \"포스코인터, 美가스전 인수로 연간 영업익 1천억 전망\"",
-    "src": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0NEgtUTlta004ZkxsTFFvcHFoNDZxWElxcW1kM0czZ01oX0dqMjl4UmZXRVZadlljS1ZHUVVUeDJIclhQcGJpaExTM0IxR2ltZEtQSXBkdmQ0QnPSAWBBVV95cUxPMDJGR2xnWHZQdm5yTVV2endhdXg3TmZhdGFFT1NBSXN1bEZMS3Zxemh1bnFfTXdwUlpFSjhZbVlYbDFPTVZxUDJhSkpUNmJpaTU0UDZZTHEyRTNsT0ZxdG4?oc=5",
-    "site": "www.yna.co.kr"
+    "title": "하나증권 \"SK하이닉스 인텔과 손잡고 미국 생산거점 확대 기대, 반도체주 투심 개선 전망\"",
+    "src": "비즈니스포스트",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1QWMta1B0V2R5TGxWM2dlakd4dkZvV005S1JoeXBTdlhCM2xfcVNLRmdIYjJ2Y05BTC1HM2NaUlVVNXFpc3dZTk56NGNtYzJGYjljRjJHTUwwT2NzdXBJM215UUVrNEpoV0NhVWt5WGtsRkU?oc=5",
+    "site": "www.businesspost.co.kr"
    }
   ],
   "하나증권|베트남": [
@@ -706,9 +706,9 @@
     "src": "VnEconomy",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMDZaR1ZIN29UWUxpTmRLaExYc3M0MHhaWmdWTjNUbFhSOEViamVkbUpvbkZkMXhORkpyU3k5SmVXaWtvZXktNUFkYTFwLVZzZTgyenRnR1BfWm5tb1k2c2pFV0VNMVA1YlQ4NVJGQ1dwNjQ2b0FVeGlXc3JUNGhZSmZDLUpRVFZHWXlBZXphMUprZVJaZW5fZEhR?oc=5",
     "site": "vneconomy.vn",
-    "title_ko": "KIS 증권, 제휴 프로그램 출시, 수수료 최대 80%",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "KIS 증권, 제휴 프로그램 출시, 수수료 최대 80%"
    },
    {
     "date": "2026-07-07",
