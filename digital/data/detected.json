@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:40:16+00:00",
+ "updated": "2026-12-13T09:24:33+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-12",
+   "auto_checked": "2026-12-13",
    "items": [
     {
      "date": "2026-12-11",
@@ -90,7 +90,7 @@
      "date": "2026-12-08",
      "title": "블록체인은 코인만을 위한 기술일까?",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qYzZZeUpMSHoyZjMtWnJtQ1haQ3M4dVdfSGgtX1V3RDY4dElJeU1ZT2ZIcWFEeHduNDJLZkpNR2tMcFhBX21tbEMwbHBuaUx5bUg5WTlTMGNtcWw0MkxYTVluSzExR3BjVkE?oc=5",
-     "src": "대한민국 정책브리핑",
+     "src": "정책브리핑",
      "topics": [
       "general"
      ]
@@ -499,7 +499,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-12",
+   "auto_checked": "2026-12-13",
    "items": [
     {
      "date": "2026-12-10",
@@ -530,11 +530,12 @@
     },
     {
      "date": "2026-12-08",
-     "title": "Remarks at the Blockchain Association Policy Summit",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2VnazhmNUdBd19Fc2pLRFFTUW5WLVQ3Q2M4eXo3UFM2SkNmdzdpZEtIbFJtV2FOTjRxSThNT0JEajRVTjI5ZXk1OGpuSGZoNTZqOV9FWG1zaVBHUUFKcHhxcWFXYTZaVXR5c240ejE5UFhaZ2Vsd0ZQZURTSVhYUHdWLUR4c3hLYWpWUlkyajJqMldaZHRnTQ?oc=5",
+     "title": "Proposed rule: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QWY0RVlRdGRUN3gxaGx0anNWbmxIN2N4LU1IdWVqSk14aHF2a1JYMWxDbGR0akoyT2sxMHVWaC16RWZ3U0dmNHdROWNjczQwTFBsbEQ5WFlodnh5YzYwbHM0TmtRRG9IZ1cw?oc=5",
      "src": "SEC.gov",
      "topics": [
-      "general"
+      "sto",
+      "broker"
      ]
     },
     {
@@ -549,12 +550,11 @@
     },
     {
      "date": "2026-12-08",
-     "title": "Proposed rule: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6QWY0RVlRdGRUN3gxaGx0anNWbmxIN2N4LU1IdWVqSk14aHF2a1JYMWxDbGR0akoyT2sxMHVWaC16RWZ3U0dmNHdROWNjczQwTFBsbEQ5WFlodnh5YzYwbHM0TmtRRG9IZ1cw?oc=5",
+     "title": "Remarks at the Blockchain Association Policy Summit",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR2VnazhmNUdBd19Fc2pLRFFTUW5WLVQ3Q2M4eXo3UFM2SkNmdzdpZEtIbFJtV2FOTjRxSThNT0JEajRVTjI5ZXk1OGpuSGZoNTZqOV9FWG1zaVBHUUFKcHhxcWFXYTZaVXR5c240ejE5UFhaZ2Vsd0ZQZURTSVhYUHdWLUR4c3hLYWpWUlkyajJqMldaZHRnTQ?oc=5",
      "src": "SEC.gov",
      "topics": [
-      "sto",
-      "broker"
+      "general"
      ]
     },
     {
@@ -660,15 +660,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-12",
+   "auto_checked": "2026-12-13",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-12",
+   "auto_checked": "2026-12-13",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-12",
+   "auto_checked": "2026-12-13",
    "items": [
     {
      "date": "2026-12-01",
@@ -727,7 +727,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-12",
+   "auto_checked": "2026-12-13",
    "items": [
     {
      "date": "2026-11-12",
@@ -741,7 +741,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-12",
+   "auto_checked": "2026-12-13",
    "items": [
     {
      "date": "2026-12-11",
@@ -750,6 +750,15 @@
      "src": "مصرف الإمارات العربية المتحدة المركزي",
      "topics": [
       "general"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "title": "RESOLVE 2026 Explores the Future of International Dispute Resolution in an Era of AI and Tokenisation",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUFBlYnhNUmhoaGlqT0tfc2d6VEFWdnZrOFp2MnFHMTZrUjhDRTNMVmVUcmczREVnXzU0YW5oUmlZbWxYYjNmbDYwVDg3aXZjQkVCMlBCR096SHZfNzJscFVMbnFXZ3ZWU05nMEYzVkhxc050RDc3c3czTG03YXBHdWtiMjllUXZvTWF0bm9IODVtZnFJRXREcE9jdExmX0hSUGxkazhmUTMtRF90QkhEckd1Zy1KQnNGM2ZIdEtMSzJjalRFVEhGdjItYUV0eGJ0ZGtVVXZzbk1Qdw?oc=5",
+     "src": "ADGM",
+     "topics": [
+      "sto"
      ]
     },
     {
@@ -791,8 +800,17 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-12",
+   "auto_checked": "2026-12-13",
    "items": [
+    {
+     "date": "2026-12-12",
+     "title": "Discussion of ``Stablecoins and the Future of Payments: Evidence from Financial Markets\"",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNHd0UkpyMFFHclBBSjl4U1dFRE1EYmVNd3RJdHhlX1VSMnFTUFBYa2RSWUx0QV9MbnQyeThfdlQ4SnFrTUNCVW1Ea2ZJbXo0VXVKSVctUGVlWnZpRVRNdGZWeDYtMmlKRGp5QWd2UmZzeVc2MkVsTnpEYUM5alVQTUhYcGh5ajJibmxBWDk0eGRkVlUyWXlXTk1EX3hvZzBZYjBTSmJ6T01Ob3pKTzV3anB2V25rbG5WWG9PckRiRnhLMHNHbWpycktEbHd3bWlz?oc=5",
+     "src": "European Banking Authority",
+     "topics": [
+      "stable"
+     ]
+    },
     {
      "date": "2026-12-12",
      "title": "Making stablecoins stable(r): can regulation help? - Tirupam Goel, Ulf Lewrick and Isha Agarwal",
@@ -1012,7 +1030,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-12",
+   "auto_checked": "2026-12-13",
    "items": [
     {
      "date": "2026-12-10",
@@ -1278,7 +1296,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-12",
+   "auto_checked": "2026-12-13",
    "items": [
     {
      "date": "2026-12-02",
