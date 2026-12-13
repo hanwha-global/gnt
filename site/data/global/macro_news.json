@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T20:25+09:00",
+ "updated_at": "2026-12-13T18:17+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -122,6 +122,14 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-13",
+     "time": "06:00",
+     "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-11",
      "time": "13:39",
      "title": "Japan's Nikkei falls over 3% as global tech selloff deepens; AI stocks slide",
@@ -133,16 +141,8 @@
      "date": "2026-12-11",
      "time": "12:38",
      "title": "BOJ Releases Wage Survey Results That Support Further Rate Hikes",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3NYLXhuNzc0Q2hMcXVCb1lvaHlqSjAwMnlNeF9aZElfZDd3a2dITmh6VTAyN0ZlU0JXaVdubzN4clBVWVJSQkk2TkVWcHVWWmVtM01hX05iR0NhOGV3bXROMlZBc0QxWEo2Uk1UVEFDR1lGSzl5b2RxUUUwTnlaLU9MWm04NmJKcHdXbG9aUE8wTjJ0NDFCVFBvczlZSDlVSHpkYkg0THZCb2RueGlObDR2TGRKZw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-11",
-     "time": "06:00",
-     "title": "BOJ Watchers Expect Rate Hikes in Both December and March",
-     "src": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2VtZmxKNW1VNjVNM1lEaENhb3BxUi02TVFIZ0JHaFZ6RVBxdzRTN3d6WkxhdUxKdjFXVm9xaFNkdVdaR0paMXZMb1pUaWRvTVV1TkFaczMwdExxWE9HT0lsa0F2N0ZvbjQyNUVXSno5OVF0RWI4akZOb21iTGltdkhYOWpFQVQzZDl0b2FyVF9YaXNJVHdTZFIya0hUMUVVUk50QzRSZFcwYTNK?oc=5",
      "priority": false
     }
    ]
@@ -180,6 +180,14 @@
    "label": "싱가포르",
    "items": [
     {
+     "date": "2026-12-13",
+     "time": "07:00",
+     "title": "Singapore bank stocks: Are they cheap now or still expensive?",
+     "src": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOTdlU1BIbEpmR3dhZldySGRUekJZSHBRTFNvRnR6NkZIczRyTjA3NkpWUHZmdTJ4X3hHR3R2WU1pTlNlRWNMdzBCaDVyR1hhcXpHRGU2MmxycVBtZUhHVWh1YlRFUDNIbjk1eG9MNExqaVNMOFVsNVZwOV90TTlFQXhlV1V5T2xKU2pGdkQyUnZkbDQwUU1FV3B3QkRPdw?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-11",
      "time": "19:26",
      "title": "Singapore stocks extend decline alongside regional indices; STI down 2.7%",
@@ -193,14 +201,6 @@
      "title": "Singapore stocks fall as banks slip further; STI drops 0.7%",
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUDdaN0JiZkdJZmhxVl9tT0tYdlYxR1g5MDQxOThSQW1tT3FybG85WHNhNWEzdFhxcW0yTTdCbDdFVEJreFA1RjUyQTlrUEE0ZzliMjRIdWo3dDRVcktZZ3ZaMVo2eWNDMjZuNXJWMmhPZjRJSzRZOHFtWFNPVDEta3hLNmlxS2N4ZUk3TFFjNHBVR0lnYm5WakhHMVJucEpXdS1MRXNpOWU?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-07",
-     "time": "19:17",
-     "title": "Singapore stocks fall further as banks close lower; STI down 1.3%",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR0hEczMxRDF6aVZ4WVNrM042ZHFEbFZfaTZOTXpZV0RhV0J6QzY2WVFPSHE5aUY3SUZfZkRMV1dmMEluV1RfbmpTdzZmOHE4LUEwV1lmMlN0MXR6Q19WMDlCQy1ydlpmVHpDalRtdGdoX19KcVgwQTA2R0l3bzNoVWtNYW80WjdOQkJveXVlVlNmQlhYNW5DckJBNkpKaWZVc293YURJSUtvOGlnVEtwUg?oc=5",
      "priority": false
     }
    ]
@@ -217,17 +217,17 @@
      "priority": true
     },
     {
-     "date": "2026-12-11",
-     "time": "19:32",
-     "title": "Indian shares log weekly gains as lower crude offsets US rate woes",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenJOMEd1SU1BVjdJTzAtVWV5RUV3RFhIeFRvQnNCd3JjSmlfcXVIUjZtcm8tTzNsLWR0bnUtbmRqWXpYVzRsUTFtOC1Ia3kxZ19TR203dXZyaTlZeEZYb0ZOaHFqM0lmTnBFRGl6OEpCTlZ3c0tWQmItNGpnMVV0Tm03TEYxcVpCYWtNbi1WWTVGV25peGxzTEhMV2NUdXV3U0VDQWpMMEJpRFpIR3YtQ3FIb1FPb0lQbUF3?oc=5",
+     "date": "2026-12-13",
+     "time": "13:59",
+     "title": "India's $814 billion stock market comeback faces fresh tests in 2027",
+     "src": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaVdxcGR2U05RTmJDbHRsMHRYcWhMNUU4T3lmQllEMDhESi1LX3lrOXNaVUtieWdkaFZzdG9HSTJiTFphMWJ6RG5rNElSRDBERnFIaWZId0hsNG9JX3l1THNfaF9DcWtqb3R4MmtnMm1OTzRoNlZ1TVlRS05LTU10UXJsNXh4bWdIVFFQcW1tamV6WENXcHJoWkQzcVI4OVh1TDVVYU9tN2NvdGNMaWlXbGc2UFhkZnJnVzUxNW1zNmFqamRyRVdRS1NtdlJTam_SAdQBQVVfeXFMTlYwamlGTzRaUk9rdmRiWmVSbFdqdHdxSDNwYjNOZWpWT0VkOFU5SXNyeVFEUFJJTnNFbWZ1VjVBVVpJbERONW96bUVaVWtTS2hHdnVUQkNKQTk5d1E5NU1DQlhIalVEUUZ6c0wxMzFBZUpKTFk5SzU1NjRiU0wtc0ZWaDRwbURHSTZOZnpjajBfc3dwNjJaeHJhdmJGNXhOTzR0MHR1YmtYbERncWNjblkzSUJBVlJMeHE4ZGZvT3VqZVloeW8ydzgwZExPLXh2Q1dLX1Y?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-11",
-     "time": "13:41",
-     "title": "Indian shares muted as lower crude offsets US rate woes; AI unwind drags Asia",
+     "time": "19:32",
+     "title": "Indian shares log weekly gains as lower crude offsets US rate woes",
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenJOMEd1SU1BVjdJTzAtVWV5RUV3RFhIeFRvQnNCd3JjSmlfcXVIUjZtcm8tTzNsLWR0bnUtbmRqWXpYVzRsUTFtOC1Ia3kxZ19TR203dXZyaTlZeEZYb0ZOaHFqM0lmTnBFRGl6OEpCTlZ3c0tWQmItNGpnMVV0Tm03TEYxcVpCYWtNbi1WWTVGV25peGxzTEhMV2NUdXV3U0VDQWpMMEJpRFpIR3YtQ3FIb1FPb0lQbUF3?oc=5",
      "priority": false

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T20:23+09:00",
+ "updated_at": "2026-12-13T18:14+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -230,9 +230,9 @@
     "src": "Vietstock",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLUFBRW5vcEhSQ0lxb0lZb21OVGZqZUhhc09ha1h3SjBTdTJDSDR4cm1XUW85MTVKSHRhdmxYR19fUTlJYzZpbjBnSXhYVjFZYm96ZUJWNk1UaVFRcERqV0h1dFRiT1MyeGhFYlhYTGo3U2p3NERjZElIZWhjazZxRFpKeDAyc2h4Uld5d0Ryc0ptSjRUdWduWUdWcDl6ejMwNHJLV0NkckFqX29fb3pPbWUyalVPczN5bnUtZGQ2LW1vdUU?oc=5",
     "site": "vietstock.vn",
-    "title_ko": "미래에셋증권 (베트남)이 1억 1,350만 우선주를 일반주로 전환하려 한다고요?",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "미래에셋증권 (베트남)이 1억 1,350만 우선주를 일반주로 전환하려 한다고요?"
    },
    {
     "date": "2026-07-07",
@@ -470,11 +470,13 @@
    },
    {
     "date": "2026-02-04",
-    "title": "Shinhan Sekuritas Pernah Menjadi Penjamin IPO DADA",
+    "title": "Profil & Rekam Jejak Penjaminan IPO Shinhan Sekuritas",
     "src": "Bloomberg Technoz",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkRISDNjUWZiVFJTcXhhTnFWVFhfVFNLMHpJMkFuN2ZJZUNZeWRieVFRV3pQVjlEMWhWT1g2Q0NQemZnWnFvU0dUT25sVnAwdVlZZF9DRGd2TFNrSXVHT3JNUTdrdWxFRFc3S1hWVlRwOWVmUWlOQW8zLTdwdGZWcVVBcml6dHZ1eXBjRFlMel9EMlZTNnhPUXZiZnp0TXBfdHFV?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ1dkQXhVbGNmUFdDaVp5Vko2ZURBbURKT1F4Z1YyeGxoNHVhMmFhTF9pU0otZ3FBakk4dXBPcXR2R1NiU0JIc3BFcm9aRHRtendZQW1MQTVFQlM0cU1QTWNic2djV1FJcDBzVnJVR09TaWowWFB4WUNfY3FqMzl3bkVJbXlLcTJUcUZJM19rN0xDQWNidTVCMXpVTDd0bjVNRXBkaw?oc=5",
     "site": "www.bloombergtechnoz.com",
-    "foreign": true
+    "foreign": true,
+    "lang": "id",
+    "title_ko": "IPO 인수 프로필 및 실적 신한증권"
    }
   ],
   "신한투자증권|홍콩": [
@@ -506,7 +508,7 @@
     "date": "2026-05-20",
     "title": "[단독]키움, 신한증권 미국법인 인수 완료…해외사업 새판짠다",
     "src": "머니투데이",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RdDRCa0tmUDZDR2Z4SXhWbXdqVk1jcVFGbFk2UmZWbFdOZV9zaDdiazFkektwUlgzNEotUXk4bTJiZE1vZERPdFowdUVUU1F5T0xZdFFJMXJuQTZ2TnQydlZfN0VLT0030gFuQVVfeXFMT1A5cmNFRWdCWFh1Nzk0UVFSUVF5Yy1qZFBhV1FYTjgtQWRnV21lQnlkRm8yLU8yUl8tbkNVMk9ZSGd3TFJFcl9BN0pWOHBKR3ZxaEdTeDYwaXQ4aWxOM3lpeEM5TWJrOUZxTlJERHc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RdDRCa0tmUDZDR2Z4SXhWbXdqVk1jcVFGbFk2UmZWbFdOZV9zaDdiazFkektwUlgzNEotUXk4bTJiZE1vZERPdFowdUVUU1F5T0xZdFFJMXJuQTZ2TnQydlZfN0VLT003?oc=5",
     "site": "www.mt.co.kr"
    },
    {
@@ -706,9 +708,9 @@
     "src": "VnEconomy",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMDZaR1ZIN29UWUxpTmRLaExYc3M0MHhaWmdWTjNUbFhSOEViamVkbUpvbkZkMXhORkpyU3k5SmVXaWtvZXktNUFkYTFwLVZzZTgyenRnR1BfWm5tb1k2c2pFV0VNMVA1YlQ4NVJGQ1dwNjQ2b0FVeGlXc3JUNGhZSmZDLUpRVFZHWXlBZXphMUprZVJaZW5fZEhR?oc=5",
     "site": "vneconomy.vn",
+    "title_ko": "KIS 증권, 제휴 프로그램 출시, 수수료 최대 80%",
     "foreign": true,
-    "lang": "vi",
-    "title_ko": "KIS 증권, 제휴 프로그램 출시, 수수료 최대 80%"
+    "lang": "vi"
    },
    {
     "date": "2026-07-07",
