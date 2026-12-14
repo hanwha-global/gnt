@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T18:40+09:00",
+ "updated_at": "2026-12-14T21:07+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -35,6 +35,14 @@
    "label": "미국",
    "items": [
     {
+     "date": "2026-12-14",
+     "time": "18:27",
+     "title": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93QnpjY1pWUkRoRXN5cEozcjVWUmVmMm9QRHl6R0R0ckNydld0aDVLa01iVnYxbFM1SFRmeVNsbmZfXzBmeUFfOFRtbE9DNEQ0ZGFNTXFvU0NMZVhHQVNSRlVuMXNsM2RLbXdvajdhNNIBdEFVX3lxTE51WlNaNjJSZ3NzdzNGZ2hDQnVsaHBRMFJNNzdVN0w2X2xrQ2ZRUWFmQlg1SUdPOGxyVW5ndTYwVjV6ZzJkblRrSHFDZVU1Vk1nM1pwdzJpZVRRb2w1VWpzTURlc2tFSEJaY19USm5DaU9VTG80?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-12",
      "time": "06:41",
      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
@@ -49,14 +57,6 @@
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-12",
-     "time": "02:00",
-     "title": "What the 10-year Treasury yield is telling us about interest rates in 2027",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnNwRVBoajJXc1EtN3hRdnFtUks4NHB1UWlfcGdKYi1hR3pMMHVTdDhxNXJ2aXdtRnRFeVNzRVBiM2NLUmdIS01sUXd6bkQyVFdWOGxScXhRc1dHWE1sOTdmT3ZQalZabUFWNm1abERiTG5SU1BWSVA2bGZWeFhYT0NUXzNXUUFEaFlibUNNb3RndzNCbHhyLVRjczlVWlJENDRuMFBYTDU3N08wemlOaw?oc=5",
-     "priority": false
     }
    ]
   },
@@ -64,10 +64,18 @@
    "label": "인도네시아",
    "items": [
     {
+     "date": "2026-12-14",
+     "time": "19:05",
+     "title": "MSCI, FTSE Reviews Keep Jakarta Stocks Under Pressure",
+     "src": "Jakarta Globe",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNejNDZE9aeWFPemJhLXJPZGlLNzUxaWtlemI1TUpqaGM4djFlbHNQbHRMWGRRbUJvMDlnbWZoUjRWYzZwZWhVcUtLUjVoaXhUVkc2VzF4U09BSThZZnVNcGNNb041NURxbTktSTBMRkxOa1ZVS3Y5T2lTQXVHSzl6SUZhSGIwSVBNTElWenJn?oc=5",
+     "priority": true
+    },
+    {
      "date": "2026-12-10",
      "time": "16:48",
      "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
      "priority": true
     },
@@ -77,14 +85,6 @@
      "title": "Indonesia’s first IPO since MSCI threat pops 25% in rare debut",
      "src": "The Straits Times",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZjhOSXdZMTQwUll2VUl5VldoS0kxaFEzN0R4T0lHUEdnWG81ZlNDS0hJZzR1eU9XUU1yenlkekFvWkg2R2NxMnJIdDlpeWVNUVQ4UklOLUl1OXVqR2hTVGRXdk84NnFjLVJZRUpHM29QWU5jUGM3S1BRLVVjT09INUR2QWVKYXFNdDBQV0RwMEZlQ3ZNYmMtTjZGelQxSGs?oc=5",
-     "priority": true
-    },
-    {
-     "date": "2026-12-03",
-     "time": "09:00",
-     "title": "Watch Indonesian Business Chief Confident of Avoiding MSCI Cut",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPelF3clZyOFA1TnpPbmJvaUYzWlg2c0lSYnFLZE9IR1g2UDVzSFlIYVljbFNmLVFhVU15alQtM1picWViZ2ZzQ2tmZWZwMS02VHZfXzdwMGQ2SzNKLVBfd2hzVTBNVHVLRHo1VVZVLUFNMzZ4azVMVS1qTWJIUjFRV2lyNDkwV2JyNGlNWnJXbzMzMjVMOVI2a1otSDJETTEwRnlSbHhLTWoyZVpBdXhuRA?oc=5",
      "priority": true
     }
    ]
@@ -123,6 +123,14 @@
    "items": [
     {
      "date": "2026-12-14",
+     "time": "20:10",
+     "title": "Japan business sentiment hits 35-year high, strengthens case for BOJ rate hike",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMERtNzlaZDBVNE1IeTIzTVJEdzBQMkhVUTNDNk9WRFgxX1NLZnVqSFRtZEZhS1N6YlJaQlNZQ25rTWFlTWx1WmxfSVhZdFoxTDhhYXpjNG4yanVlVEV3M05MMlRtejhieE5BNUE2dGUxM0JHWkxFb0hjbEphNFlOYUZ1OFRZRmlMbk12Y1dzMVNVMmxmeGZKMDI1OERsa1RwTHRRNGxDNUdONFJ3Q0Z5Nkw5TmdvUFNDQ1NfOGVORnRtWVpmNHRmQVRHOVFpRjI3dVVIM3FBcUdvQURrcldEamNqWGdESFdhTy1nUG54NG43aWo3VzJuRjZRY9IBgAJBVV95cUxNbm9uRkJhelJNUnhlZ0xXZEQ3eWdXWlNlNXhmbWc2andqSFVmUTZZanYySGxCNnBLLXYxclFBSFJlbDZFYzdzdHlxMG52MVNFM1pHcExNX3RfaExuSHhWVno2VThycEg2TUlWWHdZMUVrcWRqVGZxbGViNDBySURIdU1DdHRrT2lsc2RORFRLLWc2b1lXMm1xRWs5STNfYnJUZlAyREU1TmhtaVlvM3FzVEpXeWRxeS1aM3NpeGVFN0ZGekVZZkNsZF9OTGdjYWltRmpOX0ZJNUNOS3ZfNXJ4SGhESlRSbko0YjJrZ181X0FLSWdsbG5ueUgwTlVxTG54?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-14",
      "time": "13:53",
      "title": "Japan’s Nikkei jumps nearly 2% as tech stocks rally, strong Tankan survey lifts sentiment",
      "src": "The Economic Times",
@@ -135,14 +143,6 @@
      "title": "Japan business mood hits 35-year high, cementing case for higher BOJ rates",
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFCbVZOd1dwWS1scUtzNVJYSkh1SFlzOE4tcVJWbzRrbWM3SUo1TmV5SGJqZHRURmlqdThNRE45Tk02T3QyRDhzdjZaMnRTbHVkYlVjczUyTnM0dGtCc1FudnpYTkRZS3VCdjZvSlh6azJrNWZyVWhtZ25BeFpEM2NVcEoyUzIwcGFETjN1UGI0bmVOYmFiVGlMRmw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-14",
-     "time": "11:03",
-     "title": "Japanese Brokerages: \"Nikkei Index to Reclaim 70,000 Next Year; Gains Spread to Financials and Consumer Goods\"",
-     "src": "아시아경제",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5peWxTR2I3bzFpMThWRVBQTkczTEJRRzRuWFk4dDNaVzhCNHZvQ2tCeUdxTl9IS043a0pwcWN4ajBKYTd2X0dOcFZxSm5yWHlCUHBLcWVfU0VfMXh0Qm5lSFNnMWw?oc=5",
      "priority": false
     }
    ]
@@ -241,7 +241,7 @@
      "date": "2026-12-10",
      "time": "16:48",
      "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
      "priority": true
     },

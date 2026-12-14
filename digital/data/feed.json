@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:48:41+00:00",
+ "updated": "2026-12-14T12:09:47+00:00",
  "keep_days": 30,
  "errors": [],
  "markets": {
@@ -9,13 +9,6 @@
     "title": "“국내기업 역차별”…‘크립토 강화도 조약’ 비판 나온 디지털자산기본법",
     "src": "매일경제 마켓",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EeGhMdHlyN2xJdGw4akI0NkFkdXFIZFBoQTZrLXpiQVBwVmpTTDMzRjFycTRyRU8ydnQ4a2hUVGRoZEhVUTlnTnFqMDN3NEtlTVE?oc=5",
-    "code": "KR"
-   },
-   {
-    "date": "2026-12-14",
-    "title": "“블록체인 산업 시급한데…금융위, 지분규제로 시간끌기”",
-    "src": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNejRNbDUyREJjTkJUVFNmRTRaak1VeWxLX2hRTm1nc0VneVhJWHRLRTJqVjZSZlVuRnJSNVhnVE4weXhaTXcycERsc0tJQ3VJV19qS21NeXA5WjdHMHZIR1hrY1ZkbFI2aEt2ZlhKVnVwUUFuRURwMVdGV25YSERmeg?oc=5",
     "code": "KR"
    },
    {
@@ -59,6 +52,13 @@
     "src": "지디넷코리아",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTWlQ5R3lZdzZjNERYMm5pNUpvUHNvNGFPQXhuNjM0SzFXZnppNUhXWDVYZFpfRk5BUW16b3FhOEdtM3NmMFdEZ3RGSFFWTWtGbm90RFFR?oc=5",
     "code": "KR"
+   },
+   {
+    "date": "2026-12-11",
+    "title": "금융위, 토큰증권 시행 즉시 발행 가능토록 준비",
+    "src": "디지털애셋",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YbDM4em10VDFYZzU5blV5bzI0Sm9mTVgwd2E3OF9oSXVZNERaYXRKSi0wWVZoU1FHbjlLNjhzYzBvcGtmWTAzVDl4RW4yTnJ5MkltRXlsUWZJUEZScXlKUlNIWE1hOTBqbXF5RmlOd3FRdw?oc=5",
+    "code": "KR"
    }
   ],
   "US": [
@@ -100,9 +100,9 @@
    },
    {
     "date": "2026-12-11",
-    "title": "Crypto's Clarity Act stalls as bitcoin crashes and regulators write the rules instead",
-    "src": "Startup Fortune",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOalJ4S1lUXzhRUHVlWHM1ZGo2Q1ZkTnhnekRkRmJwemJQeGlhYldYdTdlTVRUY3ZHYjFCdWVYOWdfUDR0S3Qwc0dlT0lsQVgzQm13SHV1NjQtM182d09BdnlGRFZwSEdKYUVhTGtNYnZVaXFObUZTTGxDb2pqM0ZEdFhzV3FBY09rcEROMDdkWTMzV3hQaHN3QktzNXRWQlBTakFzam9LZlBBZENQRzNMZUhR?oc=5",
+    "title": "SEC and CFTC advance crypto rules for 2027 after Congress stalls on market structure",
+    "src": "Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HV1RiWGZpaXBWbVVDWnB1clFMVGZxZGtNc1VVdWdMUEI2YzkxalRONmlyRUw3YlVLWklPMmd3SlFpck1EZjZFcUI4UEpiUjJ5RlAyR3Q2bmhIN0dQYVFUM2hDNHJndEdKVUtXTVBYaw?oc=5",
     "code": "US"
    },
    {
@@ -121,6 +121,20 @@
    }
   ],
   "JP": [
+   {
+    "date": "2026-12-14",
+    "title": "Kbank And SBI Holdings Begin Feasibility Study For Yen Stablecoin Remittances",
+    "src": "OneBullEx",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLXNaUlJ6b1dVZlRPRW5mUk1YLW5rNVFsM3dCWUhyVGoxSW5uY3JUcFJKR3NTUktfczlCdjdta0V6UFpRUm9ZRTFUaU9WLTdOa09DR1Z3bldqSGtLWG1URGRtcDlJLTJZTlcwWm90QzBmX1lXaUlPRlBhaC05eHlPaXU1dWlaWS1FWVNTOVhDV29aZEU5T3k5LVo2czRET2Y5YWFoOHZKaUFDYWhvaWthWC1CSUpTT3pM?oc=5",
+    "code": "JP"
+   },
+   {
+    "date": "2026-12-11",
+    "title": "코인체크, 법인용 USDC 매입·엔화 지급 조건 명시",
+    "src": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wNjR5WXNMODBWcVd2V0ZMa09NRWk5MklRanFJMmxDd19vMnFSLURfTE1CVHkxeUJoVGZqaU9QWUY2bnEyZFExcmlfY2NjQkdMLXB0MEN6UDhOcWd1MEF2bEtUeEZud9IBZkFVX3lxTE0wNjR5WXNMODBWcVd2V0ZMa09NRWk5MklRanFJMmxDd19vMnFSLURfTE1CVHkxeUJoVGZqaU9QWUY2bnEyZFExcmlfY2NjQkdMLXB0MEN6UDhOcWd1MEF2bEtUeEZudw?oc=5",
+    "code": "JP"
+   },
    {
     "date": "2026-12-07",
     "title": "“일찍 제도 만든 日도 확산 고민…원화 코인 샌드박스 검토해볼만”[인터뷰]",
@@ -161,20 +175,6 @@
     "title": "Bank of Japan Warns Stablecoins Could Fragment Financial System",
     "src": "NameCoinNews",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMGhra0o1ZzB4bEpIWk1hNlF2eUlCZVBiZE1OQ2I3bl9kUEhYMWppTFpLWWFwYkpVT1JwY2UxTEF0WEdBTFJNc3dfZXM4MWRtMzFFSFR5dTlOS1JNNjBUa3V6eldUMEo0djIzeDI0TzE0cEJPZlpNWDc1NklWZEs4ME94SE1BR0FxczdaRzNfNmR1NEVjd3phYQ?oc=5",
-    "code": "JP"
-   },
-   {
-    "date": "2026-11-29",
-    "title": "Asia's weekly TOP10 crypto news: Japan's FSA Proposes Identifying Responsible Parties, South Korea's Financial Services Commission Seeks Mandatory and Top10 News",
-    "src": "Substack",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51R0ljbzdpci0xSV9HVVVtRXB4QkFqWkZJNloyczFHNU5SaWE3N19lR2JmQXlNYUN5TGVlbFd3Y0c4d1llMnZEdGZkbW50V3hOalI3TUNVdGRtWEk1ZDhCVXRiX1N0aFZvUEtLakJySmYzVE1qRlZJ?oc=5",
-    "code": "JP"
-   },
-   {
-    "date": "2026-11-29",
-    "title": "BoJ Kamiyama Ties Stablecoin Fragmentation To Reserve Quality And Central Bank Money Links",
-    "src": "OneBullEx",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObWFJd016RDVzNmF4am1JWVdaQ0ZKZzlVTmNIcnBBems2c2x0Z1NsZmVadzZlUFg2dUR6d21tbVFPajhpWkZ2MllSTzZzSFBIeURtZUxxYWlhbGhFLVA5cG02bVctNVVGcy15Vzc0bzlUeFdCaWpIX2taZzQyT1VpX1Y1Mk5lVkpFTk9kTHhVVlVDWHdfRUxyRW5HZ1hMODNFZzNEMUh3WTNPelBoM0ZWbTFKNzdjLUpId0xjLUdiTDFRbDJkMU1IcWln?oc=5",
     "code": "JP"
    }
   ],
@@ -339,6 +339,20 @@
    }
   ],
   "AE": [
+   {
+    "date": "2026-12-14",
+    "title": "한화투자증권, ADFW서 디지털자산 플랫폼 구상 공개",
+    "src": "서울경제TV",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaLTE4QlRSMldTM1RJNUp2NlRNX1RTU3F5eG01dkVmMXMteEJOeUZxanVXS1lUX0lBZ1g5ZUZqZEswd1hHSkM3R1c3VDhFMEJ2SUNJYkdNX3lSaFdjdTBZaFAxUWs?oc=5",
+    "code": "AE"
+   },
+   {
+    "date": "2026-12-14",
+    "title": "한화투자증권, 토큰화 상품 발행 넘어 유통으로…중동 금융시장 공략",
+    "src": "토요경제",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSUUtHZWZCRWVnc0FjaEc2aGZxMDFlNGNRWkFUZTZIM2JPME9mZktlbWkyYV9oVjc2S2hXQ3ozNkxlQUxJYzhFRmVNR1Q4U3laSWd0V19GOFU4YjJVRTZZOdIBb0FVX3lxTE5KQ1dhcGg2bW9SUFl1aF82U002Y2FKeFVQY0ZfVHNUQ0FxMFZhT19uWmoxWTBLaWswSW85Szgwa09FVG9zenhvLTRCRV9hemhuQlpkdDFmc1NYMnMtNkNLTGt3RFVuemFGRDN6M0Jxdw?oc=5",
+    "code": "AE"
+   },
    {
     "date": "2026-12-10",
     "title": "ADGM grants Victory Securities in-principle approval for securities, digital asset activities",
