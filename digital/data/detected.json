@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:24:33+00:00",
+ "updated": "2026-12-14T09:48:35+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-13",
+   "auto_checked": "2026-12-14",
    "items": [
     {
      "date": "2026-12-11",
@@ -90,7 +90,7 @@
      "date": "2026-12-08",
      "title": "블록체인은 코인만을 위한 기술일까?",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qYzZZeUpMSHoyZjMtWnJtQ1haQ3M4dVdfSGgtX1V3RDY4dElJeU1ZT2ZIcWFEeHduNDJLZkpNR2tMcFhBX21tbEMwbHBuaUx5bUg5WTlTMGNtcWw0MkxYTVluSzExR3BjVkE?oc=5",
-     "src": "정책브리핑",
+     "src": "대한민국 정책브리핑",
      "topics": [
       "general"
      ]
@@ -499,7 +499,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-13",
+   "auto_checked": "2026-12-14",
    "items": [
     {
      "date": "2026-12-10",
@@ -660,15 +660,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-13",
+   "auto_checked": "2026-12-14",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-13",
+   "auto_checked": "2026-12-14",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-13",
+   "auto_checked": "2026-12-14",
    "items": [
     {
      "date": "2026-12-01",
@@ -727,7 +727,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-13",
+   "auto_checked": "2026-12-14",
    "items": [
     {
      "date": "2026-11-12",
@@ -741,7 +741,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-13",
+   "auto_checked": "2026-12-14",
    "items": [
     {
      "date": "2026-12-11",
@@ -800,7 +800,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-13",
+   "auto_checked": "2026-12-14",
    "items": [
     {
      "date": "2026-12-12",
@@ -1030,7 +1030,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-13",
+   "auto_checked": "2026-12-14",
    "items": [
     {
      "date": "2026-12-10",
@@ -1296,7 +1296,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-13",
+   "auto_checked": "2026-12-14",
    "items": [
     {
      "date": "2026-12-02",
