@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T21:07+09:00",
+ "updated_at": "2026-12-15T04:45+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -14,19 +14,19 @@
      "priority": true
     },
     {
-     "date": "2026-11-14",
-     "time": "13:20",
-     "title": "iFAST Xtrackers MSCI Korea UCITS Index ETF Overview (KOR)",
-     "src": "Barron's",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qbjFpWU9yelFaS3N6c0tRSzZ4WnpNNmU5UHpicF9aSVBpdFllZ3N5bmY2VXk0MmwwaXBVNXZuUzlNSEplTlNTSTZDMV9lbDB1dXVoV1k3dENLLURqNGFwNEFmdFp5TGY2OW1KZQ?oc=5",
-     "priority": true
-    },
-    {
      "date": "2026-12-14",
      "time": "16:01",
      "title": "코스피, 외국인 순매도 속 1%대 상승 마감",
      "src": "아시아경제",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TUFpyS1VRNVJ0a3l0d09vRHk2YnJVMl9IMWQ3TUx6YkM5S0hPczBlZHBoWUhxaHhvbGxYSTkyVVJWNWRuQjZjQ0NqOElSaWZ4YmQ5UEg1NXIwXzg4R3hlag?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-14",
+     "time": "15:59",
+     "title": "코스피, 외국인 9600억 매도에도 1%대 반등…코스닥 3.71% 급등",
+     "src": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xUDBXdnhvWkY3aGRzcHkwZFkwd0pNMWg2cE9fYlRpVk5GY2ZpcUo1LWNlaEdpSGozTU05TnEtWVk5RVFqWDBvUFVxeGJTZG1MUnpNYw?oc=5",
      "priority": false
     }
    ]
@@ -35,27 +35,27 @@
    "label": "미국",
    "items": [
     {
+     "date": "2026-12-15",
+     "time": "02:34",
+     "title": "Treasuries Rise as Gains Fade for US Stocks and Oil Prices",
+     "src": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmZkOVFZZmV5NGRJSnNEbDlONkZ5M21ON2xCcWVsUmtiYnVEY3ljMlBEZnlzLTVYZVM5b05FSDdudzg4VFJzUTYtRnFsYkwzOVA3X3JVcjhtdWdYVUthaWhUY0Vzc3NpU1kyQ1VRVnNmVjFERVlvajBLbDZ3MEJ5SGx1dGtGSkdjX0psOTlTOF9Bcl9fVHhLaUhHYUZtWG5ycWxGTmVtdlliQVpmRWc?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-14",
      "time": "18:27",
-     "title": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
+     "title": "U.S. Treasury yields ease as investors weigh further rates hikes",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93QnpjY1pWUkRoRXN5cEozcjVWUmVmMm9QRHl6R0R0ckNydld0aDVLa01iVnYxbFM1SFRmeVNsbmZfXzBmeUFfOFRtbE9DNEQ0ZGFNTXFvU0NMZVhHQVNSRlVuMXNsM2RLbXdvajdhNNIBdEFVX3lxTE51WlNaNjJSZ3NzdzNGZ2hDQnVsaHBRMFJNNzdVN0w2X2xrQ2ZRUWFmQlg1SUdPOGxyVW5ndTYwVjV6ZzJkblRrSHFDZVU1Vk1nM1pwdzJpZVRRb2w1VWpzTURlc2tFSEJaY19USm5DaU9VTG80?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-12",
-     "time": "06:41",
-     "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-     "src": "MarketWatch",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUUVlMllaSVFOcTJoLU83U2s5MFRmRkVQME9DY1J2djhucDZOSnhaUThXODh4N2pMV05PMnR6SHNQVzVMVTFDMXRMVVFBU1FjY0tKUUszRnpkcEtyQlNGX0o2cDZMUkNWZkZVa0Nvb2pPVDNJUFBIYVJRSTVoWmVxSmZGODl4RWdhcTlxTU5Kdl94RmtIaHFFZnhmaGlrYzFMLV9zSG4zZHlwZlVYQWQxTEV5ZE1CRlRXSXhzcEcwRFJPdTF4dmYxU2FJTDZnODhRXzZHbEtR?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-12",
-     "time": "04:12",
-     "title": "Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+     "date": "2026-12-14",
+     "time": "18:27",
+     "title": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93QnpjY1pWUkRoRXN5cEozcjVWUmVmMm9QRHl6R0R0ckNydld0aDVLa01iVnYxbFM1SFRmeVNsbmZfXzBmeUFfOFRtbE9DNEQ0ZGFNTXFvU0NMZVhHQVNSRlVuMXNsM2RLbXdvajdhNNIBdEFVX3lxTE51WlNaNjJSZ3NzdzNGZ2hDQnVsaHBRMFJNNzdVN0w2X2xrQ2ZRUWFmQlg1SUdPOGxyVW5ndTYwVjV6ZzJkblRrSHFDZVU1Vk1nM1pwdzJpZVRRb2w1VWpzTURlc2tFSEJaY19USm5DaU9VTG80?oc=5",
      "priority": false
     }
    ]
@@ -217,19 +217,19 @@
      "priority": true
     },
     {
-     "date": "2026-12-14",
-     "time": "14:10",
-     "title": "Indian shares subdued as investors await key inflation data",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXRkQ3lqNzNYNHFhRUpzZ3pxWVVtbldYSGYtMkRXVGxqajI3UUdhOVcwUGdyck5KS1d3OTREbGdOOHg0bjZUZV9lbEJRTlJ5X2ZZT3hJWmNVRUoxNU5lVzVlZFBPVkFNbE1ydmNQYW1XZ3hJM05RdkNzQjlXOVRFU0FxWTlwRHhZTVFMS3c1S0FrUkNGNnFDMFdUellQQWJxOXlWdW5aalUxdUpvS3N3RDV4ZjQ4U3ptRnc?oc=5",
+     "date": "2026-12-15",
+     "time": "00:25",
+     "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
+     "src": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQjVnTDZjel9jN0ZjUHBFVG5WWFZJQXpqVHVUR2tqLWRxRVB2bVhaMW9uVk9iU19YYUtmZ2pPWVdPSDEzLTl0NzJFQ29mUVhVME91dzZ1RV9KUkFhbENCVDY3eXdGYkxPclYzUlRFQmlXR0xtVl85WU5hUFZORFlOTVhNeTNsdnV5WC1uUFQ4SjNVVFhNcEpUUzJMaUlmVUpqNE9QcHZqU3NnVm9yRFUwSjZn?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-14",
-     "time": "10:30",
-     "title": "India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcDdLZlc0NUlZOGU4TDNIWGx2SVd1YUdMTk14LUZXQmJ6dXB6MmFoZ3VyTHdQRkhGdzFUWWhMVlhvTEU1YlduWGpYN3ptMFhrTHhHXzRocTJhMFBkUnI4MF9uYS05M093VlpHMzRFXzVaSGFmbmZiNzZOa3VIOUQ5NmxkWDdvLW1MTWJ0Rmo2c0l2MzFlU1ZCeUtUeURpd2huVjNoOFI1MWJNTzNsRUlvbHhn?oc=5",
+     "time": "21:10",
+     "title": "India's inflation stays above tolerance band, backing RBI’s steep rate hike",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5",
      "priority": false
     }
    ]
