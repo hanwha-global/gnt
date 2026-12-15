@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:57:02+00:00",
+ "updated": "2026-12-15T15:59:07+00:00",
  "keep_days": 180,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": [
     {
      "date": "2026-12-08",
@@ -77,7 +77,7 @@
    ]
   },
   "VN": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": [
     {
      "date": "2026-11-05",
@@ -94,7 +94,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": [
     {
      "date": "2026-12-09",
@@ -123,8 +123,14 @@
    ]
   },
   "SG": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": [
+    {
+     "date": "2026-12-14",
+     "title": "FAS 17/2026 Circular on Amendments to Auditors' Reports for Financial Advisers and Insurance Brokers",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOEpaZDF1TUk1aDJlaUJsV0M5TEZzVkxoYTU2Nkt2V2tHMFJtdURRRk5oakVfOGFRc2l2S1BHZ21rTTlnNU5EbTg3a2xMY3lEdXh6OHUwcE1sZHFUaGJEMDVFRTNwLXNzcHJaeUVzR2VwOW9zMGtxdS0wdWVoWl9WdEc0RUJqa2xFb0g3cmVSenVKMDZmbExhTmJjQko4ZEJsYkxTRFc5dzZDc2JwZWpZQkljYkRyLVlvWWNZa3czbUZCZUY3cUVfOGZJSQ?oc=5",
+     "src": "Monetary Authority of Singapore"
+    },
     {
      "date": "2026-10-20",
      "title": "FAQs on Guidelines on Anti-Scam Measures for Brokers",
@@ -140,7 +146,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": [
     {
      "date": "2026-12-12",
@@ -175,7 +181,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": [
     {
      "date": "2026-12-08",
@@ -222,12 +228,18 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": []
   },
   "HK": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": [
+    {
+     "date": "2026-12-15",
+     "title": "Circular to licensed corporations",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZUI1a0toalNTVG9icWp6aXNVbkYxMGtZRkJ1akttNnM3ZlNJMUtTN3hfOEZSVGM5UTUyRUNTdEwyVGRtRExFOWN1ZnhMZXVENVdnZHJqajg2Q2xYYVhGOGtUQlFsTFRYbC1YRmhFN3R5bkFDYndYQktmam5LVVNLNm9kTzJqTU5WODVpRkdfWFV6RHc2WkVaclo0SXlwZzdmUWc?oc=5",
+     "src": "Securities & Futures Commission of Hong Kong"
+    },
     {
      "date": "2026-12-11",
      "title": "FSTB announces HKPMCC's licensing agreement with LBMA to anchor Hong Kong's gold clearing system on international standards",
@@ -237,7 +249,7 @@
     {
      "date": "2026-12-10",
      "title": "Liquor Licensing Board to meet on Tuesday",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lSTJsbUJ0NFhRQUtPaUpiNXZGMUZ0NThfYVBtRnRiOTRxanpIX256ZU1OSlJwM1JUYm96MGgyNDBSZDBlU2g5LUZ1WGFnMkdrWk9meFM4M0pEMzZybVhhWVhZWWpPeTJxU2k2ci1pZm9NUQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjdXFPakt1aW5kdmRGeGdsWmZXRElNMnV2TXF2R3FJN000eUluNDJDSDUwREkya0VwQll4aW1raUNtWmxOVG5raDNRdGFyeGhMVDlOckU2Um82MkY3bm51LUZ6M01KWFZ0WUNRNmZJMFgyU1U?oc=5",
      "src": "www.info.gov.hk"
     },
     {
@@ -250,12 +262,6 @@
      "date": "2026-11-27",
      "title": "WikiFX – Best SFC Regulated Forex Brokers",
      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hNzVSNFR0V2pfZzQ1TUhhX2c2Q0d2eERzLVdLemZWNE1vWjczR3R5NENXc196c3loNlBPN2JDNFpSel9NM0xUTUJDcmJHdw?oc=5",
-     "src": "Securities & Futures Commission of Hong Kong"
-    },
-    {
-     "date": "2026-11-20",
-     "title": "Circular to Licensed Corporations",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDB4VzBVNjhlZXZ6U09rb3loVjc2X2dleTRUWEx1WkFHQU5SSkdrbUxoSlpLNkFtT1daWEhfY1ctbFhTbERyZzRrYWRBOS1DbUdzY1NwZV9HX2JCYl85emluOHlraFUtQUtDeG9BbmQ3Q3A3cFhFV3k3NHRKYUVoRGdSVQ?oc=5",
      "src": "Securities & Futures Commission of Hong Kong"
     },
     {
@@ -291,7 +297,7 @@
    ]
   },
   "CN": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": [
     {
      "date": "2026-11-16",
@@ -302,11 +308,11 @@
    ]
   },
   "GB": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": []
   },
   "IN": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": [
     {
      "date": "2026-11-17",
@@ -317,12 +323,18 @@
    ]
   },
   "MN": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": []
   },
   "BR": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": [
+    {
+     "date": "2026-12-15",
+     "title": "betzest lottery 13022022 licensing information 10",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0ZDMUlwLVl0RkdfTno2U2hSNXg5c0MyWjJ5TFg0M2pNTVpTWUcxSjF4Q0tnV0xGVGlwS2hZSG02R05iZG0wYVgxZFR3ZURzaUxIQklJQ0NfZkFkNU0wUTl4U3JIb1o5d0RuaDdiREZnMmh1R2N4Tk5qQ0tkT3U4LWU4cXBFZ095SUVnUi1nVDJ6Q1VaN0g0Vk0yVTV4cE5PaE5VaWs5TjRDS1lTa084?oc=5",
+     "src": "SEAD-PI"
+    },
     {
      "date": "2026-12-09",
      "title": "Casino License Requirements: Your Guide to Compliance - dadosabertos",
@@ -650,7 +662,7 @@
    ]
   },
   "TH": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": [
     {
      "date": "2026-11-15",
@@ -661,7 +673,7 @@
    ]
   },
   "KH": {
-   "auto_checked": "2026-12-14",
+   "auto_checked": "2026-12-15",
    "items": []
   }
  }
