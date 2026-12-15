@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T21:05+09:00",
+ "updated_at": "2026-12-16T00:36+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -46,9 +46,9 @@
     "src": "Thời báo Tài chính Việt Nam",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDczWl9KdldYaHl1WjZ1MElTTjFVbm1xVVZud01fX0RSeF9LLUtGXzZlUDFVMHlZTllZcXVVekdhQnd6MFdBbWpiRnJTM1JZUkNvc0htSzlEQ3RZNmNuWHlJRG9IMFItTjU2T1BwXzh0dVpFMmdQR3pyY0k4RWRSeklnVjF1NHZUTVdNMEpJZllXVUlROGx5cUtISkZyaG92UG1PcW9TUUhnNXFXXzlqQjkyMUJZTUlrQTlfVHZOUm9CWGV1dXpKeW1B?oc=5",
     "site": "thoibaotaichinhvietnam.vn",
-    "title_ko": "대출 대출 대출은 거의 8조 9,000억 VND로 증가했으며, KB 증권 베트남은 이자가 15% 이상 증가했다고 보고했습니다",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "대출 대출 대출은 거의 8조 9,000억 VND로 증가했으며, KB 증권 베트남은 이자가 15% 이상 증가했다고 보고했습니다"
    }
   ],
   "KB증권|인도네시아": [
@@ -400,10 +400,10 @@
    },
    {
     "date": "2026-10-28",
-    "title": "미래에셋증권 홍콩법인, 국내 금융사 해외법인 최초 美 달러 디지털 채권 발행",
-    "src": "매일경제 마켓",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMeWhvVnE1QW9tM0ZMb3J6Z3dyRHFVZzNLWkhldXVjcHkwVkpLNVFvRzJ0ZUJnNExDV0NlRGtJSGVTaXFGYnppNkxLRno3anNSaUE?oc=5",
-    "site": "stock.mk.co.kr"
+    "title": "미래에셋증권 홍콩법인, 자체 기술로 '달러화 디지털 채권' 발행",
+    "src": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeFN1OEpEdUIwSm5EODlvX2xlVFpTQ05xZjNZVmZyTXI4X2ZVeEVFeEVKMUdjZndoaTN0ZElBTFFmLUZHdDZkd1FYRXczcDNNS1RiTDQ5bmpwUUnSAWBBVV95cUxNY3JWdS11ZnpYM2tra1lmVjRXOHVxZmFUOVZPUnlLRVlaR0hHWENnajFKWlFWWnJEa2J6Vlc4NFpkMnRIV3ctVW1ESGhOM1lHckEybkZxcUxQMEJNTThZSWs?oc=5",
+    "site": "www.yna.co.kr"
    },
    {
     "date": "2026-04-16",

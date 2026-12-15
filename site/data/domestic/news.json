@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T14:26+09:00",
+ "updated_at": "2026-12-16T00:38+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -525,6 +525,15 @@
   {
    "date": "2026-11-04",
    "time": "17:00",
+   "title": "Banks, brokerages hit with record $277 million in fines over Hong Kong-tied equity-linked securities",
+   "src": "Korea JoongAng Daily",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNd0JVelItNUtfTlJRZ0tJYjZpREhxWjd2ZXhhakdkTEhtQ19PMW9KZXREc0h6NTR2ZUpkb3VLNVd6c2t3LVVkbE1PWElFR1RZM0VHRmduTTRhbTZNWG9IUmRvWDQ1V05JWGNjbmRyZGpBdWRtRkd6VTEyRjFzd3NIQWYxa1Z5Q2l0RTgxaU9yX0R5VVNRam04MWlKUDduSmZidGNWSFJpZXBBWnRjaHlUSW5ZTUoxRW5seGZlcHB3SXhXNXotdVg4MHFBQ1I3OEowa25BMmRvUXpSQTJsVmY5SVhlRQ?oc=5",
+   "site": "www.koreajoongangdaily.com",
+   "firms": []
+  },
+  {
+   "date": "2026-11-04",
+   "time": "17:00",
    "title": "키움증권, 국내 바이오기업 사우디 진출 지원…SFDA 청장 초청 간담회",
    "src": "아주경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SMExUTG9Ea0x6RGxMT3VlWTA4bGZmN2VCbnA1TVQyLXhNUWY4SUpjY2V0YThKcjNxZURWN09aaVhFYXE5Mms4Y0RLcndxY2l6VVFPWEtGcE91d9IBWEFVX3lxTE5jYndpaW5GZENkU3BrYUZjcUszTEtweEk2amFzV3hQTE9jLTRUUDEtZEd2TTVwQ292S2ZsbnBOWE9hUVMySnp1MlhIT1JHVk91b2lleG14RDY?oc=5",
@@ -554,15 +563,6 @@
    "firms": [
     "키움증권"
    ]
-  },
-  {
-   "date": "2026-11-04",
-   "time": "17:00",
-   "title": "Banks, brokerages hit with record $277 million in fines over Hong Kong-tied equity-linked securities",
-   "src": "Korea JoongAng Daily",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNd0JVelItNUtfTlJRZ0tJYjZpREhxWjd2ZXhhakdkTEhtQ19PMW9KZXREc0h6NTR2ZUpkb3VLNVd6c2t3LVVkbE1PWElFR1RZM0VHRmduTTRhbTZNWG9IUmRvWDQ1V05JWGNjbmRyZGpBdWRtRkd6VTEyRjFzd3NIQWYxa1Z5Q2l0RTgxaU9yX0R5VVNRam04MWlKUDduSmZidGNWSFJpZXBBWnRjaHlUSW5ZTUoxRW5seGZlcHB3SXhXNXotdVg4MHFBQ1I3OEowa25BMmRvUXpSQTJsVmY5SVhlRQ?oc=5",
-   "site": "www.koreajoongangdaily.com",
-   "firms": []
   },
   {
    "date": "2026-11-04",
@@ -725,16 +725,6 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
-   "title": "Operator of South Korea's Toss app to buy online Japanese brokerage Cheer",
-   "src": "Nikkei Asia",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVFqWE9GT2NzcGE5MThEeWlyTGVkZS1xYUtNLVN5ZFlvVmJNN2tmVEdERnRwbnZWX242OTNqbkdfN1VyU0ZyWWZZZzh3Tk5YR0pKNmctdzJQb290ek8zTFJBX1A1eVZDcUs0UlFETXJPZ2NRRGNQa2pUb3ZFNE43WGktcFFCRzJ1eE1maFVnUXZHdmNnN01ZRk9RdWpFV3pIbnY2ci1jN2JFWEJudEtJRm9lZzJkYV9vMVRKUDRn?oc=5",
-   "site": "asia.nikkei.com",
-   "firms": [],
-   "foreign": true
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
    "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
    "src": "비즈니스포스트",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
@@ -742,6 +732,16 @@
    "firms": [
     "키움증권"
    ]
+  },
+  {
+   "date": "2026-10-30",
+   "time": "16:00",
+   "title": "Operator of South Korea's Toss app to buy online Japanese brokerage Cheer",
+   "src": "Nikkei Asia",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVFqWE9GT2NzcGE5MThEeWlyTGVkZS1xYUtNLVN5ZFlvVmJNN2tmVEdERnRwbnZWX242OTNqbkdfN1VyU0ZyWWZZZzh3Tk5YR0pKNmctdzJQb290ek8zTFJBX1A1eVZDcUs0UlFETXJPZ2NRRGNQa2pUb3ZFNE43WGktcFFCRzJ1eE1maFVnUXZHdmNnN01ZRk9RdWpFV3pIbnY2ci1jN2JFWEJudEtJRm9lZzJkYV9vMVRKUDRn?oc=5",
+   "site": "asia.nikkei.com",
+   "firms": [],
+   "foreign": true
   },
   {
    "date": "2026-10-30",
