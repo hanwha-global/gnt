@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T12:50+09:00",
+ "updated_at": "2026-12-16T18:37+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -23,10 +23,10 @@
     },
     {
      "date": "2026-12-16",
-     "time": "09:16",
-     "title": "AI규제·美 물가 경계 속 외국인 1.3조 '팔자'…코스피 5000 밑으로",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vVUdDcE1xRmdKWXpKR3pCQVRtdmdFV0NoeVk5MGJDeW5xQmFKeko4cHowTUlCM1ptNnl1STM4dDZYN3pJZDVzR2FWa1hZOXRFcDlkamUyQ0l6ZmVtZVJIUnFPQTVQckk20gFuQVVfeXFMT1JFNVdXTlhWR295YkpnSl9nVHdKX0ttRmFiN0tCZ0pBeU95d3drUExnSGxrY1lyUGpEeWtmdXplaWp1TmVvWHNndXNnaG91bEVVM2o1U0NFSE9XcFFmUEszZnZhOHo4TnkxTHFtQVE?oc=5",
+     "time": "09:21",
+     "title": "코스피 장중 반등, 5천 선 회복…외국인 매도 계속",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XYVBpQjVtZHhvOTlvUEdnclJVS2FlbXJpOEJuZzJNX0VwX21EUkRkdGIxV21EUVV0aE43MkU1Y2x2Z2ExWnl4QXVGUVg5Ym5ZTFJxcUxmSkdTdWxMckx0X0t3VkEzUQ?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-16",
+     "time": "16:34",
+     "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-16",
      "time": "08:52",
@@ -48,14 +56,6 @@
      "title": "US Bond market down: 10-year Treasury note that influences mortgage rates, 2-year yield that tracks US Fed",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxORWdlelRyeVBPWTVyWkJ0Z3gwYU1DVFZuMW1pUWJleHN1eHN6elVOd3F4TV9JU3Bia2VtX2pub0tOcFJJOC1SY0lBTDdfOUNJMHZQQzZRaU5lazlZQ0gzSEUyOXNTTTA2aVB0d00xbkNUZHpJRDVLMXFueFBsUks2bTlDc2g5T1UyVUVFeTR6UzdVdk5heTNnU2ExLWRnZ2hkQllHaVluT2loSUxTSUtnem4zdGNtUnIzUXF4NE1iLWtmNEI1VVlKdHRxQzZBUktIeVhlVFdUX3VCMzdvSmtpTjg4U0l0SW50bENJWGZlVDNSM2tQT0tsR3RhMGFlTU1IUzMxUXJNMmhtZWtTaGc4QzBsTDhCNlJ0cXR5M3R30gGjAkFVX3lxTFBPSkhLRDJQWmJBNGRqTW1mMHQyVzh3UDRzQ1AwOVE1a1YteUY0dUUwLTJDU2YyVHMwOUhHRkwyUGlpX3RNNFAzNHdUR1JQcVZ3MzRFTS1wN3VWOEZjaEp1WHhHUVpIbHBGSE5VYW9jNHlNX210Q0xfbVZlYUNOcm02T2VYcDQwOU0wb1Q0OXJ6ZmltUl8zRW1Ld3AzVFhDaWx0ejBhMFRuRkJpUEFZWjNlU2Y3dEltSHl1b3lUenZhVzFRMlByc0JUY2F1Q2MxMHFxd01ETFE5UEF4ZHhvWE9HdTRsMWwtVXZmU3Mzb3dqMzNzUEc1UHlyVU1JTEVHa2NDRmFEUzQ2bXlwSFR0MFdyellUbmlEWnFPWS1DRWlXUG1TRQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-16",
-     "time": "04:16",
-     "title": "[김대호 진단] PPI 물가 너 마저... 또 FOMC 금리인상?",
-     "src": "글로벌이코노믹",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2VjRnRnbkw3Y1FTazY2OE93Y1BqVkJMbGEwb2lXQ193Ynlpd0paLV92S0FndF9oWWprell2eWhJUEdRd1hCVlI2Skk1c2NmeFdROGpsdElXTDVJR0dqS0wzMWFkTW5zMk51LU02aW5Xc19OUEI0SExQME9lN2JJVHBybw?oc=5",
      "priority": false
     }
    ]
@@ -123,6 +123,14 @@
    "items": [
     {
      "date": "2026-12-16",
+     "time": "09:00",
+     "title": "South Korean, U.S., and Japanese Bank Stocks Fall Together",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlMxTVlfS1VYRHFTTUpKSzhZbGlXbXZJSVpwOTIzeUJtUFF4VnAwRjFxS1h6VGgxb0diWXh6ZWVwZEVlRk9ycS1uem82ZjdRdTdHbDU3amVXanRfam5BTENvY3ZNbk53ZmlxV0dLUDFvLTVqMGJxM19lOXV1RTdrTU8zdm5fXzRuRVFEWTd3?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-16",
      "time": "00:33",
      "title": "Why Did The Nikkei 225 Fall Today? Tokyo Stocks Slide 0.83% As AI Bubble Fears And Fed Hikes Hit SoftBank",
      "src": "International Business Times Australia",
@@ -135,14 +143,6 @@
      "title": "Why higher rates are not luring Japanese money home",
      "src": "Nikkei Asia",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzJfa3FnT2N1WkNrNVZrSGxiejFGb2p5bVdtM2FIbFZaYzhFdEtOb0FUbUM3OTZtUVVfdUc5dFlHX2JCQXJ2bDVFNnFtNzNjTGs1UXJyV0FKTVhHOGVGck9Cc2tMd2x2cUJNSWtZUFV3a1VYRE9nTTBONkRnajBpcUk0dkxyUkpaTmcw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-15",
-     "time": "14:06",
-     "title": "BOJ expected to raise interest rates to 31-year high, signal further hikes in 2027",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZWxIZGM2NFYxdFVhYnc2a3VxTFhRUThyM1h2ak5SODRhTlRiLVUySGJuYUVOQkg3T1FvT3lQZEpNUWdEckhCNm1VSGFCQUctRTh5Z0syaWJadkprWjZXa2ZWNFh4bXhYaFVDZ3luTzktYnVGcmZYa0pOQWx5MEhiTkNNUWVNRThGYTBBeEhBanhhNHFPcVpmc202TkhseFhEVmowSHVVS19NVzBRMkp4N1VKWlpwajRFcjFKbDlhWXViQnpIRENRdHliaXVNTmw5bHIyeXp6Tm9sVXkxZnhWbDNHWktsbjI5MUVWNDNNZGZTUWxuUDNJSjQ0M3BBUmlv0gGGAkFVX3lxTE9sS2UzYkhmM2xvSWZxV2FKTnpTRi1Qbm1fMjFlMll3VE5xWDVCSTZXNkdGaWV4bHBhRjJ6cEhvaG1CWTd0ZEJVT05sNVpJbW9ibkdFTjFhR09LMktVdUhlUUdoNFFONGZTeWI1XzRrVDN4Z0JqRm4tSHJuTmZsQ3ZCWlF3NmFhVnVZNVA4cjBPaVhyUmoxN00yTkJsWmxhaHJZTnJQU013ZEZWVkNSUVYzYkRUWWJ3Mnl4NTBmX1dYZVg5NG1sQjdxVmtWOUtnMG1qa0hsX3otNWYzN1Y3cUNZR1hhUlFYOExtN0lJUWsteGZOdDcyMU5uZXdWMHNscTRiXzZoU0E?oc=5",
      "priority": false
     }
    ]
