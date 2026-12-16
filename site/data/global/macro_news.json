@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:37+09:00",
+ "updated_at": "2026-12-16T23:39+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -15,18 +15,18 @@
     },
     {
      "date": "2026-12-16",
-     "time": "10:23",
-     "title": "코스피 5,000선 또 내줬다…외국인 매도세 지속",
+     "time": "22:53",
+     "title": "코스피, 5,030선 사수…외국인 9거래일째 매도",
      "src": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBya1JkT0NYdUxibVRPc21IcnNGTWJ6cmdvSzB0dk5VUlJDelIxbzZSZ0hZa18yaXQ1WVhkbmFFZTM4WGJNYmNWV3pYUjA3bkNCSFg2UXp3T00ySUJncU5nSkdTaVNCNm8?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sd2JGUmNtUHVVdU1fVzgxWEFvaWp3QkpQaWNqYjNhYU5YV1ctWjczMnpnVm41OVdId1BrRVVwSXVTTUo0WFpuYnBDS3FrVnJLVVVIT1NuODRVaElGRHZTaGVqWXVWT2c?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-16",
-     "time": "09:21",
-     "title": "코스피 장중 반등, 5천 선 회복…외국인 매도 계속",
-     "src": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XYVBpQjVtZHhvOTlvUEdnclJVS2FlbXJpOEJuZzJNX0VwX21EUkRkdGIxV21EUVV0aE43MkU1Y2x2Z2ExWnl4QXVGUVg5Ym5ZTFJxcUxmSkdTdWxMckx0X0t3VkEzUQ?oc=5",
+     "time": "14:02",
+     "title": "코스피, 낙폭 만회하며 5000선 회복...외국인은 9일째 ‘팔자’",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2l4WnVTSG5BRVFmYVJKR1lpYTVGeGkwd1h5am1hRnpfTTNGaWNhNHVsSTR2RlkxR3JZUTNVeElTQXlvRmZQcHJpMUhScnU0QmhYQ0dlQndwblJzcmhpQlZoRE9WTXZySEk1ejFuTUtqMnJJakdSSjAwYS00V3J5WQ?oc=5",
      "priority": false
     }
    ]
@@ -37,6 +37,14 @@
     {
      "date": "2026-12-16",
      "time": "16:34",
+     "title": "10-year Treasury yield rises as investors weigh retail sales data, stock market moves",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-16",
+     "time": "16:34",
      "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
@@ -44,18 +52,10 @@
     },
     {
      "date": "2026-12-16",
-     "time": "08:52",
-     "title": "iM증권 \"美국채 금리 역전 우려 해소, 긴축 사이클 종료가 관건\"",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00QnJubDFBRVJveFBtX242UmJkYUdTa0Rid2dDMG9GUExSTVNFRTM2N2JwX3hCTEx1amktWUxHTDExTDk4ai1RUlYtcE1aN3RRSTlSYjgwaTBRRE3SAWBBVV95cUxOek4yX0V4em1pTF9WbUdTY1hNaUFSM3FiU05hYXgzSjVVeHJ3Rm5aWmlmbjJmYnNPSWxMTmFhcDM0amh4bnJFR2ZvN1VwNTEyV1N5YWlOZjNnNHVKSi1HZnc?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-16",
-     "time": "06:24",
-     "title": "US Bond market down: 10-year Treasury note that influences mortgage rates, 2-year yield that tracks US Fed",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxORWdlelRyeVBPWTVyWkJ0Z3gwYU1DVFZuMW1pUWJleHN1eHN6elVOd3F4TV9JU3Bia2VtX2pub0tOcFJJOC1SY0lBTDdfOUNJMHZQQzZRaU5lazlZQ0gzSEUyOXNTTTA2aVB0d00xbkNUZHpJRDVLMXFueFBsUks2bTlDc2g5T1UyVUVFeTR6UzdVdk5heTNnU2ExLWRnZ2hkQllHaVluT2loSUxTSUtnem4zdGNtUnIzUXF4NE1iLWtmNEI1VVlKdHRxQzZBUktIeVhlVFdUX3VCMzdvSmtpTjg4U0l0SW50bENJWGZlVDNSM2tQT0tsR3RhMGFlTU1IUzMxUXJNMmhtZWtTaGc4QzBsTDhCNlJ0cXR5M3R30gGjAkFVX3lxTFBPSkhLRDJQWmJBNGRqTW1mMHQyVzh3UDRzQ1AwOVE1a1YteUY0dUUwLTJDU2YyVHMwOUhHRkwyUGlpX3RNNFAzNHdUR1JQcVZ3MzRFTS1wN3VWOEZjaEp1WHhHUVpIbHBGSE5VYW9jNHlNX210Q0xfbVZlYUNOcm02T2VYcDQwOU0wb1Q0OXJ6ZmltUl8zRW1Ld3AzVFhDaWx0ejBhMFRuRkJpUEFZWjNlU2Y3dEltSHl1b3lUenZhVzFRMlByc0JUY2F1Q2MxMHFxd01ETFE5UEF4ZHhvWE9HdTRsMWwtVXZmU3Mzb3dqMzNzUEc1UHlyVU1JTEVHa2NDRmFEUzQ2bXlwSFR0MFdyellUbmlEWnFPWS1DRWlXUG1TRQ?oc=5",
+     "time": "08:55",
+     "title": "Stocks fall with energy shares, US Treasury yields dip",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
      "priority": false
     }
    ]
@@ -75,7 +75,7 @@
      "date": "2026-12-10",
      "time": "16:48",
      "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
      "priority": true
     },
@@ -123,26 +123,26 @@
    "items": [
     {
      "date": "2026-12-16",
-     "time": "09:00",
-     "title": "South Korean, U.S., and Japanese Bank Stocks Fall Together",
-     "src": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlMxTVlfS1VYRHFTTUpKSzhZbGlXbXZJSVpwOTIzeUJtUFF4VnAwRjFxS1h6VGgxb0diWXh6ZWVwZEVlRk9ycS1uem82ZjdRdTdHbDU3amVXanRfam5BTENvY3ZNbk53ZmlxV0dLUDFvLTVqMGJxM19lOXV1RTdrTU8zdm5fXzRuRVFEWTd3?oc=5",
+     "time": "21:05",
+     "title": "Best Nikkei 225 Stocks For 2027? Brokers Eye MUFG, SoftBank And AI Adopters As Japan Slips Into Bear Market",
+     "src": "International Business Times Australia",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZVlnRENiVnNHSmZpMXBCNFcyc2M4Q2t6aG5QbC12d1BrZUlQVVZJc2hVTkE2blp1V0lhRGhhS1A3ZG9xdlEzZEE1Z244LW5yb01Oc1BKWXVqWnhqQ1FqOW0xMW5jTG53cTVZUHJ5WnhZM09MSV9vOTZaNC1wWlVWeC1IWUNxcWhBWGc?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-16",
-     "time": "00:33",
-     "title": "Why Did The Nikkei 225 Fall Today? Tokyo Stocks Slide 0.83% As AI Bubble Fears And Fed Hikes Hit SoftBank",
+     "time": "10:19",
+     "title": "Nikkei 225 Tumbles 1.5% As Dow Rout And Looming Bank Of Japan Rate Hike Rattle Tokyo Stocks For Second Day",
      "src": "International Business Times Australia",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeFFaM3ZPb2ZnbXBDNkt1Q013SnRSa05YVWhlY05fNVZ0UXp5Wl91aUxGTXBzZXpra2lxRHlhNllJZlFLbXp5S20zYVZCZ0VkRDRleWpQR01SWmZ1ZGxsR2VVTF80VktuN2hLMWdQVE9mVHRnX3FfaTBpWk5nQm1UNQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jSTZLbmEyUDRNdng2XzQxWmJYVHBaaEFzZy1iV0lydnZqdzFEbjB4UjhIY1A5MHdaUmRXNXo1dG5BMFFZeXVIT3AyRXpCVTVUUmdYYVFPblQyanZzeFZySFFrSkNwaDRsalNMMEpsRVlubGVwVVpfMUJ6blBoUjg?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-15",
-     "time": "17:05",
-     "title": "Why higher rates are not luring Japanese money home",
-     "src": "Nikkei Asia",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzJfa3FnT2N1WkNrNVZrSGxiejFGb2p5bVdtM2FIbFZaYzhFdEtOb0FUbUM3OTZtUVVfdUc5dFlHX2JCQXJ2bDVFNnFtNzNjTGs1UXJyV0FKTVhHOGVGck9Cc2tMd2x2cUJNSWtZUFV3a1VYRE9nTTBONkRnajBpcUk0dkxyUkpaTmcw?oc=5",
+     "date": "2026-12-16",
+     "time": "09:00",
+     "title": "South Korean, U.S., and Japanese Bank Stocks Fall Together",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlMxTVlfS1VYRHFTTUpKSzhZbGlXbXZJSVpwOTIzeUJtUFF4VnAwRjFxS1h6VGgxb0diWXh6ZWVwZEVlRk9ycS1uem82ZjdRdTdHbDU3amVXanRfam5BTENvY3ZNbk53ZmlxV0dLUDFvLTVqMGJxM19lOXV1RTdrTU8zdm5fXzRuRVFEWTd3?oc=5",
      "priority": false
     }
    ]
@@ -225,11 +225,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-15",
-     "time": "19:55",
-     "title": "Indian state-run firms prepare $4 billion debt sales on fears of rising interest rates",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ2pIUG84TXRjNE5CSW5Vak5KMldJTUVfdENwYmhqUFhXV0tQTXhVOU5zOVNZNVJfRnFUU0lJUW9rNDV1WGI0Znpsbml5eUFJSUNXeEg1Z3hRUjRxM1VkQUxrYjREQjVJcF9XRlhPdzVDUVNQQ3BKdEswVW9xcFlIOFNyX3hSR08zeV9vSVVSOWJFYzVNcFRIdENBanVFZ0lGNkstSFMtZHJnMng0TjdPMC1SdFg0clFxRzFZVEtjRmUyazNsdlE?oc=5",
+     "date": "2026-12-16",
+     "time": "19:12",
+     "title": "India’s PMI, Trade Deals Give RBI Room to Tackle High Inflation",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG1nLTRfaVpLOFJkM1lyTC1VdUQ5eW9HQTZ1QWczekVsSExDQmRLVFBMaXdyYklJT2JRLXdibkZtT2FZMUFJbXBtMjBIVzdZLXhPTHp5cmdsdjNoOVh3aUdPeGhYbGJheWRDaTJEOUZ3X3FjNWlLREN4dkRKZG01VzBxQWhQX3pIQVJvRnJaQ1ZCdHhSLXBjNUpCTmwyVHhCZXVfajgyQl8yVFlZUldETlgxTQ?oc=5",
      "priority": false
     }
    ]
@@ -241,7 +241,7 @@
      "date": "2026-12-10",
      "time": "16:48",
      "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
      "priority": true
     },

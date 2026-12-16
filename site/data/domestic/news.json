@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:37+09:00",
+ "updated_at": "2026-12-16T23:39+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -164,6 +164,17 @@
    "src": "비즈니스포스트",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RUXFVQXNXLXJuMkFETmk3TWM4RndYVGxqc1JHSnE1eVZHMDRoU0thclJpY0hrWnh0SXZpalNoeTdpOGFva1hjTkNWOW16VzBQNVRqMjJ2OUp1WkhraDB0YmVPQi1tYXM0ODlvdVM0ZWY1SHM?oc=5",
    "site": "www.businesspost.co.kr",
+   "firms": [
+    "미래에셋증권"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "time": "10:04",
+   "title": "미래에셋증권, 홍콩서 토큰증권 거래 플랫폼 ‘아레나’ 출시…디지털자산 사업 확대",
+   "src": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OZldwZUZ6Q0NRYmRTbnZhRTNLLUd1MWxoSEMzb29mVUZ0YmtpLUdpUGtYYjY2dW5pZ05iN1hVYXJNVGF0SGlra2wzVXJuTEp3cDJGUw?oc=5",
+   "site": "www.etoday.co.kr",
    "firms": [
     "미래에셋증권"
    ]
@@ -793,19 +804,6 @@
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYnlQZ2VZWXFXdnRyOFdkRmh2RGluWXczTEtTNV9QWlRMcEJ1TFkyOWxodEpfZl9MUU50bFBNMjI5SUdSazdLMG9nUXFiVnZ4S0tRR2pvWVFpd2o2bEVQOTlZUTN4aVBwTWlEckVNblNvdW1veFFNazhVZENhbzdUcUxqcXRpaHpnLWFTNmc5NXFzelVmeEFMTmI1dlBHY2M3Y0htaDZBbVRHMm5DZXpCdXdfdTc1YjhmbVc1c3h0alBGY3pHN2NKNHhZZ3J1SWdzUWs1VWZWREd6RmxFN3hqZ3QzcTlScXFKNmlWSUtYS1FpbW1CUjRNUkItYmItVlRkS1lmVENpUHhyNTRYd0lBM08zQzdqSVk?oc=5",
    "site": "www.dailian.co.kr",
    "firms": []
-  },
-  {
-   "date": "2026-10-30",
-   "title": "Gold faces further losses as $3,930 support in focus: Mirae Asset Sharekhan",
-   "src": "Business Standard",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQWp2TDdGQjd2MENvem9CenBJVF9IbWF0anNQbWRnQ3EzS2tUMU5oNkRGdFNXbTRLZFlsQ1VMWUNtekZ0bWdvRVNEelFSazNuWUo0bExKSnp2MURIdG5HbnNJMFRuX3liNG9lU3JKcTkxTnJ4TldabkxWdlVMQTZ2YjVRREJvSzlwazZFa0hJTGxmWHdOT3JfWEhfR2lxRWVTSWlUaXpYTlBCTGNVelp3Q0pPSXBvcFhFNWo3V3ZtYXUxWEJXWWRNMFV0RWtBMmJjRmpBeUNIWdIB3AFBVV95cUxPNG1LMEl2Yjk2d1BKdnFYTXR6OXgxdW4yaEJLZEx4dUQxeXJIdHF5NmxicC1WUmNuUHdpaGUta0E1SmFhUDFrbjNnTFlsVWc5MlVpVUpKTjEzNDc1ckNUNTRYcUhJZjBaRE1Ic09HUXFCbjBQMTUyTEttSFRJa1dLc0hldXVfYllPMGNvSmNucTZhSndtQlpqUEhLeDFtWXBjRkk2Q0hpYWlDbkhaZVB0RWMtZTRmbHExQS16MEY5OWFJSmVBVVNHRXJuZDhSOEZXeHhiUnByZUZYbjVl?oc=5",
-   "site": "www.business-standard.com",
-   "hub": "미래에셋증권|인도",
-   "time": "",
-   "firms": [
-    "미래에셋증권"
-   ],
-   "foreign": true
   }
  ],
  "errors": []
