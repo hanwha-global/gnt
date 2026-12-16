@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T08:31+09:00",
+ "updated_at": "2026-12-16T12:50+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -15,18 +15,18 @@
     },
     {
      "date": "2026-12-16",
-     "time": "00:02",
-     "title": "AI규제·美 물가 경계 속 외국인 1.3조 '팔자'…코스피 5000 밑으로",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vVUdDcE1xRmdKWXpKR3pCQVRtdmdFV0NoeVk5MGJDeW5xQmFKeko4cHowTUlCM1ptNnl1STM4dDZYN3pJZDVzR2FWa1hZOXRFcDlkamUyQ0l6ZmVtZVJIUnFPQTVQckk20gFuQVVfeXFMT1JFNVdXTlhWR295YkpnSl9nVHdKX0ttRmFiN0tCZ0pBeU95d3drUExnSGxrY1lyUGpEeWtmdXplaWp1TmVvWHNndXNnaG91bEVVM2o1U0NFSE9XcFFmUEszZnZhOHo4TnkxTHFtQVE?oc=5",
+     "time": "10:23",
+     "title": "코스피 5,000선 또 내줬다…외국인 매도세 지속",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBya1JkT0NYdUxibVRPc21IcnNGTWJ6cmdvSzB0dk5VUlJDelIxbzZSZ0hZa18yaXQ1WVhkbmFFZTM4WGJNYmNWV3pYUjA3bkNCSFg2UXp3T00ySUJncU5nSkdTaVNCNm8?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-15",
-     "time": "22:09",
-     "title": "외국인 2조 매도 폭탄…코스피 5,000선 턱걸이",
-     "src": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LdHZMMGg5SlRER0dBdmdGU05VZGZualFBQTZucTBvZ2RhUDFWT3lmWkJhaE5IV3NKZEhkQzR4V281YUl1dndERmdpRC1sZXZaSFVDUXhSMDV3V0tnS2ZhSTJXSk5rcEk?oc=5",
+     "date": "2026-12-16",
+     "time": "09:16",
+     "title": "AI규제·美 물가 경계 속 외국인 1.3조 '팔자'…코스피 5000 밑으로",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vVUdDcE1xRmdKWXpKR3pCQVRtdmdFV0NoeVk5MGJDeW5xQmFKeko4cHowTUlCM1ptNnl1STM4dDZYN3pJZDVzR2FWa1hZOXRFcDlkamUyQ0l6ZmVtZVJIUnFPQTVQckk20gFuQVVfeXFMT1JFNVdXTlhWR295YkpnSl9nVHdKX0ttRmFiN0tCZ0pBeU95d3drUExnSGxrY1lyUGpEeWtmdXplaWp1TmVvWHNndXNnaG91bEVVM2o1U0NFSE9XcFFmUEszZnZhOHo4TnkxTHFtQVE?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-16",
+     "time": "08:52",
+     "title": "iM증권 \"美국채 금리 역전 우려 해소, 긴축 사이클 종료가 관건\"",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00QnJubDFBRVJveFBtX242UmJkYUdTa0Rid2dDMG9GUExSTVNFRTM2N2JwX3hCTEx1amktWUxHTDExTDk4ai1RUlYtcE1aN3RRSTlSYjgwaTBRRE3SAWBBVV95cUxOek4yX0V4em1pTF9WbUdTY1hNaUFSM3FiU05hYXgzSjVVeHJ3Rm5aWmlmbjJmYnNPSWxMTmFhcDM0amh4bnJFR2ZvN1VwNTEyV1N5YWlOZjNnNHVKSi1HZnc?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-16",
      "time": "06:24",
@@ -48,14 +56,6 @@
      "title": "[김대호 진단] PPI 물가 너 마저... 또 FOMC 금리인상?",
      "src": "글로벌이코노믹",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2VjRnRnbkw3Y1FTazY2OE93Y1BqVkJMbGEwb2lXQ193Ynlpd0paLV92S0FndF9oWWprell2eWhJUEdRd1hCVlI2Skk1c2NmeFdROGpsdElXTDVJR0dqS0wzMWFkTW5zMk51LU02aW5Xc19OUEI0SExQME9lN2JJVHBybw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-15",
-     "time": "16:26",
-     "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5",
      "priority": false
     }
    ]
