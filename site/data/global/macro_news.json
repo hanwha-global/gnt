@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T23:39+09:00",
+ "updated_at": "2026-12-17T04:02+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -17,16 +17,16 @@
      "date": "2026-12-16",
      "time": "22:53",
      "title": "코스피, 5,030선 사수…외국인 9거래일째 매도",
-     "src": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sd2JGUmNtUHVVdU1fVzgxWEFvaWp3QkpQaWNqYjNhYU5YV1ctWjczMnpnVm41OVdId1BrRVVwSXVTTUo0WFpuYnBDS3FrVnJLVVVIT1NuODRVaElGRHZTaGVqWXVWT2c?oc=5",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pMmNvbkpwbE90d2ZMcUpjaDFrSzRxVlR0WWRnQXFzeHdEcklXT2pUeXlmVTdNTE91dkJIMHBTR29UN2tZZkVlMXlhcG9vTTVUMG10V200Slk5cTDSAWBBVV95cUxPMU8xWGFQMFViaFhodEZ4X21xVFhwdm5nRGYxdlRIeF9kdXVDRGlpbzRlQUx3Y3lXMXVrYUxjNktpMjhYUU5ENUJSVEFOU2VuWkprYndMemk5RDlsM2JkTmc?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-16",
-     "time": "14:02",
-     "title": "코스피, 낙폭 만회하며 5000선 회복...외국인은 9일째 ‘팔자’",
-     "src": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT2l4WnVTSG5BRVFmYVJKR1lpYTVGeGkwd1h5am1hRnpfTTNGaWNhNHVsSTR2RlkxR3JZUTNVeElTQXlvRmZQcHJpMUhScnU0QmhYQ0dlQndwblJzcmhpQlZoRE9WTXZySEk1ejFuTUtqMnJJakdSSjAwYS00V3J5WQ?oc=5",
+     "time": "15:41",
+     "title": "코스피 5000선 방어…외국인 8700억 '팔자' vs 기타법인 9300억 '사자'",
+     "src": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QMXNTUkVXQ085TmRyLUJHdmRZcUhscElIWWhybTY3bjJhSmN5N29vd1NIOU5PNEJFTllLVDE5YUxlcW9jZGtQZUNYLUdoa0ZWTm9tbg?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-17",
+     "time": "01:08",
+     "title": "US Treasuries Slip on Data as Yield Curve Extends Steepening",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjh0U08tTkFzdmI0V2tTV3ZPZXhfTDh1NkJJbEVkcEhMTFZkbjVTSkFuR3lEb180d2ZfSEhBLW4wWmpLTndRZmtubC1JYy1FNUh3QmpXN09OOHJ5T1VJVjR1eHVJTklibFZFaFQ2eTc2R0VKeFpxME5ha1hMd081M05hQXBpOUhnLWlRZFJBSGZjRmpKQjNFX2JPR0lWZ2E0ZkZrRERUQ1RLMndZOFJ1VQ?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-16",
      "time": "16:34",
@@ -48,14 +56,6 @@
      "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-16",
-     "time": "08:55",
-     "title": "Stocks fall with energy shares, US Treasury yields dip",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
      "priority": false
     }
    ]
