@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:54:16+00:00",
+ "updated": "2026-12-16T09:41:01+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,13 +66,13 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-15",
+   "auto_checked": "2026-12-16",
    "items": [
     {
      "date": "2026-12-15",
      "title": "\"금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털자산업의 혁신과 이용자 보호에 관한 법률안」 입법 추진 방안을 마련하였습니다\"",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BV2ROTEFJaC1Vc2prYjhyd1lQR1hNYzctMUpUTnZtczVPbkctcjdBYlItMWxaUFpCNzY1N21mNXZiQnJuWUluU01YTjZTY3NGVXlKclhkMWhiVkVZQ2dwaDBaSkNmT00?oc=5",
-     "src": "대한민국 정책브리핑",
+     "src": "정책브리핑",
      "topics": [
       "general"
      ]
@@ -81,7 +81,7 @@
      "date": "2026-12-13",
      "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내 - FIU, 가상자산 보관·관리업자의 교환중개 업무 추가 변경신고 수리 결정",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YR1BYYldscWlQcS1ncTlUYjRIZXN5YndFbnRRZEpsajZkWmpSWnpBRlVfUmlTRUxpSlBZY1dWSHNJMnVnU3ZYWVpGY0tnbW5zWmJqWmdmVFNXWThsZmEtM1F4aTNRYXpjb25GVGpRRW1PVHB2?oc=5",
-     "src": "대한민국 정책브리핑",
+     "src": "정책브리핑",
      "topics": [
       "vasp",
       "aml"
@@ -527,14 +527,45 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-15",
+   "auto_checked": "2026-12-16",
    "items": [
+    {
+     "date": "2026-12-15",
+     "title": "WisdomTree Digital Management, Inc. – Tokenized Exchange-Traded Funds",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZnJZV0tURXZ3bjc1REJraG9mWVVpWkd0UVZyV0pHN3YxcThVbnBmaHNGc0kyR1VKanZQSDJudWtkY1NMWHNfX1BTbmZrY1VJZ3MwRlI0MzlPMHdkMnJvbkZRcEJ1QjNNZi1OeVc1QkhBdU05NERjeXg3R1Q2d1IwbkVVZzMzQkhVRHlNNjVJX1Vzd1U1VWpFSU1iNzVOX0F1RnhTQnh2YUI4QnhGNGllSnQzbFRTb2l3TkNzYWtCRUlObDVRSWNyNnBCNXdDbkJ6SE5VN3hRdUtjeElyN01fUW1OZnNzYm1mb1R1WU1ORUR0bnFCQ1VPOWx3aFptNVFWS0c0?oc=5",
+     "src": "SEC.gov",
+     "topics": [
+      "vasp",
+      "sto",
+      "etf"
+     ]
+    },
     {
      "date": "2026-12-14",
      "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fZnNJWWkxX2p0QnFiUDc1MFJDUGdvZGpyN0dBclNLc2RBQ0o1NllZV3lHbWdqY3luV1BmTmZiZ3lrUVdXR2dlb0lSeUZTUFMtZC1jT0I4YzliZFI2MVdUQzRrbjJuYnNBUm5lVFZ0QklRSG5sajlmd3dRZ2lyZEk?oc=5",
      "src": "Office of the Comptroller of the Currency (OCC) (.gov)",
      "topics": [
+      "stable"
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "title": "Licensing Manual: GENIUS Act - Payment Stablecoin Issuers",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdEh3VDh0NmtrRXNSTW8yVzhtWmJjX0QwelhlZWRNWDUwLU43bFZNMEIxMHZBUmRTN2dYcG1fMnlxVnp2R3BUbDVTdEtNeUVsSkdybTdmaUt0YUFrcVpqVWpJNE1MMHVDUlVPcUNmVVdFMVBCaDV6aUNPSTFQQnZyM3pGdUlUVGhiU1NyNEoxbW1YMHpOZFk3TTJyTVpHNTM3ekxuM1lvNEtNUFFTcmFQTHVkcS1NYTVUMzJ6SC0zQlNSaTFsbzdrNkFOSW1PV1Fwc3laRk5sWFdUNllqUmNhTTVSeUZPbDQycFRhYQ?oc=5",
+     "src": "Office of the Comptroller of the Currency (OCC) (.gov)",
+     "topics": [
+      "vasp",
+      "stable"
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "title": "GENIUS Act: Comptroller’s Licensing Manual on Payment Stablecoin Issuers",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNY0xxM3FWN3c3eVo1bFNvSWpMU2NhNzU1b0Y1QVlRYXdFd3lZdERrM1VrMkk5Y3ZZdDdkYUY5bGMzbGlZOEROQXIzX2hXbl9VUWVJdW83aVpYMUgxWGlEcjNLVWFXN2kyU1FLakR0cWdBcGt3ZjFhTzloSQ?oc=5",
+     "src": "Office of the Comptroller of the Currency (OCC) (.gov)",
+     "topics": [
+      "vasp",
       "stable"
      ]
     },
@@ -697,15 +728,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-15",
+   "auto_checked": "2026-12-16",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-15",
+   "auto_checked": "2026-12-16",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-15",
+   "auto_checked": "2026-12-16",
    "items": [
     {
      "date": "2026-12-01",
@@ -764,7 +795,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-15",
+   "auto_checked": "2026-12-16",
    "items": [
     {
      "date": "2026-11-12",
@@ -778,17 +809,8 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-15",
+   "auto_checked": "2026-12-16",
    "items": [
-    {
-     "date": "2026-12-11",
-     "title": "RESOLVE 2026 Explores the Future of International Dispute Resolution in an Era of AI and Tokenisation",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUFBlYnhNUmhoaGlqT0tfc2d6VEFWdnZrOFp2MnFHMTZrUjhDRTNMVmVUcmczREVnXzU0YW5oUmlZbWxYYjNmbDYwVDg3aXZjQkVCMlBCR096SHZfNzJscFVMbnFXZ3ZWU05nMEYzVkhxc050RDc3c3czTG03YXBHdWtiMjllUXZvTWF0bm9IODVtZnFJRXREcE9jdExmX0hSUGxkazhmUTMtRF90QkhEckd1Zy1KQnNGM2ZIdEtMSzJjalRFVEhGdjItYUV0eGJ0ZGtVVXZzbk1Qdw?oc=5",
-     "src": "ADGM",
-     "topics": [
-      "sto"
-     ]
-    },
     {
      "date": "2026-12-11",
      "title": "CBUAE and UAE Cyber Security Council Strengthen Financial Sector Readiness for Post-Quantum Cryptography",
@@ -796,6 +818,15 @@
      "src": "مصرف الإمارات العربية المتحدة المركزي",
      "topics": [
       "general"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "title": "RESOLVE 2026 Explores the Future of International Dispute Resolution in an Era of AI and Tokenisation",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUFBlYnhNUmhoaGlqT0tfc2d6VEFWdnZrOFp2MnFHMTZrUjhDRTNMVmVUcmczREVnXzU0YW5oUmlZbWxYYjNmbDYwVDg3aXZjQkVCMlBCR096SHZfNzJscFVMbnFXZ3ZWU05nMEYzVkhxc050RDc3c3czTG03YXBHdWtiMjllUXZvTWF0bm9IODVtZnFJRXREcE9jdExmX0hSUGxkazhmUTMtRF90QkhEckd1Zy1KQnNGM2ZIdEtMSzJjalRFVEhGdjItYUV0eGJ0ZGtVVXZzbk1Qdw?oc=5",
+     "src": "ADGM",
+     "topics": [
+      "sto"
      ]
     },
     {
@@ -837,7 +868,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-15",
+   "auto_checked": "2026-12-16",
    "items": [
     {
      "date": "2026-12-15",
@@ -859,8 +890,8 @@
     },
     {
      "date": "2026-12-12",
-     "title": "Discussion of ``Stablecoins and the Future of Payments: Evidence from Financial Markets\"",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNHd0UkpyMFFHclBBSjl4U1dFRE1EYmVNd3RJdHhlX1VSMnFTUFBYa2RSWUx0QV9MbnQyeThfdlQ4SnFrTUNCVW1Ea2ZJbXo0VXVKSVctUGVlWnZpRVRNdGZWeDYtMmlKRGp5QWd2UmZzeVc2MkVsTnpEYUM5alVQTUhYcGh5ajJibmxBWDk0eGRkVlUyWXlXTk1EX3hvZzBZYjBTSmJ6T01Ob3pKTzV3anB2V25rbG5WWG9PckRiRnhLMHNHbWpycktEbHd3bWlz?oc=5",
+     "title": "Making stablecoins stable(r): can regulation help? - Tirupam Goel, Ulf Lewrick and Isha Agarwal",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYlhIcnpiMUNxeF9sNHJlTFlwQkFzUkZPZzVkcXFkNTg3NVNKeV8wc2FqUWJPZm1iWnI0c3hCTEFjaFhxSDQwRkRZTnZQelJPT0t2am5WcW81LXE2XzNsbVppd1lCU3p2OEVpT0x6eGNFQTJERHdRNzJ4cXRLNEdQSkxXbk5IdS1jNFJseXdTVUlkdDdHdzN3Nk1LbmozdTh6Y0dJU1hrTWhsRXFEbEVVdzNVTmZ2WW9DbFpsSnRnZGRfYUM4MVVUUVRRcHJDd1EwY2xoQkJEc3NiZW16TVE?oc=5",
      "src": "European Banking Authority",
      "topics": [
       "stable"
@@ -868,8 +899,8 @@
     },
     {
      "date": "2026-12-12",
-     "title": "Making stablecoins stable(r): can regulation help? - Tirupam Goel, Ulf Lewrick and Isha Agarwal",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYlhIcnpiMUNxeF9sNHJlTFlwQkFzUkZPZzVkcXFkNTg3NVNKeV8wc2FqUWJPZm1iWnI0c3hCTEFjaFhxSDQwRkRZTnZQelJPT0t2am5WcW81LXE2XzNsbVppd1lCU3p2OEVpT0x6eGNFQTJERHdRNzJ4cXRLNEdQSkxXbk5IdS1jNFJseXdTVUlkdDdHdzN3Nk1LbmozdTh6Y0dJU1hrTWhsRXFEbEVVdzNVTmZ2WW9DbFpsSnRnZGRfYUM4MVVUUVRRcHJDd1EwY2xoQkJEc3NiZW16TVE?oc=5",
+     "title": "Discussion of ``Stablecoins and the Future of Payments: Evidence from Financial Markets\"",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNHd0UkpyMFFHclBBSjl4U1dFRE1EYmVNd3RJdHhlX1VSMnFTUFBYa2RSWUx0QV9MbnQyeThfdlQ4SnFrTUNCVW1Ea2ZJbXo0VXVKSVctUGVlWnZpRVRNdGZWeDYtMmlKRGp5QWd2UmZzeVc2MkVsTnpEYUM5alVQTUhYcGh5ajJibmxBWDk0eGRkVlUyWXlXTk1EX3hvZzBZYjBTSmJ6T01Ob3pKTzV3anB2V25rbG5WWG9PckRiRnhLMHNHbWpycktEbHd3bWlz?oc=5",
      "src": "European Banking Authority",
      "topics": [
       "stable"
@@ -1085,7 +1116,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-15",
+   "auto_checked": "2026-12-16",
    "items": [
     {
      "date": "2026-12-15",
@@ -1360,7 +1391,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-15",
+   "auto_checked": "2026-12-16",
    "items": [
     {
      "date": "2026-12-02",
