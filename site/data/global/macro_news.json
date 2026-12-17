@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:55+09:00",
+ "updated_at": "2026-12-17T19:12+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -14,19 +14,19 @@
      "priority": true
     },
     {
+     "date": "2026-12-17",
+     "time": "13:29",
+     "title": "코스피, 외국인 순매도 전환에도 1.6%대 강세…기관 7000억 매수",
+     "src": "이투데이",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsbzNNM1p1d2VtRHhCTUk4T1A4RDBIWjUwOEV4dWRMVFRsYWRMUE9BMDNfX0taTEpWNC1zMlZ6emtMbVlwR0l4V3VfajNUbmtVakFubw?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-16",
      "time": "22:53",
      "title": "코스피, 5,030선 사수…외국인 9거래일째 매도",
      "src": "연합뉴스TV",
      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sd2JGUmNtUHVVdU1fVzgxWEFvaWp3QkpQaWNqYjNhYU5YV1ctWjczMnpnVm41OVdId1BrRVVwSXVTTUo0WFpuYnBDS3FrVnJLVVVIT1NuODRVaElGRHZTaGVqWXVWT2c?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-16",
-     "time": "15:41",
-     "title": "코스피 5000선 방어…외국인 8700억 '팔자' vs 기타법인 9300억 '사자'",
-     "src": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QMXNTUkVXQ085TmRyLUJHdmRZcUhscElIWWhybTY3bjJhSmN5N29vd1NIOU5PNEJFTllLVDE5YUxlcW9jZGtQZUNYLUdoa0ZWTm9tbg?oc=5",
      "priority": false
     }
    ]
@@ -36,26 +36,26 @@
    "items": [
     {
      "date": "2026-12-17",
+     "time": "09:01",
+     "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmtJdXNEenRiR3dEdWR1UEdOWUVWdWloQ0NWbEMxcnExT0piMTBCYXhkT2VJSjIzUW9qbHIzeDgyZ1hwaHBVVm5qTncxVV9fR2hxWWNqMU5vbDU0cmFDUGs3SlBJSnFLUGpja3RYM2lCbUxidVhSV2loY0VjeVZrNHM2RGJMemtKbHVhb25jUzg0MFAwaUplU3pR?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-17",
+     "time": "07:53",
+     "title": "US stocks jump with tech; US yields, dollar also rise",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-17",
      "time": "06:18",
      "title": "US Treasuries Slip on Data as Yield Curve Extends Steepening",
      "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjh0U08tTkFzdmI0V2tTV3ZPZXhfTDh1NkJJbEVkcEhMTFZkbjVTSkFuR3lEb180d2ZfSEhBLW4wWmpLTndRZmtubC1JYy1FNUh3QmpXN09OOHJ5T1VJVjR1eHVJTklibFZFaFQ2eTc2R0VKeFpxME5ha1hMd081M05hQXBpOUhnLWlRZFJBSGZjRmpKQjNFX2JPR0lWZ2E0ZkZrRERUQ1RLMndZOFJ1VQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-16",
-     "time": "16:34",
-     "title": "10-year Treasury yield rises as investors weigh retail sales data, stock market moves",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-16",
-     "time": "16:34",
-     "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
      "priority": false
     }
    ]
@@ -123,9 +123,17 @@
    "items": [
     {
      "date": "2026-12-17",
+     "time": "14:26",
+     "title": "Japan's Nikkei surges over 2% as chip stocks rally, banks rebound",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRElucENzVUFLVm53eVUtTzJSNEg0VEhReHNzSEN4WjByU2N3SC03bEVnY3lVb0tfSHdoTVNsZHFyV25qYnpzdndwSUMtTkYwWjlKdEM2bmM1dXVDUEFIb2JJWFFkb3Z4OHR2M2t5VHo1MEtkVThQMTJJVVZoenZVd3NQOWctVG13WmdSOXFSN2xpWGs1b29Dd3JHLUFmMmlCcC1JdEU5bURTLTcyWGN5aDhiYUo4dndXbnpEQ2lzdWV3ZEY2NFU1OEZLd3p4eW5kTFd0aF9n0gHbAUFVX3lxTFBGYVdCRVlIdHczWGVZa0pLaGNqN2g4dGtUOXpuQjVZX0lQUERvY2VnS19yb1B3WDNlTEhQN0ZWeG8ySzlKcDZORXRId19kQ2dlN19rSmJPZmRaU2h3aEN2VEliYnRuM1BvdEdkaVA3enJzN3pZdFpEM1JTX2VEeEpJUF9YOE1iUWdhc1B2ZnFMZmI3RUprTE5oZzhNSFVncVV0S2VjeUZDU05HUTZfLTluYXYzbFNWblRQSDNfa0dIb0MwZ1JJZ2pzajdJeWJ1UENlbzI4Z0ZHS1lGMA?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-17",
      "time": "06:00",
      "title": "BOJ Set to Cap Year With Most Rate Hikes in 37 Years: Day Guide",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT005Vkt2Y2plbG8zbHl5MWFmVWNxQTRELTFNeGxMc0tRdHBScjZoRWVxYWdMNlV2OUVQRFp2UFA0VXZtZEJ5czQxdXZLRmJnSkRhRXRtVi1IVFp1azUtMmo5UHpIQ0RKNm5jZG1WUDFyZnplTVBfd1B3RkhacTlxY1hPdDJtREk1ZHBXbXRkRDlKS19qcXowWUE4T3YyV2tyZWI4QmJ3ZzdDV3VtcFVpRkxOOA?oc=5",
      "priority": false
     },
@@ -135,14 +143,6 @@
      "title": "Best Nikkei 225 Stocks For 2027? Brokers Eye MUFG, SoftBank And AI Adopters As Japan Slips Into Bear Market",
      "src": "International Business Times Australia",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZVlnRENiVnNHSmZpMXBCNFcyc2M4Q2t6aG5QbC12d1BrZUlQVVZJc2hVTkE2blp1V0lhRGhhS1A3ZG9xdlEzZEE1Z244LW5yb01Oc1BKWXVqWnhqQ1FqOW0xMW5jTG53cTVZUHJ5WnhZM09MSV9vOTZaNC1wWlVWeC1IWUNxcWhBWGc?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-16",
-     "time": "10:19",
-     "title": "Nikkei 225 Tumbles 1.5% As Dow Rout And Looming Bank Of Japan Rate Hike Rattle Tokyo Stocks For Second Day",
-     "src": "International Business Times Australia",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jSTZLbmEyUDRNdng2XzQxWmJYVHBaaEFzZy1iV0lydnZqdzFEbjB4UjhIY1A5MHdaUmRXNXo1dG5BMFFZeXVIT3AyRXpCVTVUUmdYYVFPblQyanZzeFZySFFrSkNwaDRsalNMMEpsRVlubGVwVVpfMUJ6blBoUjg?oc=5",
      "priority": false
     }
    ]
@@ -159,11 +159,11 @@
      "priority": false
     },
     {
-     "date": "2026-12-15",
-     "time": "12:29",
-     "title": "Hong Kong stocks near 3-week low on AI investment, China data angst",
+     "date": "2026-12-16",
+     "time": "13:15",
+     "title": "Big Short trader: China tech firms valued lower than Depression stocks",
      "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd0FpekoxVXdZQ0tZdk82ZEJ2SUFLVVVKLTBDQlROVUNpVjl6XzZiWGNuODlZQVdxWkUtb1VwUHFhTzlkNkZPdXVJUHlyR1c4aGh6MUh4WS1vRUM2NzZoTnhMaXF2YlBpUlZXY0h4dkVHbWgwS1JWM1dYVDJFazRMZzJMX2llNWpuSkpkUS1lcFd6bWtmZmoxeVZFbF9ncjZhaHdONG92ZS1NUFlTNV9KR2VEX0t0aktsTG9hYVBBWmlETmVtb1RoVmZ1Z0FmTVkxSW95c3MwLVBmVGsxeE9ENFFB?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1I2bWktZlJWbTY5RHlfTzMxT1VMQm9EWGNlWWZ4M3pOTEJZSjJRcTJjNWR0MzZuT1FVNEt6LVY1dExxaFBhSXk3V2lseDdmZE9TdzFIUWVteUdQeHNyOTZiN0o0bmNGQ3MxdExYWEs3cktEZ2JpNW9nUE1iTVNXTjl0VjBYS3FZaHYwUkdOOE9zME9UM2tuWWx6WlpqMlF6V0dDOVRyRkczeGJ0aEpYXzJ0b1Y2cnJHUjRpRUQ1alhNajNFaDJnbVdUZXhob05PUTVhbXhRWFZMQdIB2gFBVV95cUxOZlpjVm1hU1dyMlhwNVN3UXgtblVqS3VjMm93ODdBeTE1YTgxQ2MyS3R0bTVoQjRsVWFWMVlLb2pGREVoYjA1MmE4cC1WU3g4MFhNU2k4MGgwVW9kdUdiTnJCc2FKcHNwYUFEY0RZMUNMWXNHMGxxOTQyQXNGUVItX2o5MWZ2VWJsWl9odXFRcHUxcHFmUy1nOGJqTW9tOEo4b2dpUmZkVElIa095ZkE0MUp1QVAzSEljNUdXdmNwZ3FzSW0zSVBjVEN2OVJQQmhkelBwTzBYbkRLdw?oc=5",
      "priority": false
     },
     {
@@ -225,11 +225,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-16",
-     "time": "19:12",
-     "title": "India’s PMI, Trade Deals Give RBI Room to Tackle High Inflation",
-     "src": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG1nLTRfaVpLOFJkM1lyTC1VdUQ5eW9HQTZ1QWczekVsSExDQmRLVFBMaXdyYklJT2JRLXdibkZtT2FZMUFJbXBtMjBIVzdZLXhPTHp5cmdsdjNoOVh3aUdPeGhYbGJheWRDaTJEOUZ3X3FjNWlLREN4dkRKZG01VzBxQWhQX3pIQVJvRnJaQ1ZCdHhSLXBjNUpCTmwyVHhCZXVfajgyQl8yVFlZUldETlgxTQ?oc=5",
+     "date": "2026-12-17",
+     "time": "17:47",
+     "title": "India's bank cash deficit hits near 2-year high on advance tax outflows",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmpCTXZLSTg2eGd2RDc1VG5KV0EzSGVyWDU5c3paMGpkSzRTblpPSWFGVzBSQjRkV3gzM05ZVmJrVklnVi1HaXdyRk1KSFZQNGpHN3JCN3h1WXdiNnU3RHUzMFM5RUFRdU51dHRqNHVaUmNIcEs1RGdQOHJrYnMxMHZYOUsyR0dhMy1mdl94WVZBS2owT1M5MU1hV2JXUWwtYUF5RE1QSDBhX3E0eU9CaWxpQjFHQQ?oc=5",
      "priority": false
     }
    ]
