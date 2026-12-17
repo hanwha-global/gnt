@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T19:12+09:00",
+ "updated_at": "2026-12-18T00:16+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -15,18 +15,18 @@
     },
     {
      "date": "2026-12-17",
+     "time": "22:26",
+     "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
+     "src": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kS1FTa2FlaUU0VzZORXdPRVFWd3F4MkYtZFZNRFZlYkpDb2ZMbkFDUzBGenNIbFNPdkRMMEhFZGduTnBPZ0lfWVA0R2V5R1Z2eGc?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-17",
      "time": "13:29",
      "title": "코스피, 외국인 순매도 전환에도 1.6%대 강세…기관 7000억 매수",
      "src": "이투데이",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsbzNNM1p1d2VtRHhCTUk4T1A4RDBIWjUwOEV4dWRMVFRsYWRMUE9BMDNfX0taTEpWNC1zMlZ6emtMbVlwR0l4V3VfajNUbmtVakFubw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-16",
-     "time": "22:53",
-     "title": "코스피, 5,030선 사수…외국인 9거래일째 매도",
-     "src": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sd2JGUmNtUHVVdU1fVzgxWEFvaWp3QkpQaWNqYjNhYU5YV1ctWjczMnpnVm41OVdId1BrRVVwSXVTTUo0WFpuYnBDS3FrVnJLVVVIT1NuODRVaElGRHZTaGVqWXVWT2c?oc=5",
      "priority": false
     }
    ]
@@ -36,26 +36,26 @@
    "items": [
     {
      "date": "2026-12-17",
-     "time": "09:01",
-     "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+     "time": "23:06",
+     "title": "Fed’s Goolsbee Says Fed-Rate Path Depends on Disinflation Pace",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTktfbDg3M2tELUI3d0dUUF93S0pRcGY5amxFaUhJMjdScU5scEpRcVhRblRqNXVrWkpoYlBFRUJsSXgtU2NjZUphRm5yRTNqUG94aC1KQm96eXB0WHlMVFRNMTlGSHhaMlFoNGNxWk9JY3hVN3FDNzBYUDdISHNvSUVCWV9RWWxlR181V3JEQ2l2Y1k3ellNWjBXS0FQaE9qUGFKOGJ4MkNfUnZBSEkyZURLVQ?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-17",
+     "time": "21:02",
+     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
      "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmtJdXNEenRiR3dEdWR1UEdOWUVWdWloQ0NWbEMxcnExT0piMTBCYXhkT2VJSjIzUW9qbHIzeDgyZ1hwaHBVVm5qTncxVV9fR2hxWWNqMU5vbDU0cmFDUGs3SlBJSnFLUGpja3RYM2lCbUxidVhSV2loY0VjeVZrNHM2RGJMemtKbHVhb25jUzg0MFAwaUplU3pR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-17",
-     "time": "07:53",
-     "title": "US stocks jump with tech; US yields, dollar also rise",
+     "time": "20:24",
+     "title": "Gold gains as dollar weakens; Fed rate concerns linger",
      "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-17",
-     "time": "06:18",
-     "title": "US Treasuries Slip on Data as Yield Curve Extends Steepening",
-     "src": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjh0U08tTkFzdmI0V2tTV3ZPZXhfTDh1NkJJbEVkcEhMTFZkbjVTSkFuR3lEb180d2ZfSEhBLW4wWmpLTndRZmtubC1JYy1FNUh3QmpXN09OOHJ5T1VJVjR1eHVJTklibFZFaFQ2eTc2R0VKeFpxME5ha1hMd081M05hQXBpOUhnLWlRZFJBSGZjRmpKQjNFX2JPR0lWZ2E0ZkZrRERUQ1RLMndZOFJ1VQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
      "priority": false
     }
    ]
