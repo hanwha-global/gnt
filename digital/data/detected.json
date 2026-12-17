@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:41:01+00:00",
+ "updated": "2026-12-17T02:00:06+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,8 +66,26 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-16",
+   "auto_checked": "2026-12-17",
    "items": [
+    {
+     "date": "2026-12-16",
+     "title": "관세청, 가상자산거래소들과 손잡고 건전한 시장질서 확립에 나선다",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORDc4ZEVXSmxUS3dBZ2lRbzNQUEhQX1dDdGs4aDljTGRRYmVBOGhGM0dwNVZQNlBhVmc3YkxTYU1BZjFZTEg3d0lLZnRvQlFXSG0wWVJqWG5lSmEtbkRVZG5vN09LaENERHdHZnFUV0MzNXpVejdsLXRFTm5JeDVONkJjQ2tSWFR0eFBBVHJPcV8yU25fd1JWUExBNnVQZldwUGhrZkl5Q25oSVoxc2hMRGlqdTVqRmpKSTYwTnIyZjFJWTFNWUFRXzBicW1uMUJuV19FOUo5Y3ZEeTZBbk5FM3pvSXF6Vm03TUdKOVI0NA?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "vasp"
+     ]
+    },
+    {
+     "date": "2026-12-16",
+     "title": "\"디지털자산플랫폼운영자의 주식 소유 제한 예외와 관련하여 구체적 사항은 정해진 바 없습니다\" - 11.27일, 한국경제, 서울경제, 머니투데이 기사에 대한 정부입장 설명",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92ODducUFTaHdQQ0trU3BhRjdici10YTlSbkpzQWxMY1cweDJpdURKaEpFc2x6XzMtY0RLRHBGaVFHdW1OZmJfcmYzZy1Gdko3OURBSmRXQ1JNR3hTOTBtSXNLUTlMcjg?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "\"금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털자산업의 혁신과 이용자 보호에 관한 법률안」 입법 추진 방안을 마련하였습니다\"",
@@ -81,7 +99,7 @@
      "date": "2026-12-13",
      "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내 - FIU, 가상자산 보관·관리업자의 교환중개 업무 추가 변경신고 수리 결정",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YR1BYYldscWlQcS1ncTlUYjRIZXN5YndFbnRRZEpsajZkWmpSWnpBRlVfUmlTRUxpSlBZY1dWSHNJMnVnU3ZYWVpGY0tnbW5zWmJqWmdmVFNXWThsZmEtM1F4aTNRYXpjb25GVGpRRW1PVHB2?oc=5",
-     "src": "정책브리핑",
+     "src": "대한민국 정책브리핑",
      "topics": [
       "vasp",
       "aml"
@@ -91,7 +109,7 @@
      "date": "2026-12-11",
      "title": "\"금융위원회는 심도있는 논의와 검토를 거쳐 이용자 보호 및 디지털자산업 신뢰 제고를 위한 「디지털자산법」 입법 추진 방안을 마련하였습니다\" - 12.10일, 조선일보 기사에 대한 설명",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TQlBVckM0WDkxdUhyMl80TEtqQ2xmN1Z6YXc3Ujk1WUVBVnREbFZEenRRaFlWUlRoUXNPMEpUd1lmYy1GTGxiZnVGQUNVNi1xOHp0RndNZUxoMnpvRTNuNnh5eHpDWXFuMjVSdFk2VQ?oc=5",
-     "src": "대한민국 정책브리핑",
+     "src": "정책브리핑",
      "topics": [
       "general"
      ]
@@ -211,15 +229,6 @@
      "title": "“디지털자산플랫폼운영자의 주식 소유 제한 예외와 관련하여 구체적 사항은 정해진 바 없습니",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcmVaaHREWktRdm9DZDZwemE2cXZ2bW1tcWkwQ3Fvd2Via0F3eWgtUWxJUGZicHZ5cGd3akVqcXRJQUFrMU5RWlpOdFJ6SktWeTF1ajRTTWZKSkRaUzJVaEZCdTNoMzJRMFZHOWMwUzA4XzhLNEZMQjZheXlLVTY5ZGs1aVJMQ1RrV2pIdHdB?oc=5",
      "src": "금융위원회",
-     "topics": [
-      "general"
-     ]
-    },
-    {
-     "date": "2026-11-27",
-     "title": "\"디지털자산플랫폼운영자의 주식 소유 제한 예외와 관련하여 구체적 사항은 정해진 바 없습니다\" - 11.27일, 한국경제, 서울경제, 머니투데이 기사에 대한 정부입장 설명",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWmdiYzd6UlZmLVBEOU5oaEhOZVd0RkZGMXpjcE5IYUhNekF4SXVLV1M1UzdUQ1F1Q3dMVmdqOW5NaXVIVDRMSm1wYlRVeVFlQ19VazdWbmRJQmVUTUNwOEJyV1k5cm5VVTR3S3RjblNON21rWDI4X3BDU09vSHNsQjNBVGhXZTQ3RGZFbnJPWQ?oc=5",
-     "src": "대한민국 정책브리핑",
      "topics": [
       "general"
      ]
@@ -527,7 +536,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-16",
+   "auto_checked": "2026-12-17",
    "items": [
     {
      "date": "2026-12-15",
@@ -599,20 +608,20 @@
     },
     {
      "date": "2026-12-08",
-     "title": "Statement on Proposed Amendments to Broker-Dealer Financial Responsibility Rules as Applied to Crypto Assets",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUZWdm9tb21mQ1JZaV9tbUwyQmExenRoVTJhcWFHTmN5ZVo2OUdUSGEtYVpaVFdPbGpkcnR1X0lTLTg3alo4dWhhSnoxM2FObmpCX2NlVFlIeUZ1OUt4RXVJTkhBRUF2NGpwODlLRTJoY2U3VUx0aWlaTzZ0bmFfNXA3WGVIZXlwdUt0ejEyV0Zqd29lRUdnMzc0NWNocW1pQVI2YlRrQkV2NGFrYVl5eWhJakR2ellreDRBakdmdkktWUNmUUxLZXp2dEYzUElEbTk4OVhUUjFTMUFFS0JKZzhUUTR3SWtjaWRZQzdiUTk?oc=5",
-     "src": "SEC.gov",
-     "topics": [
-      "broker"
-     ]
-    },
-    {
-     "date": "2026-12-08",
      "title": "Fact Sheet - Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SeFhOUkNsWGhPR2NJWHMwOG5OTnhkOWRYNEY1MUVLNDVzbi0yUmxqbXR4alB0VFhISms2WEl5b0hycEZBSXdIMzhLSGxRanhUV3dnR0J1RFRnVnJSUV9j?oc=5",
      "src": "SEC.gov",
      "topics": [
       "sto",
+      "broker"
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "title": "Statement on Proposed Amendments to Broker-Dealer Financial Responsibility Rules as Applied to Crypto Assets",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUZWdm9tb21mQ1JZaV9tbUwyQmExenRoVTJhcWFHTmN5ZVo2OUdUSGEtYVpaVFdPbGpkcnR1X0lTLTg3alo4dWhhSnoxM2FObmpCX2NlVFlIeUZ1OUt4RXVJTkhBRUF2NGpwODlLRTJoY2U3VUx0aWlaTzZ0bmFfNXA3WGVIZXlwdUt0ejEyV0Zqd29lRUdnMzc0NWNocW1pQVI2YlRrQkV2NGFrYVl5eWhJakR2ellreDRBakdmdkktWUNmUUxLZXp2dEYzUElEbTk4OVhUUjFTMUFFS0JKZzhUUTR3SWtjaWRZQzdiUTk?oc=5",
+     "src": "SEC.gov",
+     "topics": [
       "broker"
      ]
     },
@@ -728,15 +737,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-16",
+   "auto_checked": "2026-12-17",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-16",
+   "auto_checked": "2026-12-17",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-16",
+   "auto_checked": "2026-12-17",
    "items": [
     {
      "date": "2026-12-01",
@@ -795,7 +804,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-16",
+   "auto_checked": "2026-12-17",
    "items": [
     {
      "date": "2026-11-12",
@@ -809,13 +818,13 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-16",
+   "auto_checked": "2026-12-17",
    "items": [
     {
      "date": "2026-12-11",
      "title": "CBUAE and UAE Cyber Security Council Strengthen Financial Sector Readiness for Post-Quantum Cryptography",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTEwM2QzeHVPMHpNTWowVUhyUGdhb0tDN24zdUVLSmp2ZW5WM202ejFFNTkzaTJEcDlqcHZhbmpOZmVObnVWbC1idUFSRzFoRlJnSHEwclVCLXhxeEc2OUJ3bldnWGdxVUpfSmtxM0kxT0Rvc05Xem1XY2ZnV3FTaFd2WDhOVHJrLUJqZ2Q0c1owSUpKXy1yM3ZsY1gzVUExaTNpRGZMbVQ4NEdINGk4dnFWZEFPeXJmcU1rQVFoUW9iems0R0lobTRn?oc=5",
-     "src": "مصرف الإمارات العربية المتحدة المركزي",
+     "src": "مصرف الإمارات المركزي",
      "topics": [
       "general"
      ]
@@ -868,7 +877,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-16",
+   "auto_checked": "2026-12-17",
    "items": [
     {
      "date": "2026-12-15",
@@ -1116,8 +1125,17 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-16",
+   "auto_checked": "2026-12-17",
    "items": [
+    {
+     "date": "2026-12-16",
+     "title": "crypto-profitgain.com",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TNjlTQ1l0SWhGWnRnVGJra3VIWVZMbWpMaGFMNkZCX1ktb0ktd3lzR3AtUWl1NkNFUFhZV0RrRC1VRVVsYnhfbHFGT29hdVhwc1h4bDkycXZBSjRZY1NDU0lQbHFUSmNh?oc=5",
+     "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
@@ -1141,6 +1159,15 @@
      "title": "Crypto - FCA",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3hMTTBzRVBlc1UzaEZZUDFhVGpsZ0M3QW8tN1VTbmh3V3JHa2lQZmFlTGY2THBxZFhTbXk1dUZyRGxCend4blVaZlNfZnpZY3BPVHNUSDBEU2d1NFB0eERVZHBDc3VJb3JRa0dCWl84b2lRbTFDTndHWjQ5M1FIUTNvOFprVGYxLUpaWjZUN3BEcVRMYnFLVA?oc=5",
      "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "title": "Project Athena – delivering the Government’s ambition on digital assets",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY2pmNFVtXzBjb2hmVlVEUi1JUWlqbkdrdkdJU290M0wybEJ6TGNDdklFbldUektTQ0tFZHJqUmhGRDdhcFpIdUZ2NjBsUzFrUDdBR0hNSzFLMlFaSU5QMGQ4OFRoMXBxcUpHY0ZNYUhUaXI1R1dHaGVCcV9pZE1KMUluUzBnVTJNdGxKNUZLanIybjBmNlBna0YyM192SG50YkhzT2N4ZEpsZ0kzN01N?oc=5",
+     "src": "GOV.UK",
      "topics": [
       "general"
      ]
@@ -1391,7 +1418,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-16",
+   "auto_checked": "2026-12-17",
    "items": [
     {
      "date": "2026-12-02",
