@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T04:02+09:00",
+ "updated_at": "2026-12-17T10:55+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -17,8 +17,8 @@
      "date": "2026-12-16",
      "time": "22:53",
      "title": "코스피, 5,030선 사수…외국인 9거래일째 매도",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pMmNvbkpwbE90d2ZMcUpjaDFrSzRxVlR0WWRnQXFzeHdEcklXT2pUeXlmVTdNTE91dkJIMHBTR29UN2tZZkVlMXlhcG9vTTVUMG10V200Slk5cTDSAWBBVV95cUxPMU8xWGFQMFViaFhodEZ4X21xVFhwdm5nRGYxdlRIeF9kdXVDRGlpbzRlQUx3Y3lXMXVrYUxjNktpMjhYUU5ENUJSVEFOU2VuWkprYndMemk5RDlsM2JkTmc?oc=5",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sd2JGUmNtUHVVdU1fVzgxWEFvaWp3QkpQaWNqYjNhYU5YV1ctWjczMnpnVm41OVdId1BrRVVwSXVTTUo0WFpuYnBDS3FrVnJLVVVIT1NuODRVaElGRHZTaGVqWXVWT2c?oc=5",
      "priority": false
     },
     {
@@ -36,9 +36,9 @@
    "items": [
     {
      "date": "2026-12-17",
-     "time": "01:08",
+     "time": "06:18",
      "title": "US Treasuries Slip on Data as Yield Curve Extends Steepening",
-     "src": "Bloomberg.com",
+     "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjh0U08tTkFzdmI0V2tTV3ZPZXhfTDh1NkJJbEVkcEhMTFZkbjVTSkFuR3lEb180d2ZfSEhBLW4wWmpLTndRZmtubC1JYy1FNUh3QmpXN09OOHJ5T1VJVjR1eHVJTklibFZFaFQ2eTc2R0VKeFpxME5ha1hMd081M05hQXBpOUhnLWlRZFJBSGZjRmpKQjNFX2JPR0lWZ2E0ZkZrRERUQ1RLMndZOFJ1VQ?oc=5",
      "priority": false
     },
@@ -122,6 +122,14 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-17",
+     "time": "06:00",
+     "title": "BOJ Set to Cap Year With Most Rate Hikes in 37 Years: Day Guide",
+     "src": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT005Vkt2Y2plbG8zbHl5MWFmVWNxQTRELTFNeGxMc0tRdHBScjZoRWVxYWdMNlV2OUVQRFp2UFA0VXZtZEJ5czQxdXZLRmJnSkRhRXRtVi1IVFp1azUtMmo5UHpIQ0RKNm5jZG1WUDFyZnplTVBfd1B3RkhacTlxY1hPdDJtREk1ZHBXbXRkRDlKS19qcXowWUE4T3YyV2tyZWI4QmJ3ZzdDV3VtcFVpRkxOOA?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-16",
      "time": "21:05",
      "title": "Best Nikkei 225 Stocks For 2027? Brokers Eye MUFG, SoftBank And AI Adopters As Japan Slips Into Bear Market",
@@ -136,14 +144,6 @@
      "src": "International Business Times Australia",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jSTZLbmEyUDRNdng2XzQxWmJYVHBaaEFzZy1iV0lydnZqdzFEbjB4UjhIY1A5MHdaUmRXNXo1dG5BMFFZeXVIT3AyRXpCVTVUUmdYYVFPblQyanZzeFZySFFrSkNwaDRsalNMMEpsRVlubGVwVVpfMUJ6blBoUjg?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-16",
-     "time": "09:00",
-     "title": "South Korean, U.S., and Japanese Bank Stocks Fall Together",
-     "src": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlMxTVlfS1VYRHFTTUpKSzhZbGlXbXZJSVpwOTIzeUJtUFF4VnAwRjFxS1h6VGgxb0diWXh6ZWVwZEVlRk9ycS1uem82ZjdRdTdHbDU3amVXanRfam5BTENvY3ZNbk53ZmlxV0dLUDFvLTVqMGJxM19lOXV1RTdrTU8zdm5fXzRuRVFEWTd3?oc=5",
-     "priority": false
     }
    ]
   },
@@ -151,11 +151,11 @@
    "label": "중국·홍콩",
    "items": [
     {
-     "date": "2026-12-15",
-     "time": "12:29",
-     "title": "Hong Kong stocks near 3-week low on angst over AI buildout, China data",
+     "date": "2026-12-17",
+     "time": "09:00",
+     "title": "Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey",
      "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYW1ZejRlRF9lN042WEpnWV9UT0F3NHN5c2V4c1JBWTgtTUNTNTE5MW04cHRkNTFYSnF6VFRNZWpHLXBBeGc1QjluU0FmZjhmUW1HNkUwcEUwNlNwN254aTBwTDl5OHUwLUw0RW5LdTRCamFibWc0cTItZmIxenFkVkdfZFVZdXVCVkJITTlUWWh3a2RkOG1fTUkzSkJSZkF6LVQ4NnBwTldSMWdVdzZ3V2dSYktRZXhXVUdDdDV2S0ZmYzZnRDlxNklNYWEySlgzTkHSAdIBQVVfeXFMTWlBeVBVMGRxTTF4OWh6U1RFRlhfNnVDTVFaSkMxdkJvd0xwOHVnZVNQNGpIX214ajBhaFE1M2tpaWF0b2RuWTZETUpuVGpLa3V0UzVXNVpUd0duY0M0TkRZcnFReWZ6WUFpdmhpdjRlYTFCWU4zdS1lbVFmVE43WTVtRS1xSFJmQ0MxZGZhbHlkbnZZUm9QMFpldlBZRnNlaHNNQ25qUi1JMW9PN05keEpISmVCbV95am1pb2hlS3h5S1lUb0NYTnNSTDNHaUV2R3JR?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkpXSlc5R05kaTJWUVg5WDItWE9BTWdBM2tNczFhbDA5ZjRFSTdvTzJncFRUd1d3czlrRzlUN09VZmFKOGhnaEZ2QVVadVFNQjlsSGdQSUpCdmV0Rmp5WmFDb3k4UWFIcVVZVi11dWVwRGQ4UVNhZUtxcW82SFk1LWNrell1b0NCTDFiZV9WRDA0UURra2lxc3VBbHMyMmNXNW5yWmd2bGtKVDR5dDEyY9IBsAFBVV95cUxQTFFjdGE1UV9KSjlBXzdNZGIyYWJlV3ZneldvNDBjbjBsdnV6bHZ3SHg5OU16aWZaSmw5bW1kbTdVM0UxY2tyUHJwWGphREF3RmMtaDNxa2kzRkFtQzlaQ1ZvRWNfdWRXN0tXNkFQQURuOWNRV1dQbEZ5Y1drLVFER1FVaGFrRUxBWE10eXlKX0dPelZzTnh6LTNhTm5VSkNFbHRlaGhmSEd3NHdkWGdOSA?oc=5",
      "priority": false
     },
     {
@@ -168,10 +168,10 @@
     },
     {
      "date": "2026-12-15",
-     "time": "09:00",
-     "title": "Hong Kong Conglomerate Stocks May Lose Steam After Stellar Rally",
-     "src": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZkpkLUVINkFySVlUTjl4T3VnZ0xobFZubnpleWExa2U0VTVESmFkeGdnQWFIOUszYVE4UTFZbVZpNHY5YmEzOTRjZEF3alVvWm1NcXpFWncwUGlIQnNGcXJQeHpfeXY5N2FQSFU2TzdMYUZFREFmY1VxUko0ZjFvcFhzNlpIUV9BNUVXNmxOX3lSb25RUExndktKemZYaS1SSlhJQ3kxd3NUcTFGWmp2cWVJeWpWQQ?oc=5",
+     "time": "12:29",
+     "title": "Hong Kong stocks near 3-week low on angst over AI buildout, China data",
+     "src": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYW1ZejRlRF9lN042WEpnWV9UT0F3NHN5c2V4c1JBWTgtTUNTNTE5MW04cHRkNTFYSnF6VFRNZWpHLXBBeGc1QjluU0FmZjhmUW1HNkUwcEUwNlNwN254aTBwTDl5OHUwLUw0RW5LdTRCamFibWc0cTItZmIxenFkVkdfZFVZdXVCVkJITTlUWWh3a2RkOG1fTUkzSkJSZkF6LVQ4NnBwTldSMWdVdzZ3V2dSYktRZXhXVUdDdDV2S0ZmYzZnRDlxNklNYWEySlgzTkHSAdIBQVVfeXFMTWlBeVBVMGRxTTF4OWh6U1RFRlhfNnVDTVFaSkMxdkJvd0xwOHVnZVNQNGpIX214ajBhaFE1M2tpaWF0b2RuWTZETUpuVGpLa3V0UzVXNVpUd0duY0M0TkRZcnFReWZ6WUFpdmhpdjRlYTFCWU4zdS1lbVFmVE43WTVtRS1xSFJmQ0MxZGZhbHlkbnZZUm9QMFpldlBZRnNlaHNNQ25qUi1JMW9PN05keEpISmVCbV95am1pb2hlS3h5S1lUb0NYTnNSTDNHaUV2R3JR?oc=5",
      "priority": false
     }
    ]
@@ -228,7 +228,7 @@
      "date": "2026-12-16",
      "time": "19:12",
      "title": "India’s PMI, Trade Deals Give RBI Room to Tackle High Inflation",
-     "src": "Bloomberg.com",
+     "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVG1nLTRfaVpLOFJkM1lyTC1VdUQ5eW9HQTZ1QWczekVsSExDQmRLVFBMaXdyYklJT2JRLXdibkZtT2FZMUFJbXBtMjBIVzdZLXhPTHp5cmdsdjNoOVh3aUdPeGhYbGJheWRDaTJEOUZ3X3FjNWlLREN4dkRKZG01VzBxQWhQX3pIQVJvRnJaQ1ZCdHhSLXBjNUpCTmwyVHhCZXVfajgyQl8yVFlZUldETlgxTQ?oc=5",
      "priority": false
     }
