@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T00:16+09:00",
+ "updated_at": "2026-12-18T09:57+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -35,6 +35,14 @@
    "label": "미국",
    "items": [
     {
+     "date": "2026-12-18",
+     "time": "01:30",
+     "title": "美연은 총재들 잇단 인플레 경고…\"내년 금리 몇차례 더 올려야\"",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50X01VYUtVYlVhdXFPSzIzUy1ZTHJTOTQ5anBfellLa2ktRFl2WktudUdweGFYNVdjZXdKcEsyV1dlRWh1ZFpzM0NhenI3U1kxRnNCN0NaTHU3ZWPSAWBBVV95cUxOSzdwa2dFamhYTkljQUY0TFZUZThwaHd2Mm5oV2dibGxUUDltaDhHS3B1V1ZUQV9YUnpYTERSemdTYVVGb2JfeW5JTUdwek1PVzJaZDZYeWJIa2NtNlBrLUM?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-17",
      "time": "23:06",
      "title": "Fed’s Goolsbee Says Fed-Rate Path Depends on Disinflation Pace",
@@ -48,14 +56,6 @@
      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-17",
-     "time": "20:24",
-     "title": "Gold gains as dollar weakens; Fed rate concerns linger",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
      "priority": false
     }
    ]
@@ -75,7 +75,7 @@
      "date": "2026-12-10",
      "time": "16:48",
      "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
-     "src": "Bloomberg.com",
+     "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
      "priority": true
     },
@@ -122,27 +122,27 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-18",
+     "time": "08:47",
+     "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+     "src": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFBjcEdQNXpsTDdabDBWWXQ3WlpKNTdJY0JlSmRZWkNmUy13aUhNcWdQTDk0eWZHY1U3YzJES0tiNFlhRGFzdzJWWW5zcTZzUkhVYVZ0UlN3Vy1McUVoMUpic2JaRGN4OWlLRnJueW96NDdxOG5FTFNMTUFxNnVUTEhuNlV1M1R0MUdiMm9kZGtjYVlrc0JsbnlPdUlNcG1RbU1YM1pXdTJmb3FwUDRvUU5B?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-18",
+     "time": "08:41",
+     "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZW1MZG5TX3M5Z1RQZllwMmVvTGl5NFd5c196Snc2dGliMmhMZ2xDLTNQU19oNkhWb21yb3lGSm1pMDVZNG9FYk1FdzE3NVZCbGZQS0NBTHpWQWVRNVNwQVNPTHFQVXl0dTJQa2laV254LVZVdmF3WGdxT25LVWhxM2ZHczhka2hpUFo3ZHVIWmpZVjJUWEVhM1Rfd3VWZDFxU0hScE9aS2w5ZkNCMHFnaQ?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-17",
      "time": "14:26",
      "title": "Japan's Nikkei surges over 2% as chip stocks rally, banks rebound",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRElucENzVUFLVm53eVUtTzJSNEg0VEhReHNzSEN4WjByU2N3SC03bEVnY3lVb0tfSHdoTVNsZHFyV25qYnpzdndwSUMtTkYwWjlKdEM2bmM1dXVDUEFIb2JJWFFkb3Z4OHR2M2t5VHo1MEtkVThQMTJJVVZoenZVd3NQOWctVG13WmdSOXFSN2xpWGs1b29Dd3JHLUFmMmlCcC1JdEU5bURTLTcyWGN5aDhiYUo4dndXbnpEQ2lzdWV3ZEY2NFU1OEZLd3p4eW5kTFd0aF9n0gHbAUFVX3lxTFBGYVdCRVlIdHczWGVZa0pLaGNqN2g4dGtUOXpuQjVZX0lQUERvY2VnS19yb1B3WDNlTEhQN0ZWeG8ySzlKcDZORXRId19kQ2dlN19rSmJPZmRaU2h3aEN2VEliYnRuM1BvdEdkaVA3enJzN3pZdFpEM1JTX2VEeEpJUF9YOE1iUWdhc1B2ZnFMZmI3RUprTE5oZzhNSFVncVV0S2VjeUZDU05HUTZfLTluYXYzbFNWblRQSDNfa0dIb0MwZ1JJZ2pzajdJeWJ1UENlbzI4Z0ZHS1lGMA?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-17",
-     "time": "06:00",
-     "title": "BOJ Set to Cap Year With Most Rate Hikes in 37 Years: Day Guide",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT005Vkt2Y2plbG8zbHl5MWFmVWNxQTRELTFNeGxMc0tRdHBScjZoRWVxYWdMNlV2OUVQRFp2UFA0VXZtZEJ5czQxdXZLRmJnSkRhRXRtVi1IVFp1azUtMmo5UHpIQ0RKNm5jZG1WUDFyZnplTVBfd1B3RkhacTlxY1hPdDJtREk1ZHBXbXRkRDlKS19qcXowWUE4T3YyV2tyZWI4QmJ3ZzdDV3VtcFVpRkxOOA?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-16",
-     "time": "21:05",
-     "title": "Best Nikkei 225 Stocks For 2027? Brokers Eye MUFG, SoftBank And AI Adopters As Japan Slips Into Bear Market",
-     "src": "International Business Times Australia",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZVlnRENiVnNHSmZpMXBCNFcyc2M4Q2t6aG5QbC12d1BrZUlQVVZJc2hVTkE2blp1V0lhRGhhS1A3ZG9xdlEzZEE1Z244LW5yb01Oc1BKWXVqWnhqQ1FqOW0xMW5jTG53cTVZUHJ5WnhZM09MSV9vOTZaNC1wWlVWeC1IWUNxcWhBWGc?oc=5",
      "priority": false
     }
    ]
@@ -241,7 +241,7 @@
      "date": "2026-12-10",
      "time": "16:48",
      "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
-     "src": "Bloomberg.com",
+     "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
      "priority": true
     },

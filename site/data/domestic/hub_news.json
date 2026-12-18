@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:53+09:00",
+ "updated_at": "2026-12-18T09:55+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -8,10 +8,10 @@
   "KB증권|베트남": [
    {
     "date": "2026-11-17",
-    "title": "KB증권 베트남법인 계좌서 '비정상 출금' 사고…현지 당국 조사",
-    "src": "연합인포맥스",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjVmdLbzVrcGtCczBERkw0eTgzSjBabTRzUVhOUm5vRmROYWwyRktGMnNLcnVoRTdjVE5iYTVTM2R1NFVHRlJwU2I2NmlJc0tQZHNEY1ZnOHJBbW9odzdaRFM4MnB2dGxFZ2FKcEZHVk8?oc=5",
-    "site": "news.einfomax.co.kr"
+    "title": "KB증권 베트남법인 계좌서 ’비정상적 출금’ 사고",
+    "src": "연합뉴스TV",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vMFRvYnAzR0tFcU14UXhyaXJUUEZZTmxCSmNwOXNZQW5JSmpNWDdKeEhkSDBHTzVhVEJWdUFManhsd3U3cTdyMklHMjYyMkRxX195ZUlkT2ZSQm4tRFJXd0tWeVg0bmc?oc=5",
+    "site": "www.yonhapnewstv.co.kr"
    },
    {
     "date": "2026-10-23",
@@ -69,10 +69,10 @@
     "src": "IDX Channel",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQjNhRXpEVmhXSkhBdWhXandLbDVVOWxVTWFPcl9QdGt2T1V3S2VObmVoLWY3LTROQUd6SkhfNUF5WFpDOXFQbW41eEt6UmlQS0ptcWtVSDhyTzRMWUdNc0YxTnBoSTZqek9uYkFjcFRIVTRaN2xGRzg1aTdqNlJsaGN6UThfUGJ1TG9sWG1jbkx2dzd1NV9LcVhjOEdRcWdVdEpIeE5qbVFGbVJDY05oTngtNXZTQ2hLYXpjM2M1VnFabFVwS09zRFFn0gHKAUFVX3lxTE5Nb3NlUk8zTFNHSVRxVzM3OUlHUVJCelRjVC01M1FiU194NVBZbmJKSGl2cmZoeld6cm1mQ0Mta0FnRnRoR1JVdV9Jd2ppMkJpZjBHRGVDNEVwa1l4bGEySmxnSk1SWTFudHlvSmlZZ2J6aFlNaEtEaGhkNmxXN3ItNzFPTlJMNXNHdTBrMkJYV0VDc1dqeE5EcGplNkp1YWFkV0k4SWNhNUl6ZTJVTzBkbkpQSURJbUVjNl95TnVaNU9lVEdyTGhTX0E?oc=5",
     "site": "www.idxchannel.com",
+    "title_ko": "KB 발버리 증권-다국적 자산운용, 뮤추얼 펀드 상품 마케팅을 위한 협력에 합의함",
     "foreign": true,
     "lang": "id",
-    "old": true,
-    "title_ko": "KB 발버리 증권-다국적 자산운용, 뮤추얼 펀드 상품 마케팅을 위한 협력에 합의함"
+    "old": true
    }
   ],
   "NH투자증권|미국": [
@@ -272,10 +272,10 @@
   "미래에셋증권|영국": [
    {
     "date": "2026-12-02",
-    "title": "미래에셋증권 런던법인, 영국 리테일 ETF 시장 본격 진출",
-    "src": "글로벌이코노믹",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOEVMYTFoUF9Icm95X1p1dy13enVYSWpmM2RrQlZVcmJOTmIxQTR1TW0xeGRBWG92M3lvSzFIeHU2V21ZaGZPWnFZLTlaX1ZOeUlnVzQ0TmRjYS1hSEVRVXExYzFjMlhmRXdSSXc0dmhXcTFtRnJ6VFdjRjMtNENITXJtM2FVWEt3?oc=5",
-    "site": "www.g-enews.com"
+    "title": "미래에셋증권 영국 개인투자자 ETF 거래시장 진출, 런던법인 자회사 시장조성자로 합류",
+    "src": "비즈니스포스트",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oLUtVc0JZZFl5N2RJblBZdUh3d3dVT2UwTEcwTDVMSnRfUjZmNklZNTMxRlBOcmhBRkxSOVUxd3hMcno3ODZJREF3NW8yMXhBRThNS2VfVlViZGtVT2JLckk0UHhrNGpTdTZSS2pLT1Rodk0?oc=5",
+    "site": "www.businesspost.co.kr"
    },
    {
     "date": "2026-09-30",
@@ -646,9 +646,9 @@
     "src": "Baodautu.vn",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkc3S1pieVVjXzBiS3dnNkNGLVNkR2pQYzF3ZWRXT211Y2N1N1lORHJDQkUxWllaV3pvNmdkcS1ybG85UFVhSExZd0t4ZVlaX2tsWmdwcGh2c2dBX29aMDFicjRLSjdtSGNWUU5zcXUtVloycjZMR2FLSGZCbXloZHdYVWpvRXRucnUwbnB4Y2xkNjlqRjF4RWZISE8tZks5?oc=5",
     "site": "baodautu.vn",
-    "title_ko": "VinaCapital과 BIDV Securities는 오픈 엔드 펀드 증서를 배포하기 위해 협력하고 있습니다",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "VinaCapital과 BIDV Securities는 오픈 엔드 펀드 증서를 배포하기 위해 협력하고 있습니다"
    },
    {
     "date": "2026-10-31",
@@ -664,9 +664,9 @@
     "src": "Thời báo Tài chính Việt Nam",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR29vMHZvUlNBR2RhTzJHaDJVbGt5anFVdnlNcTZOd2hpdEJBVWZGcnR2dHFiMjRYOTN4N3AyQ201MEJoMXc2UmhLcGxBR2RKZGQtM0JaNFZacVdBV3RFVVZ2Nkd0RzRnM3hISzBGQ18xX0tCazNYRG1rOXo3aGxtcTRSc19mR3J4ckNUMkd2dDltVGs3MnBPMUFfSTBMN1ZrOWxtQkZGZXluelZOOENwMlBwUQ?oc=5",
     "site": "thoibaotaichinhvietnam.vn",
+    "title_ko": "BIDV 증권(BSC): 3분기 매출은 19% 증가했으며, IB 부문이 크게 기여했습니다",
     "foreign": true,
-    "lang": "vi",
-    "title_ko": "BIDV 증권(BSC): 3분기 매출은 19% 증가했으며, IB 부문이 크게 기여했습니다"
+    "lang": "vi"
    },
    {
     "date": "2026-07-21",
@@ -680,13 +680,13 @@
    },
    {
     "date": "2026-04-22",
-    "title": "ĐHCĐ Chứng khoán BIDV (BSI): Mục tiêu lợi nhuận 700 tỷ đồng, nâng quy mô vốn lên 11.000 tỷ đồng",
-    "src": "Tin nhanh chứng khoán",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTjdfZXljM2RvdDd2NXJUNWNCTFVTNElBaXRoNHhRNFAtVUF0dTZrOW1LT1ZkMUdndmtZMFBXeE13OWk3SEJseHlXWWxOSTI0eE52VnlMclEta1Y4TnpseDZVRi1GaXg0d0ZaYk1ZZUg0RHBGclV6eUlEYUNzTS1JbzRUTG96Z2d3a3BfSlQ2WERuNkxTTjdxbm1rckdlUDNRSUF3Tk0xRUduUE53a3RHTEZNbGRTVFNWN21oSExxSDM2eE16Q21acUZDRnVuN0h3cEQxc09Wc9IB0wFBVV95cUxQUGlaVnhyamF0UThCTnNFZEpxS0oyYTdJcWV0NzlLNXh2TEUteDJxSWE4ZlRaRmdNX2JMTUk3ZFpVNVBNQ2h2Z1NoSU5IRlFnS21lamhjMzJlMnp6MTI3UlVTZXAxbjhaYkFiUGFfQW5VQjJZV0MtUl93MkpiaUkxWDY5NV82dWpfa24zNFBzLVhjcWxueEM0Z3otWVNsX0JPQVN0Rl82Tm82czlGakMzWnc1akdwanc5MThFWlhiblhLTXNoTjFIR3hzTXVRaWo5Ynlz?oc=5",
-    "site": "www.tinnhanhchungkhoan.vn",
+    "title": "ĐHĐCĐ Chứng khoán BIDV (BSC): Mục tiêu lợi nhuận 700 tỷ năm 2026, quyết tâm nâng quy mô vốn gấp đôi lên 11.000 tỷ đồng",
+    "src": "CafeF",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQW8xeDFQUW10d1pvcWpXVERBdzdrTi1rOTQ3NHJnazZ2elRPRjU2Z1RxQWoxUW55RHdGc2VOZDJLX2FaUUhINU1NNnBtdFhsUHM2eVpIOUFPN0JtNHFLOE9yM0pSZHFZR0hmTWxrZW40Z20zZTlLTkpjZnRQdGMxYzE1VW5ROE9mTG1HblVCWWpBWl84NkJWUHJqVjVSVS10a0ZISlplRmhKd2RzVExEejVqMXdfSmNnbTVNeXpfOUV5X1hqQnlYc2R6QzNIUmJIZ2NQdXJ6d2pfR2QwTHlUeVRSX0cyc2Fn?oc=5",
+    "site": "cafef.vn",
     "foreign": true,
     "lang": "vi",
-    "title_ko": "BIDV 증권(BSI) 주주총회: 이익 목표 7,000억 VND, 자본 규모를 11조 VND로 확대"
+    "title_ko": "BIDV 증권(BSC) 주주총회: 2026년 이익 목표 7,000억, 자본금 규모를 11조 VND로 두 배로 결정"
    }
   ],
   "한국투자증권|미국": [
