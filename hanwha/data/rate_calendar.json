@@ -39,7 +39,7 @@
   },
   "IN": {
    "source": "공식",
-   "count": 1,
+   "count": 2,
    "url": "https://www.rbi.org.in/Scripts/Annualpolicy.aspx"
   },
   "CN": {
@@ -71,18 +71,18 @@
    "source": "보조"
   },
   {
-   "date": "2026-12-04",
-   "bank": "IN",
-   "name": "인도 RBI",
-   "note": "",
-   "source": "공식"
-  },
-  {
    "date": "2026-12-09",
    "bank": "CA",
    "name": "캐나다 BoC",
    "note": "",
    "source": "보조"
+  },
+  {
+   "date": "2026-12-09",
+   "bank": "IN",
+   "name": "인도 RBI",
+   "note": "",
+   "source": "공식"
   },
   {
    "date": "2026-12-10",
@@ -109,6 +109,13 @@
    "date": "2026-12-17",
    "bank": "UK",
    "name": "영국 BoE",
+   "note": "",
+   "source": "보조"
+  },
+  {
+   "date": "2026-12-18",
+   "bank": "IN",
+   "name": "인도 RBI",
    "note": "",
    "source": "공식"
   },
