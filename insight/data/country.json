@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T03:13:09+00:00",
- "checked_at": "2026-12-17T03:13:09+00:00",
+ "updated_at": "2026-12-18T02:13:45+00:00",
+ "checked_at": "2026-12-18T02:13:45+00:00",
  "weo_year": 2026,
  "fields": {
   "gdp_growth": {
@@ -27,6 +27,26 @@
    "label": "GDP",
    "unit": "십억 USD",
    "src": "IMF WEO 전망"
+  },
+  "mcap_gdp": {
+   "label": "상장주식 시가총액/GDP",
+   "unit": "%",
+   "src": "세계은행"
+  },
+  "turnover": {
+   "label": "주식 회전율",
+   "unit": "%",
+   "src": "세계은행"
+  },
+  "listed": {
+   "label": "상장 국내기업 수",
+   "unit": "개",
+   "src": "세계은행"
+  },
+  "account": {
+   "label": "금융계좌 보유율(15세+)",
+   "unit": "%",
+   "src": "세계은행"
   }
  },
  "sources": [
@@ -44,7 +64,7 @@
    "iso": "KOR",
    "name": "한국",
    "mcap_gdp": {
-    "v": 147.228388896705,
+    "v": 146.495061737781,
     "y": "2025",
     "src": "WB"
    },
@@ -98,7 +118,7 @@
    "iso": "VNM",
    "name": "베트남",
    "mcap_gdp": {
-    "v": 61.3951505252769,
+    "v": 61.3951505244572,
     "y": "2025",
     "src": "WB"
    },
@@ -152,7 +172,7 @@
    "iso": "IDN",
    "name": "인도네시아",
    "mcap_gdp": {
-    "v": 65.6860990677901,
+    "v": 65.6860990686671,
     "y": "2025",
     "src": "WB"
    },
@@ -368,8 +388,8 @@
    "iso": "ARE",
    "name": "아랍에미리트",
    "mcap_gdp": {
-    "v": 190.859092819062,
-    "y": "2024",
+    "v": 180.898460245685,
+    "y": "2025",
     "src": "WB"
    },
    "turnover": {
@@ -419,10 +439,5 @@
    }
   }
  },
- "errors": [
-  "세계은행 CM.MKT.LCAP.GD.ZS: The read operation timed out",
-  "세계은행 CM.MKT.TRNR: The read operation timed out",
-  "세계은행 CM.MKT.LDOM.NO: The read operation timed out",
-  "세계은행 FX.OWN.TOTL.ZS: HTTP 502: error code: 502 "
- ]
+ "errors": []
 }
