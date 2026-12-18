@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T09:57+09:00",
+ "updated_at": "2026-12-18T18:53+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -14,19 +14,19 @@
      "priority": true
     },
     {
-     "date": "2026-12-17",
-     "time": "22:26",
-     "title": "“오늘 코스피 왜 오른 거예요?”…열흘째 던진 외국인도 이긴 호재",
-     "src": "매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kS1FTa2FlaUU0VzZORXdPRVFWd3F4MkYtZFZNRFZlYkpDb2ZMbkFDUzBGenNIbFNPdkRMMEhFZGduTnBPZ0lfWVA0R2V5R1Z2eGc?oc=5",
+     "date": "2026-12-18",
+     "time": "16:01",
+     "title": "코스피, 외국인 팔자세에 결국 하락마감 [fn마감시황]",
+     "src": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmTjJzRmpRbFZIekExTVVZM0hPNm9wZ3JZVWFnQzZqdUpCRzU2TmprbVhsV29sQ2wyTlg3d3BoNE5QYkVlOU56RG5BUmlwQVp1QUQzMHhDTnpHUQ?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-17",
-     "time": "13:29",
-     "title": "코스피, 외국인 순매도 전환에도 1.6%대 강세…기관 7000억 매수",
-     "src": "이투데이",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsbzNNM1p1d2VtRHhCTUk4T1A4RDBIWjUwOEV4dWRMVFRsYWRMUE9BMDNfX0taTEpWNC1zMlZ6emtMbVlwR0l4V3VfajNUbmtVakFubw?oc=5",
+     "date": "2026-12-18",
+     "time": "16:00",
+     "title": "코스피 미 증시 훈풍에도 5150선 약보합 마감…외국인 11거래일 연속 순매도",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sR3JJclJjRHhZSDEtVTFqb1JIbVhraXctRjBBUkNhZ1FpNTFJcXQzVGpoOUdZWlZCSzhQZnp6Uldsc2phRjNGZ0o4TlV6dw?oc=5",
      "priority": false
     }
    ]
@@ -123,26 +123,26 @@
    "items": [
     {
      "date": "2026-12-18",
-     "time": "08:47",
-     "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
-     "src": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFBjcEdQNXpsTDdabDBWWXQ3WlpKNTdJY0JlSmRZWkNmUy13aUhNcWdQTDk0eWZHY1U3YzJES0tiNFlhRGFzdzJWWW5zcTZzUkhVYVZ0UlN3Vy1McUVoMUpic2JaRGN4OWlLRnJueW96NDdxOG5FTFNMTUFxNnVUTEhuNlV1M1R0MUdiMm9kZGtjYVlrc0JsbnlPdUlNcG1RbU1YM1pXdTJmb3FwUDRvUU5B?oc=5",
+     "time": "18:38",
+     "title": "Bank of Japan raises rates amid rising inflation and yen weakness",
+     "src": "Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9icUd4MTJnV3NDQUZEN1I5V3VwcTFMSXJaaURLNXJDTzIxOEQzdTdiQnlCamNVQzFmaFgtWHcyYm9ldm5uY2JCWHdXZ3VXOWN0N3F1SFFVSTVOeUxCOFUzTTdtUndDYU03X0F2U0l5MTc?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-18",
-     "time": "08:41",
-     "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZW1MZG5TX3M5Z1RQZllwMmVvTGl5NFd5c196Snc2dGliMmhMZ2xDLTNQU19oNkhWb21yb3lGSm1pMDVZNG9FYk1FdzE3NVZCbGZQS0NBTHpWQWVRNVNwQVNPTHFQVXl0dTJQa2laV254LVZVdmF3WGdxT25LVWhxM2ZHczhka2hpUFo3ZHVIWmpZVjJUWEVhM1Rfd3VWZDFxU0hScE9aS2w5ZkNCMHFnaQ?oc=5",
+     "time": "18:04",
+     "title": "Bank of Japan raises rates to 31-year high",
+     "src": "Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWJnNno3RS1BcDFyT1BGRnByclMtYkpidVF0ODIyU2VtSjBmSV82Y2pORkIzakhJbzRrZWNWRzZDTXBMS095c2xNZ0l3OWs0VTk3YjU1RG1fUUlGYUFsTi02N083R29qX2dJU085azlxUkhhYUE2ckVlSWxvbGZjQ2hVMkU?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-17",
-     "time": "14:26",
-     "title": "Japan's Nikkei surges over 2% as chip stocks rally, banks rebound",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRElucENzVUFLVm53eVUtTzJSNEg0VEhReHNzSEN4WjByU2N3SC03bEVnY3lVb0tfSHdoTVNsZHFyV25qYnpzdndwSUMtTkYwWjlKdEM2bmM1dXVDUEFIb2JJWFFkb3Z4OHR2M2t5VHo1MEtkVThQMTJJVVZoenZVd3NQOWctVG13WmdSOXFSN2xpWGs1b29Dd3JHLUFmMmlCcC1JdEU5bURTLTcyWGN5aDhiYUo4dndXbnpEQ2lzdWV3ZEY2NFU1OEZLd3p4eW5kTFd0aF9n0gHbAUFVX3lxTFBGYVdCRVlIdHczWGVZa0pLaGNqN2g4dGtUOXpuQjVZX0lQUERvY2VnS19yb1B3WDNlTEhQN0ZWeG8ySzlKcDZORXRId19kQ2dlN19rSmJPZmRaU2h3aEN2VEliYnRuM1BvdEdkaVA3enJzN3pZdFpEM1JTX2VEeEpJUF9YOE1iUWdhc1B2ZnFMZmI3RUprTE5oZzhNSFVncVV0S2VjeUZDU05HUTZfLTluYXYzbFNWblRQSDNfa0dIb0MwZ1JJZ2pzajdJeWJ1UENlbzI4Z0ZHS1lGMA?oc=5",
+     "date": "2026-12-18",
+     "time": "17:56",
+     "title": "Bank of Japan raises rates to 31-year high, signals more hikes",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
      "priority": false
     }
    ]
@@ -150,6 +150,14 @@
   "CN": {
    "label": "중국·홍콩",
    "items": [
+    {
+     "date": "2026-12-18",
+     "time": "17:44",
+     "title": "China likely to keep benchmark lending rates unchanged for 19th straight month",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaGg3Uml4UGI3UVI0Rk5STmY3YUlqVnNNNlV4SzZTS3ZIQmFRZjJhODl1ck1PbmtSQWlpTWVSb2VaRnN6WWZVTjJkMVYwWldLODhESE42ZUI1c19sWUZpR3pqZFQ5Wmdsdnp6YTVTRmFPT0hRX1dqRWdvamJCZ1NTRmt2VEN4cVVfNTRaOGZqTDNFdm01aGtNV0JocXhUVVE4Tll1N0NFYWQyaEZfaFI5Ym91eDVSSmhrYmYxMFZtc1lGbFQxY0ZYdkw5Tlk2bHdYb2RrVVNzd1Q0UkpsZm9JT1pGeWNMME1sUU1pRVdVRE1lME9EcXRna0dMMXPSAYICQVVfeXFMUDhnYXF2cm5Dc2EzOVNBZE9PVmRYb09xRnVnOTZPMjZYTVZvSlZEaVVHQzZBRUNCbVN3b0ZVMzZhcm1iSmFxa3pjQzJKNXNTSDZoVXJTMUdlTVNTRExPV0pNSUZiR0N0YTFhZ0l6NTZmX2VlRTdiQWVyclZvSHNfYmlYY2NwWmJwUENQUHVEeGFsUWxjLV9FYVVkQ1RIWk53dnhtdGdFN0xsVFJKbVRod0w5TU40bElJMllCR1Rkb0NwemFRME9xc2YwQWRNUkNvTlp1U3FHQXdLNkVHYU9SQlBYNllBd1Z1R0dqUERialNCZTNlUXlrMGtzbGNfVWlUMWZB?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-17",
      "time": "09:00",
@@ -165,20 +173,20 @@
      "src": "South China Morning Post",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1I2bWktZlJWbTY5RHlfTzMxT1VMQm9EWGNlWWZ4M3pOTEJZSjJRcTJjNWR0MzZuT1FVNEt6LVY1dExxaFBhSXk3V2lseDdmZE9TdzFIUWVteUdQeHNyOTZiN0o0bmNGQ3MxdExYWEs3cktEZ2JpNW9nUE1iTVNXTjl0VjBYS3FZaHYwUkdOOE9zME9UM2tuWWx6WlpqMlF6V0dDOVRyRkczeGJ0aEpYXzJ0b1Y2cnJHUjRpRUQ1alhNajNFaDJnbVdUZXhob05PUTVhbXhRWFZMQdIB2gFBVV95cUxOZlpjVm1hU1dyMlhwNVN3UXgtblVqS3VjMm93ODdBeTE1YTgxQ2MyS3R0bTVoQjRsVWFWMVlLb2pGREVoYjA1MmE4cC1WU3g4MFhNU2k4MGgwVW9kdUdiTnJCc2FKcHNwYUFEY0RZMUNMWXNHMGxxOTQyQXNGUVItX2o5MWZ2VWJsWl9odXFRcHUxcHFmUy1nOGJqTW9tOEo4b2dpUmZkVElIa095ZkE0MUp1QVAzSEljNUdXdmNwZ3FzSW0zSVBjVEN2OVJQQmhkelBwTzBYbkRLdw?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-15",
-     "time": "12:29",
-     "title": "Hong Kong stocks near 3-week low on angst over AI buildout, China data",
-     "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYW1ZejRlRF9lN042WEpnWV9UT0F3NHN5c2V4c1JBWTgtTUNTNTE5MW04cHRkNTFYSnF6VFRNZWpHLXBBeGc1QjluU0FmZjhmUW1HNkUwcEUwNlNwN254aTBwTDl5OHUwLUw0RW5LdTRCamFibWc0cTItZmIxenFkVkdfZFVZdXVCVkJITTlUWWh3a2RkOG1fTUkzSkJSZkF6LVQ4NnBwTldSMWdVdzZ3V2dSYktRZXhXVUdDdDV2S0ZmYzZnRDlxNklNYWEySlgzTkHSAdIBQVVfeXFMTWlBeVBVMGRxTTF4OWh6U1RFRlhfNnVDTVFaSkMxdkJvd0xwOHVnZVNQNGpIX214ajBhaFE1M2tpaWF0b2RuWTZETUpuVGpLa3V0UzVXNVpUd0duY0M0TkRZcnFReWZ6WUFpdmhpdjRlYTFCWU4zdS1lbVFmVE43WTVtRS1xSFJmQ0MxZGZhbHlkbnZZUm9QMFpldlBZRnNlaHNNQ25qUi1JMW9PN05keEpISmVCbV95am1pb2hlS3h5S1lUb0NYTnNSTDNHaUV2R3JR?oc=5",
-     "priority": false
     }
    ]
   },
   "SG": {
    "label": "싱가포르",
    "items": [
+    {
+     "date": "2026-12-18",
+     "time": "17:40",
+     "title": "Economists lift Singapore’s 2027 GDP growth forecast to 3.8% on sustained AI investment",
+     "src": "VnExpress International",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWnlVQXRzNXNoWDVDbEc1UFBhbGtkcEhveF9JRWo3UEhja243SDNneTAwWTNNdjlJZE95dmdLSGZEanpIUGNweVhFSUZ2b2lnR0hxZ0Y3dUtieVFmdXF4SERDTzBudnJ6QlFqYUZGak5pMzdoNU5IdVUzNm8xMTdOM3ZMQlA4UXpvU3l0NFAwRHhXNmZsbWRwMDd1VTJQN213UEVSdVdKSERtUzhfMTR2dGMtS3UzMjMyRUo5UldWdTBmR0RiaFptSUJjc0xjZkh3TmZ1bWJwV05SQzFESnc?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-15",
      "time": "19:24",
@@ -193,14 +201,6 @@
      "title": "Economists lift Singapore’s 2027 GDP forecast to 3.8% as AI-driven growth holds: MAS survey",
      "src": "The Straits Times",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcXJXREx3UjNwSWY1RzhiLVc3WTA0VTRLeDMxT09LSDRnbGhpTTJNcGRWakVZZExKeE1pNzRic2swNldqOGVCQmZTbk5wSjRkSVVEckhTMHN3WUU3YUYzMGtzMEwybFdva1oxMUNUdHRzanhiby1Kb1BMRVVyaGRLQkZiQ09DQVhueUh6ZDl5ZG9veGprZWdBam52RUxZcTJ3REp3eGhpaUN1WmNiS3RaOGk5bUVISGI5RzRZcjVDeU5MTGZa?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-15",
-     "time": "13:00",
-     "title": "Economists raise Singapore full-year 2026 growth forecast, lower inflation projections after Q3 data",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMzgtU0FwS1RoajVSS0RWc01RZGlZVTZwa3ltTnVyV3FQWWdVQW1HaHJsb3JoV0RXRVZkQlFBVUhjUnhqelMtcWdUMVdhTWRTdGRZVUhEMXAtWkhMX0RCWkoybkJWbnl4cEJTQVdOTmhSbjRoeFo4eUlPMVVrOWZtSHJXR1dsSGRCNHVUclFDMTMxc29tanhSeFdHT0c2RjlCMVVpRFl1LU1MWThLcnlvOVB6T0lBaXhpWFNfUkd4bVpaWk1xd3F1Wm1jeHBjbkVmWDZiWTg5UVRhbkZMejNuMjd0WHZrVFVKLXd3ajd3?oc=5",
      "priority": false
     }
    ]
