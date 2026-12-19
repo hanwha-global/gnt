@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-18T01:11:01+00:00",
+ "updated": "2026-12-19T01:03:52+00:00",
  "keep_days": 30,
- "errors": [],
+ "errors": [
+  "KR news: HTTP Error 503: Service Unavailable",
+  "US news: HTTP Error 503: Service Unavailable",
+  "JP news: HTTP Error 503: Service Unavailable",
+  "JP news: HTTP Error 503: Service Unavailable",
+  "VN news: HTTP Error 503: Service Unavailable",
+  "VN news: HTTP Error 503: Service Unavailable",
+  "SG news: HTTP Error 503: Service Unavailable",
+  "ID news: HTTP Error 503: Service Unavailable",
+  "AE news: HTTP Error 503: Service Unavailable",
+  "AE news: HTTP Error 503: Service Unavailable"
+ ],
  "markets": {
   "KR": [
    {
@@ -77,48 +88,6 @@
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
     "code": "US",
     "official": true
-   },
-   {
-    "date": "2026-12-17",
-    "title": "SEC Proposes Sweeping Changes To Broker-Dealer Financial Responsibility Rules For Crypto Assets",
-    "src": "Legal 500",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOGFWd2tKWjN6dThsU3FBQkpNaWdsVUFNeEFKaE44TzJaOUpUazgyQkxncllJcnhORmxTamJaQmUwajJ6aGpEWjZNRlhmVFQ0NWdoOE5tRll5bDlqaUxtT1hRb29FYVE0M182Nk5kS0hRRUhiV2pmc2Zaak1BeWRPYlh4aUZITENhWVc0NmNmSkM5ZXJqWm9aakh4OFhDSzFFSXBXdnNrb2ZVNXNHX3ZZZC1PVUV5dmJLblpaM3lndzlJczNBd0tKT2ZHMHdCYU9fQVRHT05CQTZmamQ5LU9kbk1XZjROUV95aHdmVC1DaFN0VVZIdDhYT3dyMA?oc=5",
-    "code": "US"
-   },
-   {
-    "date": "2026-12-17",
-    "title": "Aave Rallies Toward $100 as SEC Staff Clarifies Crypto Lending Rules",
-    "src": "Coinpaper",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdW9qbkRYYjdBdDFubzJXZVpmVGVCNkJSOENFOXFvbWRGc3hpaTlRV2ZrcEFxTndiQ0lhenNFWlF3SUkyNVZnYjBGaVg2RTBSZkdzTVR1VVpOUXhJQk9iNW1rVy1KU19rWXA4ZzBpUzgzbHdvREoxVEFQTVhxTGN2ZHNmdXFLc2phbncwS1gyQjE1SmpIQ21JOGYxdw?oc=5",
-    "code": "US"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "Market Awaits CFTC Proposed Framework for Crypto Retail as Comment Period Draws to a Close",
-    "src": "https://www.fintechanddigitalassets.com/",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTFQwN2dlcDFMaVowTU4zbEFJUUdHeUtiUGwyNzRDX1M5dE9PNUZGWDhzeTk1bWtvUzYwdzd0MU5VY0FpNnNacUlHQjIzbTJWTVRncnVmcEh6cHJWT2RGVXZpVDQwWkpSN2RxSGYzbWJKN29xTVNOT3VSSUE0Mm9JM2N6NV9pallwRFVpRGVGWG93RlpYNVRmUi13X2JQeU03anhCVEF0bDluVWwzNnlHbzc2S05LVlVfcUMwb1JUeW1HUnJuREhHX3lsT0R5VERmQi1iSnpB?oc=5",
-    "code": "US"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "Stablecoin Issuance Officially Greenlit in the United States",
-    "src": "Seyfarth Shaw",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2RORmdGY2hxYTFzM2lLdXI0VVl6T3ZaU3U2ZnZJR3JPZkJiUlNGc2ZNZXZZSmV2SW5EZF9wVEhsV1hMdkdsT3FXMU1tckZqaXBVU3kzWmpfdGZ3akI4MVItWHlydUlmQ3JpTVVBWFREdkROTlY3RlRsR0pGM0VUSWZJYkxoTE9LMUJXWE8xcUh0anMyRmJDR185Y3pZZmVockRyWFZIVQ?oc=5",
-    "code": "US"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "US opens stablecoin applications as states pick fights with CFTC",
-    "src": "CoinGeek",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenRrQmtSc3Q0aTlRTjA4MV9Bc2ZlLTloMHM1OTA1RGFPN0pwaHRtZUt2WWN0Q1g1elA2WTNNMVZlSXBHOG9hQ3p6emVkZE94cVFCcWJqME1SUTZZQXlQRmF4T0VDLUZUTUZfc3R5ck1JVk9ERXNHR3pkM3ZFN2w0MFR5NkUyaHFyU0pOa1NpQQ?oc=5",
-    "code": "US"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "OCC Calls For Regulation Of Crypto Banking",
-    "src": "Legal 500",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmRSSUIwLU1STDQxWnd3bl91dDZRQzF4TU0teGliNjFJS1FCYWVJOFBZWjdxWk1WV2taZklySlRzN3BhbEdqVmdqN0NaeXB5TG1EZDJZVW51V1NRemxZY3pPelM5OTJxdC1UUm1pN3JsMV8tSUFfdEJYNktnUFZlNFh2ajVLUkxHRnhITF9BQUxjcFZiRjJUWDM0YkNaODVVd09yYVE4T3Y?oc=5",
-    "code": "US"
    }
   ],
   "JP": [
