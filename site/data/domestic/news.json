@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T00:10+09:00",
+ "updated_at": "2026-12-19T09:52+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -157,6 +157,21 @@
   "fca.org.uk"
  ],
  "items": [
+  {
+   "date": "2026-12-18",
+   "title": "Chứng khoán Pinetree có Tổng Giám đốc mới từ ngày 18/12/2026",
+   "src": "CafeF",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSndqVG5FRFNoOTN5LUVYMkJWV3VoRjdZRFpvM3BBWnJZSExVNXJKRDRRRkx0SEQ0YzYwOXhLMW5CeWhqZGJvUFpDX05zT1duc29nMXJrQVhoVm9VREZVb3haeTVzaS1FVi1aM3NpYU9ZcXlpdUFUU01ZNnhscVc5NTFwUmU4VE9DblJyZ2huTG5lek4zUFh2RllxVTI1VU9yVFE?oc=5",
+   "site": "cafef.vn",
+   "title_ko": "파인트리증권 2026년 12월 18일부터 새 사무총장 취임",
+   "hub": "한화투자증권|베트남",
+   "time": "",
+   "firms": [
+    "한화투자증권"
+   ],
+   "foreign": true,
+   "lang": "vi"
+  },
   {
    "date": "2026-12-16",
    "time": "15:56",
@@ -736,6 +751,17 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
+   "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
+   "src": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
+   "site": "www.businesspost.co.kr",
+   "firms": [
+    "키움증권"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "time": "16:00",
    "title": "Operator of South Korea's Toss app to buy online Japanese brokerage Cheer",
    "src": "Nikkei Asia",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVFqWE9GT2NzcGE5MThEeWlyTGVkZS1xYUtNLVN5ZFlvVmJNN2tmVEdERnRwbnZWX242OTNqbkdfN1VyU0ZyWWZZZzh3Tk5YR0pKNmctdzJQb290ek8zTFJBX1A1eVZDcUs0UlFETXJPZ2NRRGNQa2pUb3ZFNE43WGktcFFCRzJ1eE1maFVnUXZHdmNnN01ZRk9RdWpFV3pIbnY2ci1jN2JFWEJudEtJRm9lZzJkYV9vMVRKUDRn?oc=5",
@@ -752,17 +778,6 @@
    "site": "www.edaily.co.kr",
    "firms": [
     "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
-   "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
-   "src": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
-   "site": "www.businesspost.co.kr",
-   "firms": [
-    "키움증권"
    ]
   },
   {
@@ -795,15 +810,6 @@
    "firms": [
     "키움증권"
    ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "07:03",
-   "title": "\"국내는 좁다\"…해외로 눈 돌리는 증권사, 글로벌 경쟁력은 제각각",
-   "src": "데일리안",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYnlQZ2VZWXFXdnRyOFdkRmh2RGluWXczTEtTNV9QWlRMcEJ1TFkyOWxodEpfZl9MUU50bFBNMjI5SUdSazdLMG9nUXFiVnZ4S0tRR2pvWVFpd2o2bEVQOTlZUTN4aVBwTWlEckVNblNvdW1veFFNazhVZENhbzdUcUxqcXRpaHpnLWFTNmc5NXFzelVmeEFMTmI1dlBHY2M3Y0htaDZBbVRHMm5DZXpCdXdfdTc1YjhmbVc1c3h0alBGY3pHN2NKNHhZZ3J1SWdzUWs1VWZWREd6RmxFN3hqZ3QzcTlScXFKNmlWSUtYS1FpbW1CUjRNUkItYmItVlRkS1lmVENpUHhyNTRYd0lBM08zQzdqSVk?oc=5",
-   "site": "www.dailian.co.kr",
-   "firms": []
   }
  ],
  "errors": []

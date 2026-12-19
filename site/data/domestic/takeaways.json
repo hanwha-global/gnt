@@ -1,6 +1,6 @@
 {
  "spec_version": 3,
- "checked_at": "2026-12-18T09:57+09:00",
+ "checked_at": "2026-12-19T09:52+09:00",
  "countries": {
   "VN": {
    "country": "베트남",
@@ -60,10 +60,11 @@
      ]
     }
    ],
-   "changed_at": "2026-12-14",
+   "changed_at": "2026-12-19",
    "reason": [
     "새 뉴스: CafeF 보도"
    ],
+   "last_check": "갱신",
    "candidates": [],
    "history": [
     {
@@ -205,9 +206,20 @@
      "reason": [
       "새 뉴스: CafeF 보도"
      ]
+    },
+    {
+     "date": "2026-12-19",
+     "fp": "4a3fd7201348",
+     "rules": [
+      "R01",
+      "R12",
+      "MKT"
+     ],
+     "reason": [
+      "새 뉴스: CafeF 보도"
+     ]
     }
-   ],
-   "last_check": "큰 변화 없음"
+   ]
   },
   "ID": {
    "country": "인도네시아",
@@ -737,5 +749,5 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-14"
+ "updated_at": "2026-12-19"
 }

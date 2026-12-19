@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T09:55+09:00",
+ "updated_at": "2026-12-19T09:50+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -123,10 +123,10 @@
    },
    {
     "date": "2022-04-27",
-    "title": "NH투자증권, 런던 현지법인 출범…'글로벌 IB 허브'로 육성",
-    "src": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QN1FmXzhia3R4U0RtSWlTdEpNeldpeEl0czJaNkotWXNMTlVpVDMtSFhtWjNqa2RuN1ZiQzR4VFQ4ODJQcU9VRDRURTN3YUVfMXFpTEhJTUVocDDSAWBBVV95cUxPWDZBS2lrZ09GdVBTLUZ0cWdSOU5rN2t0QTRkQmdGY2xadWpyd1lNV2VQSnJSd3RHOXdIRXhEd0N6WEtoX3pITWZWdWRXN2tGU2s2eVZXQjFKeXR3TkVqRVg?oc=5",
-    "site": "www.yna.co.kr",
+    "title": "NH투자증권, 런던 현지법인 'NHIS Europe' 출범",
+    "src": "대한경제",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4a0VOc296SFdXTnpMZ0NmMjRUWTRfQzFiYU5KRTZFaUdYMWI3TWtRUllJakFsQVlrcDUyTnhhMW5vTl9tanVrZDRjVVdYcDF3NktEa2pOajdWR05rOEp2bE1LY3JnN3FESzVLNW1BVTA2U1Nr?oc=5",
+    "site": "www.dnews.co.kr",
     "old": true
    }
   ],
@@ -272,10 +272,10 @@
   "미래에셋증권|영국": [
    {
     "date": "2026-12-02",
-    "title": "미래에셋증권 영국 개인투자자 ETF 거래시장 진출, 런던법인 자회사 시장조성자로 합류",
-    "src": "비즈니스포스트",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oLUtVc0JZZFl5N2RJblBZdUh3d3dVT2UwTEcwTDVMSnRfUjZmNklZNTMxRlBOcmhBRkxSOVUxd3hMcno3ODZJREF3NW8yMXhBRThNS2VfVlViZGtVT2JLckk0UHhrNGpTdTZSS2pLT1Rodk0?oc=5",
-    "site": "www.businesspost.co.kr"
+    "title": "[게시판] 미래에셋 런던법인, 英리테일 ETF 시장 유동성 공급",
+    "src": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xejROQUZFM2JHOFhCbUhHV3F1Q2lRV0tIcGd4RGU3OEpuaUxSUmU4Tk9VUzZCNVdTdHhXa0lFTENJWGVMVkNzbHNrYzZsbkh0NEdXYjREbVFnRVXSAWBBVV95cUxNWVY4M0x0dXhkT2huWk9hZDVnYkRhM20wZHZaWUVZbi05UzBuSGlyc296YXZISGNxSjNuUTF4Y2NHNUl4RnJWWVpma1VPaUlNTlFrS1hrRXAxdmxDYVBkWmE?oc=5",
+    "site": "www.yna.co.kr"
    },
    {
     "date": "2026-09-30",
@@ -400,10 +400,10 @@
   "미래에셋증권|홍콩": [
    {
     "date": "2026-12-16",
-    "title": "미래에셋증권 홍콩법인, 토큰화 자산 플랫폼 'RWA Arena' 출시",
-    "src": "전자신문",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JeUo3c0xPc3Y5bVpRUW5pYlFLSmtYWU10MW94R1JZOUM4dTdVVGtuMnBzY1pwTFNORV83d2VqSzF1dnA0TjllcWNwdFVCQQ?oc=5",
-    "site": "www.etnews.com"
+    "title": "미래에셋증권 홍콩법인, 앱에서 토큰상품 주문하는 ‘RWA 아레나’ 출시",
+    "src": "매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GZmd1YTM3VE05VEhRRFlwT2VId2NlSXI2dXF1Sm1BN3J5XzNnS2wzVnd1cG9TbzBvb0g1TjEzemwwM2M2SXUzbzRkTVVXckVnQnc?oc=5",
+    "site": "stock.mk.co.kr"
    },
    {
     "date": "2026-10-30",
@@ -459,9 +459,9 @@
     "src": "Vietstock",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSlNNcXNCOVZ5cWVMTjkyZTlNZHNWR0ZLcC1iYkJITW1qTFFSUVFQdm9CUVdMUkFJdlhzMnZoQWNLbHN6UFVYRGlLa2hUay04M0NxZDdNQVY2cWNBb1RTUFBBRDlhVjg5cGJ5TkxFTTVwRWtHZEc3Z1JfNWV6OWVBWUlrR0tDQkpHdTFVN2dkMnU0VUJQVFNtZnBpOENlcEZFbzlvU2hZMVgtLXh5V2VtYmdSRVpoc3VYdExMVzNoc3Fob3NaSlFGVm1EVHNlZw?oc=5",
     "site": "vietstock.vn",
-    "title_ko": "신한증권 VINASTALK - 올인원 증권 투자 및 정보 플랫폼 출시",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "신한증권 VINASTALK - 올인원 증권 투자 및 정보 플랫폼 출시"
    },
    {
     "date": "2025-12-25",
@@ -792,6 +792,16 @@
    }
   ],
   "한화투자증권|베트남": [
+   {
+    "date": "2026-12-18",
+    "title": "Chứng khoán Pinetree có Tổng Giám đốc mới từ ngày 18/12/2026",
+    "src": "CafeF",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSndqVG5FRFNoOTN5LUVYMkJWV3VoRjdZRFpvM3BBWnJZSExVNXJKRDRRRkx0SEQ0YzYwOXhLMW5CeWhqZGJvUFpDX05zT1duc29nMXJrQVhoVm9VREZVb3haeTVzaS1FVi1aM3NpYU9ZcXlpdUFUU01ZNnhscVc5NTFwUmU4VE9DblJyZ2huTG5lek4zUFh2RllxVTI1VU9yVFE?oc=5",
+    "site": "cafef.vn",
+    "foreign": true,
+    "lang": "vi",
+    "title_ko": "파인트리증권 2026년 12월 18일부터 새 사무총장 취임"
+   },
    {
     "date": "2026-12-14",
     "title": "Cuối năm sôi động, Pinetree tung Margin T+ lãi 0% cho nhà đầu tư",
