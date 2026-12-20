@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:59:28+00:00",
+ "updated": "2026-12-20T00:22:37+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -63,21 +63,10 @@
    "info.gov.hk"
   ]
  },
- "errors": [
-  "KR: HTTP Error 503: Service Unavailable",
-  "US: HTTP Error 503: Service Unavailable",
-  "JP: HTTP Error 503: Service Unavailable",
-  "VN: HTTP Error 429: Too Many Requests",
-  "SG: HTTP Error 503: Service Unavailable",
-  "ID: HTTP Error 503: Service Unavailable",
-  "AE: HTTP Error 503: Service Unavailable",
-  "EU: HTTP Error 503: Service Unavailable",
-  "UK: HTTP Error 503: Service Unavailable",
-  "HK: HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-18",
+   "auto_checked": "2026-12-20",
    "items": [
     {
      "date": "2026-12-16",
@@ -118,20 +107,20 @@
     },
     {
      "date": "2026-12-11",
-     "title": "\"금융위원회는 심도있는 논의와 검토를 거쳐 이용자 보호 및 디지털자산업 신뢰 제고를 위한 「디지털자산법」 입법 추진 방안을 마련하였습니다\" - 12.10일, 조선일보 기사에 대한 설명",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TQlBVckM0WDkxdUhyMl80TEtqQ2xmN1Z6YXc3Ujk1WUVBVnREbFZEenRRaFlWUlRoUXNPMEpUd1lmYy1GTGxiZnVGQUNVNi1xOHp0RndNZUxoMnpvRTNuNnh5eHpDWXFuMjVSdFk2VQ?oc=5",
-     "src": "정책브리핑",
-     "topics": [
-      "general"
-     ]
-    },
-    {
-     "date": "2026-12-11",
      "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVk5iVzJndEtZUWRycDZBS3dETWExeUk4TThRenBtQXFKQUoxMElLd1N5bTVfQWlnMWVvMVJad2paaVBwOGRWd21xUjhoQjJXZVJvZmRyeXBIeF9RcklNX090MDMzeEdJeGFBWTNqZ1BDdjZEY3RjTkR3T3kxQXZyaDhDTHNlUHNxLW1zZ01R?oc=5",
      "src": "금융위원회",
      "topics": [
       "vasp"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "title": "\"금융위원회는 심도있는 논의와 검토를 거쳐 이용자 보호 및 디지털자산업 신뢰 제고를 위한 「디지털자산법」 입법 추진 방안을 마련하였습니다\" - 12.10일, 조선일보 기사에 대한 설명",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TQlBVckM0WDkxdUhyMl80TEtqQ2xmN1Z6YXc3Ujk1WUVBVnREbFZEenRRaFlWUlRoUXNPMEpUd1lmYy1GTGxiZnVGQUNVNi1xOHp0RndNZUxoMnpvRTNuNnh5eHpDWXFuMjVSdFk2VQ?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "general"
      ]
     },
     {
@@ -171,6 +160,15 @@
      ]
     },
     {
+     "date": "2026-12-06",
+     "title": "26년 제1차 ｢가상자산위원회｣ 개최",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0Q1U3FKaHVqelkycDRaRGdWWVpCZFZLUGtPbWh1YnB1ZVg4RW1FVDQ0b0xXaHlzaGxQaE1YMjZRWXgzVU55Mk5TR01sa0toUTN2NjRTYXlpUHJiSHVncmlZek5oU3RHRnR1MDhyRm15QU1IUW5OLS1QanJHMHF6d1hPZGl6X25DNTc1ZTFIc1hvR0xsNS1uTU1DRkxRYlJVdnhYUmJmVXhOVURDb2RBLUstZw?oc=5",
+     "src": "금융위원회",
+     "topics": [
+      "general"
+     ]
+    },
+    {
      "date": "2026-12-05",
      "title": "(보도설명) 해외 가상자산거래소에서 거래되는 무기한 선물 등이 파생상품으로 과세된다는 보도는 사실이 아닙니다.",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ubm42Z0ZCc2liblhfUmJ5RmREWmt1cTlaY0R6ZHY3NHZ3QjBxdlFoZnZ6UWpIRU0tbXZkZ0xYQVZkMm5KRC12d0ZiYnZSVjhTTHlBTU5GSDRrR0pDeERHMFdrRmtjeG5a?oc=5",
@@ -202,15 +200,6 @@
      "date": "2026-12-02",
      "title": "가상자산시장 시세조종 혐의자 수사기관 통보",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGQxSUFjQTNJaTRNaW54SDZFVlUtZkxRdERHNmtwQnVRVjNZYU5HT0ZBQkdiNzltV0cxbGtwU3hTeWJFQ1BUU1NEV2VYUHgtaUlnMkp4Q0sxLTRzcHFFdFRiQmVKQXNlVm53QVc4b2dYdEdBMTgzLU5obmk2QmhYZjRVTW5IOEtDWEFrLVN3?oc=5",
-     "src": "금융위원회",
-     "topics": [
-      "general"
-     ]
-    },
-    {
-     "date": "2026-12-02",
-     "title": "26년 제1차 ｢가상자산위원회｣ 개최",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VSN3FHbXdLMjVDX0JBQnR3d0hUSThuRG94U1NzbjJDUVVHbWgzQkxfamdYdk1sQ2c4dm9FSzl2c043ZUdaaXJOWDRCZlBMT1BqbWQyRHRwZ01UX3V6MHVoX1Q2RTlTa21kZE81bTEzQ1Q1SVRZOXhUaFhFOEdJbEdaZER5X2h6MWdPQ2xsclBhWUtyUG1HNEhjc1czMzJQTG0w?oc=5",
      "src": "금융위원회",
      "topics": [
       "general"
@@ -547,8 +536,17 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-19",
+   "auto_checked": "2026-12-20",
    "items": [
+    {
+     "date": "2026-12-18",
+     "title": "Equiniti Tokenization Program",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc25EU0l2VkRNTVVPSlV6TDNCNEtKOEhQcVhkdk01eG9zbEJvTkNKYUNscFpvTHdabjFYdTQtWm5URm5wUVkyX2JSQUpiLWQwY1RvZXFrdVZGOWUtSnIwSmNrOHlTV2VsbjFQQU9PWEJFRVB3d3d4YmtEQTBKaTE3U2RsWjZfOGtETG12ZXBtSHlnUURkSF92Q2JqYzJEQmVoMENCV3VOTXF0MUhFQ1pRMENTRW9ZZ3FpZWd2b1JFWEVib0hQVVV1d3JaQUliaVpTeWVJX1QyUzFHZWVoeU9tVU9ybnN4SmUzSmc?oc=5",
+     "src": "SEC.gov",
+     "topics": [
+      "sto"
+     ]
+    },
     {
      "date": "2026-12-17",
      "title": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
@@ -581,6 +579,16 @@
     },
     {
      "date": "2026-12-14",
+     "title": "GENIUS Act: Comptroller’s Licensing Manual on Payment Stablecoin Issuers",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNY0xxM3FWN3c3eVo1bFNvSWpMU2NhNzU1b0Y1QVlRYXdFd3lZdERrM1VrMkk5Y3ZZdDdkYUY5bGMzbGlZOEROQXIzX2hXbl9VUWVJdW83aVpYMUgxWGlEcjNLVWFXN2kyU1FLakR0cWdBcGt3ZjFhTzloSQ?oc=5",
+     "src": "Office of the Comptroller of the Currency (OCC) (.gov)",
+     "topics": [
+      "vasp",
+      "stable"
+     ]
+    },
+    {
+     "date": "2026-12-14",
      "title": "Licensing Manual: GENIUS Act - Payment Stablecoin Issuers",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdEh3VDh0NmtrRXNSTW8yVzhtWmJjX0QwelhlZWRNWDUwLU43bFZNMEIxMHZBUmRTN2dYcG1fMnlxVnp2R3BUbDVTdEtNeUVsSkdybTdmaUt0YUFrcVpqVWpJNE1MMHVDUlVPcUNmVVdFMVBCaDV6aUNPSTFQQnZyM3pGdUlUVGhiU1NyNEoxbW1YMHpOZFk3TTJyTVpHNTM3ekxuM1lvNEtNUFFTcmFQTHVkcS1NYTVUMzJ6SC0zQlNSaTFsbzdrNkFOSW1PV1Fwc3laRk5sWFdUNllqUmNhTTVSeUZPbDQycFRhYQ?oc=5",
      "src": "Office of the Comptroller of the Currency (OCC) (.gov)",
@@ -591,12 +599,11 @@
     },
     {
      "date": "2026-12-14",
-     "title": "GENIUS Act: Comptroller’s Licensing Manual on Payment Stablecoin Issuers",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNY0xxM3FWN3c3eVo1bFNvSWpMU2NhNzU1b0Y1QVlRYXdFd3lZdERrM1VrMkk5Y3ZZdDdkYUY5bGMzbGlZOEROQXIzX2hXbl9VUWVJdW83aVpYMUgxWGlEcjNLVWFXN2kyU1FLakR0cWdBcGt3ZjFhTzloSQ?oc=5",
-     "src": "Office of the Comptroller of the Currency (OCC) (.gov)",
+     "title": "Crypto Task Force Written Input",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnVrNWozNmVJNDZFamNyQlctVG9zQkJHWkg2ejNpMmxVLW9YREtNcnZSb0dZZjZpYXk0NDFETnlYR1RuWjFmZG9UT0tZZ2VQcUlGRDNYWjF4bUNNZHBxdl81QUpaTXVHdEJ4Y3JMd0IyQVJCMXlhd0pYdXVKM0ZsWkJqck5rN0w2ZHpnVm1B?oc=5",
+     "src": "SEC.gov",
      "topics": [
-      "vasp",
-      "stable"
+      "general"
      ]
     },
     {
@@ -693,15 +700,6 @@
      ]
     },
     {
-     "date": "2026-11-09",
-     "title": "Crypto Task Force Written Input",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnVrNWozNmVJNDZFamNyQlctVG9zQkJHWkg2ejNpMmxVLW9YREtNcnZSb0dZZjZpYXk0NDFETnlYR1RuWjFmZG9UT0tZZ2VQcUlGRDNYWjF4bUNNZHBxdl81QUpaTXVHdEJ4Y3JMd0IyQVJCMXlhd0pYdXVKM0ZsWkJqck5rN0w2ZHpnVm1B?oc=5",
-     "src": "SEC.gov",
-     "topics": [
-      "general"
-     ]
-    },
-    {
      "date": "2026-11-02",
      "title": "Frequently Asked Questions on the Application of the Federal Securities Laws to Certain Types of Crypto Assets and Certain Transactions Involving Crypto Assets",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2NoRHZrWjgtb3BHRzVNMV8tWXd6Y1FTZ1M2ODVITmVlQldXY2FuMUJ3Nnk4R2pydzczS2xySndoOHhHZFBBYmFVTG5wdFdGV0VwY3ZWSzRVSVh0R3k4OHVBdWJ4OGxfN1I1Q0JHOFJCSEszdU1XMkw3Ui01UVVmd1cyeERFSnBmNnNWOW5LOGxnSTgwNHc?oc=5",
@@ -758,15 +756,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-18",
+   "auto_checked": "2026-12-20",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-18",
+   "auto_checked": "2026-12-20",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-18",
+   "auto_checked": "2026-12-20",
    "items": [
     {
      "date": "2026-12-01",
@@ -825,7 +823,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-18",
+   "auto_checked": "2026-12-20",
    "items": [
     {
      "date": "2026-11-12",
@@ -839,13 +837,22 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-18",
+   "auto_checked": "2026-12-20",
    "items": [
+    {
+     "date": "2026-12-17",
+     "title": "ICONA DIGITAL ASSET MANAGEMENT LIMITED",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUnlROFNYUjhJYVdndXUzQnZQRGpoN1RTYnFuaGFmbUl5ZTJ2WElqaTJCQ3BmUWQxOVluemdLX1FLWVFMYnhHTUxtdXJYNmk0bTNtLXlZblh5SW1HV1FsOEFDTnIyOE1JbVNQRVVQNmZHeDYyUTRTVVBiVDdZRW0yUTBkUGg2X2tfMTRlbU1LanlianNnZlAyRjlrVlpRRGxKTHYtUnN5UXV0MUVDVnJv?oc=5",
+     "src": "ADGM",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-11",
      "title": "CBUAE and UAE Cyber Security Council Strengthen Financial Sector Readiness for Post-Quantum Cryptography",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTEwM2QzeHVPMHpNTWowVUhyUGdhb0tDN24zdUVLSmp2ZW5WM202ejFFNTkzaTJEcDlqcHZhbmpOZmVObnVWbC1idUFSRzFoRlJnSHEwclVCLXhxeEc2OUJ3bldnWGdxVUpfSmtxM0kxT0Rvc05Xem1XY2ZnV3FTaFd2WDhOVHJrLUJqZ2Q0c1owSUpKXy1yM3ZsY1gzVUExaTNpRGZMbVQ4NEdINGk4dnFWZEFPeXJmcU1rQVFoUW9iems0R0lobTRn?oc=5",
-     "src": "مصرف الإمارات العربية المتحدة المركزي",
+     "src": "مصرف الإمارات المركزي",
      "topics": [
       "general"
      ]
@@ -898,7 +905,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-18",
+   "auto_checked": "2026-12-20",
    "items": [
     {
      "date": "2026-12-15",
@@ -937,12 +944,21 @@
      ]
     },
     {
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "title": "Commission publishes summaries of consultation feedback on crypto-asset rules",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3FWSHU5YkxYbkxPU3pmSFRwQzlLU2s4SEpoai1SR01sanBuZGZhWjl1RDdTanlRWWZjZHVNdlNxSTVYcUstbjdJZDZBMVZRUmdVaU9zWDBFdGJTbHpzTkI0bTlGbG9pLVR0NzR6OXdJQ2FVS3ZzQm40bzdDcTJzVGVVd24yRTBsdWZJc0dNa3gzMDhuOENHWXJMdW93NmVMZkhkd1NETGRjMDJuanUzZFFmNVFtcXVpX0xN?oc=5",
      "src": "finance.ec.europa.eu",
      "topics": [
       "general"
+     ]
+    },
+    {
+     "date": "2026-12-08",
+     "title": "Impact of Adverse Disclosures on Liquidity of Stablecoin Markets",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR1pLTF9sMS1RdW16My1BRHZ0ZmRPc0N2VnhiaEhxV3RpMTNTNnZ5clRPaDJTOGl3bTA1dV9rMVFiRkczTDJ6a0ZpUF91UDBNLU5yUU15OExUeTFMY3NYUDhPMDhSb1o2cE1hc0pqdFV0Q2tLYUFiVWVyd29uMUhWNEo2VUVNVGNFanZXcy11NWw2RGRucFVhdEE3TC1yQjhpUTJna0lkWndIYmVwTWg4OTc0bG9IcXhpQ3pxUVJ4LWdmajAtMDFN?oc=5",
+     "src": "European Banking Authority",
+     "topics": [
+      "stable"
      ]
     },
     {
@@ -1146,8 +1162,17 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-18",
+   "auto_checked": "2026-12-20",
    "items": [
+    {
+     "date": "2026-12-19",
+     "title": "Crypto - FCA",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3hMTTBzRVBlc1UzaEZZUDFhVGpsZ0M3QW8tN1VTbmh3V3JHa2lQZmFlTGY2THBxZFhTbXk1dUZyRGxCend4blVaZlNfZnpZY3BPVHNUSDBEU2d1NFB0eERVZHBDc3VJb3JRa0dCWl84b2lRbTFDTndHWjQ5M1FIUTNvOFprVGYxLUpaWjZUN3BEcVRMYnFLVA?oc=5",
+     "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-17",
      "title": "elitecryptonetwork.com",
@@ -1185,10 +1210,10 @@
      ]
     },
     {
-     "date": "2026-12-10",
-     "title": "Crypto - FCA",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3hMTTBzRVBlc1UzaEZZUDFhVGpsZ0M3QW8tN1VTbmh3V3JHa2lQZmFlTGY2THBxZFhTbXk1dUZyRGxCend4blVaZlNfZnpZY3BPVHNUSDBEU2d1NFB0eERVZHBDc3VJb3JRa0dCWl84b2lRbTFDTndHWjQ5M1FIUTNvOFprVGYxLUpaWjZUN3BEcVRMYnFLVA?oc=5",
-     "src": "Financial Conduct Authority | FCA",
+     "date": "2026-12-07",
+     "title": "User guide on token and reader procurement",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbUJ2dC1UZm16T2FtSUpGNlFEazRISDU2cFVSWEtDek9WVTFGT0xrMlR3Z0xFZV94UXVsRktUQjR4SXRlMmVLb3Z0Ung1RW5YSUF0RmRzMDFqVVdmdnFlclZHbUROd0N0VGluZTkwS3NBSmNGX3RSWldDbnJwcjFlZU5BX0IxazdWZ2pTUkNXRi1JZnNiRlV4OEM4b3ZTNnQxRGJpbE1ZSXlPVjBkOXA1bkh5OXRMakpNTkVReFJLdWlheUlqWFg1djZUNnBmM2x0UGZuN0tWUWU?oc=5",
+     "src": "National Protective Security Authority | NPSA",
      "topics": [
       "general"
      ]
@@ -1448,7 +1473,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-18",
+   "auto_checked": "2026-12-20",
    "items": [
     {
      "date": "2026-12-02",
