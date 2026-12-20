@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T09:52+09:00",
+ "updated_at": "2026-12-20T08:59+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -157,6 +157,21 @@
   "fca.org.uk"
  ],
  "items": [
+  {
+   "date": "2026-12-20",
+   "title": "Chứng khoán Pinetree có CEO mới",
+   "src": "Thời báo Tài chính Việt Nam",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNekJUNHVhTlZ6WUhfMmNCQ0lRZGVmWVNRX1dRM0hEVC1vRUE4d0dsNk5uSVNNZXJuQTg4MU1tU2YxYU9TZWlhaGUtaTg0ZVRLVVp4RmRQSDBLbmZHNjJBZHF2NUk1UGItaHZBRU5aZnFFcC1lcUdkcmVSUlVNQW1zbUc0QQ?oc=5",
+   "site": "thoibaotaichinhvietnam.vn",
+   "title_ko": "파인트리증권 새 CEO가 생겼습니다",
+   "hub": "한화투자증권|베트남",
+   "time": "",
+   "firms": [
+    "한화투자증권"
+   ],
+   "foreign": true,
+   "lang": "vi"
+  },
   {
    "date": "2026-12-18",
    "title": "Chứng khoán Pinetree có Tổng Giám đốc mới từ ngày 18/12/2026",
@@ -798,17 +813,6 @@
    "site": "www.ajunews.com",
    "firms": [
     "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "08:55",
-   "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외담배 수익성 개선에 주목\"",
-   "src": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
-   "site": "www.businesspost.co.kr",
-   "firms": [
-    "키움증권"
    ]
   }
  ],

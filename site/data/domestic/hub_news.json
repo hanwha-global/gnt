@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T09:50+09:00",
+ "updated_at": "2026-12-20T08:58+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -414,10 +414,10 @@
    },
    {
     "date": "2026-10-28",
-    "title": "미래에셋증권 홍콩법인, 국내 금융사 해외법인 최초 美 달러 디지털 채권 발행",
-    "src": "매일경제 마켓",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMeWhvVnE1QW9tM0ZMb3J6Z3dyRHFVZzNLWkhldXVjcHkwVkpLNVFvRzJ0ZUJnNExDV0NlRGtJSGVTaXFGYnppNkxLRno3anNSaUE?oc=5",
-    "site": "stock.mk.co.kr"
+    "title": "미래에셋증권 홍콩법인, 자체 기술로 '달러화 디지털 채권' 발행",
+    "src": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeFN1OEpEdUIwSm5EODlvX2xlVFpTQ05xZjNZVmZyTXI4X2ZVeEVFeEVKMUdjZndoaTN0ZElBTFFmLUZHdDZkd1FYRXczcDNNS1RiTDQ5bmpwUUnSAWBBVV95cUxNY3JWdS11ZnpYM2tra1lmVjRXOHVxZmFUOVZPUnlLRVlaR0hHWENnajFKWlFWWnJEa2J6Vlc4NFpkMnRIV3ctVW1ESGhOM1lHckEybkZxcUxQMEJNTThZSWs?oc=5",
+    "site": "www.yna.co.kr"
    },
    {
     "date": "2026-04-16",
@@ -793,6 +793,16 @@
   ],
   "한화투자증권|베트남": [
    {
+    "date": "2026-12-20",
+    "title": "Chứng khoán Pinetree có CEO mới",
+    "src": "Thời báo Tài chính Việt Nam",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNekJUNHVhTlZ6WUhfMmNCQ0lRZGVmWVNRX1dRM0hEVC1vRUE4d0dsNk5uSVNNZXJuQTg4MU1tU2YxYU9TZWlhaGUtaTg0ZVRLVVp4RmRQSDBLbmZHNjJBZHF2NUk1UGItaHZBRU5aZnFFcC1lcUdkcmVSUlVNQW1zbUc0QQ?oc=5",
+    "site": "thoibaotaichinhvietnam.vn",
+    "foreign": true,
+    "lang": "vi",
+    "title_ko": "파인트리증권 새 CEO가 생겼습니다"
+   },
+   {
     "date": "2026-12-18",
     "title": "Chứng khoán Pinetree có Tổng Giám đốc mới từ ngày 18/12/2026",
     "src": "CafeF",
@@ -829,16 +839,6 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTJGRmdKYllEM2xocDdFZ3BySENvMGI0RzFYLVBrT0M1eUtBY0VGTElSR1RQM0RGUVVuMmkzVEFLaXR2RVNsQW9PaEtVSmtCWXZpazNGbEhDNWhRM2tHWUNZZmFQMk5faHpGM0NVNXFGNDdCdUMzSDI1emJrVkc2bHI2NzRpVWZW?oc=5",
     "site": "vietstock.vn",
     "title_ko": "파인트리증권 새 회장이 있습니다",
-    "foreign": true,
-    "lang": "vi"
-   },
-   {
-    "date": "2026-04-12",
-    "title": "Hanwha đề cử Giám đốc Chiến lược vào HĐQT Pinetree",
-    "src": "Vietstock",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa0NnMllnRDJjcWJvZlNXWW8tbkZWNjRILXFmNkt6cGh4OGFvejFOU09RSE5wc3p2NG1rMVZLaDdUek05NHU4SktkRGF3ME1QZ005ZkVBX2tGcW13Wkk0cTdhSDRROGpVWTBRRE0xS2d4bW9tSGc3T0Z0OVVDTFpjVkFzMGhISXNwNm41bGhpN0FPcDhUNkdrQmxuRQ?oc=5",
-    "site": "vietstock.vn",
-    "title_ko": "한화 이사회에 최고전략책임자를 지명합니다. 파인트리",
     "foreign": true,
     "lang": "vi"
    }
