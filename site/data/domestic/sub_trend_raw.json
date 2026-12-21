@@ -2385,35 +2385,12 @@
 "assoc": {}
 },
 "FY2025": {
-"rcept_no": "20260317000838",
+"rcept_no": "20261215000482",
 "label": "2025 사업보고서",
-"rcept_dt": "20260317",
+"rcept_dt": "20261215",
 "first_dt": "20260317",
+"parser": 2,
 "subs": {
-"PT Kiwoom securities Indonesia": {
-"rev": 1976.1,
-"ni": -3487.7,
-"equity": 21893.6
-},
-"Kiwoom Hong Kong Limited": {
-"rev": 228.6,
-"ni": 221.3,
-"equity": 22171.0
-},
-"KIWOOM ASSET MANAGEMENT ASIA PTE. LTD.": {
-"rev": 4441.8,
-"ni": 996.3,
-"equity": 10744.0
-},
-"Kiwoom Securities Holdings USA Inc.": {
-"ni": -0.5,
-"equity": 28697.5
-},
-"다우홍콩유한공사": {
-"rev": 9165.9,
-"ni": 2599.1,
-"equity": 51346.4
-},
 "PT Kiwoom sekuritas Indonesia": {
 "rev": 1976.1,
 "ni": -3487.7,
@@ -2425,11 +2402,16 @@
 "equity": 1164.9,
 "parent": "PT Kiwoom sekuritas Indonesia"
 },
+"Kiwoom Hong Kong Limited": {
+"rev": 228.6,
+"ni": 221.3,
+"equity": 22171.0
+},
 "Kiwoom Singapore Pte. Ltd": {
 "rev": 556.7,
 "ni": 580.4,
 "equity": 14822.4,
-"parent": "Kiwoom Hong Kong Limited"
+"parent": "KIWOOM HONGKONG LIMITED"
 },
 "Kiwoom BVI One Limited": {
 "ni": -2.2,
@@ -2441,19 +2423,39 @@
 "equity": 6472.9,
 "parent": "Kiwoom Singapore Pte. Ltd"
 },
+"Kiwoom Securities Holdings USA Inc.": {
+"ni": -0.5,
+"equity": 28697.5
+},
 "Kiwoom Securities USA Inc.": {
 "ni": -540.8,
 "equity": 19399.5,
 "parent": "Kiwoom Securities Holdings USA Inc."
+},
+"KIWOOM ASSET MANAGEMENT ASIA PTE. LTD.": {
+"rev": 4441.8,
+"ni": 996.3,
+"equity": 10744.0
+},
+"다우홍콩유한공사": {
+"rev": 9165.9,
+"ni": 2599.1,
+"equity": 51346.4
+},
+"PT Kiwoom securities Indonesia": {
+"rev": 1976.1,
+"ni": -3487.7,
+"equity": 21893.6
 }
 },
 "assoc": {}
 },
 "1H2026": {
-"rcept_no": "20260813001767",
+"rcept_no": "20261215000484",
 "label": "2026 반기보고서",
-"rcept_dt": "20260813",
+"rcept_dt": "20261215",
 "first_dt": "20260813",
+"parser": 2,
 "subs": {},
 "assoc": {}
 }
@@ -3801,6 +3803,6 @@
 }
 }
 },
-"checked_at": "2026-11-23T04:49:37+00:00",
+"checked_at": "2026-12-21T03:34:19+00:00",
 "parser": 2
 }

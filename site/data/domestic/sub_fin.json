@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T11:50:45+00:00",
+ "updated_at": "2026-12-21T03:24:39+00:00",
  "source": "DART 사업보고서 연결재무제표 주석 '종속기업 요약재무정보'",
  "firms": {
   "미래에셋증권": {
@@ -718,7 +718,7 @@
   },
   "키움증권": {
    "report": "2025 사업보고서",
-   "rcept_no": "20260317000838",
+   "rcept_no": "20261215000482",
    "n": 7,
    "ni": -2568.9,
    "equity": 83506.1,
@@ -730,51 +730,6 @@
     "PT Kiwoom Sekuritas Indonesia"
    ],
    "subs": {
-    "PT Kiwoom securities Indonesia": {
-     "assets": 55565.0,
-     "liab": 33671.4,
-     "equity": 21893.6,
-     "rev": 1976.1,
-     "ni": -3487.7,
-     "country": "인도네시아",
-     "seed_name": null
-    },
-    "Kiwoom Hong Kong Limited": {
-     "assets": 22172.0,
-     "liab": 1.0,
-     "equity": 22171.0,
-     "rev": 228.6,
-     "ni": 221.3,
-     "country": "홍콩",
-     "seed_name": "Kiwoom Hong Kong Limited"
-    },
-    "KIWOOM ASSET MANAGEMENT ASIA PTE. LTD.": {
-     "assets": 12463.5,
-     "liab": 1719.4,
-     "equity": 10744.0,
-     "rev": 4441.8,
-     "ni": 996.3,
-     "country": "싱가포르",
-     "seed_name": "KIWOOM ASSET MANAGEMENT ASIA PTE. LTD."
-    },
-    "Kiwoom Securities Holdings USA Inc.": {
-     "assets": 28697.5,
-     "liab": null,
-     "equity": 28697.5,
-     "rev": null,
-     "ni": -0.5,
-     "country": "미국",
-     "seed_name": "Kiwoom Securities Holdings USA Inc."
-    },
-    "다우홍콩유한공사": {
-     "assets": 55971.1,
-     "liab": 4624.7,
-     "equity": 51346.4,
-     "rev": 9165.9,
-     "ni": 2599.1,
-     "country": "중국",
-     "seed_name": null
-    },
     "PT Kiwoom sekuritas Indonesia": {
      "assets": 55565.0,
      "liab": 33671.4,
@@ -795,6 +750,15 @@
      "own": null,
      "seed_name": "PT Kiwoom Investment Management Indonesia"
     },
+    "Kiwoom Hong Kong Limited": {
+     "assets": 22172.0,
+     "liab": 1.0,
+     "equity": 22171.0,
+     "rev": 228.6,
+     "ni": 221.3,
+     "country": "홍콩",
+     "seed_name": "Kiwoom Hong Kong Limited"
+    },
     "Kiwoom Singapore Pte. Ltd": {
      "assets": 16286.5,
      "liab": 1464.1,
@@ -802,7 +766,7 @@
      "rev": 556.7,
      "ni": 580.4,
      "country": "싱가포르",
-     "parent": "Kiwoom Hong Kong Limited",
+     "parent": "KIWOOM HONGKONG LIMITED",
      "own": null,
      "seed_name": "Kiwoom Singapore Pte. Ltd"
     },
@@ -828,6 +792,15 @@
      "own": null,
      "seed_name": null
     },
+    "Kiwoom Securities Holdings USA Inc.": {
+     "assets": 28697.5,
+     "liab": null,
+     "equity": 28697.5,
+     "rev": null,
+     "ni": -0.5,
+     "country": "미국",
+     "seed_name": "Kiwoom Securities Holdings USA Inc."
+    },
     "Kiwoom Securities USA Inc.": {
      "assets": 19505.3,
      "liab": 105.8,
@@ -838,6 +811,33 @@
      "parent": "Kiwoom Securities Holdings USA Inc.",
      "own": null,
      "seed_name": "Kiwoom Securities USA Inc."
+    },
+    "KIWOOM ASSET MANAGEMENT ASIA PTE. LTD.": {
+     "assets": 12463.5,
+     "liab": 1719.4,
+     "equity": 10744.0,
+     "rev": 4441.8,
+     "ni": 996.3,
+     "country": "싱가포르",
+     "seed_name": "KIWOOM ASSET MANAGEMENT ASIA PTE. LTD."
+    },
+    "다우홍콩유한공사": {
+     "assets": 55971.1,
+     "liab": 4624.7,
+     "equity": 51346.4,
+     "rev": 9165.9,
+     "ni": 2599.1,
+     "country": "중국",
+     "seed_name": null
+    },
+    "PT Kiwoom securities Indonesia": {
+     "assets": 55565.0,
+     "liab": 33671.4,
+     "equity": 21893.6,
+     "rev": 1976.1,
+     "ni": -3487.7,
+     "country": "인도네시아",
+     "seed_name": null
     }
    }
   },

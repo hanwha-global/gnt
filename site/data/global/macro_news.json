@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T09:39+09:00",
+ "updated_at": "2026-12-21T12:42+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,11 +22,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-20",
-     "time": "19:18",
-     "title": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JSFRVdXdDZjRhcVhpMGFHOFBacG5mY3picHZHMzhOUGZrbnVWeXFXbnpSMTYyd3dXWlBCZG5pVXFVOFVtWXNNdmp5TXZ3dw?oc=5",
+     "date": "2026-12-21",
+     "time": "11:26",
+     "title": "코스피, 장중 1% 안팎 강세…외국인 매도 지속에 상승 제약",
+     "src": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjbXNQNGhUUElHcTJYeVdxbzdPOV9iVC1nLXdVTGotOEVLcTBtMGZNaUFOTGJHeEZOWnYwcXdjV05ocmtVMzlsa3FzOG5QZlQxUlE?oc=5",
      "priority": false
     }
    ]

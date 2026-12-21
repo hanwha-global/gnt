@@ -1,9 +1,16 @@
 {
- "updated": "2026-12-21T00:52:51+00:00",
+ "updated": "2026-12-21T03:44:45+00:00",
  "keep_days": 30,
  "errors": [],
  "markets": {
   "KR": [
+   {
+    "date": "2026-12-21",
+    "title": "원화 스테이블코인 가속도…카카오페이 “코인베이스와 협력”",
+    "src": "이데일리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2JEUGVoeHlwM25rOXhQcGptRTJwaXFHdEE0dlVONUxNcC1Oc01TWVI3TWRVZjlIUm1EbGs0YUoxMEdDekswUDEzNVcyLThfZWExTzRkamd4MmpFYWdCY0FobS0yTkRobkd4b3otbUpUM2VJRExlczRtbU9TY0NhZw?oc=5",
+    "code": "KR"
+   },
    {
     "date": "2026-12-18",
     "title": "토큰증권 시대 48일 앞으로…블루어드, 금융투자업계와 미래 전략 논의",
@@ -52,13 +59,6 @@
     "src": "이데일리",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNejRNbDUyREJjTkJUVFNmRTRaak1VeWxLX2hRTm1nc0VneVhJWHRLRTJqVjZSZlVuRnJSNVhnVE4weXhaTXcycERsc0tJQ3VJV19qS21NeXA5WjdHMHZIR1hrY1ZkbFI2aEt2ZlhKVnVwUUFuRURwMVdGV25YSERmeg?oc=5",
     "code": "KR"
-   },
-   {
-    "date": "2026-12-14",
-    "title": "디지털자산기본법 지분제한 실효성 지적…“공공성 확보, 소유구조보다 운영의 문제”",
-    "src": "한국금융신문",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1Mm52RTY5amhTNzQ4dUtTZG12WHNMVG5kOXB5R08yb2Y3YWhpOFp4WGVmTmFMUGVyVzFBY3J4Y0R5blN2eTdzZHZsdE1HVkVDM0phRkZwUllLa2w1U1Z0SEtFbmdicml4LVVuZ3B3Qk5DTWYzclpNdV9lSWQ?oc=5",
-    "code": "KR"
    }
   ],
   "US": [
@@ -77,6 +77,13 @@
     "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
     "code": "US",
     "official": true
+   },
+   {
+    "date": "2026-12-21",
+    "title": "SEC, CFTC get 4 new commissioners as crypto rules evolve",
+    "src": "Tech in Asia",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWmh6YWNxc3VhVGhKSTF6Qlc4SzFmd1dIM1BIWk16dnB1dE12MUwwRGdlN0NPSTNIWDR1TmJDRDhnYlRCdldmSjVMSjdVTXVpVkpSS21PaVFLNDVvaVhVbjJiSG5wYmtpa3hDbGlpRFRqR09HR1hCUktIVl9QX2tzOC13?oc=5",
+    "code": "US"
    },
    {
     "date": "2026-12-20",
@@ -112,16 +119,16 @@
     "src": "Forvis Mazars US",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ09YNnZKMkpvOWZndl9KclVVbmJWenRLVkNoRnRGQ0VsZ0FaX2dIanFZazc5aTd4SHVRd1NwRzZTWkNkVzl3WlFFemVBNG5yQ3VQSGpsOFQtanFmSmk3NnUweXhIbnFVaVdMbFpTTDBmZ05velk5UzR6RUxCRFBGTUEySVFFYktkcUtvSENIN1JKY013dXpJcTJB?oc=5",
     "code": "US"
-   },
-   {
-    "date": "2026-12-17",
-    "title": "SEC Proposes Sweeping Changes To Broker-Dealer Financial Responsibility Rules For Crypto Assets",
-    "src": "Legal 500",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOGFWd2tKWjN6dThsU3FBQkpNaWdsVUFNeEFKaE44TzJaOUpUazgyQkxncllJcnhORmxTamJaQmUwajJ6aGpEWjZNRlhmVFQ0NWdoOE5tRll5bDlqaUxtT1hRb29FYVE0M182Nk5kS0hRRUhiV2pmc2Zaak1BeWRPYlh4aUZITENhWVc0NmNmSkM5ZXJqWm9aakh4OFhDSzFFSXBXdnNrb2ZVNXNHX3ZZZC1PVUV5dmJLblpaM3lndzlJczNBd0tKT2ZHMHdCYU9fQVRHT05CQTZmamQ5LU9kbk1XZjROUV95aHdmVC1DaFN0VVZIdDhYT3dyMA?oc=5",
-    "code": "US"
    }
   ],
   "JP": [
+   {
+    "date": "2026-12-21",
+    "title": "Japan outlines tax reporting changes for trust-based stablecoins",
+    "src": "grafa.com",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVkprTWZYSmxOVTVfTXpBMFNoN25OMDN5RFdCY0N4cmVrNW54Wm5vaW45azRoRk1IdkhNX1dvM1IzbEs4UjZsUWlGM0hqNFNYVjNsb1M5MUVKbUlqbDI0WXVGdkRVdkZGZmhsX3dMTXE5SmtwUzVZY1owOFd5RlljTUJTNmZDVzF5dTlmd0lTbVJrZmxtbWsyWVg5S3BJZw?oc=5",
+    "code": "JP"
+   },
    {
     "date": "2026-12-20",
     "title": "일본 여당, 비트코인 ETF를 NISA 성장투자한도서 제외…자금 68% 몰린 통로 닫는다",
@@ -169,13 +176,6 @@
     "title": "Japan's Financial Services Agency Moves to Apply Travel Rule to Trust-Type Stablecoins; Comments Accepted Through January Next Year",
     "src": "BigGo Finance",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWTXJrYkZhbk9NaWNncWZZOWMzOVZ5b1o0bmctMVhSYzNyOHZCa3lGX0dWM25EcTJDdXRGZ1lCeW5vaDAzeS1OUGlENDNqUllXbF9wTE1YMVZtcm5kVXRoRFJZU0VfekhmZ3VDRHdvZXBfSGtGVGc?oc=5",
-    "code": "JP"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Japan opens the door to bank stablecoins on public blockchains",
-    "src": "Observatorio Blockchain",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0ZJSFVKODZCc1V4Zm1mNDA3MjJ0b1BvXzgwVDdBam04T3pyU1h3TUJFczVKc2RZUWF3SVQwMTZndXEwMFdrWHJKVUp6ei13LUNGN0xfakdhMHNSRHpuc3NSM0xmTUFGX25LNGg3QUZRN1p0MUhmaGIzUlVVVlJuTDBTcjhMNko0Z0Z0clBSOE15OTZzWU13dHM1Y0xUTGd5NG5zeUFiSVJOel9nbnFyMXRObjlaUQ?oc=5",
     "code": "JP"
    }
   ],
@@ -405,9 +405,9 @@
    },
    {
     "date": "2026-12-07",
-    "title": "한화금융, 2년 연속 아부다비금융주간 참가…디지털자산 플랫폼 시장 진출",
-    "src": "전자신문",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lRWQ1dUtLLXRUN0luRjh6T1pLLTNST2g2WDg5aGNiU190a1FvN2xyQ2JBS0d2YWowYXZwNFZ3eXZiZHBOQUNfTmdXZWlKdw?oc=5",
+    "title": "한화금융, 아부다비서 금융 영토 넓힌다…디지털자산·ETF 사업 확대",
+    "src": "KPI뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZUmhTU0gwalhZWjZhUXlsWW01dlJHOTdTV0tTXzM2eEVSdHE5MmQ0MmZQM2xiUmo1czZCbEdrNWF6US02VFFBNnFkdVBoZTk1YW91LWtWTdIBU0FVX3lxTE53a2s4REVqc2M4NTZoSHhLNEI3b09uVzZ4ZFk4VWdQd19OSWlDdTVfRzRQdWFuNEFTeWVVbkU4YjJzTmdubDZTbWRsM2dkQ09YUTBR?oc=5",
     "code": "AE"
    }
   ]
