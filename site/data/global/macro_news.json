@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T19:57+09:00",
+ "updated_at": "2026-12-22T03:03+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -36,26 +36,26 @@
    "items": [
     {
      "date": "2026-12-21",
+     "time": "23:46",
+     "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-21",
+     "time": "20:40",
+     "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-21",
      "time": "16:40",
      "title": "Treasury yields hold steady as holiday-shortened week begins",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUVZJTNIBhgFBVV95cUxPelJVVHpwaDUzV1lBODlveUJNNGhmT1RLUzhXMHN5RDRZeHJPdmVIZG5DdEw2T2hWSnV0VUhPbFliYkRVNHE0UVZ1NmdRNTZVQm9vZ1AzSTdfLVU2Q2xPWUdZYXJkVkZpU3JsYTJSWFZHRGlpTGNOUWxFVl81MndzWE5PcHh3dw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-19",
-     "time": "00:02",
-     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-18",
-     "time": "19:24",
-     "title": "Treasury yields extend 3-day rise as 10-year hovers just under 5%",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xeG1YR3FfWTJncmYtX3o4TGItamdQdWlHZmRSNFQzR0RwbWtWRVZ2Z3FsVnFnVXhwOEVpY3VEN2lFYWNIa19SUGh3TmdHNk5aRVpnV0JrZVpmbXNlZ0tPMUl0czFfTGJPVUdsX295NNIBdEFVX3lxTE9IZFNqYTJYQWFGalFiVlhKd1RvekpSZmRQZ1IxRHlBbWJITUJTNFNZcVpCRTNaZUJHLVBmTmpMQW1teFVMeGlscE9FeE1RYU9BcHJtYnFZNVU2aThyVUlRaFczZlBpZnVNUWFIanozTGx1bEZn?oc=5",
      "priority": false
     }
    ]
@@ -122,6 +122,14 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-22",
+     "time": "00:03",
+     "title": "Nikkei 225 Climbs to Two-Week High as Defense Stocks Soar, SoftBank Jumps 7% and AI Optimism Returns to Tokyo",
+     "src": "International Business Times Australia",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxX1piZUN5WFp1RnlmVmdyRC1fdXdjbzFyaEFZNlNCUjdJZ0VOa1N2cW03TUxZTmpZVFpOUnFTSS1lVDRsVzltLWx4SXBJaVh1WktwVTBfUHRzeTU1WVBoS2hUckM1YUlWSWxxRmdOWU16eVJtR1VZaVFYaGxVNFk?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-21",
      "time": "13:44",
      "title": "Japan's Nikkei rises 1% as AI, defence stocks lead gains",
@@ -135,14 +143,6 @@
      "title": "Nikkei 225 Stocks to Watch in 2027: SoftBank, Kioxia and MUFG Lead the List as Japan Faces a Bear Market",
      "src": "International Business Times",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPVHk2QzdEZ0wxckhpM2F0U3lQMDlPd2h4NEdBN1N0RGxMbk1JaW9kc1duN2JQakRsRmtFZ3ZFdWZXelFYcmhHc2VYdmFKZUFrU3FNQjlRSzZJZmMzdldGYnl3?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-19",
-     "time": "19:00",
-     "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
      "priority": false
     }
    ]
@@ -181,6 +181,14 @@
    "items": [
     {
      "date": "2026-12-21",
+     "time": "19:28",
+     "title": "Singapore stocks rise as banks gain; STI up 1.5%",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVHNEVDFUdFVrZS1CZ3czUXk1N0RHQ2VTV3BZSm4wajVkUVdhWjExVGxKSkFRMHBxc2h4U2tWMjU5MVhGV3JjVW90eE85cnUxZmZoYjN0WUFIeGJKWTRSRGd1M3YxRHItVEtTV0VWWjBQV1BiSWdWWHp6b3JUXzJ1V0k0SHRfeGhGRFg3WDI0d0x0Q2FvS1E?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-21",
      "time": "07:00",
      "title": "Singapore inflation outlook in focus, banks under pressure",
      "src": "The Straits Times",
@@ -193,14 +201,6 @@
      "title": "Economists lift Singapore’s 2027 GDP growth forecast to 3.8% on sustained AI investment",
      "src": "VnExpress International",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWnlVQXRzNXNoWDVDbEc1UFBhbGtkcEhveF9JRWo3UEhja243SDNneTAwWTNNdjlJZE95dmdLSGZEanpIUGNweVhFSUZ2b2lnR0hxZ0Y3dUtieVFmdXF4SERDTzBudnJ6QlFqYUZGak5pMzdoNU5IdVUzNm8xMTdOM3ZMQlA4UXpvU3l0NFAwRHhXNmZsbWRwMDd1VTJQN213UEVSdVdKSERtUzhfMTR2dGMtS3UzMjMyRUo5UldWdTBmR0RiaFptSUJjc0xjZkh3TmZ1bWJwV05SQzFESnc?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-15",
-     "time": "19:24",
-     "title": "Singapore stocks retreat as regional indices end in the red; STI falls 1.3%",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZlBqQ05fcGk5RHd4UlZDV2g3ZmpkaEtMVmxYbEZ6eEc2cERaOXpJaEJrUWhVLWQyT1RqOTVQY2xiOVZ4V1AyWXBQblNKVGc5TTVYTHNJWlFiRThWX1FtUkQ2Z256SXczQzVINS1Gd21Bd1hKT2NiZ3c2V1ZwdVNmMHBIRXZlRmhxaEY5dHRwajJVeUZvREtPWjdweV9mR0toU0sxRWY2aXJDQmNMTVRzSjFudmE?oc=5",
      "priority": false
     }
    ]
