@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T12:42+09:00",
+ "updated_at": "2026-12-21T19:57+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -25,8 +25,8 @@
      "date": "2026-12-21",
      "time": "11:26",
      "title": "코스피, 장중 1% 안팎 강세…외국인 매도 지속에 상승 제약",
-     "src": "매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjbXNQNGhUUElHcTJYeVdxbzdPOV9iVC1nLXdVTGotOEVLcTBtMGZNaUFOTGJHeEZOWnYwcXdjV05ocmtVMzlsa3FzOG5QZlQxUlE?oc=5",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoMGxkSXhrTEttcXp1d1dsam01ZGdteWVHM3p6RWo4bnZwZWpKYWdIZzdOeGJVVTRNb0h0d1p3aDU1bEJGeE9taXF6eWJLVHV5SmdlYXV5MW1jNHPSAWBBVV95cUxOcElGZGZVREV2N3NGcDdROFNlN0owUjdRWVZ1Ry1sUlJhQlZXQjJISkRVbGFiQl9NZEM2T21za2cyZ3ltVldIRFNaMVotQVJUTjh0R2tSRzZLWURuOEp3UUc?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-21",
+     "time": "16:40",
+     "title": "Treasury yields hold steady as holiday-shortened week begins",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUVZJTNIBhgFBVV95cUxPelJVVHpwaDUzV1lBODlveUJNNGhmT1RLUzhXMHN5RDRZeHJPdmVIZG5DdEw2T2hWSnV0VUhPbFliYkRVNHE0UVZ1NmdRNTZVQm9vZ1AzSTdfLVU2Q2xPWUdZYXJkVkZpU3JsYTJSWFZHRGlpTGNOUWxFVl81MndzWE5PcHh3dw?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-19",
      "time": "00:02",
@@ -48,14 +56,6 @@
      "title": "Treasury yields extend 3-day rise as 10-year hovers just under 5%",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xeG1YR3FfWTJncmYtX3o4TGItamdQdWlHZmRSNFQzR0RwbWtWRVZ2Z3FsVnFnVXhwOEVpY3VEN2lFYWNIa19SUGh3TmdHNk5aRVpnV0JrZVpmbXNlZ0tPMUl0czFfTGJPVUdsX295NNIBdEFVX3lxTE9IZFNqYTJYQWFGalFiVlhKd1RvekpSZmRQZ1IxRHlBbWJITUJTNFNZcVpCRTNaZUJHLVBmTmpMQW1teFVMeGlscE9FeE1RYU9BcHJtYnFZNVU2aThyVUlRaFczZlBpZnVNUWFIanozTGx1bEZn?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-18",
-     "time": "01:30",
-     "title": "美연은 총재들 잇단 인플레 경고…\"내년 금리 몇차례 더 올려야\"",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50X01VYUtVYlVhdXFPSzIzUy1ZTHJTOTQ5anBfellLa2ktRFl2WktudUdweGFYNVdjZXdKcEsyV1dlRWh1ZFpzM0NhenI3U1kxRnNCN0NaTHU3ZWPSAWBBVV95cUxOSzdwa2dFamhYTkljQUY0TFZUZThwaHd2Mm5oV2dibGxUUDltaDhHS3B1V1ZUQV9YUnpYTERSemdTYVVGb2JfeW5JTUdwek1PVzJaZDZYeWJIa2NtNlBrLUM?oc=5",
      "priority": false
     }
    ]
@@ -122,6 +122,14 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-21",
+     "time": "13:44",
+     "title": "Japan's Nikkei rises 1% as AI, defence stocks lead gains",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNEc4Y0Z2MnFkcGpVMXhZVkNKSUNvclZDYkRtQnFSTGpDNmNXa1FiazF4WXdYdWtKc1piYlhodkRHbnN1SEZBYWl2Y2pYNXM3dzY2bDNJSUYyTE53bkZqV1ZlU1lqNjZLYzFPRE13ZVJiNDY3Zm5zN2E3a1FVSlpHbVFGNy1XZmd5Z2dtQVN6VkRMYzMwamJYY1RlZ0VMT3pVTVVNUTF5OGVTMXBRR1h3aGlLWmRRR1R4MFNyNGVPRmR4MV9CZlliS01B0gHPAUFVX3lxTE53UXRoZXl6dGxLRi1KZkdPU0NqU0JBTlgzSHVsZnl3WUtRbERYblhHYWtiRzgzRHV6NlFGdWtPLTNXOUxCa0RobXRXODI0cDlzdVR6NDVDMEUtaF80cmc2VXZnVUJUd3JiMENNSlBRYk5QQ19ZWk1qUk9GVC1xSTM3VWp0QkZIQjZXNnd1dExTQlJudjN6aXptcGhYMnNCZE5tcWt6Z21rdzVWVkdtTmtwR1pJZXZ0NlQ1RjNjVlFONG5fR25IX1lWOGtFQlV1SQ?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-19",
      "time": "23:41",
      "title": "Nikkei 225 Stocks to Watch in 2027: SoftBank, Kioxia and MUFG Lead the List as Japan Faces a Bear Market",
@@ -135,14 +143,6 @@
      "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
      "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-19",
-     "time": "12:27",
-     "title": "Nikkei 225 Stocks to Watch in 2027: SoftBank, Kioxia and MUFG Lead a Watchlist as Japan Battles a Bear Market",
-     "src": "International Business Times Australia",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDdwUFkwYWNzajM2UEF6MWZQVng0VXI3TnNYdDVQanM2emhlTWlOOENsRGhVSF85WnhtdVBVbDJzc2hJamg0VEJrSG9kRWZ5V2c2VmhUeWFPNzFJSVlHOHNDQTNOVl9xdEgyMUpHRDMwd2Npb3IzZHNlbmd1UTlaS1Vn?oc=5",
      "priority": false
     }
    ]
@@ -225,11 +225,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-20",
-     "time": "16:05",
-     "title": "RBI rate hikes aren't over yet, but India's earnings rally has more room to run: Garima Kapoor",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdzBVUVI5NjlZQ2dCWkNmbnFWUU1FLXpybDJkSWpHMkc3aDdGeklXRDljS2F3NXlOTFlYSTd1d3g3M2FMZW56ZmdjVWdhNi1mNk5CcmNCbVBGT1Zpei1lZWUzSEJyTG9MOWFwaERBTllZSmZzajJDSlVZenZUQnhITjZuazJQOFo3bV9BdlZUU08wdjVMMkl0MXJuM1Y4bzJUTXBjRVlhamsyeENlX1JEM3IxWGNDa0tqWm1KXzI1NlNnd2I2MU1HOEFGbzN4ZkZBRDVIU2xEcnpsRUZjUk9SdUl4Q3RvTkdzVFJ1dEhTQmdOekY1ZEh30gH8AUFVX3lxTFAzSHZma29nSG1PaEdnOTVEcHZLQnlDQVN4MWlFaENDOU9EOGFGZ25qWTNZa3RkT3VldHJCbUJ0OURtTlVXN3dhX05XTGZBWUNYaXFocWk5U0o5Q1AwSU1GQ1dzVWM5czdkcHFIWXV3RnBWbjB3dzNaZVBVTVhuTFhzTXNyV0UtVjN6UllPM0NGMDI1YU5EanByNHF3UWNaLUZxOUY2c0JyckZxeV8zNlBxNS1sN0VCUnlLSWRLUjRxOExxVXFmTlRNZkVrel9sNUxrMGZ4UVppbnZQdVo0RXBuRGRXSHhGMVJnTUdiNElEd3NPazdDWTdBaVJhMQ?oc=5",
+     "date": "2026-12-21",
+     "time": "17:11",
+     "title": "India’s inflation broadens, raising odds of another RBI rate hike",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOW1nU3NnMnFDMHBTUHVYSFh4M3RGTGxZOTZ1LVdyZWhhdzlJQjNQWWxadjFIOENuUWc4S2p5ekJvd0lhXzMwQlA0dkNFWEVLTzk1VlRyLXdINnE1YjdhM1VSNGNULTV4cWRsTXQtZFA3eVJtd3dkUVlqRUtWVkJ2MDM0Zi00a0psNkFqdDVIaG9JZEVPQk11LXhlcnkyVjFNYW1hNGR0QTdsQjBiejdfS3lrM1o?oc=5",
      "priority": false
     }
    ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T12:42+09:00",
+ "updated_at": "2026-12-21T19:57+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -157,6 +157,15 @@
   "fca.org.uk"
  ],
  "items": [
+  {
+   "date": "2026-12-21",
+   "time": "16:17",
+   "title": "증권사들, 해외 토큰화 자산 시장 각축전…'14조 달러' 신시장 겨냥",
+   "src": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zZHN1MXl3eksydHAzTTBSTTNVYl9wNTJWSkZxZ1FHODFpS2UycV9hWjd6TElwSm9SaUpKLThPQzRkeTl5S04ycTdVRlBnaUVqSEducQ?oc=5",
+   "site": "www.etoday.co.kr",
+   "firms": []
+  },
   {
    "date": "2026-12-20",
    "title": "Chứng khoán Pinetree có CEO mới",
@@ -766,17 +775,6 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
-   "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
-   "src": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
-   "site": "www.businesspost.co.kr",
-   "firms": [
-    "키움증권"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
    "title": "Operator of South Korea's Toss app to buy online Japanese brokerage Cheer",
    "src": "Nikkei Asia",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVFqWE9GT2NzcGE5MThEeWlyTGVkZS1xYUtNLVN5ZFlvVmJNN2tmVEdERnRwbnZWX242OTNqbkdfN1VyU0ZyWWZZZzh3Tk5YR0pKNmctdzJQb290ek8zTFJBX1A1eVZDcUs0UlFETXJPZ2NRRGNQa2pUb3ZFNE43WGktcFFCRzJ1eE1maFVnUXZHdmNnN01ZRk9RdWpFV3pIbnY2ci1jN2JFWEJudEtJRm9lZzJkYV9vMVRKUDRn?oc=5",
@@ -798,22 +796,22 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
+   "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
+   "src": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
+   "site": "www.businesspost.co.kr",
+   "firms": [
+    "키움증권"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "time": "16:00",
    "title": "토스, 日 증권사 340억원에 인수 추진…일본 금융시장 진출",
    "src": "아주경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HdFRtRFRNeVo0YzFWa2FwMzlvaExZVnBHakYtaVdzRHBrWHQyeTlnMTFwd3M3RkNnTTlfY3VsSTNlQnA1VDJFUVdja1g1aGhiU0ZlcGo4QnphUdIBWEFVX3lxTE5fdGo2d3drYU1YTlVvZlp3ZjE5V2VsaUZRWTNNVmNCd29UcWpGSjhBcEl2cGl0aUU4eHp6b3IydzZhNFN4bWRCVDl1SGxiUTR3NkhKbXRoVUs?oc=5",
    "site": "www.ajunews.com",
    "firms": []
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
-   "title": "[아주증시포커스] 미래에셋증권, 日 산코증권 지분 100% 취득…인수·사업확장 1006억원 투입 外",
-   "src": "아주경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wOXhTaWkwOGRqalp6cDZ5WGlhd2hrQXhpTzc3bUhrV3VZM1FDRXYtalZqR0JwSHJuTFlEa1hROTIwNHhFSF83X2o3blRpMno0enFGX2p3RlpuUdIBWEFVX3lxTFB5VkpCdHpyNHphOWZ5eElyeUNTbEUwTTNBQ0dlbWwxU05hYnRKWlpQakktRXdtUHVnY0I5bXpIeHVlX2piVkxENDJLVHhPblhxWnRJRHF6YzI?oc=5",
-   "site": "www.ajunews.com",
-   "firms": [
-    "미래에셋증권"
-   ]
   }
  ],
  "errors": []
