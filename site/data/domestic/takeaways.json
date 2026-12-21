@@ -1,6 +1,6 @@
 {
  "spec_version": 3,
- "checked_at": "2026-12-20T09:00+09:00",
+ "checked_at": "2026-12-21T09:39+09:00",
  "countries": {
   "VN": {
    "country": "베트남",
@@ -64,7 +64,6 @@
    "reason": [
     "새 뉴스: Thời báo Tài chính Việt Nam 보도"
    ],
-   "last_check": "갱신",
    "candidates": [],
    "history": [
     {
@@ -231,7 +230,8 @@
       "새 뉴스: Thời báo Tài chính Việt Nam 보도"
      ]
     }
-   ]
+   ],
+   "last_check": "큰 변화 없음"
   },
   "ID": {
    "country": "인도네시아",
