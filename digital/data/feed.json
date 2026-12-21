@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:22:41+00:00",
+ "updated": "2026-12-21T00:52:51+00:00",
  "keep_days": 30,
  "errors": [],
  "markets": {
@@ -9,13 +9,6 @@
     "title": "토큰증권 시대 48일 앞으로…블루어드, 금융투자업계와 미래 전략 논의",
     "src": "아주경제",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zb2U0WE5LRzBDSkQtR0lsVnczcGdtMkk0MHFPeHZOLUwyem1MeGE2cHNGcW4wSENHR1MtNmlTUnFHQk1KZVl5VnBaS1Yta2FLN3ZyS3JoYW91d9IBWEFVX3lxTFBzYnpVbUNydldLVndhRjNybTRQSkd0emg2X251ZVkxTERCN29BYnFyRTg0dXVPMWxWQ2QyWFVOb2FRM1JCZ0NWd2U1cU9SVnJMSHlXYjQyaDA?oc=5",
-    "code": "KR"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "\"내년에 자본시장 대전환...토큰증권 새로운 원년 될 것\"",
-    "src": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVnpJN0JKOGNtTlJDeDMwTHNyaGxfT3BEcmp1VlhNM3ZOa1lqVHpta3VPM21FRlRDTkZfV2Z5VEJ5QzlyUHc1TllpMUJ3bHoxYi1hdHFfWnhlZEpleXBIS2E5ZzZwYlVsekNPeFZneE9ic01TZ3QyY3VDS3FPelp5TQ?oc=5",
     "code": "KR"
    },
    {
@@ -59,6 +52,13 @@
     "src": "이데일리",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNejRNbDUyREJjTkJUVFNmRTRaak1VeWxLX2hRTm1nc0VneVhJWHRLRTJqVjZSZlVuRnJSNVhnVE4weXhaTXcycERsc0tJQ3VJV19qS21NeXA5WjdHMHZIR1hrY1ZkbFI2aEt2ZlhKVnVwUUFuRURwMVdGV25YSERmeg?oc=5",
     "code": "KR"
+   },
+   {
+    "date": "2026-12-14",
+    "title": "디지털자산기본법 지분제한 실효성 지적…“공공성 확보, 소유구조보다 운영의 문제”",
+    "src": "한국금융신문",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1Mm52RTY5amhTNzQ4dUtTZG12WHNMVG5kOXB5R08yb2Y3YWhpOFp4WGVmTmFMUGVyVzFBY3J4Y0R5blN2eTdzZHZsdE1HVkVDM0phRkZwUllLa2w1U1Z0SEtFbmdicml4LVVuZ3B3Qk5DTWYzclpNdV9lSWQ?oc=5",
+    "code": "KR"
    }
   ],
   "US": [
@@ -79,17 +79,24 @@
     "official": true
    },
    {
-    "date": "2026-12-19",
-    "title": "SEC Plan Would Leave Bitcoin at U.S. Brokers Outside Investor Protection Law",
-    "src": "Finance Magnates",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWjJRN2owb0R2c2tXbXBRRkJnWC16OS1GWGVjaDBkZDJ3X0pQMUZveWl3a0lMTHFZUEVubVZnY3ZCWnR4Y1U0dFBiS3lXUkhFYWRvcjVoRGJoRUduQTZ0UHhIOWdzc2hHMDVwdElqTERPa1pSY1FJb3dyZzdGV0d6RDE4bk1Ubjh2bUJ5eEZyVDF5VVQxMDVEM2pCdnFUaWJJYWRoTTVUZ2owS3VQNzN1MTRYMzBGTDZnaUdRWGlIZ0NZdlAxRERIbjFMR25Vdw?oc=5",
+    "date": "2026-12-20",
+    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+    "src": "CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXMwSEptMkNZWWJKaEl6SzVfX3RGLUNwbFhDSXl5MkREdUZKTHN2QWhOZk5wVmxidmdZdkdmdkJlbm5GY1FidFI1TkRrV2R0VW95TTd2VlBSdnJEWk5SVnJqR0d4bkc4N1A3RVJoTXNId3lBZUNiazZNMTZ5VVBjOXJTMGJRMkc5VUdPQ2tjanZWQ3kwcHpCVHZVd3czYVpOM05nNklUeklFSkFJVzhrSkRsdjNhaTQ?oc=5",
     "code": "US"
    },
    {
-    "date": "2026-12-19",
-    "title": "Bitcoin rebounds, SEC clarifies DeFi rules, Bullish clears $4.2B deal | Weekly recap",
+    "date": "2026-12-20",
+    "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+    "src": "The Block",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbUsxajBFd0pTdnFrTU1ETnRNTFFjRWk0OTFsNjBYQ3ZwQkpWa2I2b0RYRFBOenBnMzhScV93LXlqU0FRY1ZMV1BVTWczc2tDSjJvNEFIdkxxQ21pUzdtYTV6aDN5a3pHb1JWVmZtSTVPQldBeGNPc184R3dFdmptZlByczVIY0s5Z19waEUtNXFwbnJlTEkxUDRTZkVjT0xyUzhZaWZ5VlJwemRRN3E5RnFPUFhSbkJ6el9vaTB4OGZjV3RFaUV5MWhUcjNVVHNCUllHNQ?oc=5",
+    "code": "US"
+   },
+   {
+    "date": "2026-12-20",
+    "title": "SEC rule repeal could boost tokenized stock trading, Galaxy’s Thorn says",
     "src": "Crypto News",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiS1Jxa2hUQzdUdGhEbFU2ZkpHNkQ4VDF6SkNXTk13RjQ1Q24xbjhKSGFuM3Z0NVViLVVGeDJvWERfTk0yYktnRHhTRFIydlNhakRVR0RYZzN0UjlmTWFLeDdqWE9PSk02YkVGaHFwU2tXSGJYNEE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80MEs3b2wxS2s4MjU3T0Z0UDVoX1NLdmU2OW8ydTVKME1IQlo4S25vLTM0QXhheklCYWJkMWVRU1hINUJXTk9Lblp0MnJHMWVZTFZXRWJPWVJIODYycHdmLXN5aHRrcjhOWWl0M2lldVFqcmdlRlE?oc=5",
     "code": "US"
    },
    {
@@ -97,13 +104,6 @@
     "title": "OCC Calls For Regulation Of Crypto Banking",
     "src": "Legal 500",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmRSSUIwLU1STDQxWnd3bl91dDZRQzF4TU0teGliNjFJS1FCYWVJOFBZWjdxWk1WV2taZklySlRzN3BhbEdqVmdqN0NaeXB5TG1EZDJZVW51V1NRemxZY3pPelM5OTJxdC1UUm1pN3JsMV8tSUFfdEJYNktnUFZlNFh2ajVLUkxHRnhITF9BQUxjcFZiRjJUWDM0YkNaODVVd09yYVE4T3Y?oc=5",
-    "code": "US"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Aave Rallies Toward $100 as SEC Staff Clarifies Crypto Lending Rules",
-    "src": "CryptoRank",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc2xQVW0zSXVQNTZyQ2FWSkdSRFpRRi1QVWxIdmROV2xmYVdUVW1jR2tNeDZReHZob3RTU0NUSndRb1JfNUFVa1BiQTN0OEdIam8zNDhKMGhPTHNCQlhxbF9PaXB6TXpLS0d0dFZPZXpBcHY1Vk5DNmZ6LXp4aVFBbXZrRnZQR1dhaGV5UFdzREZ0Q0pqYm4yNDRqUExRYlFGY0llSzU0U3E?oc=5",
     "code": "US"
    },
    {
@@ -123,10 +123,24 @@
   ],
   "JP": [
    {
+    "date": "2026-12-20",
+    "title": "일본 여당, 비트코인 ETF를 NISA 성장투자한도서 제외…자금 68% 몰린 통로 닫는다",
+    "src": "위키트리",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xMU1ES3E2Sy1PYW1RMlJ3RWRxYmlYMTVna0tsUTlqT09WWWJUTTFnSFRNSnNGM0xJVEpOSjJJVEI3WUR0RWlUeFQxbDRpcW5UQ05zSmln?oc=5",
+    "code": "JP"
+   },
+   {
     "date": "2026-12-19",
     "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
     "src": "CryptoSlate",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXdFVThybGNBN2hfOEZrMG41QW05eGhLcW9nLXV4VVpWdTBpSk85enZXSmpZXzROeDRaazcxcmd3dmJSMTlOaXkycUFXem53b29yQmM4c2xuTVBVMzFKQk5JX2k0anJoVkJudlRCeTNTUlZxU1d0TVpwdWsyU1p3d2JQOVRodFhiSk5fMDlDSmdRNzZnSVBPMFQxYWE5c0UyRWc1TE1qdG9SZw?oc=5",
+    "code": "JP"
+   },
+   {
+    "date": "2026-12-19",
+    "title": "Japan could allow Bitcoin ETFs but keep them out of NISA’s growth allowance",
+    "src": "PrimeXBT",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdTk4RzMxNG4tQkxmNE9qRFFBMlhxZW9ILWkyQm1DTmF6ZTZFZ3NFQVE5REZTek93WmwtLUZFX0g4MXZOMWJVLXFJSnBiMHhMcjBncDJRNWR1OVdna0Vld1MydVBzUExMRUNfOHUxMWRqRXlkR3hXM3N1cnBfRnI3bFZZLWk2LU1CTTRTbVgyMjZqYzVCUFpTT2dpUFRrQ3VNQ21v?oc=5",
     "code": "JP"
    },
    {
@@ -145,16 +159,16 @@
    },
    {
     "date": "2026-12-18",
-    "title": "Japan’s megabanks near stablecoin trading approval: Report",
-    "src": "Cryptonews.net",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFc0VlYkp6SlJvSjZGVUl0ckZybnV4ekFkN2lTQmZEOV9RUTNXOXdBbEFTSWJ6MkRNVHdtZEF1RjZ2TWJNWDN4WGx0WWRsRzRpeWxNSnVMQQ?oc=5",
+    "title": "Japan Proposes Dropping a Tax Filing for Stablecoin Trusts",
+    "src": "The Defiant",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzltR0FfY1BrTEo4cmt1a1ZDaHFVb3hYMVRNck9qcDlWaG12TnF4alByQUpfVzAwZ2pfLXpfUENZM0MwWFB1bE80LUhnTUlmNnlUM1JqTU1MOFVobHpJLWsxMkhVMDRvX01nQkMxVEVqUGRuMHFBaEQ2YUNCMUp1Q0d1TTVKNDBvQUJmZ2Z0UUZxMklmOGZyVko3TWZGaWFfRnc?oc=5",
     "code": "JP"
    },
    {
     "date": "2026-12-18",
-    "title": "Japan Proposes Dropping a Tax Filing for Stablecoin Trusts",
-    "src": "The Defiant",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzltR0FfY1BrTEo4cmt1a1ZDaHFVb3hYMVRNck9qcDlWaG12TnF4alByQUpfVzAwZ2pfLXpfUENZM0MwWFB1bE80LUhnTUlmNnlUM1JqTU1MOFVobHpJLWsxMkhVMDRvX01nQkMxVEVqUGRuMHFBaEQ2YUNCMUp1Q0d1TTVKNDBvQUJmZ2Z0UUZxMklmOGZyVko3TWZGaWFfRnc?oc=5",
+    "title": "Japan's Financial Services Agency Moves to Apply Travel Rule to Trust-Type Stablecoins; Comments Accepted Through January Next Year",
+    "src": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWTXJrYkZhbk9NaWNncWZZOWMzOVZ5b1o0bmctMVhSYzNyOHZCa3lGX0dWM25EcTJDdXRGZ1lCeW5vaDAzeS1OUGlENDNqUllXbF9wTE1YMVZtcm5kVXRoRFJZU0VfekhmZ3VDRHdvZXBfSGtGVGc?oc=5",
     "code": "JP"
    },
    {
@@ -163,23 +177,16 @@
     "src": "Observatorio Blockchain",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0ZJSFVKODZCc1V4Zm1mNDA3MjJ0b1BvXzgwVDdBam04T3pyU1h3TUJFczVKc2RZUWF3SVQwMTZndXEwMFdrWHJKVUp6ei13LUNGN0xfakdhMHNSRHpuc3NSM0xmTUFGX25LNGg3QUZRN1p0MUhmaGIzUlVVVlJuTDBTcjhMNko0Z0Z0clBSOE15OTZzWU13dHM1Y0xUTGd5NG5zeUFiSVJOel9nbnFyMXRObjlaUQ?oc=5",
     "code": "JP"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Japan's Megabanks Move Closer To Stablecoin Trading Approval: Report",
-    "src": "Mena FN",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT1VrRUdieFZOaVRxS0tickUzc0M2N1JfNlh2cE9pbmpXSWoxS3VNc3lJRXRaWXFkNmZzSnBHSnZfUTBUeW4xNlVTTjlqQlUwN3hKTjJlYVVWeElMUjEyWHhNbVZQLWloMk9weW1OdTJEcFlidWFqSzZTck1OWE1SZjBBenh1MlhrUDNTLVc0TG1MTDQwc01lQWVUQUM?oc=5",
-    "code": "JP"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Bitbank Crypto Exchange Review 2026: Is It Worth It?",
-    "src": "CryptoSlate",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JMjVEbWlvNk1tZkw4M1lHZnF0ampyMXVCNEV1ZGdlbVJ6RUN3MEdTRDUzM3BLS3FOUV80TXFqeHRCcmhWNkxZcDBLSVdYQlRUN2JVSWtmS0UxWHlVb1Bkc0lBNG1FZ1A1dWVrYUE5azJDaW8?oc=5",
-    "code": "JP"
    }
   ],
   "VN": [
+   {
+    "date": "2026-12-20",
+    "title": "Asia's weekly TOP10 crypto news: Russia's Duma Exempts USDT From 22% VAT, EU Bars Deals With Kyrgyz Crypto Firms, Vietnam Crypto Rules Take Effect and Top10 News",
+    "src": "Substack",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCVWplMkllM0x6eW5nQzNGRkRTbEQ3Q1pwWW1rSUJRM0lNam1OUl8wcV82TEpCOHBSbHE0VjdLTTE1Wm80VnZkYWhjX1VXbjBST1VSdHYwTHpKemJ1U1ZQcEpBYnFHajFwVTdId1RIV0NlUVowaHRKWVItbXFSZw?oc=5",
+    "code": "VN"
+   },
    {
     "date": "2026-12-19",
     "title": "Pilot program for cryptocurrency exchange: Bringing transactions under a transparent framework.",
@@ -228,13 +235,6 @@
     "src": "Cryptonews.net",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzVVhUSFlYZHdRX3ptbzY5V2hmR1BOWlNNa2w1NWRybjJ6T1RDMzJneTh5SU93SDVVeW9tVXFOYUdKRHlBOGJXSGFQT2IxMEVYODgyWTRpSQ?oc=5",
     "code": "VN"
-   },
-   {
-    "date": "2026-12-14",
-    "title": "SEC plans mid-2027 act amendment to bring virtual assets into regulated market",
-    "src": "Daily Mirror - Sri Lanka",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWV4cGVNTzdNalhfNkpGdjZ0YjRqdVN4alZvdDkxVzJMeXNqVFNDUWNNV1MxUjNjYjgzOWU0akZsRVQtTmhmdV90cWdrd3V1WC1jbkZtX3pPT0t2MkRMN0Jna0UzczNvSU5vUm1COXQ3X2RpdG00YVNNN1NqVDRZU2dWc3o3aHhjVGNuS01CZXZZV3NIWXl1SVl2ZnZ5bF9VNDdzbnVwLVp2OW9WWWtlSEZTSDFtZ1RzWlRDMmF5Y1doNDA?oc=5",
-    "code": "VN"
    }
   ],
   "SG": [
@@ -243,6 +243,13 @@
     "title": "Top Crypto-Friendly Countries in 2027",
     "src": "The Defiant",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xMFhZNmUtdG4yNHpmNnJ0aV9MOWx1S0xZbEk2cjRuMl9yT3JHR0JEcGVIbFd0VHBzX0c0ZHhjeEM0RWlzMjFsQWlUX19RMjhCVG0ybkg1NVJOUVRjZTFVVmZIZ3dDUGExQjRjbGFoQXVBY0ZNZUJkaDFOUUg?oc=5",
+    "code": "SG"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Asia's weekly TOP10 crypto news: Malaysia Launches National Blockchain Policy, SGX Plans Asia's First Regulated Prediction Market, Hong Kong Weighs Crypto Tax Exemption for Family Offices and Top10 Ne",
+    "src": "Substack",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xRTNBOF9wVU9HdU5RQXBWWGwwTDEza2JiWTM0ZEVlbGM2OGVaUW9pcDZyMEVOY1dqZDBtZ2phWVFldDlzYjR1bER0SGdTWFBSWUxkdk9yazVoWkZ0aU1VRHhnOTVYWWxhNkMtTWF0d2s1ZnAzTEJoT2RaUGZNTGs?oc=5",
     "code": "SG"
    },
    {
@@ -260,10 +267,10 @@
     "code": "SG"
    },
    {
-    "date": "2026-11-30",
-    "title": "Forum: Crypto assets not suitable for retail investors",
-    "src": "The Straits Times",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTXJwaDExVW53N0ttSzB1M21ZSFE3QkZ4bjFfVlhZUDlpNjJEVUpURHZlTHI3cUhOdHhhWWpMenZDX21FNDlScDcyOTA2QXNMLTRzNUM4MkJlUUVVaTV6bnV3WnRxbmh0djRsYnRBaHRUTXNHTEN1NkkwZGVyNGdHb3c3eFpiSHlYenRHRHpyb1N6SW1FaXh0UU9KV1c?oc=5",
+    "date": "2026-12-03",
+    "title": "Cryptocurrency Regulation: A Guide to U.S. & Global Policies",
+    "src": "Britannica",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaYUYwenI5SXdsdkhCX1Y2Nm9VZC11TEFnUVV4YV9abktxeUlYQ2NDeXhDNUh4YmFWQ1dmV21KaTFYSEVYRGt1b0taTFdZYm5TNlVFb2w2bWxHeUhjMzZpd2pCQjBGY2NNa2c?oc=5",
     "code": "SG"
    },
    {
@@ -285,13 +292,6 @@
     "title": "Digital Wallets Could Double as Bank Accounts, Says MAS Tokenisation Guide",
     "src": "Fintech Singapore",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMERvd1VwS3lpa0MyWVRzd1p4a2RhbHQyQzVYMDZab0s4NzlVODF3UFIwQ3kwTWEzVmFDeXpLOVk4WUR5a2RibHBwaDNOQmk3MjdDZjlsck4zMGNDZnpYcEE3YTY3OWNMTUhnRFdMSmRXMTVod2NNelZXRDdaelN5djFHZi1IQQ?oc=5",
-    "code": "SG"
-   },
-   {
-    "date": "2026-11-25",
-    "title": "Ant International and BNY Sign MoU on 24/7 FX, Tokenised Deposits",
-    "src": "Newswav",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSG1rbVBoQmk0bU9BQkxzbE8yMUdyVF9HOVY1VE92VV84MjIwRVdaR19DWnFSeEhYX29sVlJ1R1pZVldMQVh6M01ISm05NUZDUWQwWGVXaVZzX0QxTXM5UDVVWHh6cTBWMDRBbUYwLW9iTUNUMXFaOUl5dVBvZklzYjF0UTlkVkM3cnhnc0hVZ0hFbHlpT19PRHVXOVZfYlBHd2ZucHYwakM?oc=5",
     "code": "SG"
    }
   ],
@@ -376,13 +376,6 @@
     "code": "AE"
    },
    {
-    "date": "2026-12-15",
-    "title": "3iQ Secures ADGM License and Opens Abu Dhabi Office to Scale Middle East Digital Asset Growth",
-    "src": "FF News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNVpaQjlfakYtcHFGblBTZDBXZ0xfOW5KTlJMQmdPelBldmVaVVdMMUtIcVlIRVRhUXZtbGZILTVDTTZaMWhrZC1IY1BieGlWQ2JDeThBZS1mNTFBOWYtRWtJNjZzYTJqX2d1VmxkbjhsbmFzSkZnYkwtWHV1RHAySkY0OTdDZG83MlJ1aHdCOHhQQU0tNTRsNzdsbDN4d20xY1p2Y1lySDRudTRsQlhWSnVOZw?oc=5",
-    "code": "AE"
-   },
-   {
     "date": "2026-12-10",
     "title": "ADGM grants Victory Securities in-principle approval for securities, digital asset activities",
     "src": "www.wam.ae",
@@ -408,6 +401,13 @@
     "title": "TradeFlow advances ADGM tokenised feeder fund development",
     "src": "The Manila Times",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc3VwNnlmbFZDZGk4Q2cyTDlXZmZpdzM0WHZOMHdVaWZHWHl6SXVnYWtteHlFYUVUT1VDOXh1TFhVNlFrSklrTUdBRG14cnR3VDRTME1YcGhkRi1HUlNsdjRZRFJwR2RiajZ3QldQNVF1ZnBaemh6R0Y0SzdSN2VDSHJUeFM4UTNOWFNUc1ZnLTJQZl9SS3RYQXB6RHBjd3NaZWt6M0JrWEx2cEdVS1Awd2I2dERlSm5Nc3Exblk5azhWNXd0UlExcdIBzgFBVV95cUxONWlXTlJMbnJIYzdMOW84Tjl6b2pZNHMyWVA4ZmE4Si1SalhuZXZuRWgwVWpPQWhvenF5NzZLcWM2TE9hU3BFejhnUEZpNXpYYjFVOGl5YU9hX2V4R1BGOTJESTZvVnRIY0pGNE15QmxoNGlBU0kwVG1ESTJHRjdPczBTTEpYbzhvVnU4dllVYmU0WEEyZGl2M3YybWZsd3BYdlVMTFNHQWFDeU1saGtLMlVWeXZqcERoLTdjNTEtcGJIXzgyMnhBdmQ2SUYtUQ?oc=5",
+    "code": "AE"
+   },
+   {
+    "date": "2026-12-07",
+    "title": "한화금융, 2년 연속 아부다비금융주간 참가…디지털자산 플랫폼 시장 진출",
+    "src": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lRWQ1dUtLLXRUN0luRjh6T1pLLTNST2g2WDg5aGNiU190a1FvN2xyQ2JBS0d2YWowYXZwNFZ3eXZiZHBOQUNfTmdXZWlKdw?oc=5",
     "code": "AE"
    }
   ]

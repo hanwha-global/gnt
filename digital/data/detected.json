@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:22:37+00:00",
+ "updated": "2026-12-21T00:52:48+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-20",
+   "auto_checked": "2026-12-21",
    "items": [
     {
      "date": "2026-12-16",
@@ -536,7 +536,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-20",
+   "auto_checked": "2026-12-21",
    "items": [
     {
      "date": "2026-12-18",
@@ -756,15 +756,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-20",
+   "auto_checked": "2026-12-21",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-20",
+   "auto_checked": "2026-12-21",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-20",
+   "auto_checked": "2026-12-21",
    "items": [
     {
      "date": "2026-12-01",
@@ -823,7 +823,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-20",
+   "auto_checked": "2026-12-21",
    "items": [
     {
      "date": "2026-11-12",
@@ -837,7 +837,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-20",
+   "auto_checked": "2026-12-21",
    "items": [
     {
      "date": "2026-12-17",
@@ -905,8 +905,17 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-20",
+   "auto_checked": "2026-12-21",
    "items": [
+    {
+     "date": "2026-12-16",
+     "title": "Public hearing on the call for evidence on CCP tokenised collateral",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR3RRajFXVmZmVzhJQU1pX2RlSTRHX1lBQUpWU0dIUkhEYjBRMUNjZ3p5TVplbzZCVTZxRHM0U1EtUDdILTBHa3pvWjlHVWVlejg3LWdUX1NHRjgwUVlpSm53MkpGSElMNE5pYUV5czN3RlB3QjRGLVEtVnhEeEs1WEE1RlZFQXRSRFRXWXFzZ2cyYXZ6WGlXUm9pTlY2NXkwdnc?oc=5",
+     "src": "| European Securities and Markets Authority",
+     "topics": [
+      "sto"
+     ]
+    },
     {
      "date": "2026-12-15",
      "title": "ESMA74-1505669079-10896 ESMA warns consumers about risks of using unauthorised crypto providers",
@@ -1162,7 +1171,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-20",
+   "auto_checked": "2026-12-21",
    "items": [
     {
      "date": "2026-12-19",
@@ -1210,12 +1219,12 @@
      ]
     },
     {
-     "date": "2026-12-07",
-     "title": "User guide on token and reader procurement",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbUJ2dC1UZm16T2FtSUpGNlFEazRISDU2cFVSWEtDek9WVTFGT0xrMlR3Z0xFZV94UXVsRktUQjR4SXRlMmVLb3Z0Ung1RW5YSUF0RmRzMDFqVVdmdnFlclZHbUROd0N0VGluZTkwS3NBSmNGX3RSWldDbnJwcjFlZU5BX0IxazdWZ2pTUkNXRi1JZnNiRlV4OEM4b3ZTNnQxRGJpbE1ZSXlPVjBkOXA1bkh5OXRMakpNTkVReFJLdWlheUlqWFg1djZUNnBmM2x0UGZuN0tWUWU?oc=5",
-     "src": "National Protective Security Authority | NPSA",
+     "date": "2026-12-11",
+     "title": "View job - Digital Asset, Software Licensing and Procurement officer - Work Hub",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xTmcyS0NBRjZ6ZGVXa1RfY0taVloxLU10bXJYYVpMbU41YVFjSjFOaUc3dzF1ZVNqUlpyeEEwdTBTQU80Y2ZTbGlUUi1veVAtYTJQWjEzZWE2OEJLbE1yY0FwMk5JZnBtV2ZVRUpB?oc=5",
+     "src": "GOV.UK",
      "topics": [
-      "general"
+      "vasp"
      ]
     },
     {
@@ -1252,6 +1261,15 @@
      "src": "Financial Conduct Authority | FCA",
      "topics": [
       "sto"
+     ]
+    },
+    {
+     "date": "2026-12-07",
+     "title": "User guide on token and reader procurement",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbUJ2dC1UZm16T2FtSUpGNlFEazRISDU2cFVSWEtDek9WVTFGT0xrMlR3Z0xFZV94UXVsRktUQjR4SXRlMmVLb3Z0Ung1RW5YSUF0RmRzMDFqVVdmdnFlclZHbUROd0N0VGluZTkwS3NBSmNGX3RSWldDbnJwcjFlZU5BX0IxazdWZ2pTUkNXRi1JZnNiRlV4OEM4b3ZTNnQxRGJpbE1ZSXlPVjBkOXA1bkh5OXRMakpNTkVReFJLdWlheUlqWFg1djZUNnBmM2x0UGZuN0tWUWU?oc=5",
+     "src": "National Protective Security Authority | NPSA",
+     "topics": [
+      "general"
      ]
     },
     {
@@ -1373,15 +1391,6 @@
     },
     {
      "date": "2026-11-04",
-     "title": "View job - Digital Asset, Software Licensing and Procurement officer - Work Hub",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TQ3VQUl9qOFJFVEZycFhjN0VZZGRBZ0dBMGhjRmJHUUZqcklEYnZBTWMtakRGZVpXTGtqV2s5NXJxVVgzTjN5aVdpQ19MdjNKaUNJb01IM2pxUV9aV2l4UEdLY1BXT0x1cjZjSU53?oc=5",
-     "src": "GOV.UK",
-     "topics": [
-      "vasp"
-     ]
-    },
-    {
-     "date": "2026-11-04",
      "title": "authenticating-proxy: Generating an auth bypass token",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVUlXRlJ0WDFvbG0xcHVZMkdXUkxYV0p3SlRvVmotbVpHQWhEZHZ2RzdkeHMwZXpPV0VpMFlpNk0wRTktUlVhQkY3YWFiWmhYSzBDclZ5NG5uUXU3MWNkUk9UbFpXXy02ZFM0MUVITzRaRERuZ0cyWTVkU2FrZnVfRmdoRkJJWnNJU2VmaHRiTW5oUlU?oc=5",
      "src": "GOV.UK",
@@ -1473,7 +1482,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-20",
+   "auto_checked": "2026-12-21",
    "items": [
     {
      "date": "2026-12-02",
