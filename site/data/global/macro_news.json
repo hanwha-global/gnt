@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T03:03+09:00",
+ "updated_at": "2026-12-22T11:51+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -53,7 +53,7 @@
     {
      "date": "2026-12-21",
      "time": "16:40",
-     "title": "Treasury yields hold steady as holiday-shortened week begins",
+     "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUVZJTNIBhgFBVV95cUxPelJVVHpwaDUzV1lBODlveUJNNGhmT1RLUzhXMHN5RDRZeHJPdmVIZG5DdEw2T2hWSnV0VUhPbFliYkRVNHE0UVZ1NmdRNTZVQm9vZ1AzSTdfLVU2Q2xPWUdZYXJkVkZpU3JsYTJSWFZHRGlpTGNOUWxFVl81MndzWE5PcHh3dw?oc=5",
      "priority": false
@@ -131,18 +131,18 @@
     },
     {
      "date": "2026-12-21",
+     "time": "16:15",
+     "title": "BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2swVTlheE9YM3NzamlobVN0TVkzZTBwSEhRaEZUcU5OTHU3ajNweDdvVlViclZFV0F0MFpuWk1WYnhNMmttMVhkRXNpVU1HRF9xRkF5N1gtVEZlVk0zLUIyTXBZQnNzVTF2SUJ6Rm1kLW1jUFlhYngtVWZMQVdiM24zczJJZ1BjZGkxUVFQcm1iRGotX3Jsa21RdEpDUm13cHZtcDc5SlpPZXlGVjlsWUY0c2dMMnRmMU04Ums5Z0VjV0F0a3c?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-21",
      "time": "13:44",
      "title": "Japan's Nikkei rises 1% as AI, defence stocks lead gains",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNEc4Y0Z2MnFkcGpVMXhZVkNKSUNvclZDYkRtQnFSTGpDNmNXa1FiazF4WXdYdWtKc1piYlhodkRHbnN1SEZBYWl2Y2pYNXM3dzY2bDNJSUYyTE53bkZqV1ZlU1lqNjZLYzFPRE13ZVJiNDY3Zm5zN2E3a1FVSlpHbVFGNy1XZmd5Z2dtQVN6VkRMYzMwamJYY1RlZ0VMT3pVTVVNUTF5OGVTMXBRR1h3aGlLWmRRR1R4MFNyNGVPRmR4MV9CZlliS01B0gHPAUFVX3lxTE53UXRoZXl6dGxLRi1KZkdPU0NqU0JBTlgzSHVsZnl3WUtRbERYblhHYWtiRzgzRHV6NlFGdWtPLTNXOUxCa0RobXRXODI0cDlzdVR6NDVDMEUtaF80cmc2VXZnVUJUd3JiMENNSlBRYk5QQ19ZWk1qUk9GVC1xSTM3VWp0QkZIQjZXNnd1dExTQlJudjN6aXptcGhYMnNCZE5tcWt6Z21rdzVWVkdtTmtwR1pJZXZ0NlQ1RjNjVlFONG5fR25IX1lWOGtFQlV1SQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-19",
-     "time": "23:41",
-     "title": "Nikkei 225 Stocks to Watch in 2027: SoftBank, Kioxia and MUFG Lead the List as Japan Faces a Bear Market",
-     "src": "International Business Times",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPVHk2QzdEZ0wxckhpM2F0U3lQMDlPd2h4NEdBN1N0RGxMbk1JaW9kc1duN2JQakRsRmtFZ3ZFdWZXelFYcmhHc2VYdmFKZUFrU3FNQjlRSzZJZmMzdldGYnl3?oc=5",
      "priority": false
     }
    ]
@@ -180,6 +180,14 @@
    "label": "싱가포르",
    "items": [
     {
+     "date": "2026-12-22",
+     "time": "08:00",
+     "title": "Trading in Singapore tech stocks surges, average daily value trebles to S$156 million",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbTZOWTNKai1lRnhrdlZXY2xGdXdreU9VVGFhaHVTcHlmWmhVMVFPc2RJWDhkTkx5SXZjX1Z4eTJTemJWcFZIMWpTbUtoWmhPRHRKaU9FZGVPUzZZb0ExNmZhbDhadElLc2o0dElzcjAwa3QtUkZ6OWFlTExhbFBiSS15Z1RDQkNWS1dPcDFkX081UEswOFBON3ZLc1Zqc3laOW0yeTd2VVpqbnlOdjRjRzFEaXFSV0JjZkVQSUVnZ1JhbENZMUJ0NUtTbFlwbGgyTUViMll6RnlVVE16S0hz?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-21",
      "time": "19:28",
      "title": "Singapore stocks rise as banks gain; STI up 1.5%",
@@ -193,14 +201,6 @@
      "title": "Singapore inflation outlook in focus, banks under pressure",
      "src": "The Straits Times",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWtlU1cyRUYwdzJWeFpQR25oYVo4ejV6SVBEeVctb3ZmcHZyM3RHUG1FUUtNS3hlbXp0SXZDTG9nVGRLUHRGbGpwcnJVSWhKUUFaNmwyNkpPLW10WnpHbWJsNzJOclhUOXlDR1BYOUJEak1ucXozdTE3QVlQWFNlS0lfUENESTRXUUVJUk9fMENaVUdwMGRuYlNnX1VxM2R2SF9ILXo0U3V6OTNQcnpnUU5lNA?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-18",
-     "time": "17:40",
-     "title": "Economists lift Singapore’s 2027 GDP growth forecast to 3.8% on sustained AI investment",
-     "src": "VnExpress International",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWnlVQXRzNXNoWDVDbEc1UFBhbGtkcEhveF9JRWo3UEhja243SDNneTAwWTNNdjlJZE95dmdLSGZEanpIUGNweVhFSUZ2b2lnR0hxZ0Y3dUtieVFmdXF4SERDTzBudnJ6QlFqYUZGak5pMzdoNU5IdVUzNm8xMTdOM3ZMQlA4UXpvU3l0NFAwRHhXNmZsbWRwMDd1VTJQN213UEVSdVdKSERtUzhfMTR2dGMtS3UzMjMyRUo5UldWdTBmR0RiaFptSUJjc0xjZkh3TmZ1bWJwV05SQzFESnc?oc=5",
      "priority": false
     }
    ]
