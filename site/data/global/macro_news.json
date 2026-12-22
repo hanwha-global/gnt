@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T11:51+09:00",
+ "updated_at": "2026-12-22T19:33+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,11 +22,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-21",
-     "time": "11:26",
-     "title": "코스피, 장중 1% 안팎 강세…외국인 매도 지속에 상승 제약",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoMGxkSXhrTEttcXp1d1dsam01ZGdteWVHM3p6RWo4bnZwZWpKYWdIZzdOeGJVVTRNb0h0d1p3aDU1bEJGeE9taXF6eWJLVHV5SmdlYXV5MW1jNHPSAWBBVV95cUxOcElGZGZVREV2N3NGcDdROFNlN0owUjdRWVZ1Ry1sUlJhQlZXQjJISkRVbGFiQl9NZEM2T21za2cyZ3ltVldIRFNaMVotQVJUTjh0R2tSRzZLWURuOEp3UUc?oc=5",
+     "date": "2026-12-22",
+     "time": "16:31",
+     "title": "코스피, 하루 만에 상승분 반납…\"외국인 등 연말 수급 상황 관건\"",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aMVBtV0VRdHdDNDMzbEZ3eTdrYU5pZlhrQXExT0JzRGI1Mk9DR3BXUHgwdjlWeV9fMVUtTERzc2JGNW5LeExjU09EcTBrcFpHZ0ZoVmtEN1ZZZzFhWUt0R1Z0Snl0elhh0gFuQVVfeXFMTlNZLXhta1BSU09Tc2xvc09UNnpSaTVwallldHlyYXhRbFZVQ0YtSGlCRXU5UnNpZVROb0hSZHdUeTEtWXhaV0RLMnEzem9OSG5xaFMzeEwxMWFRVVBFeUJqSC00RGgtOW5HSmZnMHc?oc=5",
      "priority": false
     }
    ]
@@ -35,19 +35,19 @@
    "label": "미국",
    "items": [
     {
+     "date": "2026-12-22",
+     "time": "07:58",
+     "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-21",
      "time": "23:46",
      "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-21",
-     "time": "20:40",
-     "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
      "priority": false
     },
     {
@@ -123,6 +123,14 @@
    "items": [
     {
      "date": "2026-12-22",
+     "time": "13:32",
+     "title": "Japan's Nikkei rises as auto, property stocks gain; chip shares slide",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOem1ZenFLYTJYT0JHY2NBNng1N3E5WlR6dE1QT1NJQ2FLN2ZZWk1SaGk4MGw4SUpsWkszc3RlcnBVWUxhdE95OVhvdkZ1czJZbVJaVmVqWHJNZmJVWFVNNDF3aTNMZnRCZlpnV1VJQ1NMZEhuN1VhamVfSDJlTVp4VTBPUTFOSkRtUHJJRnVXNFRtd3N5aFMtVVRvVDYxVVFvUXpyWFk1V1RSc0pCcFNrR0pNd1ZZbXR3WHZ0cTA5ZGtzRkVsZG9ZMkNaTDZIREc1TXpJclc3c2xoT2PSAeABQVVfeXFMTVJ0RlpVYlRYeGxMcE1vZDVuR0ExbndlQVFsZHFuMWVEeVNVRTY1Qm83X0tKNzZ6QlZSU0ZVUUtTWG80TzlVejFpUmlFUWVtWU1SdmhseHNldWJMVHdlUWc2d3UyaTVhNjVqelpGZ2xKRFJzdU5wMHJMZWRHcXZ5VFNNMmJBYnVwM19HZDJTZDhpdG9HYmxwT1d6SXJUamExS0tBVlFpN0hlcUZ0SHgtS0J3NGVxaWowbE9wYnZWNEFSZFFKWU1kcUdQeDI3TFI2XzhLVmFtcEUxa0toREIzVWE?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-22",
      "time": "00:03",
      "title": "Nikkei 225 Climbs to Two-Week High as Defense Stocks Soar, SoftBank Jumps 7% and AI Optimism Returns to Tokyo",
      "src": "International Business Times Australia",
@@ -135,14 +143,6 @@
      "title": "BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says",
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2swVTlheE9YM3NzamlobVN0TVkzZTBwSEhRaEZUcU5OTHU3ajNweDdvVlViclZFV0F0MFpuWk1WYnhNMmttMVhkRXNpVU1HRF9xRkF5N1gtVEZlVk0zLUIyTXBZQnNzVTF2SUJ6Rm1kLW1jUFlhYngtVWZMQVdiM24zczJJZ1BjZGkxUVFQcm1iRGotX3Jsa21RdEpDUm13cHZtcDc5SlpPZXlGVjlsWUY0c2dMMnRmMU04Ums5Z0VjV0F0a3c?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-21",
-     "time": "13:44",
-     "title": "Japan's Nikkei rises 1% as AI, defence stocks lead gains",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNEc4Y0Z2MnFkcGpVMXhZVkNKSUNvclZDYkRtQnFSTGpDNmNXa1FiazF4WXdYdWtKc1piYlhodkRHbnN1SEZBYWl2Y2pYNXM3dzY2bDNJSUYyTE53bkZqV1ZlU1lqNjZLYzFPRE13ZVJiNDY3Zm5zN2E3a1FVSlpHbVFGNy1XZmd5Z2dtQVN6VkRMYzMwamJYY1RlZ0VMT3pVTVVNUTF5OGVTMXBRR1h3aGlLWmRRR1R4MFNyNGVPRmR4MV9CZlliS01B0gHPAUFVX3lxTE53UXRoZXl6dGxLRi1KZkdPU0NqU0JBTlgzSHVsZnl3WUtRbERYblhHYWtiRzgzRHV6NlFGdWtPLTNXOUxCa0RobXRXODI0cDlzdVR6NDVDMEUtaF80cmc2VXZnVUJUd3JiMENNSlBRYk5QQ19ZWk1qUk9GVC1xSTM3VWp0QkZIQjZXNnd1dExTQlJudjN6aXptcGhYMnNCZE5tcWt6Z21rdzVWVkdtTmtwR1pJZXZ0NlQ1RjNjVlFONG5fR25IX1lWOGtFQlV1SQ?oc=5",
      "priority": false
     }
    ]
@@ -225,11 +225,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-21",
-     "time": "17:11",
-     "title": "India’s inflation broadens, raising odds of another RBI rate hike",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOW1nU3NnMnFDMHBTUHVYSFh4M3RGTGxZOTZ1LVdyZWhhdzlJQjNQWWxadjFIOENuUWc4S2p5ekJvd0lhXzMwQlA0dkNFWEVLTzk1VlRyLXdINnE1YjdhM1VSNGNULTV4cWRsTXQtZFA3eVJtd3dkUVlqRUtWVkJ2MDM0Zi00a0psNkFqdDVIaG9JZEVPQk11LXhlcnkyVjFNYW1hNGR0QTdsQjBiejdfS3lrM1o?oc=5",
+     "date": "2026-12-22",
+     "time": "10:46",
+     "title": "Can Indian stock market see a Santa Claus rally in 2026? Analysts weigh in",
+     "src": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3Awenk2QXhBd19qaTUtT1N4Zk9YVkZSSzljdmN2TkpnNVVrSnJEZXZzTUVpNFlnM2ZpLTA1SlBrandrTHpEZ1oxX2JYRnhEcDg5T0NYaHg0bE50ZG9BU3RPVW9QZlBWYmRvYVFqTHFhcURUdVZ5UDhLMEtTZElUcjlQc01DZ001S1RxR2F1dUJEMWJIdjg2T0NJWVY5dUQyZlFhdXhKeU9CUldHVzJDTjhrQUduc3FIWUU0VnA5NWtiMjRCdFlxbzg0V0c1Tno5MHJVT2FRYw?oc=5",
      "priority": false
     }
    ]
