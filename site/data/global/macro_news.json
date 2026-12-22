@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T19:33+09:00",
+ "updated_at": "2026-12-23T01:00+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -93,6 +93,14 @@
    "label": "베트남",
    "items": [
     {
+     "date": "2026-12-20",
+     "time": "18:40",
+     "title": "Vietnamese stocks still a tough sell as deposit rates hold at 8-9%",
+     "src": "헤럴드경제",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxUXhwNUJGZWhlUU5yZG5yeXRKbWtNZjR4VkEtV1pXal84MVNPemt2WVh1VXlxR3J1SF9DR1JpQU92aXlIVGlUUndCa1dNOTU2THY4eFZsaw?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-15",
      "time": "15:14",
      "title": "Thin liquidity weighs on Vietnam's stock market",
@@ -106,14 +114,6 @@
      "title": "Stronger corporate governance key to Vietnam’s capital market ambitions",
      "src": "Vietnam Investment Review - VIR",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTA0QTRoc2ZzbG4yZHhOeV9oUTFXNjBLaGNZb0N3ZmNWT2lMbjlFdDVDU3p5YXZJaTVieEtHWVIwZ1lnSUlFZDFQbjJNM3hYZ0N5TFRaaEREdEpRQ1lYNzdHS1pHMGl4Rkx1eTllUVVnMVc4NHBrRXVMT3VRUXVGZWVsc3YtTF9sT3QtTkZvQnlmYWxkcWJLbkFmdkxkdU5uZmM4?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-11-30",
-     "time": "17:58",
-     "title": "KB Securities Vietnam: Additional U.S. Tariffs on Vietnam Likely to Be Set at 20%",
-     "src": "파이낸셜뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1scWJ0VXJjU1AyMTh2ZDVoSU9OUnFYRWFZTnA5RFRXanpHOXd0c0U4SzlFQWZIUmpubGZiSzBFcVlhbXViZklMMUpKb1RtaDdBakozaVVCTzY?oc=5",
      "priority": false
     }
    ]
@@ -151,6 +151,14 @@
    "label": "중국·홍콩",
    "items": [
     {
+     "date": "2026-12-22",
+     "time": "20:59",
+     "title": "Cyberattacks risk 'unauthorized trades' in Hong Kong stocks",
+     "src": "The Jakarta Post",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTmpyNjFKaXRTcXJ0ekljUjlDbkxadDc1ZUUxMW9qN3hFM3lYaTJSeTlURWFUWGlaaHpEeFhHUjEwb0lTTWFDc2hrV2o5T1Z5Ymp2OUMwZG9HRElUWW9feG1BVjRUVHhlRV9abkZFSTNrT1hRSFJCMGFoTDBUWDluWHhPT21jQzlBVjBILWRoZjkxX29LU0x1Q2pxZTNaVXNMUlQ2eUhIcHEyY093?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-18",
      "time": "17:44",
      "title": "China likely to keep benchmark lending rates unchanged for 19th straight month",
@@ -165,20 +173,20 @@
      "src": "South China Morning Post",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkpXSlc5R05kaTJWUVg5WDItWE9BTWdBM2tNczFhbDA5ZjRFSTdvTzJncFRUd1d3czlrRzlUN09VZmFKOGhnaEZ2QVVadVFNQjlsSGdQSUpCdmV0Rmp5WmFDb3k4UWFIcVVZVi11dWVwRGQ4UVNhZUtxcW82SFk1LWNrell1b0NCTDFiZV9WRDA0UURra2lxc3VBbHMyMmNXNW5yWmd2bGtKVDR5dDEyY9IBsAFBVV95cUxQTFFjdGE1UV9KSjlBXzdNZGIyYWJlV3ZneldvNDBjbjBsdnV6bHZ3SHg5OU16aWZaSmw5bW1kbTdVM0UxY2tyUHJwWGphREF3RmMtaDNxa2kzRkFtQzlaQ1ZvRWNfdWRXN0tXNkFQQURuOWNRV1dQbEZ5Y1drLVFER1FVaGFrRUxBWE10eXlKX0dPelZzTnh6LTNhTm5VSkNFbHRlaGhmSEd3NHdkWGdOSA?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-16",
-     "time": "13:15",
-     "title": "Big Short trader: China tech firms valued lower than Depression stocks",
-     "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1I2bWktZlJWbTY5RHlfTzMxT1VMQm9EWGNlWWZ4M3pOTEJZSjJRcTJjNWR0MzZuT1FVNEt6LVY1dExxaFBhSXk3V2lseDdmZE9TdzFIUWVteUdQeHNyOTZiN0o0bmNGQ3MxdExYWEs3cktEZ2JpNW9nUE1iTVNXTjl0VjBYS3FZaHYwUkdOOE9zME9UM2tuWWx6WlpqMlF6V0dDOVRyRkczeGJ0aEpYXzJ0b1Y2cnJHUjRpRUQ1alhNajNFaDJnbVdUZXhob05PUTVhbXhRWFZMQdIB2gFBVV95cUxOZlpjVm1hU1dyMlhwNVN3UXgtblVqS3VjMm93ODdBeTE1YTgxQ2MyS3R0bTVoQjRsVWFWMVlLb2pGREVoYjA1MmE4cC1WU3g4MFhNU2k4MGgwVW9kdUdiTnJCc2FKcHNwYUFEY0RZMUNMWXNHMGxxOTQyQXNGUVItX2o5MWZ2VWJsWl9odXFRcHUxcHFmUy1nOGJqTW9tOEo4b2dpUmZkVElIa095ZkE0MUp1QVAzSEljNUdXdmNwZ3FzSW0zSVBjVEN2OVJQQmhkelBwTzBYbkRLdw?oc=5",
-     "priority": false
     }
    ]
   },
   "SG": {
    "label": "싱가포르",
    "items": [
+    {
+     "date": "2026-12-22",
+     "time": "19:41",
+     "title": "Singapore stocks rise despite drag from local banks; STI up 0.2%",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWNCcTh2WEhkampvd1g1cmlVYVZQYmZvMU9fWGlKTU5pVEZFdlZjVzNtbldpSGdGaGtMa0FkRFVMUkFKMjgzMFY2cnAwQm43WHMwWUxKcEY1UFhLaU9uMEpIOThmN3NvV2E2VGFYSlllZzJfWTZmSld4X1VCRW1Fcll0bXZGQ09nQnlIeFp0S3NBdlZmd1ZKZDdVcklMQ3FaemNqWlN1TWI?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-22",
      "time": "08:00",
@@ -193,14 +201,6 @@
      "title": "Singapore stocks rise as banks gain; STI up 1.5%",
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVHNEVDFUdFVrZS1CZ3czUXk1N0RHQ2VTV3BZSm4wajVkUVdhWjExVGxKSkFRMHBxc2h4U2tWMjU5MVhGV3JjVW90eE85cnUxZmZoYjN0WUFIeGJKWTRSRGd1M3YxRHItVEtTV0VWWjBQV1BiSWdWWHp6b3JUXzJ1V0k0SHRfeGhGRFg3WDI0d0x0Q2FvS1E?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-21",
-     "time": "07:00",
-     "title": "Singapore inflation outlook in focus, banks under pressure",
-     "src": "The Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWtlU1cyRUYwdzJWeFpQR25oYVo4ejV6SVBEeVctb3ZmcHZyM3RHUG1FUUtNS3hlbXp0SXZDTG9nVGRLUHRGbGpwcnJVSWhKUUFaNmwyNkpPLW10WnpHbWJsNzJOclhUOXlDR1BYOUJEak1ucXozdTE3QVlQWFNlS0lfUENESTRXUUVJUk9fMENaVUdwMGRuYlNnX1VxM2R2SF9ILXo0U3V6OTNQcnpnUU5lNA?oc=5",
      "priority": false
     }
    ]
