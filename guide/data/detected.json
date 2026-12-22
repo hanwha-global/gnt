@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:09:03+00:00",
+ "updated": "2026-12-22T03:14:54+00:00",
  "keep_days": 180,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-12-08",
@@ -77,7 +77,7 @@
    ]
   },
   "VN": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-11-05",
@@ -94,7 +94,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-12-09",
@@ -123,7 +123,7 @@
    ]
   },
   "SG": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-12-14",
@@ -146,10 +146,10 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
-     "date": "2026-12-19",
+     "date": "2026-12-21",
      "title": "Financial activity licenses | Service Details | Services | Capital...",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44OGJKOURDWU1hcDMzYXNvVXpRMC04Z1lqV1VNcjE2d1BGTHMyLWVJY3NGdUZmQTRtZFdHay1penRET0d5QTFvSll6X0N3TThJcHRkM1drZEdVeWlBWWFpS2M2ZE9mWGFIWTlWY3Rhcw?oc=5",
      "src": "sca.gov.ae"
@@ -181,7 +181,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-12-08",
@@ -228,16 +228,34 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": []
   },
   "HK": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
+    {
+     "date": "2026-12-21",
+     "title": "Circular to licensed virtual asset service providers, associated entities and licensed corporations providing virtual asset dealing services Safeguarding client assets from unauthorised virtual asset withdrawals",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3lTTzZDcTJGdWVmOHIzV2JYOVdiLXRHb1lkdEhJMzFLNkJDWTdpM01jRlNQMjdvTnNaMHlienNUbmxQdUJ6dm9vbDBvWWN5T1N0MlBLTVBWdjJCalNGc0dTRGhrM1ktUzhYbXZteTQ1LVVzOHNTUmhaWGY1RmxzaUF3QlplTEF6ekpuTmEzQ2JGMHUxSXBseEx2NGR5djZSTkE?oc=5",
+     "src": "Securities & Futures Commission of Hong Kong"
+    },
+    {
+     "date": "2026-12-21",
+     "title": "Circular to licensed corporations – Safeguarding internet trading systems, monitoring client transactions and responding to and reporting suspicious transactions",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWVzMU1GOWZxU2NERTVwUklUaVVFckNDWnBlUFBNMkJMN1M4bk82UTk1blBpWkhRX2xodFBYbm5tUG5hZnNFbDVFWVh1YVJXQUtUTy1uRWNjeW13U3JRaUZvNUVKeDQ3Z0ZtMk5NOE1JYlhsOHlaeWstNnFNSGs4djZORkZoTHRlWU5DekNpSWZuNzFIUTM3c1FycHRDT25MRnc?oc=5",
+     "src": "Securities & Futures Commission of Hong Kong"
+    },
+    {
+     "date": "2026-12-21",
+     "title": "Circular to intermediaries, SFC-licensed virtual asset service providers and associated entities – Reporting and notification of cybersecurity incidents",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTGdIc2pOSEVjdnV5aS1uWGJoWFA2bkZXRHJZR296YWRyOXZEY000c1o2OEFPendtaHhHMU10LVJ6dUdzUGhzbXJncUNGTmVmTG16TGFpcGpGNGo4RFZMdEJmQ0pDOUZaN3NLN25MWFl6b1VDU2JJQkc0SXRrOFl4Z2t3NzhJSGxMN2Rya2ZOS2huR3NSNm82RDhSNUp5WTZTc0E?oc=5",
+     "src": "Securities & Futures Commission of Hong Kong"
+    },
     {
      "date": "2026-12-18",
      "title": "Liquor Licensing Board to meet on Tuesday",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsZmxMR0tvbUk3Nlg5R1pUX3JSLS1RQnNYWUtYYkJqT216cTdpM2d3VVFybUdmVmlhUkYyZTREVlVhR0pPTW1CUUVFbGZOMjhlVGlGV3lVbnBEdURLTVhsQUlnR1FGbnQxLUZIcFhtSFNHdw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BMUpmMDBZOWRZTDhKWTV2UXNVd0w0NEFicG1RUWU0UjhuWjFjMVREYU0yeEpBZVNhOUZSb2U5ZDhERTNzWHRweG9IVG96UHl3bmdtemhkZ1dsMjN1S1ZZd3Fna0loZ2NsUll4NGJIekx2NTA?oc=5",
      "src": "www.info.gov.hk"
     },
     {
@@ -297,8 +315,14 @@
    ]
   },
   "CN": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
+    {
+     "date": "2026-12-21",
+     "title": "Foreign investment and market access in Shanghai: FAQs_Establish a Company",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU0hJV1N4SzhQaXAwYVVxZjZBUGR6d0o5LWh2UFdkeGdKbUl6NnR2VFVaRjIyNHhoOXAtYXBUdjRfQjV1N0pLZkVJdDdXd2swUFJXUXdkdnJmTVh6bVh6cVFPYmhDdXgzSmZXRWNiRmRlMnNrb2FmVHB1alpvelFZa3JQU2NzMl84MVI4eTYyVnN0MkxzS0trMjVkWmxNTGJ3?oc=5",
+     "src": "International Services Shanghai"
+    },
     {
      "date": "2026-11-16",
      "title": "Citi wins approval to set up wholly foreign-owned securities firm in China",
@@ -308,11 +332,11 @@
    ]
   },
   "GB": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": []
   },
   "IN": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-11-17",
@@ -323,12 +347,24 @@
    ]
   },
   "MN": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": []
   },
   "BR": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
+    {
+     "date": "2026-12-20",
+     "title": "Cheap Car Insurance With No License in New Jersey",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSDlwTVBSNHR6cjVrZnI3ekZFYkZjaVRFUnpmM2gxOWxpejBJajB3XzBBLTJuY3FVd0ZGUExHVkl6ZTQyV1FjUlJkVldzMVcxU2dzNmg4UGJTYkJwUDJRcE8zVDl5dVE5VE5HUG9sS1c3bGFJVWtSMTBIdGlONzRwOVRxc2xFLVVJY3FBSGVzWWx3WER1ZWFYaUxpQTl1N3o4YU12VDd0bGczd0R0cEV0UDY0WkhyN1Izb0tVYXd2Mms3N0pwY3FVQWVNT1RoZzRq?oc=5",
+     "src": "Naturally Savvy"
+    },
+    {
+     "date": "2026-12-17",
+     "title": "Licensing Information – Jeetcity Casino Regulatory Compliance",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXVHZGxmcGdKSUp3OGpqNWJYNGhwbW9VRU9GYlN5a1h0d29qMXp6SkV1NkZPV1Q2eEJ3RzVaVnpYTW1uS1d2eHBsWVBKalNDSExpQV9YOWJHbkhjMXRsWnJSTjVwRnlhaHZ2cldKVWdyaWhkWDFla2JWT29CTExjNjlxMkNNODNDWkJOS2o4RQ?oc=5",
+     "src": "Prefeitura Municipal de Planura"
+    },
     {
      "date": "2026-12-15",
      "title": "betzest lottery 13022022 licensing information 10",
@@ -662,7 +698,7 @@
    ]
   },
   "TH": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-11-15",
@@ -673,7 +709,7 @@
    ]
   },
   "KH": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": []
   }
  }
