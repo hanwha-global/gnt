@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:52:48+00:00",
+ "updated": "2026-12-22T02:58:38+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-12-16",
@@ -134,17 +134,17 @@
     },
     {
      "date": "2026-12-08",
-     "title": "블록체인은 코인만을 위한 기술일까?",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qYzZZeUpMSHoyZjMtWnJtQ1haQ3M4dVdfSGgtX1V3RDY4dElJeU1ZT2ZIcWFEeHduNDJLZkpNR2tMcFhBX21tbEMwbHBuaUx5bUg5WTlTMGNtcWw0MkxYTVluSzExR3BjVkE?oc=5",
-     "src": "대한민국 정책브리핑",
+     "title": "“금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털자산업",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaG9PaXF5QjIyOE5BcGp5SDR0OHo0RFhEdGpjVGNhOTVHX3ZNRllDMy1UU2pwRXRqaGZLT0VWaFpBeXloUDA3Q1VtcTROZ2hFcDdoSERXZExiR1lDSUZNbmJaWDBtZ2ZUWmItdDBsME8tbl9SNW5KMml1V2Jtb2RBNjQxaVhNb1N0aFhJSUh3?oc=5",
+     "src": "금융위원회",
      "topics": [
       "general"
      ]
     },
     {
      "date": "2026-12-08",
-     "title": "“금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털자산업",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IM1gzVTgyb2JhcmxmdU92Q283SlBUODI3MnlYU1EwWWQtbDNRc2VuNm5Rbnh0eGVlQ0oyWklaZzNIVU5PYTdrUWFuRmQ5Y2x2TXFfa2ViRVQ3LWQ2YmhURGNZYzYzbHM?oc=5",
+     "title": "블록체인은 코인만을 위한 기술일까?",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qYzZZeUpMSHoyZjMtWnJtQ1haQ3M4dVdfSGgtX1V3RDY4dElJeU1ZT2ZIcWFEeHduNDJLZkpNR2tMcFhBX21tbEMwbHBuaUx5bUg5WTlTMGNtcWw0MkxYTVluSzExR3BjVkE?oc=5",
      "src": "대한민국 정책브리핑",
      "topics": [
       "general"
@@ -536,7 +536,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-12-18",
@@ -570,20 +570,20 @@
     },
     {
      "date": "2026-12-14",
-     "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fZnNJWWkxX2p0QnFiUDc1MFJDUGdvZGpyN0dBclNLc2RBQ0o1NllZV3lHbWdqY3luV1BmTmZiZ3lrUVdXR2dlb0lSeUZTUFMtZC1jT0I4YzliZFI2MVdUQzRrbjJuYnNBUm5lVFZ0QklRSG5sajlmd3dRZ2lyZEk?oc=5",
-     "src": "Office of the Comptroller of the Currency (OCC) (.gov)",
-     "topics": [
-      "stable"
-     ]
-    },
-    {
-     "date": "2026-12-14",
      "title": "GENIUS Act: Comptroller’s Licensing Manual on Payment Stablecoin Issuers",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNY0xxM3FWN3c3eVo1bFNvSWpMU2NhNzU1b0Y1QVlRYXdFd3lZdERrM1VrMkk5Y3ZZdDdkYUY5bGMzbGlZOEROQXIzX2hXbl9VUWVJdW83aVpYMUgxWGlEcjNLVWFXN2kyU1FLakR0cWdBcGt3ZjFhTzloSQ?oc=5",
      "src": "Office of the Comptroller of the Currency (OCC) (.gov)",
      "topics": [
       "vasp",
+      "stable"
+     ]
+    },
+    {
+     "date": "2026-12-14",
+     "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fZnNJWWkxX2p0QnFiUDc1MFJDUGdvZGpyN0dBclNLc2RBQ0o1NllZV3lHbWdqY3luV1BmTmZiZ3lrUVdXR2dlb0lSeUZTUFMtZC1jT0I4YzliZFI2MVdUQzRrbjJuYnNBUm5lVFZ0QklRSG5sajlmd3dRZ2lyZEk?oc=5",
+     "src": "Office of the Comptroller of the Currency (OCC) (.gov)",
+     "topics": [
       "stable"
      ]
     },
@@ -756,15 +756,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-12-01",
@@ -823,7 +823,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-11-12",
@@ -837,7 +837,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-12-17",
@@ -905,7 +905,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-12-16",
@@ -954,9 +954,27 @@
     },
     {
      "date": "2026-12-10",
+     "title": "The tokenisation of bank deposits. Revolution or evolution?",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNVVlWSkx3Z3FUdW85Nkl2MHQ2dllMYWNFUzM2SEswdi1fYkMxV2IwcGRrRktIQVNTRHE5RTJ5UnFlT0NnMzhXQzBGNXVSLXozS2ZWM3lzdG5HUmNtejBTWHRncmdjcEFQ?oc=5",
+     "src": "European Central Bank",
+     "topics": [
+      "sto"
+     ]
+    },
+    {
+     "date": "2026-12-10",
      "title": "Commission publishes summaries of consultation feedback on crypto-asset rules",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3FWSHU5YkxYbkxPU3pmSFRwQzlLU2s4SEpoai1SR01sanBuZGZhWjl1RDdTanlRWWZjZHVNdlNxSTVYcUstbjdJZDZBMVZRUmdVaU9zWDBFdGJTbHpzTkI0bTlGbG9pLVR0NzR6OXdJQ2FVS3ZzQm40bzdDcTJzVGVVd24yRTBsdWZJc0dNa3gzMDhuOENHWXJMdW93NmVMZkhkd1NETGRjMDJuanUzZFFmNVFtcXVpX0xN?oc=5",
      "src": "finance.ec.europa.eu",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-09",
+     "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRU1RXzI0U1lGUU0wbHZURV96b19tZXptbjFJaFNDUE9ZOE1mbHY0TkhNTHNPb0g3dGVSRE1WMnM0SmRXWDV6OXhfS0YxMDJSOVJWeF9BY2prQ0ZyTExIRm9XS010ajdhbDRLNWlEYldlM3QxR0dXN3B2bmxMaEh5YkJhM0pBMGs3RXc?oc=5",
+     "src": "European Central Bank",
      "topics": [
       "general"
      ]
@@ -1171,12 +1189,21 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-12-19",
      "title": "Crypto - FCA",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3hMTTBzRVBlc1UzaEZZUDFhVGpsZ0M3QW8tN1VTbmh3V3JHa2lQZmFlTGY2THBxZFhTbXk1dUZyRGxCend4blVaZlNfZnpZY3BPVHNUSDBEU2d1NFB0eERVZHBDc3VJb3JRa0dCWl84b2lRbTFDTndHWjQ5M1FIUTNvOFprVGYxLUpaWjZUN3BEcVRMYnFLVA?oc=5",
+     "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "title": "cryptomirateglobal.com",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zaUU1alpqcmg0UmI0Z1dUU0ZuVWtlUWhiYUl3M1Qyc0pzeGJyTWRRQXlJTzZpamxVTGg0V0gtdE8zNXlpWkd6VWhtMllpREYzeGx5QTczZ2FMNU5yQ0lJeGtNVUZsREN4d3c?oc=5",
      "src": "Financial Conduct Authority | FCA",
      "topics": [
       "general"
@@ -1482,7 +1509,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-21",
+   "auto_checked": "2026-12-22",
    "items": [
     {
      "date": "2026-12-02",
