@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:39+09:00",
+ "updated_at": "2026-12-23T19:33+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -23,10 +23,10 @@
     },
     {
      "date": "2026-12-23",
-     "time": "09:56",
-     "title": "코스피, 2%대 강세…'저가매수+외국인 순매수 전환'(종합)",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92T3hlU3VXVXE5RDJPOEt4VEJFN2s0cktBS3hXdk51a1RIY1lmV2FQRi04SWlBaGNMQlgyX3U1S1pfUEdTTjZYczc4Vmx5enUwWUgyLXpGVlF1QUnSAWBBVV95cUxQdmk0UnVEUDRqMkRzSXplUEZyc1JsVWFKLVJSR1VsY1JSTlc5TDFzN3hOaHhyWlJPeFBIeEluazBfb0VsLUh6V3VGVEFRdU9uRk5tMGZhLUYtR01ELWhLOUs?oc=5",
+     "time": "17:42",
+     "title": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xaHo5ekxhNmFXNGtKcm1tQXdHZ25oOUt3dGhmdWhDaXhOS0FRNi0wMDV0UnlYdExPV1FtUm5PNk5KX2lIdDlvQWYzNm94Zw?oc=5",
      "priority": false
     }
    ]
@@ -123,26 +123,26 @@
    "items": [
     {
      "date": "2026-12-23",
-     "time": "09:17",
-     "title": "BOJ board agreed to keep hiking rates, October minutes show",
+     "time": "18:17",
+     "title": "BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show",
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3BjZUQ5QUNwSTJ3ZVVnNVByYklQWHRfTkNSd3BfZllVVEkyODFOWXdreVcyNUVXYXllLUpFTngxa0lENXdrblVnV196N3U5WjVfLUtBTEc4SExLQ0FqSlR0a2Y4OXA4N1hqWUxLb0RPOHpVWXhUN1RKQkhSVlJkSmpveHdnNGZlUEZzUFpYM0FBMmVsQ19PMmNFVkN6WGlXNVdHUA?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-22",
-     "time": "13:32",
-     "title": "Japan's Nikkei rises as auto, property stocks gain; chip shares slide",
+     "date": "2026-12-23",
+     "time": "13:04",
+     "title": "Japan's Nikkei falls for second session as US chip stocks slump",
      "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOem1ZenFLYTJYT0JHY2NBNng1N3E5WlR6dE1QT1NJQ2FLN2ZZWk1SaGk4MGw4SUpsWkszc3RlcnBVWUxhdE95OVhvdkZ1czJZbVJaVmVqWHJNZmJVWFVNNDF3aTNMZnRCZlpnV1VJQ1NMZEhuN1VhamVfSDJlTVp4VTBPUTFOSkRtUHJJRnVXNFRtd3N5aFMtVVRvVDYxVVFvUXpyWFk1V1RSc0pCcFNrR0pNd1ZZbXR3WHZ0cTA5ZGtzRkVsZG9ZMkNaTDZIREc1TXpJclc3c2xoT2PSAeABQVVfeXFMTVJ0RlpVYlRYeGxMcE1vZDVuR0ExbndlQVFsZHFuMWVEeVNVRTY1Qm83X0tKNzZ6QlZSU0ZVUUtTWG80TzlVejFpUmlFUWVtWU1SdmhseHNldWJMVHdlUWc2d3UyaTVhNjVqelpGZ2xKRFJzdU5wMHJMZWRHcXZ5VFNNMmJBYnVwM19HZDJTZDhpdG9HYmxwT1d6SXJUamExS0tBVlFpN0hlcUZ0SHgtS0J3NGVxaWowbE9wYnZWNEFSZFFKWU1kcUdQeDI3TFI2XzhLVmFtcEUxa0toREIzVWE?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3JxM2h1SVJqSVI0aE56SFBiY0daRVJJNmtKWW9aM3NlQ2p3WXZrQlJoWkg4bXdJazZEWk81TVh4N1VvbkR2aDctbjk4NW1XMjFWRVF5ckRoRjdwWGgxNmdTallYcDZXT1ZqYnczR3Jrb1RKSmVaTXNnaUdEdWRGcEkzNFY4b1BzZ2FVMTJ4UXoxdm81d2h6MTBQR2NnRG9aRmw2YlJ0ZURIVTEzYXJsbmNnSUI0ejBUYm9zbm0xTWNhd0plREhkWW5jMkZOcjBfXzNKSnhR0gHbAUFVX3lxTE5Cb3FJdEkxSGJuOGdZbTJsNGlKS3FwQTNST1JSOXg2cVdaYmg2YWtzSzdJMW1yQWtwRWE0X3lDUWdEMU9rZ3J3VC1CYkFQdzlpbUtTcVJIS0N3Nm1sWUJ1VG9UYXNoakpyNkxSUDZFLVhxZEFPTmVPTkJNcE1jMTBseEVtNVhEWmEta2JUQkRkUHBIWXF6T25rVnVUZlFyLW5DY3BreEVkNllGd0FnRjFZZjNzN0dJV283S2lONVYtQU91U25RT2txakF5R01hODlzN1BuX0EyUjZnWQ?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-22",
-     "time": "00:03",
-     "title": "Nikkei 225 Climbs to Two-Week High as Defense Stocks Soar, SoftBank Jumps 7% and AI Optimism Returns to Tokyo",
-     "src": "International Business Times Australia",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxX1piZUN5WFp1RnlmVmdyRC1fdXdjbzFyaEFZNlNCUjdJZ0VOa1N2cW03TUxZTmpZVFpOUnFTSS1lVDRsVzltLWx4SXBJaVh1WktwVTBfUHRzeTU1WVBoS2hUckM1YUlWSWxxRmdOWU16eVJtR1VZaVFYaGxVNFk?oc=5",
+     "date": "2026-12-23",
+     "time": "09:17",
+     "title": "BOJ board agreed to keep hiking rates, October minutes show",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3BjZUQ5QUNwSTJ3ZVVnNVByYklQWHRfTkNSd3BfZllVVEkyODFOWXdreVcyNUVXYXllLUpFTngxa0lENXdrblVnV196N3U5WjVfLUtBTEc4SExLQ0FqSlR0a2Y4OXA4N1hqWUxLb0RPOHpVWXhUN1RKQkhSVlJkSmpveHdnNGZlUEZzUFpYM0FBMmVsQ19PMmNFVkN6WGlXNVdHUA?oc=5",
      "priority": false
     }
    ]
@@ -180,6 +180,14 @@
    "label": "싱가포르",
    "items": [
     {
+     "date": "2026-12-23",
+     "time": "14:00",
+     "title": "MAS narrows 2026 core inflation forecast to 1.7%",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkM3S3N0Vko4TDVmMzRxZmh5a05FejNrOTVEVEJqeGdCbExYLV9GSUNoeXhDV1hfd2FWdGhkdl82VWtsdDNFYmI1eVVCaU9WSWtubnV3Q045R1RnTk1rcEJKVXBRdmdKQnBtVnhub2RITERycVlaTEh1WnFkRlhtSzZ3RFpkWmhhZHRxZGplbFY?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-22",
      "time": "19:41",
      "title": "Singapore stocks rise despite drag from local banks; STI up 0.2%",
@@ -193,14 +201,6 @@
      "title": "Trading in Singapore tech stocks surges, average daily value trebles to S$156 million",
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbTZOWTNKai1lRnhrdlZXY2xGdXdreU9VVGFhaHVTcHlmWmhVMVFPc2RJWDhkTkx5SXZjX1Z4eTJTemJWcFZIMWpTbUtoWmhPRHRKaU9FZGVPUzZZb0ExNmZhbDhadElLc2o0dElzcjAwa3QtUkZ6OWFlTExhbFBiSS15Z1RDQkNWS1dPcDFkX081UEswOFBON3ZLc1Zqc3laOW0yeTd2VVpqbnlOdjRjRzFEaXFSV0JjZkVQSUVnZ1JhbENZMUJ0NUtTbFlwbGgyTUViMll6RnlVVE16S0hz?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-21",
-     "time": "19:28",
-     "title": "Singapore stocks rise as banks gain; STI up 1.5%",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVHNEVDFUdFVrZS1CZ3czUXk1N0RHQ2VTV3BZSm4wajVkUVdhWjExVGxKSkFRMHBxc2h4U2tWMjU5MVhGV3JjVW90eE85cnUxZmZoYjN0WUFIeGJKWTRSRGd1M3YxRHItVEtTV0VWWjBQV1BiSWdWWHp6b3JUXzJ1V0k0SHRfeGhGRFg3WDI0d0x0Q2FvS1E?oc=5",
      "priority": false
     }
    ]
@@ -225,11 +225,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-22",
-     "time": "10:46",
-     "title": "Can Indian stock market see a Santa Claus rally in 2026? Analysts weigh in",
-     "src": "Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ3Awenk2QXhBd19qaTUtT1N4Zk9YVkZSSzljdmN2TkpnNVVrSnJEZXZzTUVpNFlnM2ZpLTA1SlBrandrTHpEZ1oxX2JYRnhEcDg5T0NYaHg0bE50ZG9BU3RPVW9QZlBWYmRvYVFqTHFhcURUdVZ5UDhLMEtTZElUcjlQc01DZ001S1RxR2F1dUJEMWJIdjg2T0NJWVY5dUQyZlFhdXhKeU9CUldHVzJDTjhrQUduc3FIWUU0VnA5NWtiMjRCdFlxbzg0V0c1Tno5MHJVT2FRYw?oc=5",
+     "date": "2026-12-23",
+     "time": "13:12",
+     "title": "Sensex and Nifty decline for 3rd straight session as banks and IT stocks drag",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT1pCem13ZEdESlB5NzMxVF9FOERZTUg3Mmp2dnNDNzUybVZGTkp2bTJDdWtOcFVjYjJfa3RhRmcyNjdoOUdCanktNUhyMmlFazg3ZHhWbVdHYXdpRWpocXdHUnBtYWlpZ2xEdVFEUElQQlVoNnJyRE90eW9YUXBaU2Q5alhfQ3E5eVdWVUlQSXdJX21rUHRxVERjN2xKM25nNXRxSUxHNThQRGlidkx2Y3RLeFk1eWFFSGV0SVdieFFOeE4tdUxXTTRTaGw5Zm5zWkpGdHRybGxnYlBFaVQzWUJxV3FjQdIB6wFBVV95cUxQbG5acWYtMHNoWDVJZDBVWUFFMjRWX1pMNkh0M29Nck1ZM2hBOGExcndNZ0kwd0I2Q0QwUWZiamdkUGFOVFpWZTVSZ0lvU0pyRXVQeWZiWGJ1OW8tZ1VMM2sxN3NQT2wteUZYb01Qc2FVUFpoY2M5dG1kYTdaOFQzMlQwYTQ1Q2tCM1NSNGJsZ1BHRjhyWFl3ZjBWUlVUazkyVFhqVTdXTVBBbmdIRjlhNml3eUxHcG1JekFNNGxBWnhwRm8yYnlhSzN2TWlnVTloSWxobG4taGFSVmpWSllfTTROaDg0bHVsbVlB?oc=5",
      "priority": false
     }
    ]
