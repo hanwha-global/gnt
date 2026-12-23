@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:58:38+00:00",
+ "updated": "2026-12-23T01:55:55+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,8 +66,17 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-22",
+   "auto_checked": "2026-12-23",
    "items": [
+    {
+     "date": "2026-12-22",
+     "title": "26년 제1차 ｢가상자산위원회｣ 개최",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZU5CRm1TZEl3aC1Ua0dqbjZ3bWVURnNMdU1XV1VCRFlkMkhuMS1xOHVkU3F6V0V5VTRtZnhIOGlsdWdBdkMzb0RuS2dBM2JDOWtlNFFsNFNNRWdWRnkxdGlpTEhSZnlEdWx2dWcwcWRGNHVXWUNfUEJsNXpsMklhY0ZLb0w5TGdYRjA0dHRCN1cwWlFtR2FZRWhiN1ZWVjlLSEtRVg?oc=5",
+     "src": "금융위원회",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-16",
      "title": "관세청, 가상자산거래소들과 손잡고 건전한 시장질서 확립에 나선다",
@@ -107,20 +116,20 @@
     },
     {
      "date": "2026-12-11",
-     "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVk5iVzJndEtZUWRycDZBS3dETWExeUk4TThRenBtQXFKQUoxMElLd1N5bTVfQWlnMWVvMVJad2paaVBwOGRWd21xUjhoQjJXZVJvZmRyeXBIeF9RcklNX090MDMzeEdJeGFBWTNqZ1BDdjZEY3RjTkR3T3kxQXZyaDhDTHNlUHNxLW1zZ01R?oc=5",
-     "src": "금융위원회",
-     "topics": [
-      "vasp"
-     ]
-    },
-    {
-     "date": "2026-12-11",
      "title": "\"금융위원회는 심도있는 논의와 검토를 거쳐 이용자 보호 및 디지털자산업 신뢰 제고를 위한 「디지털자산법」 입법 추진 방안을 마련하였습니다\" - 12.10일, 조선일보 기사에 대한 설명",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TQlBVckM0WDkxdUhyMl80TEtqQ2xmN1Z6YXc3Ujk1WUVBVnREbFZEenRRaFlWUlRoUXNPMEpUd1lmYy1GTGxiZnVGQUNVNi1xOHp0RndNZUxoMnpvRTNuNnh5eHpDWXFuMjVSdFk2VQ?oc=5",
      "src": "대한민국 정책브리핑",
      "topics": [
       "general"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVk5iVzJndEtZUWRycDZBS3dETWExeUk4TThRenBtQXFKQUoxMElLd1N5bTVfQWlnMWVvMVJad2paaVBwOGRWd21xUjhoQjJXZVJvZmRyeXBIeF9RcklNX090MDMzeEdJeGFBWTNqZ1BDdjZEY3RjTkR3T3kxQXZyaDhDTHNlUHNxLW1zZ01R?oc=5",
+     "src": "금융위원회",
+     "topics": [
+      "vasp"
      ]
     },
     {
@@ -154,15 +163,6 @@
      "date": "2026-12-07",
      "title": "“금융위원회는 이용자를 두텁게 보호하고 디지털자산업의 신뢰를 제고하고자 「디지털산업의",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEZDZ0R2ZkQ4SjNKcF9hYUJxcnV2TmlwTGJHTEZ0YkFHWlktZy1xZU5tMW8ydmNadDdLd1NjRkYzUkl6OUJHTmNseW5ybU8tWVRtQktIVDJNV3RBR0czVW9mWFYybjZIQVNuaVg1MkpubGd1VzBhTWFBWDI5em1qZ2MxUEYzV0lVLUs4a2t3?oc=5",
-     "src": "금융위원회",
-     "topics": [
-      "general"
-     ]
-    },
-    {
-     "date": "2026-12-06",
-     "title": "26년 제1차 ｢가상자산위원회｣ 개최",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0Q1U3FKaHVqelkycDRaRGdWWVpCZFZLUGtPbWh1YnB1ZVg4RW1FVDQ0b0xXaHlzaGxQaE1YMjZRWXgzVU55Mk5TR01sa0toUTN2NjRTYXlpUHJiSHVncmlZek5oU3RHRnR1MDhyRm15QU1IUW5OLS1QanJHMHF6d1hPZGl6X25DNTc1ZTFIc1hvR0xsNS1uTU1DRkxRYlJVdnhYUmJmVXhOVURDb2RBLUstZw?oc=5",
      "src": "금융위원회",
      "topics": [
       "general"
@@ -536,7 +536,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-22",
+   "auto_checked": "2026-12-23",
    "items": [
     {
      "date": "2026-12-18",
@@ -570,20 +570,20 @@
     },
     {
      "date": "2026-12-14",
-     "title": "GENIUS Act: Comptroller’s Licensing Manual on Payment Stablecoin Issuers",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNY0xxM3FWN3c3eVo1bFNvSWpMU2NhNzU1b0Y1QVlRYXdFd3lZdERrM1VrMkk5Y3ZZdDdkYUY5bGMzbGlZOEROQXIzX2hXbl9VUWVJdW83aVpYMUgxWGlEcjNLVWFXN2kyU1FLakR0cWdBcGt3ZjFhTzloSQ?oc=5",
+     "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fZnNJWWkxX2p0QnFiUDc1MFJDUGdvZGpyN0dBclNLc2RBQ0o1NllZV3lHbWdqY3luV1BmTmZiZ3lrUVdXR2dlb0lSeUZTUFMtZC1jT0I4YzliZFI2MVdUQzRrbjJuYnNBUm5lVFZ0QklRSG5sajlmd3dRZ2lyZEk?oc=5",
      "src": "Office of the Comptroller of the Currency (OCC) (.gov)",
      "topics": [
-      "vasp",
       "stable"
      ]
     },
     {
      "date": "2026-12-14",
-     "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fZnNJWWkxX2p0QnFiUDc1MFJDUGdvZGpyN0dBclNLc2RBQ0o1NllZV3lHbWdqY3luV1BmTmZiZ3lrUVdXR2dlb0lSeUZTUFMtZC1jT0I4YzliZFI2MVdUQzRrbjJuYnNBUm5lVFZ0QklRSG5sajlmd3dRZ2lyZEk?oc=5",
+     "title": "GENIUS Act: Comptroller’s Licensing Manual on Payment Stablecoin Issuers",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNY0xxM3FWN3c3eVo1bFNvSWpMU2NhNzU1b0Y1QVlRYXdFd3lZdERrM1VrMkk5Y3ZZdDdkYUY5bGMzbGlZOEROQXIzX2hXbl9VUWVJdW83aVpYMUgxWGlEcjNLVWFXN2kyU1FLakR0cWdBcGt3ZjFhTzloSQ?oc=5",
      "src": "Office of the Comptroller of the Currency (OCC) (.gov)",
      "topics": [
+      "vasp",
       "stable"
      ]
     },
@@ -756,15 +756,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-22",
+   "auto_checked": "2026-12-23",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-22",
+   "auto_checked": "2026-12-23",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-22",
+   "auto_checked": "2026-12-23",
    "items": [
     {
      "date": "2026-12-01",
@@ -823,7 +823,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-22",
+   "auto_checked": "2026-12-23",
    "items": [
     {
      "date": "2026-11-12",
@@ -837,7 +837,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-22",
+   "auto_checked": "2026-12-23",
    "items": [
     {
      "date": "2026-12-17",
@@ -850,20 +850,20 @@
     },
     {
      "date": "2026-12-11",
-     "title": "CBUAE and UAE Cyber Security Council Strengthen Financial Sector Readiness for Post-Quantum Cryptography",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTEwM2QzeHVPMHpNTWowVUhyUGdhb0tDN24zdUVLSmp2ZW5WM202ejFFNTkzaTJEcDlqcHZhbmpOZmVObnVWbC1idUFSRzFoRlJnSHEwclVCLXhxeEc2OUJ3bldnWGdxVUpfSmtxM0kxT0Rvc05Xem1XY2ZnV3FTaFd2WDhOVHJrLUJqZ2Q0c1owSUpKXy1yM3ZsY1gzVUExaTNpRGZMbVQ4NEdINGk4dnFWZEFPeXJmcU1rQVFoUW9iems0R0lobTRn?oc=5",
-     "src": "مصرف الإمارات المركزي",
-     "topics": [
-      "general"
-     ]
-    },
-    {
-     "date": "2026-12-11",
      "title": "RESOLVE 2026 Explores the Future of International Dispute Resolution in an Era of AI and Tokenisation",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUFBlYnhNUmhoaGlqT0tfc2d6VEFWdnZrOFp2MnFHMTZrUjhDRTNMVmVUcmczREVnXzU0YW5oUmlZbWxYYjNmbDYwVDg3aXZjQkVCMlBCR096SHZfNzJscFVMbnFXZ3ZWU05nMEYzVkhxc050RDc3c3czTG03YXBHdWtiMjllUXZvTWF0bm9IODVtZnFJRXREcE9jdExmX0hSUGxkazhmUTMtRF90QkhEckd1Zy1KQnNGM2ZIdEtMSzJjalRFVEhGdjItYUV0eGJ0ZGtVVXZzbk1Qdw?oc=5",
      "src": "ADGM",
      "topics": [
       "sto"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "title": "CBUAE and UAE Cyber Security Council Strengthen Financial Sector Readiness for Post-Quantum Cryptography",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTEwM2QzeHVPMHpNTWowVUhyUGdhb0tDN24zdUVLSmp2ZW5WM202ejFFNTkzaTJEcDlqcHZhbmpOZmVObnVWbC1idUFSRzFoRlJnSHEwclVCLXhxeEc2OUJ3bldnWGdxVUpfSmtxM0kxT0Rvc05Xem1XY2ZnV3FTaFd2WDhOVHJrLUJqZ2Q0c1owSUpKXy1yM3ZsY1gzVUExaTNpRGZMbVQ4NEdINGk4dnFWZEFPeXJmcU1rQVFoUW9iems0R0lobTRn?oc=5",
+     "src": "مصرف الإمارات المركزي",
+     "topics": [
+      "general"
      ]
     },
     {
@@ -905,7 +905,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-22",
+   "auto_checked": "2026-12-23",
    "items": [
     {
      "date": "2026-12-16",
@@ -955,7 +955,7 @@
     {
      "date": "2026-12-10",
      "title": "The tokenisation of bank deposits. Revolution or evolution?",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNVVlWSkx3Z3FUdW85Nkl2MHQ2dllMYWNFUzM2SEswdi1fYkMxV2IwcGRrRktIQVNTRHE5RTJ5UnFlT0NnMzhXQzBGNXVSLXozS2ZWM3lzdG5HUmNtejBTWHRncmdjcEFQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CMlpiT2diMHloc2RSV0swd1BJc2xybHU4WnNseUl6VGo5RXFLQmhKNUtRamVTR2t5OS1IeGhuNWxoOHdhUkNIbGFlMXF6elhWcGZMd3FBcUR1bUQ5ME51bHQ1WlhuYzlR?oc=5",
      "src": "European Central Bank",
      "topics": [
       "sto"
@@ -1189,7 +1189,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-22",
+   "auto_checked": "2026-12-23",
    "items": [
     {
      "date": "2026-12-19",
@@ -1509,8 +1509,17 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-22",
+   "auto_checked": "2026-12-23",
    "items": [
+    {
+     "date": "2026-12-21",
+     "title": "Circular to licensed virtual asset service providers, associated entities and licensed corporations providing virtual asset dealing services Safeguarding client assets from unauthorised virtual asset withdrawals",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3lTTzZDcTJGdWVmOHIzV2JYOVdiLXRHb1lkdEhJMzFLNkJDWTdpM01jRlNQMjdvTnNaMHlienNUbmxQdUJ6dm9vbDBvWWN5T1N0MlBLTVBWdjJCalNGc0dTRGhrM1ktUzhYbXZteTQ1LVVzOHNTUmhaWGY1RmxzaUF3QlplTEF6ekpuTmEzQ2JGMHUxSXBseEx2NGR5djZSTkE?oc=5",
+     "src": "Securities & Futures Commission of Hong Kong",
+     "topics": [
+      "vasp"
+     ]
+    },
     {
      "date": "2026-12-02",
      "title": "LCQ8: Accounting and auditing of virtual assets",
