@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T01:00+09:00",
+ "updated_at": "2026-12-23T10:39+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -157,6 +157,21 @@
   "fca.org.uk"
  ],
  "items": [
+  {
+   "date": "2026-12-23",
+   "title": "Bursa Beri Peringatan hingga Denda Samuel, KB Valbury dan Pacific Sekuritas",
+   "src": "investor.id",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ1lnalZxdnJFcTJCbVhlWnZfQUNaMWgwZmRiNUlTUkVwQlh6TnJLbFl2Q28zMzdBazZ4R1dvYzhNQzBDSkdGTGpJSWg2ZUdqZTJnTkJjV0pDRmt0Z195NDFQQlQ2RmxtVW1ocjZmVmhnNDJIWGxOcjB5LVUwU0ZKZlJ3blZNMDFrV1BCZFZYWFJyT09UbjYwY3BYTVBZbUlsNFdpbzNtVms0cGlV?oc=5",
+   "site": "investor.id",
+   "title_ko": "Exchange, 경고 및 벌금 부과 Samuel, KB Valbury 및 Pacific Securities",
+   "hub": "KB증권|인도네시아",
+   "time": "",
+   "firms": [
+    "KB증권"
+   ],
+   "foreign": true,
+   "lang": "id"
+  },
   {
    "date": "2026-12-21",
    "time": "16:17",
@@ -779,6 +794,17 @@
   {
    "date": "2026-10-30",
    "time": "16:00",
+   "title": "日 'NISA 머니무브' 정조준한 미래에셋증권, 산코證 품고 해외 12개국 깃발 꽂았다 [국경 넘는 K증권]",
+   "src": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBazQtTnR6V2luVFRia2cxQ1JkcUprT2dJVFhybFA0ZXNJYm5lMlVhenFXR3RSWEE0a0ZaZWRBYTRIZFdsRUpiSTU4MHQtU014c0J4MQ?oc=5",
+   "site": "www.etoday.co.kr",
+   "firms": [
+    "미래에셋증권"
+   ]
+  },
+  {
+   "date": "2026-10-30",
+   "time": "16:00",
    "title": "Operator of South Korea's Toss app to buy online Japanese brokerage Cheer",
    "src": "Nikkei Asia",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVFqWE9GT2NzcGE5MThEeWlyTGVkZS1xYUtNLVN5ZFlvVmJNN2tmVEdERnRwbnZWX242OTNqbkdfN1VyU0ZyWWZZZzh3Tk5YR0pKNmctdzJQb290ek8zTFJBX1A1eVZDcUs0UlFETXJPZ2NRRGNQa2pUb3ZFNE43WGktcFFCRzJ1eE1maFVnUXZHdmNnN01ZRk9RdWpFV3pIbnY2ci1jN2JFWEJudEtJRm9lZzJkYV9vMVRKUDRn?oc=5",
@@ -795,28 +821,6 @@
    "site": "www.edaily.co.kr",
    "firms": [
     "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
-   "title": "日 'NISA 머니무브' 정조준한 미래에셋증권, 산코證 품고 해외 12개국 깃발 꽂았다 [국경 넘는 K증권]",
-   "src": "이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBazQtTnR6V2luVFRia2cxQ1JkcUprT2dJVFhybFA0ZXNJYm5lMlVhenFXR3RSWEE0a0ZaZWRBYTRIZFdsRUpiSTU4MHQtU014c0J4MQ?oc=5",
-   "site": "www.etoday.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
-   "title": "키움증권 \"KT&G 올해 배당성향 65% 전망, 해외 담배 사업 수익성 개선 주목\"",
-   "src": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mV3BNQXliUTFVWl80bDZ4Uks4NlZjdHFtOFd0bExSWWN3VFZzRFRQeER5YzhxeDRVcC1yWFhZWVN0RlVoamFzdzg2cmhxejNQOXZlMmIzcFVPNldibVFsU1dGOEh5dG1JTFFXUEFOTGFubDQ?oc=5",
-   "site": "www.businesspost.co.kr",
-   "firms": [
-    "키움증권"
    ]
   }
  ],

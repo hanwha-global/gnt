@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T01:00+09:00",
+ "updated_at": "2026-12-23T10:39+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,11 +22,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-22",
-     "time": "16:31",
-     "title": "코스피, 하루 만에 상승분 반납…\"외국인 등 연말 수급 상황 관건\"",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aMVBtV0VRdHdDNDMzbEZ3eTdrYU5pZlhrQXExT0JzRGI1Mk9DR3BXUHgwdjlWeV9fMVUtTERzc2JGNW5LeExjU09EcTBrcFpHZ0ZoVmtEN1ZZZzFhWUt0R1Z0Snl0elhh0gFuQVVfeXFMTlNZLXhta1BSU09Tc2xvc09UNnpSaTVwallldHlyYXhRbFZVQ0YtSGlCRXU5UnNpZVROb0hSZHdUeTEtWXhaV0RLMnEzem9OSG5xaFMzeEwxMWFRVVBFeUJqSC00RGgtOW5HSmZnMHc?oc=5",
+     "date": "2026-12-23",
+     "time": "09:56",
+     "title": "코스피, 2%대 강세…'저가매수+외국인 순매수 전환'(종합)",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92T3hlU3VXVXE5RDJPOEt4VEJFN2s0cktBS3hXdk51a1RIY1lmV2FQRi04SWlBaGNMQlgyX3U1S1pfUEdTTjZYczc4Vmx5enUwWUgyLXpGVlF1QUnSAWBBVV95cUxQdmk0UnVEUDRqMkRzSXplUEZyc1JsVWFKLVJSR1VsY1JSTlc5TDFzN3hOaHhyWlJPeFBIeEluazBfb0VsLUh6V3VGVEFRdU9uRk5tMGZhLUYtR01ELWhLOUs?oc=5",
      "priority": false
     }
    ]
@@ -122,6 +122,14 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-23",
+     "time": "09:17",
+     "title": "BOJ board agreed to keep hiking rates, October minutes show",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3BjZUQ5QUNwSTJ3ZVVnNVByYklQWHRfTkNSd3BfZllVVEkyODFOWXdreVcyNUVXYXllLUpFTngxa0lENXdrblVnV196N3U5WjVfLUtBTEc4SExLQ0FqSlR0a2Y4OXA4N1hqWUxLb0RPOHpVWXhUN1RKQkhSVlJkSmpveHdnNGZlUEZzUFpYM0FBMmVsQ19PMmNFVkN6WGlXNVdHUA?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-22",
      "time": "13:32",
      "title": "Japan's Nikkei rises as auto, property stocks gain; chip shares slide",
@@ -135,14 +143,6 @@
      "title": "Nikkei 225 Climbs to Two-Week High as Defense Stocks Soar, SoftBank Jumps 7% and AI Optimism Returns to Tokyo",
      "src": "International Business Times Australia",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxX1piZUN5WFp1RnlmVmdyRC1fdXdjbzFyaEFZNlNCUjdJZ0VOa1N2cW03TUxZTmpZVFpOUnFTSS1lVDRsVzltLWx4SXBJaVh1WktwVTBfUHRzeTU1WVBoS2hUckM1YUlWSWxxRmdOWU16eVJtR1VZaVFYaGxVNFk?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-21",
-     "time": "16:15",
-     "title": "BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2swVTlheE9YM3NzamlobVN0TVkzZTBwSEhRaEZUcU5OTHU3ajNweDdvVlViclZFV0F0MFpuWk1WYnhNMmttMVhkRXNpVU1HRF9xRkF5N1gtVEZlVk0zLUIyTXBZQnNzVTF2SUJ6Rm1kLW1jUFlhYngtVWZMQVdiM24zczJJZ1BjZGkxUVFQcm1iRGotX3Jsa21RdEpDUm13cHZtcDc5SlpPZXlGVjlsWUY0c2dMMnRmMU04Ums5Z0VjV0F0a3c?oc=5",
      "priority": false
     }
    ]
