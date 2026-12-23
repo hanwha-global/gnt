@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T19:33+09:00",
+ "updated_at": "2026-12-24T00:54+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -35,6 +35,14 @@
    "label": "미국",
    "items": [
     {
+     "date": "2026-12-23",
+     "time": "19:06",
+     "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-22",
      "time": "07:58",
      "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
@@ -48,14 +56,6 @@
      "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-21",
-     "time": "16:40",
-     "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUVZJTNIBhgFBVV95cUxPelJVVHpwaDUzV1lBODlveUJNNGhmT1RLUzhXMHN5RDRZeHJPdmVIZG5DdEw2T2hWSnV0VUhPbFliYkRVNHE0UVZ1NmdRNTZVQm9vZ1AzSTdfLVU2Q2xPWUdZYXJkVkZpU3JsYTJSWFZHRGlpTGNOUWxFVl81MndzWE5PcHh3dw?oc=5",
      "priority": false
     }
    ]
@@ -123,6 +123,14 @@
    "items": [
     {
      "date": "2026-12-23",
+     "time": "23:30",
+     "title": "Bank of Japan to stick with quarterly rate rises for now",
+     "src": "Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHZUowN0lfS1c4ZVBUVEsxaWJpbzU1VC05Q0VTNEFueEtSTFVvZEw3bW80ZC1NeGtOa0djaFFMem5rd1RucE9oNnZVYzItekFFY2l6RE1vSWhadFlVbTN1eTRHWWZ5OGN5N3JoSmkxdms?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-23",
      "time": "18:17",
      "title": "BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show",
      "src": "Reuters",
@@ -135,14 +143,6 @@
      "title": "Japan's Nikkei falls for second session as US chip stocks slump",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ3JxM2h1SVJqSVI0aE56SFBiY0daRVJJNmtKWW9aM3NlQ2p3WXZrQlJoWkg4bXdJazZEWk81TVh4N1VvbkR2aDctbjk4NW1XMjFWRVF5ckRoRjdwWGgxNmdTallYcDZXT1ZqYnczR3Jrb1RKSmVaTXNnaUdEdWRGcEkzNFY4b1BzZ2FVMTJ4UXoxdm81d2h6MTBQR2NnRG9aRmw2YlJ0ZURIVTEzYXJsbmNnSUI0ejBUYm9zbm0xTWNhd0plREhkWW5jMkZOcjBfXzNKSnhR0gHbAUFVX3lxTE5Cb3FJdEkxSGJuOGdZbTJsNGlKS3FwQTNST1JSOXg2cVdaYmg2YWtzSzdJMW1yQWtwRWE0X3lDUWdEMU9rZ3J3VC1CYkFQdzlpbUtTcVJIS0N3Nm1sWUJ1VG9UYXNoakpyNkxSUDZFLVhxZEFPTmVPTkJNcE1jMTBseEVtNVhEWmEta2JUQkRkUHBIWXF6T25rVnVUZlFyLW5DY3BreEVkNllGd0FnRjFZZjNzN0dJV283S2lONVYtQU91U25RT2txakF5R01hODlzN1BuX0EyUjZnWQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-23",
-     "time": "09:17",
-     "title": "BOJ board agreed to keep hiking rates, October minutes show",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3BjZUQ5QUNwSTJ3ZVVnNVByYklQWHRfTkNSd3BfZllVVEkyODFOWXdreVcyNUVXYXllLUpFTngxa0lENXdrblVnV196N3U5WjVfLUtBTEc4SExLQ0FqSlR0a2Y4OXA4N1hqWUxLb0RPOHpVWXhUN1RKQkhSVlJkSmpveHdnNGZlUEZzUFpYM0FBMmVsQ19PMmNFVkN6WGlXNVdHUA?oc=5",
      "priority": false
     }
    ]
@@ -181,6 +181,14 @@
    "items": [
     {
      "date": "2026-12-23",
+     "time": "19:40",
+     "title": "Economists reiterate MAS hold call after November core inflation beats expectations",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbm9jRHcwOHczQnVEcXV3OUJGa2dSY2FKamFrNHBHbTZ6dEEwazNTNDBLZmI0ZWNPdnJEeGRXRTc2TTU2NnlSdURoTjRqY19TUkR1eDc1dW1XWVlmNnIzX3RYZlFmMWlJcXktUlRudjlpUWcyR2FXWmw5UW9QRGp6TU0xX0Z3WFhBNlZIdkkwcjdOOVpOb01YYWlGU2xKRFZSeVlVeG13LTFwYml0NC1OSERBVlVKal91bHdEWHppRi1wR0Va?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-23",
      "time": "14:00",
      "title": "MAS narrows 2026 core inflation forecast to 1.7%",
      "src": "The Business Times",
@@ -193,14 +201,6 @@
      "title": "Singapore stocks rise despite drag from local banks; STI up 0.2%",
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWNCcTh2WEhkampvd1g1cmlVYVZQYmZvMU9fWGlKTU5pVEZFdlZjVzNtbldpSGdGaGtMa0FkRFVMUkFKMjgzMFY2cnAwQm43WHMwWUxKcEY1UFhLaU9uMEpIOThmN3NvV2E2VGFYSlllZzJfWTZmSld4X1VCRW1Fcll0bXZGQ09nQnlIeFp0S3NBdlZmd1ZKZDdVcklMQ3FaemNqWlN1TWI?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-22",
-     "time": "08:00",
-     "title": "Trading in Singapore tech stocks surges, average daily value trebles to S$156 million",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbTZOWTNKai1lRnhrdlZXY2xGdXdreU9VVGFhaHVTcHlmWmhVMVFPc2RJWDhkTkx5SXZjX1Z4eTJTemJWcFZIMWpTbUtoWmhPRHRKaU9FZGVPUzZZb0ExNmZhbDhadElLc2o0dElzcjAwa3QtUkZ6OWFlTExhbFBiSS15Z1RDQkNWS1dPcDFkX081UEswOFBON3ZLc1Zqc3laOW0yeTd2VVpqbnlOdjRjRzFEaXFSV0JjZkVQSUVnZ1JhbENZMUJ0NUtTbFlwbGgyTUViMll6RnlVVE16S0hz?oc=5",
      "priority": false
     }
    ]
@@ -227,7 +227,7 @@
     {
      "date": "2026-12-23",
      "time": "13:12",
-     "title": "Sensex and Nifty decline for 3rd straight session as banks and IT stocks drag",
+     "title": "Sensex falls over 200 points, Nifty below 25,400 as banks and IT stocks decline",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT1pCem13ZEdESlB5NzMxVF9FOERZTUg3Mmp2dnNDNzUybVZGTkp2bTJDdWtOcFVjYjJfa3RhRmcyNjdoOUdCanktNUhyMmlFazg3ZHhWbVdHYXdpRWpocXdHUnBtYWlpZ2xEdVFEUElQQlVoNnJyRE90eW9YUXBaU2Q5alhfQ3E5eVdWVUlQSXdJX21rUHRxVERjN2xKM25nNXRxSUxHNThQRGlidkx2Y3RLeFk1eWFFSGV0SVdieFFOeE4tdUxXTTRTaGw5Zm5zWkpGdHRybGxnYlBFaVQzWUJxV3FjQdIB6wFBVV95cUxQbG5acWYtMHNoWDVJZDBVWUFFMjRWX1pMNkh0M29Nck1ZM2hBOGExcndNZ0kwd0I2Q0QwUWZiamdkUGFOVFpWZTVSZ0lvU0pyRXVQeWZiWGJ1OW8tZ1VMM2sxN3NQT2wteUZYb01Qc2FVUFpoY2M5dG1kYTdaOFQzMlQwYTQ1Q2tCM1NSNGJsZ1BHRjhyWFl3ZjBWUlVUazkyVFhqVTdXTVBBbmdIRjlhNml3eUxHcG1JekFNNGxBWnhwRm8yYnlhSzN2TWlnVTloSWxobG4taGFSVmpWSllfTTROaDg0bHVsbVlB?oc=5",
      "priority": false
