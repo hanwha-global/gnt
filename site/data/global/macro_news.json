@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T10:46+09:00",
+ "updated_at": "2026-12-24T19:44+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,11 +22,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-23",
-     "time": "17:42",
-     "title": "코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-     "src": "전자신문",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xaHo5ekxhNmFXNGtKcm1tQXdHZ25oOUt3dGhmdWhDaXhOS0FRNi0wMDV0UnlYdExPV1FtUm5PNk5KX2lIdDlvQWYzNm94Zw?oc=5",
+     "date": "2026-12-24",
+     "time": "17:37",
+     "title": "외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVlc3ZG9MYlVOVzJtVE5OQTZNVFBtamVIRDRpeUZaZUI2NGZta1lTbnVoMG1BS1UtU05abW93bVVrV2ZPM0lkc3FGQTBtcnlJLWE1VmRCZkJ3Zw?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-24",
+     "time": "17:28",
+     "title": "Treasury yields move lower as investors weigh the state of the economy",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vV2szSFF6UGU5SkdzWldrOG9sQlU5bnRoMkRteEZmVXVTWkM1d0QyQWtFamlvSW42OFE1V3BaRU95WV9ucGVBNjBZYW5xd0xjcEdSU2lfb1l6VTNtY2luSzRWTUtmQjVNOXVrOWZTcUl2QXRGVXpn0gF8QVVfeXFMTWRVSkhlaGlhTWs3bl9TTmdoVV8wN1N6TF9XMzNkSnY3UGFPYnRmVWdBTWVyNHdLMGlGRzRiMU1DeGpKdjlGTjhMNE90VjRnMTFFMUxQeWhJUkhwbmdRbG02N2xsd01YNExvMmJSODB4NGNqSkJXQU90a3VjWQ?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-24",
      "time": "05:19",
@@ -48,14 +56,6 @@
      "title": "Why 2027 Is the Year to Buy Bonds Again: 5% Treasury Yields and Portfolio Protection",
      "src": "Barron's",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUx5dk8yRC1vSmV5NFBQbW9VbUNiNENhODdIdHBhT09KWDRxcXdJRWM5dXpFQkIxdFlMdEZhYlJ1eG5ZWUVrcGFrcUtOUk1TeHJCTlhhS0J3bDlWb01OVnRySjFQSUp2WUFvZlQ2TUhyaTZ2SFhlLUpjS3ItN3BnUWg2Tmc2Zm9JNjZiTw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-23",
-     "time": "19:06",
-     "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5",
      "priority": false
     }
    ]
@@ -93,27 +93,27 @@
    "label": "베트남",
    "items": [
     {
+     "date": "2026-12-24",
+     "time": "14:57",
+     "title": "'9% 성장' 베트남서 짐 싸는 외국인…주식 7조원 팔았다, 왜?",
+     "src": "이데일리",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2NLME1rOU8zWDFuTXFlbXk2RWVMN2g5STZUT2lyTC15QTZVanJ5TTBGSFpCdTNnMUp4bWRHQnpDbFoyT29uck8zS2tneFRhMTJRQnRTSFpCUVozZklrUmo2VUlJamprMEt2NVVkMXlfRmYxa3NkbUZIZ0t5RkhwUw?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-24",
+     "time": "13:38",
+     "title": "Foreigners Sell Vietnam Stocks at Record Pace to Chase AI Gains",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQay0tMWF4OXNrSzRSanVDMXZ2MUl0TzJOWGgxbW5ZWGxPUjZhcTVmd0x1dzVpQlRPR3FScUx0YXMtY0hhU213dWlUb09aSWlnMS1jYUtzYlQ4U1ZXSzRicFBtZ1FJeFd1cml4b21xaEFkUHhpdWl3Z01mLUQtc0JWdENMZHhiek85UVVjdE9VWVVqNzdTalVJazhabXdXY3QyUU5EVDVMMXZYZC1yaEQ5MGVxeUw?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-20",
      "time": "18:40",
      "title": "Vietnamese stocks still a tough sell as deposit rates hold at 8-9%",
      "src": "헤럴드경제",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxUXhwNUJGZWhlUU5yZG5yeXRKbWtNZjR4VkEtV1pXal84MVNPemt2WVh1VXlxR3J1SF9DR1JpQU92aXlIVGlUUndCa1dNOTU2THY4eFZsaw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-15",
-     "time": "15:14",
-     "title": "Thin liquidity weighs on Vietnam's stock market",
-     "src": "Vietnam Investment Review - VIR",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeDdqbHBRSDllalJnb0drNWxDSjUxVlhhbWREUmY3dzZYUEJRVmFBZ0Z2YjFDQ2hQZkQ1cXAyWmVzTHlJQjZRYWdzUHhTX0hVdXRMWEh2VXNTS3RMMGZ4T2RvZkhnXzRGa2JTZHl5ei1BT2JsRFk1el9OTkJHYkVUQkdlWQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-04",
-     "time": "19:22",
-     "title": "Stronger corporate governance key to Vietnam’s capital market ambitions",
-     "src": "Vietnam Investment Review - VIR",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTA0QTRoc2ZzbG4yZHhOeV9oUTFXNjBLaGNZb0N3ZmNWT2lMbjlFdDVDU3p5YXZJaTVieEtHWVIwZ1lnSUlFZDFQbjJNM3hYZ0N5TFRaaEREdEpRQ1lYNzdHS1pHMGl4Rkx1eTllUVVnMVc4NHBrRXVMT3VRUXVGZWVsc3YtTF9sT3QtTkZvQnlmYWxkcWJLbkFmdkxkdU5uZmM4?oc=5",
      "priority": false
     }
    ]
@@ -123,26 +123,26 @@
    "items": [
     {
      "date": "2026-12-24",
-     "time": "05:01",
-     "title": "Foreign buying of Japan stocks hits 13-year high as focus shifts from AI",
+     "time": "16:40",
+     "title": "Japan's central bank chief flags AI as key factor in rate hike decisions",
      "src": "Nikkei Asia",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMjRlbnRZMEpVWDJqUHRkbDkzRFc1Wm9OOVhaUzhsSkxIalFTWlhzMVhxUzNFSnR4QjRMWVpBd09TcTdraV85eTRCRUowdEljY1IydDVGaTNhVTlRSVBmTTNGb3R5dEczcXJLaE9iLUlkUmlkYmhDamFEeEdjM3h2QjU0azN3X1lnQXQxc1pKY2E3S0djS1FFNkI4dkw1OHE2NDBpWW9wZFc2Z290SDlBMDJtU1FyVGdRQlMxQ2lYSQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVBlZ01FSWx5U1VQLVZWRmZ4dWNCTEVJNFBEazVubnBEX25mTzNlYXBZVW5DM1RqbHBYWFpXR0VIX3BONmxkM0dTblpGczMzUUhoV25YS0pBRW0tQVljYk9HaEk1N291aHRvNVgwQzM2cm5uX0VMdzgwcUJaeXhRalhpbnVzWGRzNy1NUi11elk1NlFteWNGSlBteXlnazhnYVNBY0t1Wi1tWUVORk81Ykh5eVY4VDM5WFE?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-23",
-     "time": "23:30",
-     "title": "Bank of Japan to stick with quarterly rate rises for now",
-     "src": "Financial Times",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHZUowN0lfS1c4ZVBUVEsxaWJpbzU1VC05Q0VTNEFueEtSTFVvZEw3bW80ZC1NeGtOa0djaFFMem5rd1RucE9oNnZVYzItekFFY2l6RE1vSWhadFlVbTN1eTRHWWZ5OGN5N3JoSmkxdms?oc=5",
+     "date": "2026-12-24",
+     "time": "15:44",
+     "title": "Japan's Nikkei rises as tech stocks rally; Nissan surges nearly 10%",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZllsNVpiQzFtMWhESnNteXVBVzZ1UU1hV2k5b0pHRWd4U2d5N1A1QUVjNjhVbXhxQU5DaDB5eHpqNVFoS1M0R2VoSUpGQU9lbE9ELUZ0ZUo5UGlSd2ZZVXZYMkpYZDhFVlJ0OHlaNXJ3TU9SWDhQODlhbmloWURYb0lQdHBBeGFZMkV2ZHd4WVVSTDhkc1hJc3R0am5POE1SajAwUnA3cS1sb1J5Yk1WRG9jWkkyOVRrV18zNkFMR0tIVzQzSUhBdE9EbTUwV0FOSlJDaHlUUTfSAd4BQVVfeXFMTUtuOUJaVkV6RVc4NjVtOUx6NXJneGs4bTYyTng1YlVBXzFWeUlvMnpnQmVhajJ0a182bjQzVW1Jdm5PXzJMdGJsLW1EMVNEV1hra2pZT1p5aFpEdV9nR0NaWkd2U3RHNmMxbFpkbTB3UWFPZmxfM0dVWHlUZXZVM2NjbXdGb1ZaalFTMnFab0lGdlVFQzI5dlRkYWZadTZsMU0zdlBsN24zSmx6eHlRNWQxSUc3QVktdFFReFBicFlhOFlMLVhrVXl2TGFTSkRlTzBvMzVZeXJXSDk5M2lR?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-23",
-     "time": "18:17",
-     "title": "BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show",
+     "date": "2026-12-24",
+     "time": "09:46",
+     "title": "Japan's key services inflation stays elevated in November",
      "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3BjZUQ5QUNwSTJ3ZVVnNVByYklQWHRfTkNSd3BfZllVVEkyODFOWXdreVcyNUVXYXllLUpFTngxa0lENXdrblVnV196N3U5WjVfLUtBTEc4SExLQ0FqSlR0a2Y4OXA4N1hqWUxLb0RPOHpVWXhUN1RKQkhSVlJkSmpveHdnNGZlUEZzUFpYM0FBMmVsQ19PMmNFVkN6WGlXNVdHUA?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWNBdjdCMXg4QldoTFJZdUFYeWpGNnVJUzZmWXVsVG45TEtIaHk2bmlveERKOFBsbTN4Um84ZGp3bW1zdlViOVMxSURxUDd3VFRDdTZPZXA5eUtNWTNENFQwdUhpbHFmTTl5WEJEaU1Ta18zd0Vjd2g3T0dKOExJbGhVSThGQjFROUticjVMb0xJX2FQak5zSEhMTmlUaW8?oc=5",
      "priority": false
     }
    ]
@@ -159,19 +159,19 @@
      "priority": false
     },
     {
+     "date": "2026-12-22",
+     "time": "11:48",
+     "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3Rma01kSmFpMjhyc2swTmVYN3VMSDd4UVlzYkFFT0laYXlPbG11NHduU2owbVBxbW1FN29LR0VKbE1qTldjdXg1S2g3ZG8tYUtMdU15WTVjZjhsbk9PdVBvZXcxNXZYeVdra0R3R2pINDJZY1JSckJsckhTekY3NC1n0gGHAUFVX3lxTE1HcmNyYVYyZ2VWdEdpMFlQMmZEcy11N3dXcGlKcTY5RmdmQlRhME1HWWpYbmpsOUFjVVpVMV9sZ1BkZkFnTVNUeUxCV1dkMFNEM0xwa1piVWpabk1PZFpWY3VYT0hHSUJYSU1oSVNOS2xibklmckZYejAtYmFOOGxGZEIxMkR6SQ?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-18",
      "time": "17:44",
      "title": "China likely to keep benchmark lending rates unchanged for 19th straight month",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaGg3Uml4UGI3UVI0Rk5STmY3YUlqVnNNNlV4SzZTS3ZIQmFRZjJhODl1ck1PbmtSQWlpTWVSb2VaRnN6WWZVTjJkMVYwWldLODhESE42ZUI1c19sWUZpR3pqZFQ5Wmdsdnp6YTVTRmFPT0hRX1dqRWdvamJCZ1NTRmt2VEN4cVVfNTRaOGZqTDNFdm01aGtNV0JocXhUVVE4Tll1N0NFYWQyaEZfaFI5Ym91eDVSSmhrYmYxMFZtc1lGbFQxY0ZYdkw5Tlk2bHdYb2RrVVNzd1Q0UkpsZm9JT1pGeWNMME1sUU1pRVdVRE1lME9EcXRna0dMMXPSAYICQVVfeXFMUDhnYXF2cm5Dc2EzOVNBZE9PVmRYb09xRnVnOTZPMjZYTVZvSlZEaVVHQzZBRUNCbVN3b0ZVMzZhcm1iSmFxa3pjQzJKNXNTSDZoVXJTMUdlTVNTRExPV0pNSUZiR0N0YTFhZ0l6NTZmX2VlRTdiQWVyclZvSHNfYmlYY2NwWmJwUENQUHVEeGFsUWxjLV9FYVVkQ1RIWk53dnhtdGdFN0xsVFJKbVRod0w5TU40bElJMllCR1Rkb0NwemFRME9xc2YwQWRNUkNvTlp1U3FHQXdLNkVHYU9SQlBYNllBd1Z1R0dqUERialNCZTNlUXlrMGtzbGNfVWlUMWZB?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-17",
-     "time": "09:00",
-     "title": "Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey",
-     "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkpXSlc5R05kaTJWUVg5WDItWE9BTWdBM2tNczFhbDA5ZjRFSTdvTzJncFRUd1d3czlrRzlUN09VZmFKOGhnaEZ2QVVadVFNQjlsSGdQSUpCdmV0Rmp5WmFDb3k4UWFIcVVZVi11dWVwRGQ4UVNhZUtxcW82SFk1LWNrell1b0NCTDFiZV9WRDA0UURra2lxc3VBbHMyMmNXNW5yWmd2bGtKVDR5dDEyY9IBsAFBVV95cUxQTFFjdGE1UV9KSjlBXzdNZGIyYWJlV3ZneldvNDBjbjBsdnV6bHZ3SHg5OU16aWZaSmw5bW1kbTdVM0UxY2tyUHJwWGphREF3RmMtaDNxa2kzRkFtQzlaQ1ZvRWNfdWRXN0tXNkFQQURuOWNRV1dQbEZ5Y1drLVFER1FVaGFrRUxBWE10eXlKX0dPelZzTnh6LTNhTm5VSkNFbHRlaGhmSEd3NHdkWGdOSA?oc=5",
      "priority": false
     }
    ]
@@ -225,11 +225,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-23",
-     "time": "13:12",
-     "title": "Sensex falls over 200 points, Nifty below 25,400 as banks and IT stocks decline",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT1pCem13ZEdESlB5NzMxVF9FOERZTUg3Mmp2dnNDNzUybVZGTkp2bTJDdWtOcFVjYjJfa3RhRmcyNjdoOUdCanktNUhyMmlFazg3ZHhWbVdHYXdpRWpocXdHUnBtYWlpZ2xEdVFEUElQQlVoNnJyRE90eW9YUXBaU2Q5alhfQ3E5eVdWVUlQSXdJX21rUHRxVERjN2xKM25nNXRxSUxHNThQRGlidkx2Y3RLeFk1eWFFSGV0SVdieFFOeE4tdUxXTTRTaGw5Zm5zWkpGdHRybGxnYlBFaVQzWUJxV3FjQdIB6wFBVV95cUxQbG5acWYtMHNoWDVJZDBVWUFFMjRWX1pMNkh0M29Nck1ZM2hBOGExcndNZ0kwd0I2Q0QwUWZiamdkUGFOVFpWZTVSZ0lvU0pyRXVQeWZiWGJ1OW8tZ1VMM2sxN3NQT2wteUZYb01Qc2FVUFpoY2M5dG1kYTdaOFQzMlQwYTQ1Q2tCM1NSNGJsZ1BHRjhyWFl3ZjBWUlVUazkyVFhqVTdXTVBBbmdIRjlhNml3eUxHcG1JekFNNGxBWnhwRm8yYnlhSzN2TWlnVTloSWxobG4taGFSVmpWSllfTTROaDg0bHVsbVlB?oc=5",
+     "date": "2026-12-24",
+     "time": "10:12",
+     "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+     "src": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM2Y2MkNZcC1lcDVLUkc2dE5Ocy1xcXRYb0EzdHVxenphS0tXa1NuUDdCbk1KbUduUGdoOUdlUDVMYUNnQ3U5eEd6Y2t0U0RDRnFvUHlFLWdZdmdwTUNfMXBRUkhJeGNyOTVJd3B0dVR3bXJxbS1VSGd2c1hQRGJidHptbkhybGRuaF8zWTRBckQ4dnI0SnlmZFN0VnFBLVFVcEFPVHVtOG5xWU1IbjlzbUdiWWNYbk1Pcnhta2VyV0RRVU04V0JRQ3JENmc2MjV5c3JaeEtXWDBLYVpCUG9tZmxGNERvLVpGOC1xSV9YVXVDWnQ3c1ZxN3Nya29iQmJOaW1lYdIBigJBVV95cUxNVmlRZmdSZG9wSGp5LVhZRU1fblh5SV94c0pxRWk5YUs5a0hqLTdoSlpUNmFPUzJxYm44N2F1MkVSbkZtNFBsUEZGMjlMVGpySi1vdGZDYUZRYjhDU1paY3RPWFVEODRtaFJZLWFFWC14SExQdmxoMWl5UkFfeWgtbkZZcjBKc05xMVlwemtldUUtaU0tX3k3S2tjVEthc2kzdVpDZ05icGRKekRwSjRqREJCd3Z5R3JyTFlLdUo2Vm5ycGUtMWlqNzNXZ0NjYlh4LUpDSnBjOGRWcmxBV3N2OTJ5TXNUSjJKY1A4VjBvRTFyN0NYakZSUnFFYkVBS3NLMWhIS1FXNW9Ddw?oc=5",
      "priority": false
     }
    ]
