@@ -1,6 +1,6 @@
 {
  "spec_version": 3,
- "checked_at": "2026-12-23T10:40+09:00",
+ "checked_at": "2026-12-24T10:46+09:00",
  "countries": {
   "VN": {
    "country": "베트남",
@@ -242,36 +242,6 @@
    "regime": "NEG",
    "bullets": [
     {
-     "rule": "R08",
-     "variant": "NEG",
-     "category": "리스크·규제",
-     "text": "MSCI 결정 전까지 인도네시아 증권(CSA) 신용공여 한도·담보 비율 보수적 점검",
-     "evidence": [
-      "Bloomberg.com 12/10 'MSCI 강등 검토' 등 부정 구조 뉴스 3건(최근 30일)",
-      "IDX 1개월 +3.7%, 연초 대비 -39.1%(12/9)"
-     ],
-     "links": [
-      {
-       "label": "MSCI 강등 검토",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
-       "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade"
-      },
-      {
-       "label": "Reuters",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0xCd1pZMjZLRGo4TEMxemFQd0hsdDZsNTFCNUpYVDRPeXEwcnhFNE1XbHZsY0xWWTRtYTFIMk9jSWpKUnFhemdCQnRNZVVTU2FPOGw2MWdzVTFlZ3U4S2hqVmU1VU9xUlhYbzc4aWFiNHNaY3lVQUdVMHRNNnFySmpPejN6UWx6Ni1yVllLZ2N5aGJxR0YyYkVoODktRkdJbTlGd1E4NDB1MXdKdG1VS2p1RVZYTV9JdGww?oc=5",
-       "title": "Indonesia on a 'slippery slope' as political tumult adds to MSCI-led market angst"
-      }
-     ],
-     "bucket": [
-      "NEG",
-      "MSCI 결정"
-     ],
-     "keys": [
-      "CSA",
-      "CAM"
-     ]
-    },
-    {
      "rule": "R13",
      "variant": "",
      "category": "구조조정·비용",
@@ -279,7 +249,7 @@
      "evidence": [
       "3Q26 두 법인 순손실 9.7억원, 비용 117.9억원 vs 매출 108.3억원(DART 2026.09 분기보고서)",
       "인도네시아 증권(CSA) FY2025 순이익 27.2억원에서 적자 전환",
-      "IDX 2026-11 일평균 거래대금 연초 이후 평균 대비 -26%(IDX 회원사 집계)"
+      "IDX 2026-11 일평균 거래대금 연초 이후 평균 대비 -24%(IDX 회원사 집계)"
      ],
      "links": [],
      "bucket": [
@@ -292,12 +262,37 @@
      ]
     },
     {
+     "rule": "R08",
+     "variant": "NEG",
+     "category": "리스크·규제",
+     "text": "MSCI 결정 전까지 인도네시아 증권(CSA) 신용공여 한도·담보 비율 보수적 점검",
+     "evidence": [
+      "Bloomberg 12/10 'MSCI 강등 검토'(부정 구조 뉴스, 최근 30일)",
+      "IDX 1개월 -0.5%, 연초 대비 -40.0%(12/23)"
+     ],
+     "links": [
+      {
+       "label": "MSCI 강등 검토",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpoOWxGZGpEWU9BaUNaY3FGS1V4T3lpVGEyaUF3M0V4cjBzaF9kdWVSWlI0cWlfZGQxdGNpdUhpZ3NVb01LRDFkNDF0Skhpc2RrRllmY2pBT2JqdjA3N1RpMWpNVk90XzQyUzlKUnVsaXlhRG91djFlZHVhSHNsRlpKNmlhR2U2STd3a09PZGlmQzZfSHBDTUw1aUJiNTh2cjg3QlRxXzVXNXdPazNJdg?oc=5",
+       "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade"
+      }
+     ],
+     "bucket": [
+      "NEG",
+      "MSCI 결정"
+     ],
+     "keys": [
+      "CSA",
+      "CAM"
+     ]
+    },
+    {
      "rule": "R04",
      "variant": "gated",
      "category": "M&A·지분",
      "text": "인도네시아 현지 증권사 인수는 원화 비용 하락에도 MSCI 결정과 손익 회복 이후로 보류, 후보 검토만 선행",
      "evidence": [
-      "IDX 5,263(12/9), 최근 1년 고점(2025-12 월말) 대비 -39.1% · 루피아 원화 대비 연초 이후 -16.8%(ECOS 12/7) · 원화 환산 지수 연초 대비 -49.4%"
+      "IDX 5,189(12/23), 최근 1년 고점(2025-12 월말) 대비 -40.0% · 루피아 원화 대비 연초 이후 -15.3%(ECOS 12/21) · 원화 환산 지수 연초 대비 -49.2%"
      ],
      "links": [],
      "bucket": [
@@ -314,7 +309,7 @@
      "category": "상품·제휴",
      "text": "BI 고금리 국면에 맞춰 인도네시아 운용(CAM) 채권형·MMF의 인도네시아 증권(CSA) 고객 교차판매 검토",
      "evidence": [
-      "BI 기준금리 6.00%(2026-11 기준, 1년 +125bp, 다음 결정 12/17)",
+      "BI 기준금리 6.00%(2026-11 기준, 1년 +125bp)",
       "인도네시아 운용(CAM) 3Q26 매출 12.0억원·순손실 6.7억원(DART)"
      ],
      "links": [],
@@ -327,10 +322,11 @@
      ]
     }
    ],
-   "changed_at": "2026-12-10",
+   "changed_at": "2026-12-24",
    "reason": [
-    "새 뉴스: MSCI 강등 검토"
+    "정기 갱신(14일)"
    ],
+   "last_check": "갱신",
    "candidates": [
     {
      "rule": "MKT",
@@ -590,9 +586,21 @@
      "reason": [
       "새 뉴스: MSCI 강등 검토"
      ]
+    },
+    {
+     "date": "2026-12-24",
+     "fp": "a4ffca87d581",
+     "rules": [
+      "R13",
+      "R08",
+      "R04",
+      "R06"
+     ],
+     "reason": [
+      "정기 갱신(14일)"
+     ]
     }
-   ],
-   "last_check": "큰 변화 없음"
+   ]
   },
   "SG": {
    "country": "싱가포르",
@@ -761,5 +769,5 @@
   }
  },
  "errors": [],
- "updated_at": "2026-12-20"
+ "updated_at": "2026-12-24"
 }

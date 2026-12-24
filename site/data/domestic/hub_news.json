@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T10:37+09:00",
+ "updated_at": "2026-12-24T10:44+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -54,13 +54,13 @@
   "KB증권|인도네시아": [
    {
     "date": "2026-12-23",
-    "title": "Bursa Beri Peringatan hingga Denda Samuel, KB Valbury dan Pacific Sekuritas",
-    "src": "investor.id",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ1lnalZxdnJFcTJCbVhlWnZfQUNaMWgwZmRiNUlTUkVwQlh6TnJLbFl2Q28zMzdBazZ4R1dvYzhNQzBDSkdGTGpJSWg2ZUdqZTJnTkJjV0pDRmt0Z195NDFQQlQ2RmxtVW1ocjZmVmhnNDJIWGxOcjB5LVUwU0ZKZlJ3blZNMDFrV1BCZFZYWFJyT09UbjYwY3BYTVBZbUlsNFdpbzNtVms0cGlV?oc=5",
-    "site": "investor.id",
+    "title": "BEI Ungkap Dugaan Manipulasi Saham FUJI, KB Valbury Sekuritas Disanksi",
+    "src": "CNBC Indonesia",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaWl2Y3R1YzVyZWhRLVVlSHFYa2NlcWRReXpGcFQ5bjhHUHpNT3NNc01yTFdEd1dONmtnU19qZ3NBQ0hLUXc1WlJWdEJjZ09fVnR3d3YwZ3BKNFlpNzAyX2tsTFA0aW1JZFZPWVJyLXBYX0NTdFEyQnNRN1VMbmJXLVdySV9JcmJUYUZPekxtVExIbWMwbmpYU0VfTTZjSkhaeVIwal9CZ0RVOXlFWUVmeFZ6UDhHVU9KV2dVVDZLSTBiRlh6WkVGdXhkSQ?oc=5",
+    "site": "www.cnbcindonesia.com",
     "foreign": true,
     "lang": "id",
-    "title_ko": "Exchange, 경고 및 벌금 부과 Samuel, KB Valbury 및 Pacific Securities"
+    "title_ko": "IDX, FUJI 주식 조작 의혹 공개, KB Valbury 증권 제재"
    }
   ],
   "NH투자증권|미국": [
@@ -395,10 +395,10 @@
   "미래에셋증권|홍콩": [
    {
     "date": "2026-12-16",
-    "title": "미래에셋증권 홍콩법인, 앱에서 토큰상품 주문하는 ‘RWA 아레나’ 출시",
-    "src": "매일경제 마켓",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GZmd1YTM3VE05VEhRRFlwT2VId2NlSXI2dXF1Sm1BN3J5XzNnS2wzVnd1cG9TbzBvb0g1TjEzemwwM2M2SXUzbzRkTVVXckVnQnc?oc=5",
-    "site": "stock.mk.co.kr"
+    "title": "미래에셋증권 홍콩법인, 토큰화 자산 플랫폼 'RWA Arena' 출시",
+    "src": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JeUo3c0xPc3Y5bVpRUW5pYlFLSmtYWU10MW94R1JZOUM4dTdVVGtuMnBzY1pwTFNORV83d2VqSzF1dnA0TjllcWNwdFVCQQ?oc=5",
+    "site": "www.etnews.com"
    },
    {
     "date": "2026-10-30",
@@ -409,10 +409,10 @@
    },
    {
     "date": "2026-10-28",
-    "title": "미래에셋증권 홍콩법인, 자체 기술로 '달러화 디지털 채권' 발행",
-    "src": "연합뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPeFN1OEpEdUIwSm5EODlvX2xlVFpTQ05xZjNZVmZyTXI4X2ZVeEVFeEVKMUdjZndoaTN0ZElBTFFmLUZHdDZkd1FYRXczcDNNS1RiTDQ5bmpwUUnSAWBBVV95cUxNY3JWdS11ZnpYM2tra1lmVjRXOHVxZmFUOVZPUnlLRVlaR0hHWENnajFKWlFWWnJEa2J6Vlc4NFpkMnRIV3ctVW1ESGhOM1lHckEybkZxcUxQMEJNTThZSWs?oc=5",
-    "site": "www.yna.co.kr"
+    "title": "미래에셋증권 홍콩법인, 국내 금융사 해외법인 최초 美 달러 디지털 채권 발행",
+    "src": "매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMeWhvVnE1QW9tM0ZMb3J6Z3dyRHFVZzNLWkhldXVjcHkwVkpLNVFvRzJ0ZUJnNExDV0NlRGtJSGVTaXFGYnppNkxLRno3anNSaUE?oc=5",
+    "site": "stock.mk.co.kr"
    },
    {
     "date": "2026-04-16",
