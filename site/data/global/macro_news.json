@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T19:44+09:00",
+ "updated_at": "2026-12-25T00:48+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -23,10 +23,10 @@
     },
     {
      "date": "2026-12-24",
-     "time": "17:37",
-     "title": "외국인 3조 넘게 팔면 어김없이?…코스피에 무슨 일이",
-     "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GVlc3ZG9MYlVOVzJtVE5OQTZNVFBtamVIRDRpeUZaZUI2NGZta1lTbnVoMG1BS1UtU05abW93bVVrV2ZPM0lkc3FGQTBtcnlJLWE1VmRCZkJ3Zw?oc=5",
+     "time": "23:26",
+     "title": "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Y0ZYUzAwellRS0xqczM5dXd2eGZxR3hoTlZhRjk2VW5SZmpZUGZybzBaQno5VnFsMVljaDgzVDRHa2htZ096ZjZzTEFITWllbTVOamtCeHZzZ3BwZzFUVTlSaU1COXM?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-24",
+     "time": "17:28",
+     "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vV2szSFF6UGU5SkdzWldrOG9sQlU5bnRoMkRteEZmVXVTWkM1d0QyQWtFamlvSW42OFE1V3BaRU95WV9ucGVBNjBZYW5xd0xjcEdSU2lfb1l6VTNtY2luSzRWTUtmQjVNOXVrOWZTcUl2QXRGVXpn0gF8QVVfeXFMTWRVSkhlaGlhTWs3bl9TTmdoVV8wN1N6TF9XMzNkSnY3UGFPYnRmVWdBTWVyNHdLMGlGRzRiMU1DeGpKdjlGTjhMNE90VjRnMTFFMUxQeWhJUkhwbmdRbG02N2xsd01YNExvMmJSODB4NGNqSkJXQU90a3VjWQ?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-24",
      "time": "17:28",
@@ -48,14 +56,6 @@
      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
      "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm91V3VPMkF4a3d4UGFadnlyaF81dFdpbHlCNVJXMVE3LVV0al9xT2t0MGRtRG9XWnBvZmZSMzVpdGZ5cTJRaXBiLVptQTkxdHNOYWhWcG1NWmg1MnBZUEZYSjBEQWlDVjhOMEdLUnR2aTRDTU12Mm9NWHI3OGR2c25CRThYWk82Q3gyVWU1RHE4c3ZnSVZyRnd1eldGUGtSbVc1aHlrNDMzMGtXMXRPYw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-24",
-     "time": "01:48",
-     "title": "Why 2027 Is the Year to Buy Bonds Again: 5% Treasury Yields and Portfolio Protection",
-     "src": "Barron's",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUx5dk8yRC1vSmV5NFBQbW9VbUNiNENhODdIdHBhT09KWDRxcXdJRWM5dXpFQkIxdFlMdEZhYlJ1eG5ZWUVrcGFrcUtOUk1TeHJCTlhhS0J3bDlWb01OVnRySjFQSUp2WUFvZlQ2TUhyaTZ2SFhlLUpjS3ItN3BnUWg2Tmc2Zm9JNjZiTw?oc=5",
      "priority": false
     }
    ]
@@ -238,6 +238,14 @@
    "label": "글로벌",
    "items": [
     {
+     "date": "2026-12-23",
+     "time": "06:12",
+     "title": "Beximco Pharma, LafargeHolcim, 4 banks from Bangladesh added to MSCI Frontier Markets Index",
+     "src": "The Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQnIwUFZzSHVkWUc2SjZMZjY1Wm9aR0U3VzJrNFRIRmxhMXFob2J0c1pRVGZGN1lqSU9NOFNrU21mOVVEdzZELVFGRXJlR1VURDZmbExmeTROMkx2blZIcC1CUTF2X21mN1hFRk5fNTlHcnVxcWFTY1UwVHktU2tCVG1CazVzOFhIYkh6RU5pLXU0RmRmSnBNUkc5d0tsVGVBRHdoSE1WM19JTU92LXY3Sg?oc=5",
+     "priority": true
+    },
+    {
      "date": "2026-12-10",
      "time": "16:48",
      "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
@@ -251,14 +259,6 @@
      "title": "S&P Dow Jones, MSCI to overhaul global index classifications from 2028",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSTFDTklfYm1hVUJ0RHNjTDhNNExLUmFjUUplcWxGaDVBRjdveGJDQ2M4UE1VelpneXFNa2RvOUVnb2hhZ2FTS21EelVJQVJXQ21IdWZiaFB4b0VOc0tFY0NjTGRkVDVIRTBTdk0weW9rZm1YcWZpVllEWWNHamsxZ0JrQU9kcU90ZXF2c1NjSVJJa3U1WU1PQWJGaWJpRDZ6bzc5THRCZGZVbzFFRVNud1Nja2xhaEppN0xsVWhuU05JVEhKNEYtMmtpa2NfZ3UxemxDcGxaeHh0UElZb0M5S1NWcGx5SDcwUnVqeGtOQdIB9AFBVV95cUxNZU5keFcwVGpFc05PcGV6OXluX2pfVHJfX2ZvdDVrSmJ3VVc4N0tOeXRWY194bF9XWVo1RmtKYlVuUVZ2ZHhPbWJxcjNoTjg4MU1xd1lxWlUxVW5RdGlzVGxRci1FMmc4MEtDN0pHTnJSY1ItY1RBRXgyZDZCRld3QXhacjVWa2g4SDcxbTRqWjJxLXN6ZWcwUkR4aWhsZ0M4M3F2TGp6aWNTckZkZ29lWTRZenN2Mkh5UzNKT3NyT1FGUGlxUUNjN3NwSUdrOXNJTkdiZ0lIdHl3Y0QxQ09lTEFMcldqWmVTbWVOM2ZZR2d0NC1Q?oc=5",
-     "priority": true
-    },
-    {
-     "date": "2026-12-01",
-     "time": "08:31",
-     "title": "S&P Dow Jones, MSCI set to redraw global index classifications in 2028",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlJ4VVZTejRqTldESnMxaFVncEpnNmpLeHhJS2xabmxfbjB2aFEzRUNLc2NKMW1RN3hRZkdWenlqY3J0dVFHb1luTE9mdmpPd2gyRnM3OTVoOHdBTDJsNTBkSWlqLUhUaUI5dEF2cXFtVzNFcXJiWWQ0Q0NVY09hMVVyUjBkaGstUzVHdW90WUNmdnVPMjNUSUJtQXFaMktDTmJRR0ZCYWg3RjdBMEVGUmNSUQ?oc=5",
      "priority": true
     }
    ]
