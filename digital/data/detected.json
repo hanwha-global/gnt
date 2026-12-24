@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:55:55+00:00",
+ "updated": "2026-12-24T02:11:08+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-23",
+   "auto_checked": "2026-12-24",
    "items": [
     {
      "date": "2026-12-22",
@@ -536,7 +536,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-23",
+   "auto_checked": "2026-12-24",
    "items": [
     {
      "date": "2026-12-18",
@@ -756,15 +756,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-23",
+   "auto_checked": "2026-12-24",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-23",
+   "auto_checked": "2026-12-24",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-23",
+   "auto_checked": "2026-12-24",
    "items": [
     {
      "date": "2026-12-01",
@@ -823,7 +823,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-23",
+   "auto_checked": "2026-12-24",
    "items": [
     {
      "date": "2026-11-12",
@@ -837,7 +837,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-23",
+   "auto_checked": "2026-12-24",
    "items": [
     {
      "date": "2026-12-17",
@@ -905,7 +905,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-23",
+   "auto_checked": "2026-12-24",
    "items": [
     {
      "date": "2026-12-16",
@@ -1189,7 +1189,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-23",
+   "auto_checked": "2026-12-24",
    "items": [
     {
      "date": "2026-12-19",
@@ -1509,8 +1509,26 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-23",
+   "auto_checked": "2026-12-24",
    "items": [
+    {
+     "date": "2026-12-23",
+     "title": "https://rwa.pro/home Mobile application: RWA.PRO: Market Thread Mobile application: RWA.PRO:Stablecoin Stocks RWA | Securities & Futures Commission of Hong Kong",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnN3JKNjM1ZzA0dE5Ld3FxZUU1QlZ4V0pjNFV6dDRuNUV4ejJDMFh4eVVVRVVWN1hkNm5VcTVJczNpQ3BPYWFfVV9lbXdjdw?oc=5",
+     "src": "Securities & Futures Commission of Hong Kong",
+     "topics": [
+      "stable"
+     ]
+    },
+    {
+     "date": "2026-12-23",
+     "title": "Circular on examination requirements for licensed individuals engaging in virtual asset-related activities",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TOUpfMTZOVnE3djJyNGJZRjI4TGowcER2NFJOWXpUd3A0c2RuRGlxd1RPWWY4WWdzTU84WFZFUUszZjg3Y1hPNmJsTjZjakFQZjNNMDlUQ1lwOEpJVmNoczN2QWVQYXJrT1UtOVFSYl9QR3lxOHIxdjVDYWlVUQ?oc=5",
+     "src": "Securities & Futures Commission of Hong Kong",
+     "topics": [
+      "vasp"
+     ]
+    },
     {
      "date": "2026-12-21",
      "title": "Circular to licensed virtual asset service providers, associated entities and licensed corporations providing virtual asset dealing services Safeguarding client assets from unauthorised virtual asset withdrawals",
