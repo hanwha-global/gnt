@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:11:08+00:00",
+ "updated": "2026-12-25T02:04:59+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-24",
+   "auto_checked": "2026-12-25",
    "items": [
     {
      "date": "2026-12-22",
@@ -116,15 +116,6 @@
     },
     {
      "date": "2026-12-11",
-     "title": "\"금융위원회는 심도있는 논의와 검토를 거쳐 이용자 보호 및 디지털자산업 신뢰 제고를 위한 「디지털자산법」 입법 추진 방안을 마련하였습니다\" - 12.10일, 조선일보 기사에 대한 설명",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TQlBVckM0WDkxdUhyMl80TEtqQ2xmN1Z6YXc3Ujk1WUVBVnREbFZEenRRaFlWUlRoUXNPMEpUd1lmYy1GTGxiZnVGQUNVNi1xOHp0RndNZUxoMnpvRTNuNnh5eHpDWXFuMjVSdFk2VQ?oc=5",
-     "src": "대한민국 정책브리핑",
-     "topics": [
-      "general"
-     ]
-    },
-    {
-     "date": "2026-12-11",
      "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVk5iVzJndEtZUWRycDZBS3dETWExeUk4TThRenBtQXFKQUoxMElLd1N5bTVfQWlnMWVvMVJad2paaVBwOGRWd21xUjhoQjJXZVJvZmRyeXBIeF9RcklNX090MDMzeEdJeGFBWTNqZ1BDdjZEY3RjTkR3T3kxQXZyaDhDTHNlUHNxLW1zZ01R?oc=5",
      "src": "금융위원회",
@@ -137,6 +128,15 @@
      "title": "“금융위원회는 심도있는 논의와 검토를 거쳐 이용자 보호 및 디지털자산업 신뢰 제고를 위한",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQREVVZ3RlTW5qekZwSGVBOWhfMi1tQkttMmFOSnlXWkd2OVctTVc2WTVZLWxQNEtHekhoN1dMX0VMWXBfUUgzSlBEZXU2aXZMTFJqb2JyMGRiUlBGZFoxbmV4Zk9wdTRtNElWYm5CZWF5YWxOMHhKV21TNVo1Mzl0MlNHR05RZndxRGFYVlRR?oc=5",
      "src": "금융위원회",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-11",
+     "title": "\"금융위원회는 심도있는 논의와 검토를 거쳐 이용자 보호 및 디지털자산업 신뢰 제고를 위한 「디지털자산법」 입법 추진 방안을 마련하였습니다\" - 12.10일, 조선일보 기사에 대한 설명",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TQlBVckM0WDkxdUhyMl80TEtqQ2xmN1Z6YXc3Ujk1WUVBVnREbFZEenRRaFlWUlRoUXNPMEpUd1lmYy1GTGxiZnVGQUNVNi1xOHp0RndNZUxoMnpvRTNuNnh5eHpDWXFuMjVSdFk2VQ?oc=5",
+     "src": "대한민국 정책브리핑",
      "topics": [
       "general"
      ]
@@ -536,7 +536,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-24",
+   "auto_checked": "2026-12-25",
    "items": [
     {
      "date": "2026-12-18",
@@ -756,15 +756,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-24",
+   "auto_checked": "2026-12-25",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-24",
+   "auto_checked": "2026-12-25",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-24",
+   "auto_checked": "2026-12-25",
    "items": [
     {
      "date": "2026-12-01",
@@ -823,7 +823,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-24",
+   "auto_checked": "2026-12-25",
    "items": [
     {
      "date": "2026-11-12",
@@ -837,7 +837,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-24",
+   "auto_checked": "2026-12-25",
    "items": [
     {
      "date": "2026-12-17",
@@ -905,8 +905,17 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-24",
+   "auto_checked": "2026-12-25",
    "items": [
+    {
+     "date": "2026-12-24",
+     "title": "Article 26 Liability of issuers of asset-referenced tokens for the information given in a crypto-asset white paper",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ3BHY01mQlUyZlZwR1Rxd2kzcFFELVByYmNVbGtaWDBrRTVPMGtzU1NNR2xRNXRXdFpHaF9vQkRCbFUta0V1aUNZM2V3ajNJU0tTcVRpUjJwTlVfUUp3WmdJbm9ocXoyT0kydk9QQXpZVjFXR2NWYUtobVplYWRMbHBCMmRiNV9rQVJBVWoycUNMYVpJLUdSMkFqQnZMMnVLR2M2R2VtM2c0Wnk1cG5sRGM0MGx5RHc?oc=5",
+     "src": "| European Securities and Markets Authority",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-16",
      "title": "Public hearing on the call for evidence on CCP tokenised collateral",
@@ -1189,12 +1198,21 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-24",
+   "auto_checked": "2026-12-25",
    "items": [
     {
      "date": "2026-12-19",
      "title": "Crypto - FCA",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3hMTTBzRVBlc1UzaEZZUDFhVGpsZ0M3QW8tN1VTbmh3V3JHa2lQZmFlTGY2THBxZFhTbXk1dUZyRGxCend4blVaZlNfZnpZY3BPVHNUSDBEU2d1NFB0eERVZHBDc3VJb3JRa0dCWl84b2lRbTFDTndHWjQ5M1FIUTNvOFprVGYxLUpaWjZUN3BEcVRMYnFLVA?oc=5",
+     "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "title": "planetofcryptos.com",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44c3dxaVN3Y0twczJiM3M1aDdxZ05jOFd6NjNVVEZrWG8zYnJfU1Blai1LOW1iM0x1QTFhcXNtajJYNHE2OExMa3d5Q0tfVHJZZ2hZQnVFMjExb2I1YUFTUTBUdUYtZw?oc=5",
      "src": "Financial Conduct Authority | FCA",
      "topics": [
       "general"
@@ -1509,7 +1527,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-24",
+   "auto_checked": "2026-12-25",
    "items": [
     {
      "date": "2026-12-23",
