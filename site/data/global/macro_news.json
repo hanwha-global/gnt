@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T11:15+09:00",
+ "updated_at": "2026-12-25T19:53+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -93,6 +93,14 @@
    "label": "베트남",
    "items": [
     {
+     "date": "2026-12-25",
+     "time": "12:01",
+     "title": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
+     "src": "Nikkei Asia",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdzY5M3FMZGppc3pjZ2NFSFRFdm85Z3JNZW1fVGY2bmU4SzNCZjlJZmlVdF9jeEp5cWZDcWdXanVXQ3UyVU5wc2RUYzU3TkdJSzVHbnRkNjAzVmFjLVIzVkRBNWlwS3hxY195NzlpWl9ZUnhHMENWNHozSm5EWHhudnVLM1F2R2VKVmFzVzFPSnVyQmpydklQaFJmUmd1b25BZlphWGhrZkdSWWs?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-24",
      "time": "14:57",
      "title": "'9% 성장' 베트남서 짐 싸는 외국인…주식 7조원 팔았다, 왜?",
@@ -107,20 +115,20 @@
      "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQay0tMWF4OXNrSzRSanVDMXZ2MUl0TzJOWGgxbW5ZWGxPUjZhcTVmd0x1dzVpQlRPR3FScUx0YXMtY0hhU213dWlUb09aSWlnMS1jYUtzYlQ4U1ZXSzRicFBtZ1FJeFd1cml4b21xaEFkUHhpdWl3Z01mLUQtc0JWdENMZHhiek85UVVjdE9VWVVqNzdTalVJazhabXdXY3QyUU5EVDVMMXZYZC1yaEQ5MGVxeUw?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-20",
-     "time": "18:40",
-     "title": "Vietnamese stocks still a tough sell as deposit rates hold at 8-9%",
-     "src": "헤럴드경제",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kS3VLLU10QkFDNzZJUTdEb20wNjdoLUItVmZjanF2cU9JWkZqQnhvZDRyaVNIaGtzWUxNN1JWNHdtVHR4Q3RNako5d0lKcll3WnE3RkF3?oc=5",
-     "priority": false
     }
    ]
   },
   "JP": {
    "label": "일본",
    "items": [
+    {
+     "date": "2026-12-25",
+     "time": "13:13",
+     "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb1BuRDZQRWc5Q3NNcWd3WFpVcjR1dERKTzNuTTBlb1h0cG1fX1ZLQ3NNUDFPTnM0R2wwam1oMmctV0RCcUV5TGctY1dOR1BhcW1yR215REtOcHl5ZF9qUmlKdWZhOU5QYmstczJUeVB1SzdqaHA4Z1dkYkV6akRuMkUtM3F1M0tZZHNSUERJSjFTUm5iR1pfQXVRcjJVRzNfT00xQkJCU2hldXU5NHg2LTczNE1TVlRkWTJwck11Y1JlT3BUcnJ2TGZnVkxkc1ZjVm9B0gHYAUFVX3lxTE4yUnUwVVpfSnRxZWVvMUh6WExQWnZxcTZKVzVSbGZyUERycjZTS1RSVi1USFNJMEtFeTdySzdPSXB3RER0VkpXR2Z1cVp0RmJDbDdGN18wenc2NHBWZHd4amlZa1AzTWRHVGpnRjJvRkVOOS1aYkYwREFydmJiaktVWThkQThqVU1ueDltTkFobG1oZVI2RXpDMTRGT1NlZjE4dkgzRFJkMEFtTVQ1ajFad0NqRVZTQ0hHUFdlalhMN3o3cl9NdVVROWVLT3d2TTQydDVpX25vVA?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-25",
      "time": "09:42",
@@ -135,14 +143,6 @@
      "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
      "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGRwTlpBbkdLaXNxaWFWT0RYM2xROE12RzVZQUg2UzdRNUhhVmhIU0hjRERxT0F5VDI2X2YyMG1Hei1pVGVHN1ZiS0tva1RUTUtZTGVSWjBBaXYtcW5kaWpKOGhBSjF1V0N2SnVGTzdTbGZTb083SV9Tc0p6cm4tZHhLMndNRm10ajhhTUVabWhUaDZwSTZsek1qNEw1ZEpUdk9UdjBqM0hhdlFmWk9CbjBB?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-25",
-     "time": "01:49",
-     "title": "Mizuho Securities to expand access for US-listed stocks in Japan",
-     "src": "Nikkei Asia",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMVpDdFBWMzRyOXVYS1hJRjZUUXlGbUZHekx6UTlBSkxXeW53TUhibVVYTlRyRWxXZEx0ZXRaSll1UG13cC1yR1BrWlRKQTFnZkZ1TThjQ1BKQXZieTRod2xmTWlLNHBGNlJsZk8tRV9IeHBYdU5XRlVGYzZ4dV84dVV4eUI5WGdmT0I1YnlLT2NrRG5JVHhOaXAwNDc3VUsxZ3pLVlp5RTA?oc=5",
      "priority": false
     }
    ]
