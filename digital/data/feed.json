@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:05:03+00:00",
+ "updated": "2026-12-26T01:59:25+00:00",
  "keep_days": 30,
  "errors": [],
  "markets": {
@@ -9,6 +9,13 @@
     "title": "KB국민·카카오뱅크·토스뱅크 \"스테이블코인 발행사 지분 15% 한도 풀어달라\"",
     "src": "제민일보",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14TmxvZ011SVdZZlZfZG0tN1lNRkJFMk5mMzc0T0RXV3RwWjV5TW05SXBKdDc0V0ZYMmVjMlBPYUoxcm45ajBuY0JrMGFSWUZvNlBsdXpINDNWaGJ2WG85THNzejhDbEk?oc=5",
+    "code": "KR"
+   },
+   {
+    "date": "2026-12-24",
+    "title": "은행권 \"스테이블코인 발행사 지분 15% 제한 풀어달라\"",
+    "src": "디지털애셋",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vNGZOYklGc3hnRzFtNHVZVTFqVW1SOXFDa0d1X1JObmU1Z055SHJwcmt4VVh0Ym1PaDN5bUYyc1RmMDQtWENwNDlqYkh3TXpTb2VGNXRUcWlHX1hzNlpOVGVLLUpxbWRJcTc4NmhmcjFxdw?oc=5",
     "code": "KR"
    },
    {
@@ -26,6 +33,20 @@
     "code": "KR"
    },
    {
+    "date": "2026-12-21",
+    "title": "[정책 해설] 카카오페이·코인베이스, 원화 스테이블코인 해외 활용 협력",
+    "src": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96b3ZsX3hIbURhNEVTS016ejl0QkotcUQweWxEUUFTVHQ1TTJ1b0lyR2N4RE9weFBXR0p6ZFRYbzYtdFZxb0E2eTRR?oc=5",
+    "code": "KR"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "금융연 “해외 스테이블코인으로 국내 상품권 구매, 자금세탁 우려”",
+    "src": "디지털애셋",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xUk1JZkFOd0VHVUgwYjdzb2pIZ1I2bEhYV2lXWHlrUkMzTTJ4VW43bUM3VG1qVThxZEtBengtc3NCYU4zV2p6anVGQm5yUDM1Sm5DUklkN3RoRzY3c2E0Y1J0VnUtbGo3MVhHSWoxRERfdw?oc=5",
+    "code": "KR"
+   },
+   {
     "date": "2026-12-20",
     "title": "[마켓] 예금토큰 9개 은행 채비…원화 스테이블코인은 지분 공방",
     "src": "자본시장뉴스",
@@ -37,27 +58,6 @@
     "title": "코인도 주식처럼 위탁매매 길 열리나…디지털자산기본법에 중개시장 주목",
     "src": "공감신문",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ucnFtTVpxMldyZ0ZQOXU4cTVoc0Q1MXVITk02WWxJdlVjb281SEQzeElPWWJGWHlndzdsVV84TUs0NTk1TFpGSGdMTGhvUFZHNTJfTUQtbHJ2R2tpUVNQQi11Zjk0WTFk?oc=5",
-    "code": "KR"
-   },
-   {
-    "date": "2026-12-17",
-    "title": "시행 눈앞인데 자금조달 막힌 토큰증권…금융위 \"자본시장법 개정 급선무\"",
-    "src": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd2VRcXFuX3B4T3M4bDQ1bzk1b3Jib3ZlNW55UjVPVlhDT0dDeGpmUnlnbmxDYkVjUVhRd25NaFFZSEFZeUE3b3lFRkZyT3QwN2x5WnNDcjUyeWlkdE43QUNGVFlya0tLTk9aNktJcm5uWExMZkRfYnhjQzFPX2dfbQ?oc=5",
-    "code": "KR"
-   },
-   {
-    "date": "2026-12-17",
-    "title": "[스테이블코인 시대 下] 발행권만으론 부족하다…은행이 빅테크와 손잡는 이유",
-    "src": "조세금융신문",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjSGd5RkVVODB1dWNwcVo1cXFDRmxrVVhiVklQb3o4dVN4X29hNmpLd0FnNjZsTmwzRldjeHQ3Tk1IaTdEVmJqWjY1Mm1DWUkySlZQMUpMaWV5bzBya25qaW1Zaw?oc=5",
-    "code": "KR"
-   },
-   {
-    "date": "2026-12-14",
-    "title": "코인 거래소 지분 상한 '34%' 법률엔 없다…금융위 재량권 논란",
-    "src": "지디넷코리아",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HQm9oZGFyYXItWGtycTZQdGZYTzhOUm9SNURCMThlc3F5NlFtcUxjRmotb05jNTNCRHhScHJScEQtOU14UVZfYkRQTUZIb2thWHFGWGJB?oc=5",
     "code": "KR"
    }
   ],
@@ -87,158 +87,172 @@
     "official": true
    },
    {
-    "date": "2026-12-24",
-    "title": "OCC Moves to Dismiss ICBA Lawsuit Challenging National Trust Bank Charters and Crypto-Related Activities",
-    "src": "Consumer Finance Monitor",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNLWh1ejgxdFJncEVFWndKY2lGNHltNVdKN1NhREJYRDVJczJjWTh6NVJTa0Vsd09TNWd1S1p0d0Fsa0RtVXVEeEloYnBPSVg4Z2pBMk5rUjlaYzBHMnFMUGRyU0wtdl9jUzZoUUFlUS1sRWNPTHZ5YlpwYzVpMTk5ME5lXzRpZS12R2NVWWQ5bEltZVE4UVFTZjZNMWxGczE4Z1dTMndJak12bTYteTdfaUpwMzFnU0tpX0k3U0NoaVJQWUFzMGx2WnJfX0hFb0pVZDFTRndBMzY3ZHVhTlplbkRuM2w0VU9lVzZr?oc=5",
+    "date": "2026-12-25",
+    "title": "Tokenization Weekly: The SEC is breaking down the barriers between Wall Street and crypto",
+    "src": "CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTVOV0R6VWR6dE5BUW4waU9IZTFEWUtXUWFfdXh3VnhfTTVqSFJVc24wSTVPUHRSVU1GRTlvZ082RDN6SlAxdk1jSVpMWlNmZHJ6WXFNcWJVNDRJZ0RSUmFBblZfQ2tvaUE0MFYyWk9Vc3ZrdDVDLUQtS2JSZTAwVEFKNVpFRlNTM0xrNXZ5eFRLQ0VjdExyRkw0OFBOSGFOTG1uaF9uVDB2bmVwc0thcTRrWnk0X3RB?oc=5",
     "code": "US"
    },
    {
-    "date": "2026-12-24",
-    "title": "OCC Weighs Softer Stablecoin Rules in Shift Ahead of GENIUS Act",
-    "src": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRDRkbTVTNHpiS2ZDU2c1STZqRms3QnBnX2V2Z0NScWE1dUVUOUtDanFMTk9YbmxfcEtfTWhSVjdRQ1YxZGhZbENLRXphMVUwUzZZbWVHbm5QWTZIS0w2QTJ4MFpNc1h4ejJ2LXVKanQ2ckJpMWwtYmZCcll3aWdiSGI4UnJ6ZnVPN1VsX3VpUjBCOUJNQTRLdjZadnBxZWQt?oc=5",
+    "date": "2026-12-25",
+    "title": "OCC weighs changes to $1.3 billion stablecoin expense rule weeks before GENIUS Act starts",
+    "src": "Cryptonews",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45YS1COU0zRm9YUlRMZnNnR1A1bDVrcmVDRmtwaGxYeWgxN3JidzhLMnpYc3lrcDJlRVZ4V3hJU3NLdWV5WXI0dFk3VHVMMWRBVDBlYXd5LTM4Q0daNkxESWQtN0EzWU5TWmhnUjNVWlpFLWNmdVBF?oc=5",
     "code": "US"
    },
    {
-    "date": "2026-12-24",
-    "title": "OCC Revises 12-Month Stablecoin Funding Rule",
-    "src": "Briefs Finance",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2g1ZEZjOTl4MTU1Nkc4SWNXMW43Zno3UkkwdUNHcV9xdzJSM1JaZVB2dF9QR1YwWE1sNHpOaElmRU5kNHBBblJIWU0tclBGVTFTbVJRYzAxNElfTlU0NkdoblJLWjFVOTBVTFlseFcwQ09QNjRIY1RPaXhTTHgySFJHa3VKLVJlb2xfcmFpTGRZQQ?oc=5",
+    "date": "2026-12-25",
+    "title": "SEC’s Rule 611 repeal could help link Wall Street and blockchain markets",
+    "src": "PrimeXBT",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaWdzbnRiUlpmR2lBY1hQWmxhY0JoeTFvUloxNkxlb21qaUMtN2cwYWVSXy1WX3BZRTJ0MThDMjNVVkFCVmlLYkRRMUtnbzBVWTJNNXUtY012clpuY29Qb0diaFdSWjJmYk5QODZ5dk00azU1UTBLWEhPZlBzb1BjNGZTYjBKSHBPNmhhWUdGS1A1WTNtTTY5UXVHX045bU0?oc=5",
     "code": "US"
    },
    {
-    "date": "2026-12-24",
-    "title": "OCC May Ease 12-Month Backstop Rule for Stablecoin Issuers",
-    "src": "FinanceFeeds",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSThUbkxwS3dMS3ZJRUxOei1weFRaWWxzdkE4eHJyR0YyeXptazZhZDEtQVgxanZFRVNDZkY0VGpCd1Nlc2JXSHBZZHpKVjlqNkNaY2tacktNQU5tU0NjYmdXVEVqeWMyNmxGODdpd2hNeEJvMUZFckdqeEpSLXo4TGRvSlJpSU5PU1dRMF9jZXBROXd2cExBR3FvYjhNV21QQm5yTnFRQQ?oc=5",
+    "date": "2026-12-25",
+    "title": "US regulator rethinks stablecoin rule that could make some business models financially unviable",
+    "src": "CryptoSlate",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zaTdvYWpMUWNiRkl1ck11Y2xRcTdNa2owZVBUUGw2TmxWNkZLOGdHb0tYNjE0WHFpa2l2WnhjakozbFM4Uk1iUmRqZldWSjFGaC1sZ2hQUDRfdFcxZFN0dWZXN0diT2tDR08wNHVjQ1hPV1d0?oc=5",
     "code": "US"
    },
    {
-    "date": "2026-12-23",
-    "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
-    "src": "The Block",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNGFlV01DSU5ZRk1YbmE1SDZFRk5LVEVzZkxvTmc1dnlHZ09OWFdvdndwX2JHRnEzaWJsSGt0bUdsVmdueXNaYlVjeG9VZVFmbmFvbjdibjhBUHFXTXV3aVZSUVplQW0xNzFVUnBfSkw5cXJ6ZmFtbXc4bWdLSTJDb2F5OGlWd3ppODRnZEs5T0M3eE9VLTZId2VjYzBiY3M1X2xjTXZNSHdQaHgwNTRtUWY4VTI4V0NrQnh2dnlEeko1aVhyRnNoY1VIZUNIY1g0Nm4xa0gxdmJSMFJIekc2TWNaeTBCam1I?oc=5",
+    "date": "2026-12-25",
+    "title": "REGULATION | U.S OCC Reconsiders $1.3 Billion Stablecoin Operating Buffer Under GENIUS Act",
+    "src": "BitKE",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVU00NlJ1MTlBMm5RY2pDWXVtNHhPU0lXTmFaX2kwTHNrb2NKR044dmZuZnJBZHljcGRFNmg4d2x5MjdCVmU3NW1OQ1VTSVpsSFI5TlcyaVh6cG41ZjhYTFpsUHBGSk1zT0tLUUtBUVhDLVJ1WW9ydFlYNnVJcUpVYUo2LUdxXzBoVmNnUDI0SHlVVVJU?oc=5",
     "code": "US"
    }
   ],
   "JP": [
    {
-    "date": "2026-12-24",
-    "title": "Hong Kong, Japan, And Taiwan Launch Live Stablecoin Regimes In 2026",
-    "src": "OneBullEx",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDBRb0w5SkUyMzZaRC1iV2Y1Vno3NmlOT18yc1Q0eUhBeTZZUGpuemgzOG9NOFAzS2Q1OGRBeU9UQXBBdTZYUzJIM2FhU3RxQ0ZNUkJ0T0pPdm9tX2ItTzFKVmJCZWhWYnhQaUJmRzBWenp6VmVaem5nQnp0RloyZ211ZFNyVWVZdG15RVdCUTN0TlJMaERKdzEzcHhkWEhTZjV5TVI4RXY?oc=5",
+    "date": "2026-12-25",
+    "title": "Japan proposes extending margin interest tax relief to crypto derivatives",
+    "src": "Digital Watch Observatory",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wRzBVUXhiMk1TSWRHSU8tMHoycFNxendhTWhDNW9kc3hidEREckwtS0NGeWl0V2hpQjNtUWotN0xMcXZYaFp1YmJncG5Mcm1kOWd4dUw5Z2Q2VklHVTFYUVlEYURzSDlMWGRhZXR3?oc=5",
     "code": "JP"
    },
    {
-    "date": "2026-12-23",
-    "title": "Enterprise Stablecoin Treasury & Liquidity Providers Compared: Direct Licensed Rails vs. Orchestration Layers (2027)",
-    "src": "FinancialContent",
-    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxObGlaa1NvMGlPeU1qZC1mdmltTkFUN1A4OU9VZUJfbi04MjlpeUpEenJzWlVkWEdfaUNVZGo5Vk1PV3hDT013ZVduZklNc1hhYnJEbGFGNFh6YmI3bEdIN0ZPUUE0Y1luWkFiTnRhdkVxS1JaYW8tekM3anRWanRuY0hyY1NJV2hEdHlvUkZBNDA4T3RLd3Jsb1Q1Mi01YzVjT3lBTXhjS0VXVjJncjhLMVpnWDlJQUg4c0FjSFg4d3JMTFJ5NWdZTmZRVjVGdzVwQnhGUGNZdVRkdTFaV3N2Zno3ejMzdWIwdnZibG5ZT0syWUxlNnFlOGZxdWpFVU42TzNWT1RhYkJPSkVaWW83RVdZMldQcWM1RVdNUg?oc=5",
+    "date": "2026-12-25",
+    "title": "Japan plans to extend margin interest tax exemption to crypto derivatives",
+    "src": "Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPenA0anlNRTFBWnltOXFSWUxLMlpTWENuczY2VTBpS0xMVDBTUG94TllvQjh0bmZBUDFPY0plTExLUU9Jeks4dGNPQ2pZRHJoU0hRZ1Y3MUR4alpiOXBXWjhsWkFfRjBtLTFJU2doX1RTWkVtamUzeGpfOUZBcGx1aw?oc=5",
     "code": "JP"
    },
    {
-    "date": "2026-12-22",
-    "title": "Japan's FY2027 Tax Outline Bars Crypto ETFs From NISA Growth Quota",
-    "src": "BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80MW1VTEd5Z3oxMnBmRlZ1a0tkY21VRFRadUNkS1o1LU1BMkVLbDEybDVjb3hhUEt1OGdEOHBjLWR0d3FIYkhzRzRGczlHTDFacXY3WHpVNWFlME5RZGJfYkxZVk1zZG9ZYWU4Z2lFNHUzcmx3b0E?oc=5",
+    "date": "2026-12-25",
+    "title": "Tax Exemption for Margin Interest to Include Crypto Asset Derivatives, FSA Explains",
+    "src": "Iolite（アイオライト）",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90WWpmbDVGMnJwUDZKQkdhZ2FVS2syNnlBbzFtcWF3d3R6eUxic2lkZGRTS0ZnNkdBSEE2VmZIcEE5aW52dEpXRzY4X2xyaDRjS29sSQ?oc=5",
     "code": "JP"
    },
    {
-    "date": "2026-12-21",
-    "title": "AI Agent Payments, Ramp at $78B and Asia's Stablecoin Push",
-    "src": "FinanceX Magazine",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS2s3V1FpT3RzNlRkSTJ0Y0lOZWF0U1dPTXRaamFrc2ZLcFN5aWVza3htOXBYYl9FRE5ERE1KcWhxR1FFRVBSUDA5bzFDeUhOQ2Q3QU5kUk9rQTNRdUlNRFJxdVJsTUJVTktSOVZNbnc0WUNkam9SQVloenM0bzJSM3Y0akpGTmt3cWFObV9uOUM5TnJ1cVNNVA?oc=5",
+    "date": "2026-12-25",
+    "title": "Japan FSA Plans Dedicated Crypto Exchange Monitoring Office",
+    "src": "CoinLaw",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55ZWlCdVUyX08tQmt3WTVaSHlYcXR5dXNLTlI2R1VqMVlQUEwydGd1WHltOVBocVZFUmNNMlBwbG9hZ1hPY0NIXzNHLWhDajJhMktpS2VoS2UxN2lJY2ViVy1SSFc?oc=5",
     "code": "JP"
    },
    {
-    "date": "2026-12-20",
-    "title": "日 3대 은행, 스테이블코인 발행부터 매매·수탁까지…엔화 디지털 금융 시대 연다",
-    "src": "비온미디어",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lYUc5aUFha1hTcGo2bE94bmpCeWtSWnRtVk1tMjF6d19TTVlCZ1REWVp0MG9rYWFqUTEwakFOa0lYTkxDTmk0V1VvZzNKY0pRV0xOTXhtU0N2eXBoWmg1RlBxblN1c2_SAWtBVV95cUxPdTdOUjNJTG5FOVJVYVN4ekV1MTZFZDZHZXN4eFhTNnpSbWxGOHRmb3dhbVJFaEU2dElLQzlMNEhTb2drMXdiQ0FCRldYb3QxNjFpWDVUdzk0d3dqVU5za1NzN1JPR0ZIa2VpUQ?oc=5",
+    "date": "2026-12-25",
+    "title": "SBI and FPT Weigh 49% of Vietnam Crypto Exchange VIXEX",
+    "src": "CoinLaw",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTLXZxSnpDRlhLeWZwZXp3SkNpajFxaklncDRxU0FRcnRfcUVUTndsWGhtbGtleDZyXzF0Z3FDbGU1ZnZfUXJnSW1KWTVkbVBQUGszblNqd2dCQTVYVUxB?oc=5",
     "code": "JP"
    },
    {
-    "date": "2026-12-20",
-    "title": "일본 여당, 비트코인 ETF를 NISA 성장투자한도서 제외…자금 68% 몰린 통로 닫는다",
+    "date": "2026-12-25",
+    "title": "디지털자산 시장 활성화 나서는 日…파생상품 이자 비과세 추진",
+    "src": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iLXE4N2RUOUF0VUphT3hqMmlwd09hTE1YbXRVNEw2QVBSZFFvMzgtaXhXR1BxOTZyb0lUS0FQT3Q2MHY5N3FiY1VRWG5MWklY?oc=5",
+    "code": "JP"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "일본은행 임원 “디지털 금융 새 국면”…토큰화 결제 실험 끝냈지만 출시일은 미정",
     "src": "위키트리",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xMU1ES3E2Sy1PYW1RMlJ3RWRxYmlYMTVna0tsUTlqT09WWWJUTTFnSFRNSnNGM0xJVEpOSjJJVEI3WUR0RWlUeFQxbDRpcW5UQ05zSmln?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZZldLVVgwSTZ5QkpqTVlFbDRuMlFSM0g0NEZVN3QteDVVZmlkT2hfMThacmlEejAxWFA2R0lHM0FTb29pckJSWVQ3UHFIUVFwVDRVZ0p3?oc=5",
     "code": "JP"
    },
    {
-    "date": "2026-12-19",
-    "title": "Japan could allow Bitcoin ETFs and still leave them out of NISA’s growth allowance",
-    "src": "CryptoSlate",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXdFVThybGNBN2hfOEZrMG41QW05eGhLcW9nLXV4VVpWdTBpSk85enZXSmpZXzROeDRaazcxcmd3dmJSMTlOaXkycUFXem53b29yQmM4c2xuTVBVMzFKQk5JX2k0anJoVkJudlRCeTNTUlZxU1d0TVpwdWsyU1p3d2JQOVRodFhiSk5fMDlDSmdRNzZnSVBPMFQxYWE5c0UyRWc1TE1qdG9SZw?oc=5",
-    "code": "JP"
-   },
-   {
-    "date": "2026-12-19",
-    "title": "Japan’s FY2027 Tax Outline Drops the Beneficiary Filing for Trust-Type Stablecoins",
-    "src": "Blockchainreporter",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLXoySk1CTmxuZmtuMjdmclI3OTY2d09FeVctTDFVUEdadUhFUWNxUDJ2d2NIU0dJbDFPUGdQeE04eENtdlppbnROV1NValJBZU54ZGtlM2VpMWk2SXkxdlR5aTZmNG10Qy1NUjlkbmpld0c5Vl84ZUhZTWVoTFdWSjY4MUw?oc=5",
+    "date": "2026-12-25",
+    "title": "日 금융청, 가상자산 파생상품 증거금 이자 비과세안 대강 반영",
+    "src": "토큰포스트",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lbi13c29md1gtM2xoR0NDY2xnQW9DcTFhMHM0cHg0dnN4cy1QdjBrMHEtTFd0NGZmUWJ0RzZ0S1RMY0RvamxPR1FheVRlVFJLRG9MMEl30gFbQVVfeXFMT0tPYXhsMjRPZFVrR3JpaE5hbzZIZzVLcGVyX2ZqME9lTDFuYXc4ZnhYbzhiUVYtRk5WZnRPUVRJc0g1Q1p4Q2c4Tk1kcmFTSHd2OGhTSFp1OXlaQQ?oc=5",
     "code": "JP"
    }
   ],
   "VN": [
    {
-    "date": "2026-12-24",
-    "title": "Crypto Exchange Licences: Bermuda vs Cayman vs Dubai VARA",
-    "src": "FinanceFeeds",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hbkRCc0NTbkZnbFlTR1pIVUlkN0NPSVI4eEQzelRac1JUMkdXWFJoZ1UwQk9sTjhpeXdVb1U0MFlBR0EyUnRKWHd6NGprWk1aNkFpcUpoamtxLXA3aXNiZFFMbEE5cW9EcXBz?oc=5",
+    "date": "2026-12-26",
+    "title": "SBI Holdings, FPT, GELEX, and VIXEX collaborate to advance blockchain economy",
+    "src": "Vietnam Investment Review - VIR",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObExCeG85cHRSUV9ucVhWdjdSWkRRYlRxYVRyNnplV01iNU1KVVpDYlJscnFWY0hvZjM4UzRSRnBudDZaS3p1V19WdkhRYVJiTThxV1RFZnhQc0t3U09tY2liRUNsV2phdTFIcVY1YVYwTno2ZXRMT3FfSG1yMFRoVjNVaWVpb2J1Q1dpMlphcDFPbjROWEh3em43WlVMbVFTNVo1d2JZZk8?oc=5",
     "code": "VN"
    },
    {
-    "date": "2026-12-24",
-    "title": "Vietnam, Japan step up cooperation in semiconductor and digital asset sectors",
-    "src": "Vietnam Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTW1fNk9yZGdseGtHS3Z1YzZ4c2FlajAwN1F4NUVlSUV4Q1BZWWhiRUtIMlVpVkF3Q3dQb0RUc1ljYjZjYjQ1Wm4wZDFrSkJQXzN0clE4Vm53cnhrQ3kyMHVVSFVxLV80NDM0LWc3MVFFYS1pbG9ESkZCeEwtWU1nM3F3TVZNSjh6d20xbjNQclJKMmtCZzhRZVBUa2hpVHZNeEg5Tm4zWQ?oc=5",
-    "code": "VN"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "A national workshop on financial policy for the lower-income economy, digital assets, and cryptocurrencies is about to take place.",
-    "src": "Vietnam.vn",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa05lRnVUdGQ4ZFI1cmpYbjAwLWpjXzhDRWpxQUhLLUZaN3BfSHVWV29xUno2al9uZFlTTlFRVE1ZVEYweVNHMGQ2MC0wNWxIN1N3a1FVemFac190TTdHTjJ2cE9lS1VKdkVTdE0wQTJadUpOdVZ0aGVDNm1yd0MyeG0tZFB1NWZvaTNGV2ZpZk1SV3RZanE0YS1sZ0ZVUzMxdXE0WTh4WFk3Y2RjZUxoeGZyNWh3bzJacklDUnJtTW01eHZmTW9CdQ?oc=5",
-    "code": "VN"
-   },
-   {
-    "date": "2026-12-22",
-    "title": "Vietnam Crypto Exchanges Must Now Report Every Trading Day by 3 PM",
+    "date": "2026-12-25",
+    "title": "SBI Holdings, FPT Corporation eye 49% stake in crypto exchange VIXEX as Vietnam’s licensing race heats up",
     "src": "Cryptonews.net",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rR0pqemFtekhUQ1FjTkc5eEh3dEdFa09rdXJaRFFnTXBkeXVaSVBHX0kxLUVmQlJtS0ctSE40TmxkZDlYdm5QZHh3LXZhT3hfSFhlYWZ3?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CcFFmbVdJSGF6VnpOSGRLWERFUFlWQzh0dkFUVElnYTFMb0RiaERjeldESHhQLWdGVzYtdW1WMjk2QWtOcFNqTEZlVjZqbUFwNTd5OW5sRQ?oc=5",
     "code": "VN"
    },
    {
-    "date": "2026-12-22",
-    "title": "CertiK, Tether join Vietnam’s securities regulator for RWA tokenization training",
-    "src": "Crypto Briefing",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0MDNjUW9wYWN4TmxRVEJvRTNycFQ2NUxEZmtYOUR0TWZjTVI3a1lieHRMVVBUWl91RTZNa2RUTnFsaTBhUUpEV25ZU2ZvaUFUcEhmcUNCbFVjd0ozUnBfb3c4ZmZDa3JqbDhYV21tLUs?oc=5",
+    "date": "2026-12-25",
+    "title": "SBI Holdings Pursues 49% Stake in Vietnam's VIXEX, Accelerating Southeast Asia Digital Asset Push",
+    "src": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSVlfWlI5akFrVS1tQUxyS1E5S3ZjTWZEWk45SzVkNXV6RkFJNW93NG50VzRFVjVlT3BZdEo5dHN2SlpTVmVZaEhBTjdUa0VuZHh5MFdpNzRxZGxlQ1JIa2d5ckVBZ0Q0VjEtWnI1ZjVUNkVKbXc?oc=5",
     "code": "VN"
    },
    {
-    "date": "2026-12-22",
-    "title": "Vietnam’s securities regulator held tokenizatio...",
-    "src": "Pluang",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmtGOWVqSFluWG9wZS1wRHdjR3hBYUsxMFJ1dV9aZVEySHlZRHA2TjdGd3BUajVtT0ZvX3hnaXZBMmttVlhWaEJQZDlpcEhIWkI5VEFCOFFGMkt1Y2JaOS1kQ0cyMTkydDJ1VmNqSjc4U3dLTWlsd1hlNDRzX0hJQy1KNmU5T1E4LWZ1anNScUJCd0F0SUlNZWxB?oc=5",
+    "date": "2026-12-25",
+    "title": "SBI, Vietnamese tech firm FPT and others plan to invest in crypto exchange venture VIXEX for a combined 49% stake",
+    "src": "WEEX",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUTRQOVZiUm9BZ0lxVW9LM3YyM3hTX2xVcE16b3BjNFg2Q2hEM3pHWWhhUnBuYmlwQktYdkdLZmhyMHZ3VDVDLWJYNzBOV2JfWXp2RnF1VzJtM1ptNDEzV2NpclNHU3hNbGgyT3p3Sm1oNE1oU3VuNVV5Z0ptX2NlVEcxTFVKNFVkYi0wUW8wcUpFVGNOWWc2Z3R6c1V2aDk1d0F5UVJLSzIyZ2VNWWJLd0VrajExWlZOMm1meXpmdXA4dGVSREstT3NTcVNJaHJ1Wkp6enlGZ1puZ2pMb0hTdnFXRmFPRnBJS3JvaGs2NlVOdy16LXM5TENLR1VrQQ?oc=5",
     "code": "VN"
    },
    {
-    "date": "2026-12-22",
-    "title": "Vietnam Securities Regulator Holds Tokenization Training With CertiK and Tether",
+    "date": "2026-12-25",
+    "title": "SBI Holdings and FPT explore 49% stake in Vietnam crypto exchange VIXEX",
+    "src": "Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WdVlteHlNTktzdmhYSHNhTzhOSU9TQUpsZF9IWkV3YlBldWFFOG0wOXd6TEFFQ1RXcC0wajctWE4yWVlPblFMa21iWnBJMHJoZDlnem9VRFBVSFByVmN2cjd4Nm95T0dGZ1hXaXJrVzdSOGZYY1YtLQ?oc=5",
+    "code": "VN"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "SBI Holdings Signs MOU to Explore 49% Stake in Vietnam's VIXEX Crypto Exchange",
+    "src": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FWGQ4dUlvUkQ2eWZrb0ZBaHhyZFRqdFdfd0ZmN05TeW1pRUduRzBIUXNUNldncDEwTTB3MGhLSWZSQXkyZmw4MWk4TGdzUDF0Znh6a0JXZmh5ZkNkdjRfZnowYjU4R3ZLQnpBcGRRWWx2cW5pU0E?oc=5",
+    "code": "VN"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "Enhancing the effectiveness of managing and monitoring the development of the grassroots economy, digital assets, and crypto assets.",
+    "src": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRDF2eUhvS25iNzY0bW0zSVdqeTVnc0tXWV9ubHBKZmU1eFBnX3h4RExabnVPZ0NKd1E0MWctektFSlpDRFNPbDBkWUwyTEh5UVpDaXoxMUg0bHR0NFhITGVsNFQ5a21NVmdUQXZpUU10ZDZGcUhJVEJxUzFNVEhBalpzX0tnWHhlXzlyRzhmTVBVaEVwdDFZLWhyM1J3VGE1SmJEa1FjMzRqaWV3TjNNTWVuUW9LTlVY?oc=5",
+    "code": "VN"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "SBI and FPT Explore 49% Stake in Vietnam Crypto Exchange Venture",
     "src": "TOKENPOST",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52NTN1TGpUNHNHckQ4WDZmalhadHk3bVpNWEZEbVNDNDQzeGFsMWVPLUl6WGppbkY3TXFPQjZ6UXhjNzhWQlZ5d0FvWTVKaVl2YTJQLWpuSmhlTms?oc=5",
-    "code": "VN"
-   },
-   {
-    "date": "2026-12-22",
-    "title": "Vietnam Securities Regulator Holds RWA Tokenization Training With CertiK and Tether",
-    "src": "U.Today",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdEtJYmYzYXZGc2tFaXFLN1dDQTQ4Q2ZhQzRIZWFPS3ZwTDZOdllYemhBMU11bkdfNG5zaG5WQlZ2b0VBX0s1bk9UYmFfcjNlX0gyb2R4ZE5PZUNZeGtSUHY0cjVFU2RRblhXMHRsbGR1d0o5SWdRelFZU1NQajZJZWJ1QzBSNDFqYzNyLWlRVklpamlqRllwU3pKVHpHb09i0gGmAUFVX3lxTE15S2hESDBQQ1NWWk9hbjNoY29zVk9DN3pPQTA3amIyZzlzNGVaMkZOMFB5X19mVTM4Z2FDUG4zRHhuX3JsdHNtMkVta09XWk9HbFB2TWdjdXZzWFhLTWM4WERtOEZlVlVQUldBdjBuN1d6dk9CQk1KZ3hiY25nM19MRDRDNjBkQ0ViR3hLWkpCcGY1dFhtU19SV2otbFJGZUZqYTBSc1E?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OX25oekhhWW52b3dvTXIwUTUtajdaYk9mb0x6SGRoYjExbTlnV2l6MzhEaDBZRXdNWUZZRTlyS1E3aE5Rb19SYVI2blp1cnpENl9oTThvRXY?oc=5",
     "code": "VN"
    }
   ],
   "SG": [
+   {
+    "date": "2026-12-25",
+    "title": "Singapore, Crypto, and the Limits of Deposit Insurance",
+    "src": "orfonline.org",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbXMwTFFxZFVpNWNnTXZZblUwYkdKcVhBWDUtTjFzQk5tMVR3anc2SWlwMzFLdGMyWVphM1NHLS0yeW9YaGFsbFJHbzh0NEdmSkxsUFR1dXRiVEl3c1pOZk5IYnZVaFBaNEpaNmpvZmN5U1FLbFpWVi03SVNyS0NsLVV1enJyTENzdUhtQzcxMURRUWlUTGc?oc=5",
+    "code": "SG"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "Crypto & Stablecoin Licenses Entering 2027: 5 Major Jurisdictions Compared",
+    "src": "Phemex",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR3V3VnJmSjNURlRaQU9zVGNPSXhZbGVzR3ZXS1RoV2FlUlBGZnU1QVgwdEItMTBUS3Fmc28xM2hTazM4MU5KRk9oZ2NXSjdRTWRnb1d1dDV0b1JnclVDWmVkSjJDaC1YOUZPcTJZQ0g1X3hjVjlYOFlqaEU5YzUtV0p0YWNRSm5mblBhRU5LSmNLaS13N1ZnM05ybTZ0MXpZQUhORm1BLUpBSW1R?oc=5",
+    "code": "SG"
+   },
    {
     "date": "2026-12-24",
     "title": "Asia's crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
@@ -251,6 +265,13 @@
     "title": "Hata to sue Universal Trustee (Malaysia) Bhd over US$3.45mil shortfall, putting Malaysia's digital asset safeguarding framework under scrutiny",
     "src": "Digital News Asia",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWmVlaXFIMVc0cmY2UDd2NlBPRDdILWp4V0trMEVLUXNuZ3JMc3NZSHBxcW1XcllIV0Z4OFpIaWVmazlkd2lwOFp5ZHVJTXRnY2wzS2VJb1hIdFFSMnBTV0gxYnNkUzFQaWxFdTJBX2lLSnNqME85MnJVVEFuRVVpS0NLMkRVcjRCLVhGX2x5ejlVc3pvOHRQLTNNNFRlX0s4cV9nLVJmTjhFcklpaTZ6TnVQaE1LbUhwT3JMYTNkMGNpYlJhd3QxQg?oc=5",
+    "code": "SG"
+   },
+   {
+    "date": "2026-12-18",
+    "title": "Top Crypto-Friendly Countries in 2027",
+    "src": "The Defiant",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xMFhZNmUtdG4yNHpmNnJ0aV9MOWx1S0xZbEk2cjRuMl9yT3JHR0JEcGVIbFd0VHBzX0c0ZHhjeEM0RWlzMjFsQWlUX19RMjhCVG0ybkg1NVJOUVRjZTFVVmZIZ3dDUGExQjRjbGFoQXVBY0ZNZUJkaDFOUUg?oc=5",
     "code": "SG"
    },
    {
@@ -273,37 +294,9 @@
     "src": "Substack",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yZG9ZSlhvdDhMQWdiaWZPbE5lVTZXQjc2S0VfazhjZlpVcklYaWRnVmJwS1FuZHJYb1JzdVREMFFoYzlyN1dpUzJOV0dDWGF1eWRlTzdOZXNPUDBnd1hDWG5QNE9FeVlfX09tX0hLVFY0MlZ3QVk2U0hpZw?oc=5",
     "code": "SG"
-   },
-   {
-    "date": "2026-12-04",
-    "title": "Asia's Banks Are Answering Stablecoins With Tokenised Deposits",
-    "src": "Blockhead",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmt5RDl3RVpnVnQxem1IVkh3XzMxU1FjM09ETFB5V2dSdHA4Qmpuc2tjZ2s4TFQ5bS1EWENwS0piQ3hIWUxPMUtKeEs3dHNnalJqOFNVamhjOHFweFh6aVZaeUJXcV9Rdy10d0xFbmFVNlgwbXRETkxFbVAxU291cG56RS12cVZTMTNydWdac3dxRjZoal9DSDd3bWpoWWs?oc=5",
-    "code": "SG"
-   },
-   {
-    "date": "2026-11-26",
-    "title": "MAS Settles S$100 Million Tokenised Bills With Wholesale CBDC On 6 November",
-    "src": "OneBullEx",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUHprV3VCV01MTmdIaVVTVFJtck5zZkJfZ3VCcDl5UzJxb1VyNWxCd1JiQjJNTTF4dWUzNUw5RE9UbXRSbnFxTmczeDZZNmtnenJia3lKM1RaN2t2VFJoOE1RdURWTVBpRTdGb09hdkpDN3JWaEZpX1R2dDVsNUM1UmJZWTFfM0FrQjVrdlpmRHE3bTdSa0hURTJXa21BUkNQRmFDQ2NYZUdtOXVvbjhNOTl6bkZYYVZr?oc=5",
-    "code": "SG"
-   },
-   {
-    "date": "2026-11-25",
-    "title": "Digital Wallets Could Double as Bank Accounts, Says MAS Tokenisation Guide",
-    "src": "Fintech Singapore",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMERvd1VwS3lpa0MyWVRzd1p4a2RhbHQyQzVYMDZab0s4NzlVODF3UFIwQ3kwTWEzVmFDeXpLOVk4WUR5a2RibHBwaDNOQmk3MjdDZjlsck4zMGNDZnpYcEE3YTY3OWNMTUhnRFdMSmRXMTVod2NNelZXRDdaelN5djFHZi1IQQ?oc=5",
-    "code": "SG"
    }
   ],
   "ID": [
-   {
-    "date": "2026-12-22",
-    "title": "OJK issues financial integrity rules for crypto industry",
-    "src": "IDNFinancials",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbDRXOTNKZlFTRnctMm84cUtZMmV5UVBlVnY2MENkNXcxdTBRRDJmdklCanNCbkEwekVsZGNHUFB4N2I3QXNhTG9qWHhhZ2JkZ2J6UU5NbGlraEp4NEw5Tl9HdEFFVlNGcjVpQlFvQ1VqS3ljTnczbXItSmMtcWYwUHRheFIxQWtuaW9vYkJrVzBWUEt3UFRHTHlLcENxZw?oc=5",
-    "code": "ID"
-   },
    {
     "date": "2026-12-21",
     "title": "OJK Threatens Crypto Firms With $1.36 Million Fines Over Financial Manipulation",
@@ -323,13 +316,6 @@
     "title": "Consumer Protection Regulation: Crypto Rights and Complaints",
     "src": "INDODAX",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iRlNLVGJzZTFZRGFpZ3kzZ1U1VGpRV0V0cWYwOFFlVTVuVHpwcUxKOWtDaWNGaHd2dG1mUlZCSVZVZ3lhUU1HWHNrSXgyVHVQV0VrTG1zX2pma3QyRHRkU08wLVB6YWRzWlUwekRBVWwzUQ?oc=5",
-    "code": "ID"
-   },
-   {
-    "date": "2026-12-12",
-    "title": "Why Crypto Transactions Dropped In Indonesia Despite More Investors",
-    "src": "rancakmedia.com",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMF91U3Z4NXU4VEtLV08xSF9IaENmcFlGRmxtZXYxX2R0TXIxWDBRUnVnUl9JbmU5eE12V01TUng2VW1YTzgyUFBvcWNNeTNtSVdkYzFyb1R3WWhUZFpSc3cwb3FNT1BNeXRXTms3R2twNEp5MlFMOEdUaFdMazItX1dVb05YU3N4VXd1bnNNNjZXc1dMOEpFTFJ4YlNWN1NCRnlOaktJWmtHX2NFNGtr?oc=5",
     "code": "ID"
    },
    {
@@ -399,16 +385,16 @@
    },
    {
     "date": "2026-12-07",
-    "title": "ADGM Regulator Says Crypto Must Show Integrity Before Institutions Enter",
-    "src": "TOKENPOST",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TdGJaQnhCS2NIb3BYOFctT2xrMnJ6Q3NZTFBUSjYzN2ZOSVlwU2FxZHdlVWtSdk9pd1BkNm9VMGhDaWdNMWoyZ3I1eEF4R1EtbXRjSTNZdWNoYVk?oc=5",
+    "title": "한화금융, 아부다비서 금융 영토 넓힌다…디지털자산·ETF 사업 확대",
+    "src": "KPI뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZUmhTU0gwalhZWjZhUXlsWW01dlJHOTdTV0tTXzM2eEVSdHE5MmQ0MmZQM2xiUmo1czZCbEdrNWF6US02VFFBNnFkdVBoZTk1YW91LWtWTdIBU0FVX3lxTE53a2s4REVqc2M4NTZoSHhLNEI3b09uVzZ4ZFk4VWdQd19OSWlDdTVfRzRQdWFuNEFTeWVVbkU4YjJzTmdubDZTbWRsM2dkQ09YUTBR?oc=5",
     "code": "AE"
    },
    {
     "date": "2026-12-07",
-    "title": "한화금융, 아부다비서 금융 영토 넓힌다…디지털자산·ETF 사업 확대",
-    "src": "KPI뉴스",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZUmhTU0gwalhZWjZhUXlsWW01dlJHOTdTV0tTXzM2eEVSdHE5MmQ0MmZQM2xiUmo1czZCbEdrNWF6US02VFFBNnFkdVBoZTk1YW91LWtWTdIBU0FVX3lxTE53a2s4REVqc2M4NTZoSHhLNEI3b09uVzZ4ZFk4VWdQd19OSWlDdTVfRzRQdWFuNEFTeWVVbkU4YjJzTmdubDZTbWRsM2dkQ09YUTBR?oc=5",
+    "title": "한화금융, 올해도 아부다비금융주간 참여…차세대은행·디지털자산 소개",
+    "src": "인더뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SMUJEOTlNVkZTQ1N0ZUtsZU5mZEtKWnhhalNTNWt3Y29TbVFzNVVUcC1LUUktUEhUWEd2cU8tZFNiRFhkaWhkeEotSW1obUdUcFBBQmc2ZWVtVzNiSmpLenpiSlM?oc=5",
     "code": "AE"
    }
   ]

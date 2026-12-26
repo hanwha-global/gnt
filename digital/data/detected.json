@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:04:59+00:00",
+ "updated": "2026-12-26T01:59:22+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-25",
+   "auto_checked": "2026-12-26",
    "items": [
     {
      "date": "2026-12-22",
@@ -536,7 +536,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-25",
+   "auto_checked": "2026-12-26",
    "items": [
     {
      "date": "2026-12-18",
@@ -756,15 +756,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-25",
+   "auto_checked": "2026-12-26",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-25",
+   "auto_checked": "2026-12-26",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-25",
+   "auto_checked": "2026-12-26",
    "items": [
     {
      "date": "2026-12-01",
@@ -823,7 +823,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-25",
+   "auto_checked": "2026-12-26",
    "items": [
     {
      "date": "2026-11-12",
@@ -837,7 +837,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-25",
+   "auto_checked": "2026-12-26",
    "items": [
     {
      "date": "2026-12-17",
@@ -905,7 +905,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-25",
+   "auto_checked": "2026-12-26",
    "items": [
     {
      "date": "2026-12-24",
@@ -1198,8 +1198,71 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-25",
+   "auto_checked": "2026-12-26",
    "items": [
+    {
+     "date": "2026-12-24",
+     "title": "CRYPTO75130 - General approach to income and capital gains: Native tokenisation",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OcXhnR3NlTy1tNVRzdWk1OGlHOUEzY1UxVUNfTzNMa0VtWFlUWm9KZTBuZzhMZ1gwZ1c4NlJWWFZvM0ZyTVhtekNqWW9zVGUwaUFWTkxkcG1aSFNabVg4UnNwSnlHYmtQQVJIOHpaRGRNczljM2dhME1fSDM?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "sto"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "title": "CRYPTO75150 - General approach to income and capital gains: Digital twin / Replication tokens",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BX0k1T0hTR0RqRkgxQzN5MGp1TWh5ZFJfWDNBNnBna2k2bzlCRnU0WVBZcF9qM1NRRTVublBOZ1A0VjU3dXRmZFJjTXVaMVZYZHBuRmdXcWZpOHlHMkdrZDZzd1J2bEdkUlZPcWlERW9QNEloZnRFaUFGcU0?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "title": "CRYPTO75140 - Native tokenisation: Example",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jbXZLNFZ4WFJPaVlUNEFUSEpJLThENkRGVWNud3M2QzBBYlh0Q0o5aHdpdE5ZNXNjNklTOGRScjRoM01kTDVjbGxHSDlBU1dtOUlvWVZwczJLZ1gweHB4Q05TVzJWWHRBVkJjR2pfeDlhcV8tUzcybDN0VXo?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "sto"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "title": "CRYPTO75120 - General approach to income and capital gains: application of existing tax rules",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fempIQmlyaDNXZW5IdkJZYmxkNTRTdnN2bVJUaHNUUGxwX3lYcjFtOWNJd21zZy1VakdxV2lmbmFsSjBYUXJ4ZGRxeVZ5VUpPeWItanJESmZic2RSbVVlV1ozX1ZITThieElDZnNtTkZLbV9xQzZPYWxUbjY?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "tax"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "title": "CRYPTO75250 - Stamp Duty, Stamp duty Reserve Tax (SDRT) and Securities Transfer Tax (STT): SDRT: Non-UK funds and Registers - HMRC internal manual",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fb3lFTFhIRFlqYXc1a3JjZUxPMlZtbEliNW9RNWtuTURpbXo3cnhkcHZ3VS1lREU3MTZFdWYzNXJvaVF4Z3I3aGVYWXBqN2VuV0lONlBoNWFVWnZDeENfbnlzWjl6QWF3c0pqUnZfMlZJUzdNTmtnWnFTREI?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "tax"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "title": "CRYPTO75210 - Stamp Duty, Stamp duty Reserve Tax (SDRT) and Securities Transfer Tax (STT): Introduction",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aNXdNZGkwdGxSejdReFo0UlBCNnFIN05iRnNQQ1I5UlBKWFFnQnZiVEJTLXdKTjVlbjNJaW5LcGRNYU9RMkFrN0o0NGdXTFg2RDRHTllTUGgxNTJSWGlyQ3kzQWVmQ0JHZ1FGZk9kMTJ1OFF6QzA1YzBxYTc?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "tax"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "title": "CRYPTO75230 - Stamp Duty, Stamp duty Reserve Tax (SDRT) and Securities Transfer Tax (STT): SDRT: Transfers involving the fund manager - HMRC internal manual",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0MThHcGRfUENnbnNBdFBMdHJ0NWdjbUNzSEY1RVg0S0JuUmRXRHVzMnNVVGpkV0hNejdnTkdKQmd3Y09vMVRnd1NjcXY4ZF9EUk02bWJSd09aX3l0NGliT1VYWF9SangybFoweFZ1b3dSdC05NXU4TzVXZmU?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "tax"
+     ]
+    },
     {
      "date": "2026-12-19",
      "title": "Crypto - FCA",
@@ -1527,7 +1590,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-25",
+   "auto_checked": "2026-12-26",
    "items": [
     {
      "date": "2026-12-23",
