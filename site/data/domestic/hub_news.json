@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T10:38+09:00",
+ "updated_at": "2026-12-26T10:31+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -19,9 +19,9 @@
     "src": "VnExpress",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRFY3d1hBSjhIUGtIZXRFal9QZHNlYzBYZHhud3RnanZScEcyR29DZ2ZrU3VyV3VUYVdJYXdwZTd3YUo1VVBra1BydTJCRGVXbVJCaU9UWXFhSkptTW9odktwM2tPRDlxTUJBYXU0dUVLVnJkbWJoUThLVERZM055czFfYTM?oc=5",
     "site": "vnexpress.net",
-    "title_ko": "KBSV와 MB, 디지털 플랫폼 협력 확대",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "KBSV와 MB, 디지털 플랫폼 협력 확대"
    },
    {
     "date": "2026-10-21",
@@ -58,9 +58,9 @@
     "src": "CNBC Indonesia",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaWl2Y3R1YzVyZWhRLVVlSHFYa2NlcWRReXpGcFQ5bjhHUHpNT3NNc01yTFdEd1dONmtnU19qZ3NBQ0hLUXc1WlJWdEJjZ09fVnR3d3YwZ3BKNFlpNzAyX2tsTFA0aW1JZFZPWVJyLXBYX0NTdFEyQnNRN1VMbmJXLVdySV9JcmJUYUZPekxtVExIbWMwbmpYU0VfTTZjSkhaeVIwal9CZ0RVOXlFWUVmeFZ6UDhHVU9KV2dVVDZLSTBiRlh6WkVGdXhkSQ?oc=5",
     "site": "www.cnbcindonesia.com",
-    "title_ko": "IDX, FUJI 주식 조작 의혹 공개, KB Valbury 증권 제재",
     "foreign": true,
-    "lang": "id"
+    "lang": "id",
+    "title_ko": "IDX, FUJI 주식 조작 의혹 공개, KB Valbury 증권 제재"
    }
   ],
   "NH투자증권|미국": [
@@ -86,9 +86,9 @@
     "src": "CafeF",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMUNlVGpDd0doNFlYa1lkV0RnSERIME93WVhZb05tTDdoeVdLWVNaQXdTVFNXZ0otajZRNW5FTXZ4YnU0WGJMWkh5VzlTUzVqek1fNGh5Z1pfS2cxTmFOOUdIZ0o4TjNwM3JMa05jalkwVDBkUkFQM3BCMmRud0wtUkZ5bUsxUkFNcmpqX0tzaGZMbEl6WFN2OFhHRS1JeUJhME1ZaQ?oc=5",
     "site": "cafef.vn",
-    "title_ko": "NH 증권 베트남, 파생상품 거래 시작",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "NH 증권 베트남, 파생상품 거래 시작"
    }
   ],
   "NH투자증권|싱가포르": [
@@ -111,10 +111,10 @@
    },
    {
     "date": "2022-04-27",
-    "title": "NH투자증권, 런던 현지법인 'NHIS Europe' 출범",
-    "src": "대한경제",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4a0VOc296SFdXTnpMZ0NmMjRUWTRfQzFiYU5KRTZFaUdYMWI3TWtRUllJakFsQVlrcDUyTnhhMW5vTl9tanVrZDRjVVdYcDF3NktEa2pOajdWR05rOEp2bE1LY3JnN3FESzVLNW1BVTA2U1Nr?oc=5",
-    "site": "www.dnews.co.kr",
+    "title": "NH Investment & Securities launches London corporation",
+    "src": "The Korea Herald",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TOGttY0tURjNMMEtqNVA4YmFDcFRyQVNKYm1wZlE4YVdpVWpTMjZoOS1qelJnVmFicGtxc0pOWG4zb1ZwOFZzcm03RngwQ1prcEZQdm9R?oc=5",
+    "site": "www.koreaherald.com",
     "old": true
    }
   ],
@@ -125,9 +125,9 @@
     "src": "CNBC Indonesia",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0NCc0t2LXJiakpRY0hYRVhvNGNNbDFEMlpQZEQ1MzRyd3dQaUJZOXZObE1xZG9HYUc5SzBPRWY1cFJ6aXBnWkdkbWxzZGotMlByUGh2MjJmYjZ3bXpkclFzeE9mWno3UXh2RnIxRm1iQWFCRE1zTEI3Nk5uYUxYcDRleHhFOG9uQzF5OTZDMW9iOWlMMDlNUWYybU9IVjdxQmJlVGFLVGVjQ3dpM1VpUm1Ca3RJdFNSWnQzT0ZyQ0FSbGJxMVN3?oc=5",
     "site": "www.cnbcindonesia.com",
-    "title_ko": "영상: NH코린도증권, BLISS IPO 펀드 사건에 대해 OJK로부터 제재를 받음",
     "foreign": true,
-    "lang": "id"
+    "lang": "id",
+    "title_ko": "영상: NH코린도증권, BLISS IPO 펀드 사건에 대해 OJK로부터 제재를 받음"
    },
    {
     "date": "2026-03-14",
@@ -135,9 +135,9 @@
     "src": "detikFinance",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVENSU3hBQk0ya1BmbkdhekJWRDBJcDRVd1RMcnBQanA3WXp3WVF5ZWNpQ1d2TFJSVFRIMFhVcEJLeVg5RnFJdzBFR01nSk5ScW9JMU9jOGJSU0hmQ0hkLWl0N2NpdG5EVTZsM2x5YWk5VHVuSFVwWEZEeTdoX1EtaG94MVRESHo5SUM0ZVM1aTVPRXE5dDR0WmZFRS1CMzlyd3VWTHFvVlY0dXRZZmIzXzhRS3gtWEg3RUYzaW1FUnhNd9IBxwFBVV95cUxPV092eFEyX01LUXdmNTJVN0ZyZE9zeDNJZEpBZklrclB6X3gxUG1kOFk2M2JLaHAxTHRLZ1JHSHdBTk5FMy0tTUpuNmVxTTdFVDYxOTR4MmZFWXhLRnNSa2dtTHF0Ym90MEZoNl8zMFdYM0Y0MVR4UGFPU1lHQjVKY05RdlhYRGtaaDVfNE8wS2JWRlpORU5STEtUR2Q1RzdRanNYVjZsX3FqTmlfSElMS0dmdXcyVmNDYTJTWlJ2dU51eVVKY2t3?oc=5",
     "site": "finance.detik.com",
-    "title_ko": "OJK, 발행자 베니 초크로 27억 IDR 벌금, NH 코린도 증권 허가 동결!",
     "foreign": true,
-    "lang": "id"
+    "lang": "id",
+    "title_ko": "OJK, 발행자 베니 초크로 27억 IDR 벌금, NH 코린도 증권 허가 동결!"
    }
   ],
   "NH투자증권|중국": [
@@ -242,9 +242,9 @@
     "src": "Laodong.vn",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdExoNnNWeEJlcEpXc3hndWhGOV9oSjFwa3p6M2FXRk8teE1vR0paNURkZG4yOExqb3BTZVNJMTI5ZURuQ2lhQmdVZGJHQUU1ZzFLUm0yWmZmeWdrYzhvbHVjOUl2SGNDVGUzY2dldm51XzV2X0pqZlZreVRLMHR6Rk1pNVNDTXJYenBBUUc0cURFeU1JQkZXZzVvT0FzdVVIZ0xublJiSDVodw?oc=5",
     "site": "laodong.vn",
-    "title_ko": "미래에셋증권 현지화 전략 이후 사업 수행법",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "미래에셋증권 현지화 전략 이후 사업 수행법"
    },
    {
     "date": "2026-01-29",
@@ -454,19 +454,9 @@
     "src": "Vietstock",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSlNNcXNCOVZ5cWVMTjkyZTlNZHNWR0ZLcC1iYkJITW1qTFFSUVFQdm9CUVdMUkFJdlhzMnZoQWNLbHN6UFVYRGlLa2hUay04M0NxZDdNQVY2cWNBb1RTUFBBRDlhVjg5cGJ5TkxFTTVwRWtHZEc3Z1JfNWV6OWVBWUlrR0tDQkpHdTFVN2dkMnU0VUJQVFNtZnBpOENlcEZFbzlvU2hZMVgtLXh5V2VtYmdSRVpoc3VYdExMVzNoc3Fob3NaSlFGVm1EVHNlZw?oc=5",
     "site": "vietstock.vn",
-    "title_ko": "신한증권 VINASTALK - 올인원 증권 투자 및 정보 플랫폼 출시",
-    "foreign": true,
-    "lang": "vi"
-   },
-   {
-    "date": "2025-12-25",
-    "title": "Chứng khoán Shinhan lần đầu ra mắt hệ thống giao dịch trực tuyến chứng chỉ quỹ mở",
-    "src": "VnEconomy",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTl6emR1NUdqb0NpLTE3TWZTSWhSdzVfbGZzX3hmVzRlOFR0a2NmOENYam1MY0xtV253bjBjbXRxQ3d1N2Q4bGU4bmc2UllhQnVtUTM0aEI1d3NpMlc4SUFzX2Y3Qk1ta1N0cWsyZjg1aWtoN3h1bW1MWUxteGZ4Q0VqczVWTnptcUFKZlpOSE5xZDVmWGhTMFV1Tnl5eEJpM3gtR01IelFQZw?oc=5",
-    "site": "vneconomy.vn",
     "foreign": true,
     "lang": "vi",
-    "title_ko": "신한증권 처음으로 개방형 펀드 증서 온라인 거래 시스템을 출시했습니다"
+    "title_ko": "신한증권 VINASTALK - 올인원 증권 투자 및 정보 플랫폼 출시"
    }
   ],
   "신한투자증권|인도네시아": [
@@ -887,15 +877,6 @@
   ]
  },
  "errors": [
-  "KB증권 미국 (ko, 365일): HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-",
-  "\"KB Securities\" US (en, 365일): HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; ",
-  "\"KBFG Securities\" (en, 365일): HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b",
-  "KB증권 미국 (ko, 1825일): HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background",
-  "\"KB Securities\" US (en, 1825일): HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif;",
-  "\"KBFG Securities\" (en, 1825일): HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; ",
-  "KB증권 베트남 (ko, 365일): HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background",
-  "\"KB Securities\" Vietnam (en, 365일): HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-se",
-  "\"Chứng khoán KB\" (vi, 365일): HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; ba",
-  "\"KBSV\" (vi, 365일): HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-c"
+  "\"NH Investment & Securities\" UK (en, 365일): HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial,"
  ]
 }
