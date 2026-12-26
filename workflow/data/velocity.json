@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T02:25:15+00:00",
+ "updated_at": "2026-12-26T02:21:55+00:00",
  "brokercheck": {
   "crd": "126588",
   "name": "VELOCITY CLEARING, LLC",
@@ -60,7 +60,7 @@
     "position": "CO PRESIDENT"
    }
   ],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "sros": [
    {
     "name": "FINRA",
@@ -280,7 +280,7 @@
     "auto": false
    }
   ],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "former_names": [
    {
     "name": "QUANTEX CLEARING, LLC",
@@ -715,11 +715,11 @@
     "ok": true
    }
   ],
-  "checked": "2026-12-19"
+  "checked": "2026-12-26"
  },
  "dart": {
   "corp_code": "00113058",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "unit": "백만원",
   "periods": [
    {
@@ -1125,5 +1125,9 @@
   }
  ],
  "news_checked": "2026-12-25",
- "errors": []
+ "errors": [
+  "누리집: 재무상태표 PDF 링크 없음(이전 값 유지)",
+  "뉴스 \"Velocity Clearing\": HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s",
+  "뉴스 한화생명 벨로시티: HTTP 503: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; background-color: #fff; color: #000; }</s"
+ ]
 }
