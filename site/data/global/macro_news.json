@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T10:33+09:00",
+ "updated_at": "2026-12-27T10:02+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -23,10 +23,10 @@
     },
     {
      "date": "2026-12-26",
-     "time": "10:27",
-     "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
-     "src": "매일경제 마켓",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81cTZjWnppa0JMMmlRN19tSGo1NTJPMDFQVURLeVVaZlZGWXVqSG1zTUZLVFFrSXhzRWl6dkJNOWMtelB3WVJVQnV5bFk5WlFUVHc?oc=5",
+     "time": "18:35",
+     "title": "코스피 외국인 비중 8개월만 최저…’팔자’ 지속",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZSlhnMU1oQkFYdkVhalVmVEozLVRNdzE5XzVaZHpKRUUzMV9JWC1vRWE0UTV0MFg3VU1leUdhSWo2ZWZDN1hiVHU3bV9hYjRuRVJJaUFBeUhmNEVZQ2s2RURTRE1HSXc?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-27",
+     "time": "07:00",
+     "title": "연말 증시 관망세…배당락·美금리·FOMC 의사록 주목[주간증시전망]",
+     "src": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbEZ0S0hDWTAtcmVqbS1hMWE0U0ZUOVAtd21aZS1KdkZEeUx5bi1VSkgwci12TVd1aV9kSGdZNndIRmdwMXc3RjRxNVBjWS1uR0N5SkhVSXdQVlQ3N0lIRNIBeEFVX3lxTFBRNVNELVM4QWxSSnZTdTFTQm5kbk1nRHJKaG9TVTlad0RUZGJPXzh0Ti1hX3dfamoyNUtyS3YwdnpYQWdOVm5OUjJlckRkS2w5elh6WXlQb2dMUHJfUm5NRmdReHVfRlNZSHBkeEVRMjFuSGZxVzNEWQ?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-24",
      "time": "17:28",
@@ -48,14 +56,6 @@
      "title": "Treasury yields move lower as investors weigh the state of the economy",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vV2szSFF6UGU5SkdzWldrOG9sQlU5bnRoMkRteEZmVXVTWkM1d0QyQWtFamlvSW42OFE1V3BaRU95WV9ucGVBNjBZYW5xd0xjcEdSU2lfb1l6VTNtY2luSzRWTUtmQjVNOXVrOWZTcUl2QXRGVXpn0gF8QVVfeXFMTWRVSkhlaGlhTWs3bl9TTmdoVV8wN1N6TF9XMzNkSnY3UGFPYnRmVWdBTWVyNHdLMGlGRzRiMU1DeGpKdjlGTjhMNE90VjRnMTFFMUxQeWhJUkhwbmdRbG02N2xsd01YNExvMmJSODB4NGNqSkJXQU90a3VjWQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-24",
-     "time": "05:19",
-     "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm91V3VPMkF4a3d4UGFadnlyaF81dFdpbHlCNVJXMVE3LVV0al9xT2t0MGRtRG9XWnBvZmZSMzVpdGZ5cTJRaXBiLVptQTkxdHNOYWhWcG1NWmg1MnBZUEZYSjBEQWlDVjhOMEdLUnR2aTRDTU12Mm9NWHI3OGR2c25CRThYWk82Q3gyVWU1RHE4c3ZnSVZyRnd1eldGUGtSbVc1aHlrNDMzMGtXMXRPYw?oc=5",
      "priority": false
     }
    ]
@@ -151,6 +151,14 @@
    "label": "중국·홍콩",
    "items": [
     {
+     "date": "2026-12-26",
+     "time": "17:30",
+     "title": "Opinion | China is raising property sector’s profile, but don’t expect more stimulus",
+     "src": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN01DOE5JTW9RLVp6dmJfdm0tQW1WRk5VNlZnVG9rcE5TaXNJY25FYWtYOEFBQW9ZSjcxTzQtUlJhZUlDaTMzdnNTQWNQTnh5ZDluaGVFM0JZUEVnMzN4RWY2d3ViMGJBX2ZtMHdGUjJ2QkpqeDQyZWQ1cWhYWEdnT1pOTGZ2QS1rbGYxbklRTk4xR0hyOFhwYjFEb2kzMlZaZUJGVFpoeFBPV2pLQ19GWnctY1NHb3JXaGtySGpET1PSAcABQVVfeXFMUGY3aS15YWtpcndOSzY4ZEtnTVpuVVQ3c281b1hSVkFZeFJOZ1h0djJDMl9ZNm9FZXMwblRzZVB4WmxQcXNfTXlLTjNOUF9vaDIwUVhfWVN0OVpoWVdQMERzUkd3X3NZNE9uOTlEczQ1MjBEY281S0o0ZndsU2ZFTDhpRDlWQVNpVlVHdl9NQTdtU0kyd0VxVUNmTlN1eTRBekFpSmE4c1JkUkJrWVAyZ0ZWR1ViS3BUcmRlWENwWXZ1?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-22",
      "time": "20:59",
      "title": "Cyberattacks risk 'unauthorized trades' in Hong Kong stocks",
@@ -164,14 +172,6 @@
      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3Rma01kSmFpMjhyc2swTmVYN3VMSDd4UVlzYkFFT0laYXlPbG11NHduU2owbVBxbW1FN29LR0VKbE1qTldjdXg1S2g3ZG8tYUtMdU15WTVjZjhsbk9PdVBvZXcxNXZYeVdra0R3R2pINDJZY1JSckJsckhTekY3NC1n0gGHAUFVX3lxTE1HcmNyYVYyZ2VWdEdpMFlQMmZEcy11N3dXcGlKcTY5RmdmQlRhME1HWWpYbmpsOUFjVVpVMV9sZ1BkZkFnTVNUeUxCV1dkMFNEM0xwa1piVWpabk1PZFpWY3VYT0hHSUJYSU1oSVNOS2xibklmckZYejAtYmFOOGxGZEIxMkR6SQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-18",
-     "time": "17:44",
-     "title": "China likely to keep benchmark lending rates unchanged for 19th straight month",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaGg3Uml4UGI3UVI0Rk5STmY3YUlqVnNNNlV4SzZTS3ZIQmFRZjJhODl1ck1PbmtSQWlpTWVSb2VaRnN6WWZVTjJkMVYwWldLODhESE42ZUI1c19sWUZpR3pqZFQ5Wmdsdnp6YTVTRmFPT0hRX1dqRWdvamJCZ1NTRmt2VEN4cVVfNTRaOGZqTDNFdm01aGtNV0JocXhUVVE4Tll1N0NFYWQyaEZfaFI5Ym91eDVSSmhrYmYxMFZtc1lGbFQxY0ZYdkw5Tlk2bHdYb2RrVVNzd1Q0UkpsZm9JT1pGeWNMME1sUU1pRVdVRE1lME9EcXRna0dMMXPSAYICQVVfeXFMUDhnYXF2cm5Dc2EzOVNBZE9PVmRYb09xRnVnOTZPMjZYTVZvSlZEaVVHQzZBRUNCbVN3b0ZVMzZhcm1iSmFxa3pjQzJKNXNTSDZoVXJTMUdlTVNTRExPV0pNSUZiR0N0YTFhZ0l6NTZmX2VlRTdiQWVyclZvSHNfYmlYY2NwWmJwUENQUHVEeGFsUWxjLV9FYVVkQ1RIWk53dnhtdGdFN0xsVFJKbVRod0w5TU40bElJMllCR1Rkb0NwemFRME9xc2YwQWRNUkNvTlp1U3FHQXdLNkVHYU9SQlBYNllBd1Z1R0dqUERialNCZTNlUXlrMGtzbGNfVWlUMWZB?oc=5",
      "priority": false
     }
    ]
@@ -189,18 +189,18 @@
     },
     {
      "date": "2026-12-23",
+     "time": "14:25",
+     "title": "Singapore’s core inflation rises to 1.9% in November on services, food costs",
+     "src": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbXNtbHBlU3VPb2dJcU5QZExkTXBOYmsyTm1UU2tkMTdVZXVzeW9raW1STklwWTdlSmNSWjZtR3NvbHNGUWFFWFdlNjdyWmpfRnVaaEtxZlJoSWhvLU44ek0wUk5KUTh3N245bmtlZlV1R2FpNzV6ZS1kRmR3ck94YVBUc255ZnZpVUhHOXZFclY5d0dVaHU2SjRvcw?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-23",
      "time": "14:00",
      "title": "MAS narrows 2026 core inflation forecast to 1.7%",
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkM3S3N0Vko4TDVmMzRxZmh5a05FejNrOTVEVEJqeGdCbExYLV9GSUNoeXhDV1hfd2FWdGhkdl82VWtsdDNFYmI1eVVCaU9WSWtubnV3Q045R1RnTk1rcEJKVXBRdmdKQnBtVnhub2RITERycVlaTEh1WnFkRlhtSzZ3RFpkWmhhZHRxZGplbFY?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-22",
-     "time": "19:41",
-     "title": "Singapore stocks rise despite drag from local banks; STI up 0.2%",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWNCcTh2WEhkampvd1g1cmlVYVZQYmZvMU9fWGlKTU5pVEZFdlZjVzNtbldpSGdGaGtMa0FkRFVMUkFKMjgzMFY2cnAwQm43WHMwWUxKcEY1UFhLaU9uMEpIOThmN3NvV2E2VGFYSlllZzJfWTZmSld4X1VCRW1Fcll0bXZGQ09nQnlIeFp0S3NBdlZmd1ZKZDdVcklMQ3FaemNqWlN1TWI?oc=5",
      "priority": false
     }
    ]
@@ -226,10 +226,10 @@
     },
     {
      "date": "2026-12-24",
-     "time": "10:12",
-     "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-     "src": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM2Y2MkNZcC1lcDVLUkc2dE5Ocy1xcXRYb0EzdHVxenphS0tXa1NuUDdCbk1KbUduUGdoOUdlUDVMYUNnQ3U5eEd6Y2t0U0RDRnFvUHlFLWdZdmdwTUNfMXBRUkhJeGNyOTVJd3B0dVR3bXJxbS1VSGd2c1hQRGJidHptbkhybGRuaF8zWTRBckQ4dnI0SnlmZFN0VnFBLVFVcEFPVHVtOG5xWU1IbjlzbUdiWWNYbk1Pcnhta2VyV0RRVU04V0JRQ3JENmc2MjV5c3JaeEtXWDBLYVpCUG9tZmxGNERvLVpGOC1xSV9YVXVDWnQ3c1ZxN3Nya29iQmJOaW1lYdIBigJBVV95cUxNVmlRZmdSZG9wSGp5LVhZRU1fblh5SV94c0pxRWk5YUs5a0hqLTdoSlpUNmFPUzJxYm44N2F1MkVSbkZtNFBsUEZGMjlMVGpySi1vdGZDYUZRYjhDU1paY3RPWFVEODRtaFJZLWFFWC14SExQdmxoMWl5UkFfeWgtbkZZcjBKc05xMVlwemtldUUtaU0tX3k3S2tjVEthc2kzdVpDZ05icGRKekRwSjRqREJCd3Z5R3JyTFlLdUo2Vm5ycGUtMWlqNzNXZ0NjYlh4LUpDSnBjOGRWcmxBV3N2OTJ5TXNUSjJKY1A4VjBvRTFyN0NYakZSUnFFYkVBS3NLMWhIS1FXNW9Ddw?oc=5",
+     "time": "19:45",
+     "title": "Indian shares post worst week in 2 months on rate, oil woes",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
      "priority": false
     }
    ]

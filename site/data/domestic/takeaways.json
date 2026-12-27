@@ -1,6 +1,6 @@
 {
  "spec_version": 3,
- "checked_at": "2026-12-26T10:33+09:00",
+ "checked_at": "2026-12-27T10:02+09:00",
  "countries": {
   "VN": {
    "country": "베트남",
@@ -326,7 +326,6 @@
    "reason": [
     "구간 변화: 구조적 악재"
    ],
-   "last_check": "갱신",
    "candidates": [
     {
      "rule": "MKT",
@@ -613,7 +612,8 @@
       "구간 변화: 구조적 악재"
      ]
     }
-   ]
+   ],
+   "last_check": "큰 변화 없음"
   },
   "SG": {
    "country": "싱가포르",
