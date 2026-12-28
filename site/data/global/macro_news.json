@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T20:59+09:00",
+ "updated_at": "2026-12-29T04:17+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -37,6 +37,14 @@
     {
      "date": "2026-12-28",
      "time": "18:26",
+     "title": "Treasury yields hold steady as traders return from holidays",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jallXYVpHMVA4SGdXZm5wcFp3c19GLURwTjZtcTJiX0JzeUJjbGJxTFNIdTB5blFoOXB4RlEyZklhNjlrVm5UaFNOREVlSU5tMWhIQVlMTUhqYm9TNWpHZ2Q0SGdSNWZ1U3lRSnRWRmJicFXSAXhBVV95cUxQT2NDSFByYWpBa1liOElhSTBIbkNjcjlXQ2lTX0xnbFZ4ZkFzR21WZU1yZHdTUWNYblo2c1h2VkpTYUR4VG16VUczZXlETkNjcDRvaU4zQlhOeW8wMTJ5dV95V09OeV9ETHBsdE4zNUdubzNaenR5cmM?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-28",
+     "time": "18:26",
      "title": "Treasury yields are slightly lower as traders return from holidays",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jallXYVpHMVA4SGdXZm5wcFp3c19GLURwTjZtcTJiX0JzeUJjbGJxTFNIdTB5blFoOXB4RlEyZklhNjlrVm5UaFNOREVlSU5tMWhIQVlMTUhqYm9TNWpHZ2Q0SGdSNWZ1U3lRSnRWRmJicFXSAXhBVV95cUxQT2NDSFByYWpBa1liOElhSTBIbkNjcjlXQ2lTX0xnbFZ4ZkFzR21WZU1yZHdTUWNYblo2c1h2VkpTYUR4VG16VUczZXlETkNjcDRvaU4zQlhOeW8wMTJ5dV95V09OeV9ETHBsdE4zNUdubzNaenR5cmM?oc=5",
@@ -48,14 +56,6 @@
      "title": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까",
      "src": "매일경제",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GeVl1YjlEbWQ5QWZOSXVEZ3RERVpFZ0JDYnRYdEZVR1A4Q1dXRFg0T1Nab082TWJYYVAtQlRCMEVUeUI0Rk4wU29aempLamNKUWc?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-27",
-     "time": "17:21",
-     "title": "뉴욕·상하이 증시, FOMC 의사록…내년 1월 금리 올릴까",
-     "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVkRCUWNhYzRXX2VVY2FUbVNkV1ZhTGt4U2hCR2lvREtPZnBHb2t6VlJQWFFsOHZMdk9YWW9sNGt0M2JjTzU1ekZQUHh2S3FKeG1JMkJnWXd3Zw?oc=5",
      "priority": false
     }
    ]
