@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T09:59+09:00",
+ "updated_at": "2026-12-28T10:31+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -46,9 +46,9 @@
     "src": "Thời báo Tài chính Việt Nam",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUDczWl9KdldYaHl1WjZ1MElTTjFVbm1xVVZud01fX0RSeF9LLUtGXzZlUDFVMHlZTllZcXVVekdhQnd6MFdBbWpiRnJTM1JZUkNvc0htSzlEQ3RZNmNuWHlJRG9IMFItTjU2T1BwXzh0dVpFMmdQR3pyY0k4RWRSeklnVjF1NHZUTVdNMEpJZllXVUlROGx5cUtISkZyaG92UG1PcW9TUUhnNXFXXzlqQjkyMUJZTUlrQTlfVHZOUm9CWGV1dXpKeW1B?oc=5",
     "site": "thoibaotaichinhvietnam.vn",
-    "title_ko": "대출 대출 대출은 거의 8조 9,000억 VND로 증가했으며, KB 증권 베트남은 이자가 15% 이상 증가했다고 보고했습니다",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "대출 대출 대출은 거의 8조 9,000억 VND로 증가했으며, KB 증권 베트남은 이자가 15% 이상 증가했다고 보고했습니다"
    }
   ],
   "KB증권|인도네시아": [
@@ -395,10 +395,10 @@
   "미래에셋증권|홍콩": [
    {
     "date": "2026-12-16",
-    "title": "미래에셋증권 홍콩법인, 토큰화 자산 플랫폼 'RWA Arena' 출시",
-    "src": "전자신문",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JeUo3c0xPc3Y5bVpRUW5pYlFLSmtYWU10MW94R1JZOUM4dTdVVGtuMnBzY1pwTFNORV83d2VqSzF1dnA0TjllcWNwdFVCQQ?oc=5",
-    "site": "www.etnews.com"
+    "title": "미래에셋증권 홍콩법인, 앱에서 토큰상품 주문하는 ‘RWA 아레나’ 출시",
+    "src": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51eTVYcFRzMTY1dE5aR2U0bktVX1pVZ1h2ckIyQVRFSXd0cWZQVHMtVDJQY1hyTnFaR0xPRVBXLThHekV1d2FnQTB0eF9KTVJGRmc?oc=5",
+    "site": "www.mk.co.kr"
    },
    {
     "date": "2026-10-30",
@@ -876,8 +876,5 @@
    }
   ]
  },
- "errors": [
-  "\"Korea Investment & Securities\" China (en, 365일): HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, ",
-  "한화투자증권 베트남 (ko, 365일): HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; backgrou"
- ]
+ "errors": []
 }

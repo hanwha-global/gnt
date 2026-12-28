@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T10:02+09:00",
+ "updated_at": "2026-12-28T10:33+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,11 +22,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-26",
-     "time": "18:35",
-     "title": "코스피 외국인 비중 8개월만 최저…’팔자’ 지속",
-     "src": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZSlhnMU1oQkFYdkVhalVmVEozLVRNdzE5XzVaZHpKRUUzMV9JWC1vRWE0UTV0MFg3VU1leUdhSWo2ZWZDN1hiVHU3bV9hYjRuRVJJaUFBeUhmNEVZQ2s2RURTRE1HSXc?oc=5",
+     "date": "2026-12-28",
+     "time": "09:40",
+     "title": "한은 \"대내외 여건 따라 기준금리 인상 시기·속도 결정\"",
+     "src": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWUpUdE1BT0wwRGs2YnZFcFI2d1JnZjZGZzRoZ01SNXdJSUhBb2dxYnNNYVd2Mml0aHdfc3VLOG13cWxwRnB2TW5STXJKQ2NnUGc?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-27",
+     "time": "17:21",
+     "title": "뉴욕·상하이 증시, FOMC 의사록…내년 1월 금리 올릴까",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVkRCUWNhYzRXX2VVY2FUbVNkV1ZhTGt4U2hCR2lvREtPZnBHb2t6VlJQWFFsOHZMdk9YWW9sNGt0M2JjTzU1ekZQUHh2S3FKeG1JMkJnWXd3Zw?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-27",
      "time": "07:00",
@@ -46,14 +54,6 @@
      "date": "2026-12-24",
      "time": "17:28",
      "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vV2szSFF6UGU5SkdzWldrOG9sQlU5bnRoMkRteEZmVXVTWkM1d0QyQWtFamlvSW42OFE1V3BaRU95WV9ucGVBNjBZYW5xd0xjcEdSU2lfb1l6VTNtY2luSzRWTUtmQjVNOXVrOWZTcUl2QXRGVXpn0gF8QVVfeXFMTWRVSkhlaGlhTWs3bl9TTmdoVV8wN1N6TF9XMzNkSnY3UGFPYnRmVWdBTWVyNHdLMGlGRzRiMU1DeGpKdjlGTjhMNE90VjRnMTFFMUxQeWhJUkhwbmdRbG02N2xsd01YNExvMmJSODB4NGNqSkJXQU90a3VjWQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-24",
-     "time": "17:28",
-     "title": "Treasury yields move lower as investors weigh the state of the economy",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vV2szSFF6UGU5SkdzWldrOG9sQlU5bnRoMkRteEZmVXVTWkM1d0QyQWtFamlvSW42OFE1V3BaRU95WV9ucGVBNjBZYW5xd0xjcEdSU2lfb1l6VTNtY2luSzRWTUtmQjVNOXVrOWZTcUl2QXRGVXpn0gF8QVVfeXFMTWRVSkhlaGlhTWs3bl9TTmdoVV8wN1N6TF9XMzNkSnY3UGFPYnRmVWdBTWVyNHdLMGlGRzRiMU1DeGpKdjlGTjhMNE90VjRnMTFFMUxQeWhJUkhwbmdRbG02N2xsd01YNExvMmJSODB4NGNqSkJXQU90a3VjWQ?oc=5",
      "priority": false
@@ -122,27 +122,27 @@
    "label": "일본",
    "items": [
     {
+     "date": "2026-12-28",
+     "time": "09:19",
+     "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-28",
+     "time": "09:18",
+     "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+     "src": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWkVhWWM4SjA2alpEaFJOSER3dHJEVkVXOGtsOVA4ekNnc0FRTVNTbUpYQlczSVAwY1NwZzNORDI2eXlhb0JlWEVuV1VKYmJIVVFzdkNqQ0RaSU5LNlNHb3p5UmRhZUhQTE1zUE9MNUdkWkdjelF3WGFmUmZMRDZpSWYwbFdlNkZTbVFkbjF4OXlxZUlOazY5R1g4WkhMZHBjclpVamZPUlh5NkFpek4zQm9SbUpmQdIBuwFBVV95cUxOVjVxNm1JdjRSekdQWFBZSnFSTjZRc0JnVFduaDBRVnlKS0hHMF9hNXdwbDgtLW5TanBOQW5uUkE1dkJRNHozc0twZkQ3U0FKeGVEZHJNR2xReHFOZ1hsWE5oNmR5WHdTcTBIUFhta2xOTk94cnhIeHB3bzRhNmlQVU1FT3VUUV9OU2dyMDN2X0l5T3JicGJ5Y2gwWFZtQ2xiY3N5NTl4b1BZTDdmQkRtUVNmTVpVNjVtMENB?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-25",
      "time": "13:13",
      "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb1BuRDZQRWc5Q3NNcWd3WFpVcjR1dERKTzNuTTBlb1h0cG1fX1ZLQ3NNUDFPTnM0R2wwam1oMmctV0RCcUV5TGctY1dOR1BhcW1yR215REtOcHl5ZF9qUmlKdWZhOU5QYmstczJUeVB1SzdqaHA4Z1dkYkV6akRuMkUtM3F1M0tZZHNSUERJSjFTUm5iR1pfQXVRcjJVRzNfT00xQkJCU2hldXU5NHg2LTczNE1TVlRkWTJwck11Y1JlT3BUcnJ2TGZnVkxkc1ZjVm9B0gHYAUFVX3lxTE4yUnUwVVpfSnRxZWVvMUh6WExQWnZxcTZKVzVSbGZyUERycjZTS1RSVi1USFNJMEtFeTdySzdPSXB3RER0VkpXR2Z1cVp0RmJDbDdGN18wenc2NHBWZHd4amlZa1AzTWRHVGpnRjJvRkVOOS1aYkYwREFydmJiaktVWThkQThqVU1ueDltTkFobG1oZVI2RXpDMTRGT1NlZjE4dkgzRFJkMEFtTVQ1ajFad0NqRVZTQ0hHUFdlalhMN3o3cl9NdVVROWVLT3d2TTQydDVpX25vVA?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-25",
-     "time": "09:42",
-     "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-25",
-     "time": "09:12",
-     "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
-     "src": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGRwTlpBbkdLaXNxaWFWT0RYM2xROE12RzVZQUg2UzdRNUhhVmhIU0hjRERxT0F5VDI2X2YyMG1Hei1pVGVHN1ZiS0tva1RUTUtZTGVSWjBBaXYtcW5kaWpKOGhBSjF1V0N2SnVGTzdTbGZTb083SV9Tc0p6cm4tZHhLMndNRm10ajhhTUVabWhUaDZwSTZsek1qNEw1ZEpUdk9UdjBqM0hhdlFmWk9CbjBB?oc=5",
      "priority": false
     }
    ]
