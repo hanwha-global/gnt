@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T10:33+09:00",
+ "updated_at": "2026-12-28T13:02+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -358,9 +358,9 @@
    "date": "2026-12-04",
    "time": "17:00",
    "title": "NH證, 인도 ‘초이스 증권’ 지분 32.2% 확보",
-   "src": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjb1p3VE0xV0xaTElyd2JhZWo0cW9Ja3JybTlVeGlDalh5aF9tUUVub3Y2VUZkZ0t5aWo1am1hNlRQYU5WNGNpYXl5N2wxR3E1ZGc?oc=5",
-   "site": "www.mk.co.kr",
+   "src": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oVmc5NHdudjVtZkhnbUpvRmt2MHkxSUNoZUkxM2N2TS1GRkNPWGJDeWxVand5MWhObF85UXdXcUlHOXE2aTVTQXlxU3BvcURQb1E?oc=5",
+   "site": "stock.mk.co.kr",
    "firms": [
     "NH투자증권"
    ]

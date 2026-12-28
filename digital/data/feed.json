@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:54:29+00:00",
+ "updated": "2026-12-28T04:03:09+00:00",
  "keep_days": 30,
  "errors": [],
  "markets": {
@@ -116,9 +116,9 @@
    },
    {
     "date": "2026-12-25",
-    "title": "OCC weighs changes to $1.3 billion stablecoin expense rule weeks before GENIUS Act starts",
-    "src": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQmhVbE9NSl92T3VZUGNfUFg3RHNidFRSTkNYa0tDZTJGdVJFdS1peUV0RmFfLThTWE1nV3Fhd1NiemxBa1QtbXc5YVdKQWpIUXBJcVg0dlRyc25UcWdhNVNuNnNlUFBIUVFxaUhOaGpoRWwwNmhseUhZcTJWNzBrZlV4Q2xaSGhwZVdtT1Z0QzY?oc=5",
+    "title": "Tokenization Weekly: The SEC is breaking down the barriers between Wall Street and crypto",
+    "src": "CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTVOV0R6VWR6dE5BUW4waU9IZTFEWUtXUWFfdXh3VnhfTTVqSFJVc24wSTVPUHRSVU1GRTlvZ082RDN6SlAxdk1jSVpMWlNmZHJ6WXFNcWJVNDRJZ0RSUmFBblZfQ2tvaUE0MFYyWk9Vc3ZrdDVDLUQtS2JSZTAwVEFKNVpFRlNTM0xrNXZ5eFRLQ0VjdExyRkw0OFBOSGFOTG1uaF9uVDB2bmVwc0thcTRrWnk0X3RB?oc=5",
     "code": "US"
    }
   ],
@@ -153,13 +153,6 @@
    },
    {
     "date": "2026-12-25",
-    "title": "Japan FSA Proposes Tax Exemption for Crypto Derivatives Margin Interest",
-    "src": "KuCoin",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWdCcFRTUWt1YmZXMTd3NmR1Mk9nOV9jTEt0OFFiU0t5ajUzcmZCQ3RZTGtYNk5BdVZYUl82WURFeU16UE9oYkIzMlM0WWdZUVAtV2tOdzhwcVhDUWRNM3lIMjkyTTNDMS1GZ1d5Z3ZmbzRmRW5qdjVrbVNXcXZjeFhvZUctUHJCNTRMY3lLVU1EMzBmempXc2RGVjM3ZmdIUFdnSlRuVjk?oc=5",
-    "code": "JP"
-   },
-   {
-    "date": "2026-12-25",
     "title": "Japan FSA Plans Dedicated Crypto Exchange Monitoring Office",
     "src": "CoinLaw",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55ZWlCdVUyX08tQmt3WTVaSHlYcXR5dXNLTlI2R1VqMVlQUEwydGd1WHltOVBocVZFUmNNMlBwbG9hZ1hPY0NIXzNHLWhDajJhMktpS2VoS2UxN2lJY2ViVy1SSFc?oc=5",
@@ -178,9 +171,23 @@
     "src": "블루밍비트",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iLXE4N2RUOUF0VUphT3hqMmlwd09hTE1YbXRVNEw2QVBSZFFvMzgtaXhXR1BxOTZyb0lUS0FQT3Q2MHY5N3FiY1VRWG5MWklY?oc=5",
     "code": "JP"
+   },
+   {
+    "date": "2026-12-25",
+    "title": "일본은행 임원 “디지털 금융 새 국면”…토큰화 결제 실험 끝냈지만 출시일은 미정",
+    "src": "위키트리",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZZldLVVgwSTZ5QkpqTVlFbDRuMlFSM0g0NEZVN3QteDVVZmlkT2hfMThacmlEejAxWFA2R0lHM0FTb29pckJSWVQ3UHFIUVFwVDRVZ0p3?oc=5",
+    "code": "JP"
    }
   ],
   "VN": [
+   {
+    "date": "2026-12-28",
+    "title": "SBI Holdings, FPT, GELEX and VIXEX join forces to promote blockchain and digital finance in Vietnam",
+    "src": "Vietnam Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQzlISnUxOVlWcGRmYnY5RHgyUHZTVWdZYkJaRDVUNE5uSVdSenYxejdRdWR2YmFWc1ZWX2tEVThBb2lMa0VGdS1DUDNFVllRbGItN08xM0FIT3V6X3pqV1dOLUI3S2VHalg2Ymd6SDNUbVYxOTNJWC0zMV9iWHlWYl9UaVZkcmtnNWh2bFN6RnBKeVNGZmNmbXkxOGZHenhNcVhGYkpJUkFnZVlGQmI3MHJlWWpodE9jQmtKSEI5N2dTamM?oc=5",
+    "code": "VN"
+   },
    {
     "date": "2026-12-27",
     "title": "Vietnamese crypto exchange VIXEX: SBI wants to buy up to 49%",
@@ -228,13 +235,6 @@
     "title": "SBI And FPT Consortium Signs MOU For 49% VIXEX Stake As Vietnam Digital Asset Law Takes Effect",
     "src": "OneBullEx",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcEpOeER2b25KYUZ1TEl4YTZaa3NaQ3N2Zm9vbTdjVDR3ZTRLTjhkVFVHY0I1NThYcmJJYTFZLTJ0N25NRENaOXlKaXJkbFdxNlVpMTZYRlJfYlJVanI4MjFKZ21VOWtXS3BocWtXX3JJRzkyUGtFcG5LNFZsNXllNm1LWlpKaXRGU0VEdjY3TlA3YXlhVGZFOWx5ck1UTUo0VEotVTROZEs4c3ZyRGtERGNzREZWbXJqUk93aTFyS1A4SXpsQTZTREN1MkJhQQ?oc=5",
-    "code": "VN"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "SBI Holdings Signs MOU to Explore 49% Stake in Vietnam's VIXEX Crypto Exchange",
-    "src": "BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FWGQ4dUlvUkQ2eWZrb0ZBaHhyZFRqdFdfd0ZmN05TeW1pRUduRzBIUXNUNldncDEwTTB3MGhLSWZSQXkyZmw4MWk4TGdzUDF0Znh6a0JXZmh5ZkNkdjRfZnowYjU4R3ZLQnpBcGRRWWx2cW5pU0E?oc=5",
     "code": "VN"
    }
   ],
