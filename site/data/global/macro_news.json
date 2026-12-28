@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:02+09:00",
+ "updated_at": "2026-12-28T20:59+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -23,10 +23,10 @@
     },
     {
      "date": "2026-12-28",
-     "time": "12:01",
-     "title": "외국인 '팔자'에 코스피 1% 하락…삼전닉스 동반 약세",
+     "time": "16:26",
+     "title": "코스피 ‘1월 효과’ 통할까…외국인 복귀 3대 조건은 ‘SOX·환율·VKOSPI'",
      "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaSGFsVmhjWUN2TEtKMTVucTJFN3ZNMTN4X25KTXNzMExCaTcyWjhtdDMwQmpZemRJNXVjVzVRSlEwRUtxekJieGRFdXhlZkZodXlRRnZJVEZWZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ3UtamlGblFwZ1ZWRl9pdWpnZFhlYzh6NVVNRTg5eVVMZGNsb3M2RVAzV1BtOEI0SU9kSUdoSkpyQjg4cUZ4RnN6cnA5NW1lSVdUUWhsaHZMZw?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-28",
+     "time": "18:26",
+     "title": "Treasury yields are slightly lower as traders return from holidays",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jallXYVpHMVA4SGdXZm5wcFp3c19GLURwTjZtcTJiX0JzeUJjbGJxTFNIdTB5blFoOXB4RlEyZklhNjlrVm5UaFNOREVlSU5tMWhIQVlMTUhqYm9TNWpHZ2Q0SGdSNWZ1U3lRSnRWRmJicFXSAXhBVV95cUxQT2NDSFByYWpBa1liOElhSTBIbkNjcjlXQ2lTX0xnbFZ4ZkFzR21WZU1yZHdTUWNYblo2c1h2VkpTYUR4VG16VUczZXlETkNjcDRvaU4zQlhOeW8wMTJ5dV95V09OeV9ETHBsdE4zNUdubzNaenR5cmM?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-28",
      "time": "04:30",
@@ -48,14 +56,6 @@
      "title": "뉴욕·상하이 증시, FOMC 의사록…내년 1월 금리 올릴까",
      "src": "한국경제",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQVkRCUWNhYzRXX2VVY2FUbVNkV1ZhTGt4U2hCR2lvREtPZnBHb2t6VlJQWFFsOHZMdk9YWW9sNGt0M2JjTzU1ekZQUHh2S3FKeG1JMkJnWXd3Zw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-27",
-     "time": "07:00",
-     "title": "연말 증시 관망세…배당락·美금리·FOMC 의사록 주목[주간증시전망]",
-     "src": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbEZ0S0hDWTAtcmVqbS1hMWE0U0ZUOVAtd21aZS1KdkZEeUx5bi1VSkgwci12TVd1aV9kSGdZNndIRmdwMXc3RjRxNVBjWS1uR0N5SkhVSXdQVlQ3N0lIRNIBeEFVX3lxTFBRNVNELVM4QWxSSnZTdTFTQm5kbk1nRHJKaG9TVTlad0RUZGJPXzh0Ti1hX3dfamoyNUtyS3YwdnpYQWdOVm5OUjJlckRkS2w5elh6WXlQb2dMUHJfUm5NRmdReHVfRlNZSHBkeEVRMjFuSGZxVzNEWQ?oc=5",
      "priority": false
     }
    ]
@@ -123,6 +123,14 @@
    "items": [
     {
      "date": "2026-12-28",
+     "time": "11:13",
+     "title": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-28",
      "time": "09:19",
      "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
      "src": "Reuters",
@@ -136,20 +144,20 @@
      "src": "Livemint",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWkVhWWM4SjA2alpEaFJOSER3dHJEVkVXOGtsOVA4ekNnc0FRTVNTbUpYQlczSVAwY1NwZzNORDI2eXlhb0JlWEVuV1VKYmJIVVFzdkNqQ0RaSU5LNlNHb3p5UmRhZUhQTE1zUE9MNUdkWkdjelF3WGFmUmZMRDZpSWYwbFdlNkZTbVFkbjF4OXlxZUlOazY5R1g4WkhMZHBjclpVamZPUlh5NkFpek4zQm9SbUpmQdIBuwFBVV95cUxOVjVxNm1JdjRSekdQWFBZSnFSTjZRc0JnVFduaDBRVnlKS0hHMF9hNXdwbDgtLW5TanBOQW5uUkE1dkJRNHozc0twZkQ3U0FKeGVEZHJNR2xReHFOZ1hsWE5oNmR5WHdTcTBIUFhta2xOTk94cnhIeHB3bzRhNmlQVU1FT3VUUV9OU2dyMDN2X0l5T3JicGJ5Y2gwWFZtQ2xiY3N5NTl4b1BZTDdmQkRtUVNmTVpVNjVtMENB?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-25",
-     "time": "13:13",
-     "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb1BuRDZQRWc5Q3NNcWd3WFpVcjR1dERKTzNuTTBlb1h0cG1fX1ZLQ3NNUDFPTnM0R2wwam1oMmctV0RCcUV5TGctY1dOR1BhcW1yR215REtOcHl5ZF9qUmlKdWZhOU5QYmstczJUeVB1SzdqaHA4Z1dkYkV6akRuMkUtM3F1M0tZZHNSUERJSjFTUm5iR1pfQXVRcjJVRzNfT00xQkJCU2hldXU5NHg2LTczNE1TVlRkWTJwck11Y1JlT3BUcnJ2TGZnVkxkc1ZjVm9B0gHYAUFVX3lxTE4yUnUwVVpfSnRxZWVvMUh6WExQWnZxcTZKVzVSbGZyUERycjZTS1RSVi1USFNJMEtFeTdySzdPSXB3RER0VkpXR2Z1cVp0RmJDbDdGN18wenc2NHBWZHd4amlZa1AzTWRHVGpnRjJvRkVOOS1aYkYwREFydmJiaktVWThkQThqVU1ueDltTkFobG1oZVI2RXpDMTRGT1NlZjE4dkgzRFJkMEFtTVQ1ajFad0NqRVZTQ0hHUFdlalhMN3o3cl9NdVVROWVLT3d2TTQydDVpX25vVA?oc=5",
-     "priority": false
     }
    ]
   },
   "CN": {
    "label": "중국·홍콩",
    "items": [
+    {
+     "date": "2026-12-28",
+     "time": "14:00",
+     "title": "Hong Kong stocks deepen losses as US strike on Cuba compounds AI chip-curb jitters",
+     "src": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeE8xSWNDckVyRlpjY2xPN1VCZnVXZTVFb2tRZWpicHRROHZiRUlYTjV1SmZxX1NRMDA1eTN2YV9zcnFVZ3hyYktINHZuSWR3ZzgxaEszbGlrcTR4TDkxX0draDVObXNKb1ZTWmNoN1Z5V04wRXBKcjRHRmVDVThyQXA1bENPQ0Frazh6cEZOeVotcEk1WFVsaFlYWjBRa2VxWDhpN3hHM0ZBbnY4OVgwVTdLSUgzVnZWVmowQ09MWmtkVExXbmpIaTEtdWdmbG5DaVF6RnZ2TXRmQdIB2gFBVV95cUxQc0plWElhTUJOSnU2N0FJLUZxMjR1a0ZmOVFsSTdvVTFydExhbWtaLWN1ZWRGNDcwd3huTkFVcTlFb01TYnRGOXNaX1FRVjhNOXNXaDloNVY5X21xOWV4dGdNMGN4NDVrNE5NV3BGX1cwLVJpX0E0am5RdmNsYU5XbTFrN3RMS1E4NVVoRGVsSXprM0d2MUdrdHdtcmNRSTdkODY1eHFSMkF0RWl0dGgtSXBzbmFzSXNrdXJGWDYxbHBxSjJoT043WVo0WDdaamFScG5JWE9MT2lpdw?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-26",
      "time": "17:30",
@@ -165,20 +173,20 @@
      "src": "The Jakarta Post",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTmpyNjFKaXRTcXJ0ekljUjlDbkxadDc1ZUUxMW9qN3hFM3lYaTJSeTlURWFUWGlaaHpEeFhHUjEwb0lTTWFDc2hrV2o5T1Z5Ymp2OUMwZG9HRElUWW9feG1BVjRUVHhlRV9abkZFSTNrT1hRSFJCMGFoTDBUWDluWHhPT21jQzlBVjBILWRoZjkxX29LU0x1Q2pxZTNaVXNMUlQ2eUhIcHEyY093?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-22",
-     "time": "11:48",
-     "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3Rma01kSmFpMjhyc2swTmVYN3VMSDd4UVlzYkFFT0laYXlPbG11NHduU2owbVBxbW1FN29LR0VKbE1qTldjdXg1S2g3ZG8tYUtMdU15WTVjZjhsbk9PdVBvZXcxNXZYeVdra0R3R2pINDJZY1JSckJsckhTekY3NC1n0gGHAUFVX3lxTE1HcmNyYVYyZ2VWdEdpMFlQMmZEcy11N3dXcGlKcTY5RmdmQlRhME1HWWpYbmpsOUFjVVpVMV9sZ1BkZkFnTVNUeUxCV1dkMFNEM0xwa1piVWpabk1PZFpWY3VYT0hHSUJYSU1oSVNOS2xibklmckZYejAtYmFOOGxGZEIxMkR6SQ?oc=5",
-     "priority": false
     }
    ]
   },
   "SG": {
    "label": "싱가포르",
    "items": [
+    {
+     "date": "2026-12-28",
+     "time": "18:57",
+     "title": "Singapore stocks notch slight gain; STI up 0.04%",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2tON2NVR0NRSkhBeU5HZEcyakE1ZDgxNldHai1ObTkwMll4eTVoRXhBUktEVmo3X3J0MUxidkQxYzNQWGxuS0hvNE9SQmtZLVBlb0ZvR1ZHLVF4cDFxZEYzaUt4eDBxLWMxaGNyOU1IeWhWVUh0WVl6RnJkbzhtUG9vT016cmNOY1BUV1NuT2hwRkM1Q05ELWNB?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-23",
      "time": "19:40",
@@ -193,14 +201,6 @@
      "title": "Singapore’s core inflation rises to 1.9% in November on services, food costs",
      "src": "The Straits Times",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbXNtbHBlU3VPb2dJcU5QZExkTXBOYmsyTm1UU2tkMTdVZXVzeW9raW1STklwWTdlSmNSWjZtR3NvbHNGUWFFWFdlNjdyWmpfRnVaaEtxZlJoSWhvLU44ek0wUk5KUTh3N245bmtlZlV1R2FpNzV6ZS1kRmR3ck94YVBUc255ZnZpVUhHOXZFclY5d0dVaHU2SjRvcw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-23",
-     "time": "14:00",
-     "title": "MAS narrows 2026 core inflation forecast to 1.7%",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkM3S3N0Vko4TDVmMzRxZmh5a05FejNrOTVEVEJqeGdCbExYLV9GSUNoeXhDV1hfd2FWdGhkdl82VWtsdDNFYmI1eVVCaU9WSWtubnV3Q045R1RnTk1rcEJKVXBRdmdKQnBtVnhub2RITERycVlaTEh1WnFkRlhtSzZ3RFpkWmhhZHRxZGplbFY?oc=5",
      "priority": false
     }
    ]
