@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T03:01:46+00:00",
+ "updated_at": "2026-12-28T02:52:15+00:00",
  "quarters": [
   "2025-06-30",
   "2025-09-30",
@@ -149,7 +149,7 @@
   {
    "code": "MBS",
    "name": "MB Securities Joint Stock Company",
-   "floor": "HNX",
+   "floor": "HOSE",
    "share": {
     "2025-06-30": 6.18,
     "2025-09-30": 6.248,
@@ -241,7 +241,7 @@
   {
    "code": "SHS",
    "name": "Saigon - Hanoi Securities JSC",
-   "floor": "HNX",
+   "floor": "HOSE",
    "share": {
     "2025-06-30": 2.299,
     "2025-09-30": 2.322,
@@ -287,7 +287,7 @@
   {
    "code": "BVS",
    "name": "Bao Viet Securities Joint Stock Company",
-   "floor": "HNX",
+   "floor": "HOSE",
    "share": {
     "2025-06-30": 2.648,
     "2025-09-30": 2.266,
@@ -517,7 +517,7 @@
   {
    "code": "VFS",
    "name": "Viet First Securities Corporation",
-   "floor": "HNX",
+   "floor": "HOSE",
    "share": {
     "2025-06-30": 0.423,
     "2025-09-30": 0.353,
@@ -609,7 +609,7 @@
   {
    "code": "PSI",
    "name": "Petrovietnam Securities Incorporated",
-   "floor": "HNX",
+   "floor": "HOSE",
    "share": {
     "2025-06-30": 0.68,
     "2025-09-30": 0.509,
@@ -747,7 +747,7 @@
   {
    "code": "IVS",
    "name": "Guotai Haitong Securities (Vietnam) Corp. – Ho Chi Minh Branch",
-   "floor": "HNX",
+   "floor": "HOSE",
    "share": {
     "2025-06-30": 0.162,
     "2025-09-30": 0.117,
@@ -793,7 +793,7 @@
   {
    "code": "APS",
    "name": "Asia - Pacific Securities Joint Stock Company",
-   "floor": "HNX",
+   "floor": "HOSE",
    "share": {
     "2025-06-30": 0.053,
     "2025-09-30": 0.06,
@@ -862,7 +862,7 @@
   {
    "code": "EVS",
    "name": "Everest Securities Joint Stock Company",
-   "floor": "HNX",
+   "floor": "HOSE",
    "share": {
     "2025-06-30": 0.125,
     "2025-09-30": 0.096,
@@ -931,7 +931,7 @@
   {
    "code": "WSS",
    "name": "Wall Street Securities Joint Stock Company",
-   "floor": "HNX",
+   "floor": "HOSE",
    "share": {
     "2025-06-30": 0.004,
     "2025-09-30": 0.004,
@@ -977,7 +977,7 @@
   {
    "code": "VIG",
    "name": "Viet Nam Financial Investment Securities Corporation",
-   "floor": "HNX",
+   "floor": "HOSE",
    "share": {
     "2025-06-30": 0.016,
     "2025-09-30": 0.001,
@@ -1000,7 +1000,7 @@
   {
    "code": "HBS",
    "name": "Hoa Binh Securities JSC",
-   "floor": "HNX",
+   "floor": "HOSE",
    "share": {
     "2025-06-30": 0.002
    },
