@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:54:27+00:00",
+ "updated": "2026-12-29T04:06:13+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,8 +66,17 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-28",
+   "auto_checked": "2026-12-29",
    "items": [
+    {
+     "date": "2026-12-28",
+     "title": "디지털자산의 AI·양자컴퓨팅 관련 보안 위협 대응 방향",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjJxY1FoWjBCSW5uRjBpcGpmX1VRdzcyUERFQm11R0w0M21jamZrRHQ0RERzWWk2LVJqcUdUdnBiTzB3eGx4YmVWckxYaTVoSjE4a05ydl9HYjl2T2tiaG5pWkVXbzNZZHQyUjhFSm1wbURUWlZVemctSmJXSzBZUzAtRUs1M0prbWMwQ0VR?oc=5",
+     "src": "금융위원회",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-22",
      "title": "26년 제1차 ｢가상자산위원회｣ 개최",
@@ -536,7 +545,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-28",
+   "auto_checked": "2026-12-29",
    "items": [
     {
      "date": "2026-12-18",
@@ -756,15 +765,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-28",
+   "auto_checked": "2026-12-29",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-28",
+   "auto_checked": "2026-12-29",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-28",
+   "auto_checked": "2026-12-29",
    "items": [
     {
      "date": "2026-12-01",
@@ -823,7 +832,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-28",
+   "auto_checked": "2026-12-29",
    "items": [
     {
      "date": "2026-11-12",
@@ -837,7 +846,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-28",
+   "auto_checked": "2026-12-29",
    "items": [
     {
      "date": "2026-12-17",
@@ -905,13 +914,22 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-28",
+   "auto_checked": "2026-12-29",
    "items": [
     {
      "date": "2026-12-24",
      "title": "Article 26 Liability of issuers of asset-referenced tokens for the information given in a crypto-asset white paper",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ3BHY01mQlUyZlZwR1Rxd2kzcFFELVByYmNVbGtaWDBrRTVPMGtzU1NNR2xRNXRXdFpHaF9vQkRCbFUta0V1aUNZM2V3ajNJU0tTcVRpUjJwTlVfUUp3WmdJbm9ocXoyT0kydk9QQXpZVjFXR2NWYUtobVplYWRMbHBCMmRiNV9rQVJBVWoycUNMYVpJLUdSMkFqQnZMMnVLR2M2R2VtM2c0Wnk1cG5sRGM0MGx5RHc?oc=5",
      "src": "| European Securities and Markets Authority",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "title": "2025_7457 Application of PSD2 provisions to the issuance and redemption of electronic money tokens",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1teTVxRFp3bWNESTQ1WGdhaEI0YUhMZ242ZVRsTjhRWHNMRHZzUHdpNndFMU5wcncxTGNtbzEzZVplbi1DVWhoYk0zd0EwRldwSWwtY09lZE5KU2o5b1hkM2RBY0djemtmaWh4QWdVYVhMZTVlNHNSTUlEaGJ2dw?oc=5",
+     "src": "European Banking Authority",
      "topics": [
       "general"
      ]
@@ -1198,7 +1216,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-28",
+   "auto_checked": "2026-12-29",
    "items": [
     {
      "date": "2026-12-24",
@@ -1599,7 +1617,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-28",
+   "auto_checked": "2026-12-29",
    "items": [
     {
      "date": "2026-12-23",
