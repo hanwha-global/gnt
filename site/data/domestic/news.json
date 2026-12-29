@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T04:17+09:00",
+ "updated_at": "2026-12-29T12:57+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -157,6 +157,30 @@
   "fca.org.uk"
  ],
  "items": [
+  {
+   "date": "2026-12-29",
+   "time": "11:05",
+   "title": "\"국내증권사, 작년 해외서 역대급 순익…'낮은 자본효율성' 과제\"",
+   "src": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rYTNpc2tBQmltcUc4NmRGLUpwOGlXMzRrNDUyLXpKeXA0dDVWNjlwZ01leTBnN3VEQWl4b19FSldhWGhmelo4V1dQczVLcUhiYTZrU2RDc3RFRFHSAWBBVV95cUxNTG80a0xsUGh4SFpuM1RDU3d2eHByWFFCcGh2Tk9abFMwbjMtYkFQQkZ3NUpMNDlZNW01SzZ3QTM3ZFk2QXFFX2pxU1NETElEdWJMRDh2RFNFR2JtYk55RWM?oc=5",
+   "site": "www.yna.co.kr",
+   "firms": []
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Chứng khoán BIDV (BSI) - Thách thức với đợt tăng vốn mới",
+   "src": "Tin nhanh chứng khoán",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDFObFI2UTJ1U0RvOG85VThCWWlEMFp4UUVYdm81MEtBd0tjY3YxSk9ZamI2QlVaNTJPQnBha1o5QXlrWnc5NHc5Zzc2V3ZMNW5wcERqeHFhb3B3cElMUFB4ejhDQm9UaEZFbHNRcE1XVnNDRnhEcUQyNWV5Sjdrd0NFRDk3cndfckRYbmxNcXI5S2NuUElwMGpaRGxvdUVWMUQxVdIBoAFBVV95cUxNSEpuM05SUTM4YkFGRk1KWmtxTHpVYk9Pai1wdVNHQVBCSDRFNnNUMmVsTml1M2pVMEFNc1EyQkJfQjRVNVo3VHZKbjJRUml6ZWp4dDZoaFRfMFNacWhfV2FkQXB3dURPcnh4UkQzcmdSb21NaXJqaklpaVlBejd6ajhCM1VKclJrNU1QSXRXY0Z6elBEQ1l0V3d4dHFodVdC?oc=5",
+   "site": "www.tinnhanhchungkhoan.vn",
+   "title_ko": "BIDV 증권(BSI) - 신규 증자로 인한 과제",
+   "hub": "하나증권|베트남",
+   "time": "",
+   "firms": [
+    "하나증권"
+   ],
+   "foreign": true,
+   "lang": "vi"
+  },
   {
    "date": "2026-12-23",
    "time": "17:00",
@@ -805,26 +829,6 @@
     "하나증권"
    ],
    "foreign": true
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:14",
-   "title": "토스, 日 모바일 증권사 340억원 규모 인수 추진…해외 시장 진출",
-   "src": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14YmdGNjhCNW0zRm1vVXU2NDRyZVhuRlVUckJXYjNYU01Wc2JPOGdnZ0VxYVdva3drUFItNzF3dlNuaFJ5UnRtNGkwOGJfWE1uWUM2cW1NQVNpZw?oc=5",
-   "site": "www.fnnews.com",
-   "firms": []
-  },
-  {
-   "date": "2026-10-30",
-   "time": "16:00",
-   "title": "미래에셋만이 아니다⋯새 수익원 찾아 해외로 향하는 증권사들 [국경 넘는 K증권]",
-   "src": "이투데이",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ndlktN3FiZ3p6N0xIb0lHOXNxNTBvZWRWWFk0QS1PdzdRZ3hTd1RMWGxVMmVnMHJlS3VGMnhOUkFxamdMcXlXemFJUWtjWVEwT2pydA?oc=5",
-   "site": "www.etoday.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
   }
  ],
  "errors": []

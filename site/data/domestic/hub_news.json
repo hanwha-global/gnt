@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T12:59+09:00",
+ "updated_at": "2026-12-29T12:55+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -469,13 +469,13 @@
    },
    {
     "date": "2026-02-04",
-    "title": "Fakta-Fakta Penggerebekan Shinhan Sekuritas, Saham PIPA Terlibat",
-    "src": "CNBC Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjJ1Nm9mTFhaSDhyWHphc3dXSnFKS212dElSYkVEaXNIakdYaGV1OHBabHFhaEh0YWFuM3VzNXlKNjFmNjJzS1F2MVhkUTlkVmVEMURjcjRoZ29XUnpBNWNPVTh0M3F4RkdJZkNMeXg1YlRBcGlZUk40SFdOc1hCeGp4aVFIX1VYdmdzbjk2T01UdDYwd2xLZWtPcVZpNjJmWHRpdUdCQkV2bG1mcjBqNVNjY1BfaV9kbGhkckh2bUo4bEHSAcgBQVVfeXFMTWlYdWl5UTJWY2dBNkRTaVFyemhoQUlVNWtvWU5SdXpvd1d1N3Jvc3BCaWN4cW03RGk1UVRTQUYtNFdSa3ZrdE93OWloMG82bUN0SkRvVlNxamtPWVRHcWVSLUhCS3RlYTFta3VTMXNBeXNMdS14NFJNY2U0Q1cyb3FWd09zV0tfdWFsOFJaNTNOcjF2azlQYzluc1ZVRDlxci16alJDZmZzeFJlaDEtZU1iTXMyZUY4WERydTlWSk9KcGpMTXpTZlc?oc=5",
-    "site": "www.cnbcindonesia.com",
+    "title": "Dugaan Shinhan Sekuritas Goreng Saham PIPA, OJK: Kami Sedang Melakukan Pengumpulan Data",
+    "src": "Kompas.com",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVRGYVBsaXVEUWhTZjhvR2ZhaHJxZ1FRR2E1cjBBdFVETDJIeWp0Nk5kQ2hnbmpSTmpjREp2ZnVTdi1pcUVKVm10ellJdGl6Q1U3OHktVHRpZlhnUG9MMlNRMC1haHFSWUlpVFhjYWN1YWZ3Sk93Sm1xazl3cXpuUnJOaW9ndFFqVWNPXzlRVGpIRGkwWVZGQVhNZTl0OHpmdEJDb25BRDItcHlTRDd4c3ZVaWM3blFxWlNj?oc=5",
+    "site": "money.kompas.com",
     "foreign": true,
     "lang": "id",
-    "title_ko": "신한증권 급습에 관한 사실, 관련 PIPA 주식"
+    "title_ko": "신한증권 튀김 PIPA 주식, OJK: 데이터를 수집하고 있습니다"
    }
   ],
   "신한투자증권|홍콩": [
@@ -530,10 +530,10 @@
    },
    {
     "date": "2024-10-14",
-    "title": "키움증권 싱가포르 자산운용사 설립 본인가 획득, “동남아 진출 교두보\"",
-    "src": "비즈니스포스트",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81Mmt0TC1mNXg4NTFYVmp3clY2ZXMzVXRBaWZuZldvSXVYdER4QlhwUDRfT3lLM3B3eGsydkJnQXkzRzh2Y2JmaW1JaW9aSzlHeEUzNklIZW5jamJ2bl9naUNTOWVVWkJscmlFUjNqWnJSNlE?oc=5",
-    "site": "www.businesspost.co.kr",
+    "title": "키움증권, 싱가폴에 자산운용사 설립…\"이달 펀드 운용\"",
+    "src": "모바일한경",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON1M4OWI3Y3lMQXZrZzQ4XzFPRnlDelZlSVNaUC1Ec2RCSTJfMEQ0V3pfZEthcU80QmJnRGFrRkpOTGdpRjRTWWhkWkVHTDNla2JGQV8zVzRLakRBN1Zjd2FqZENBYmcxVHc5TkNaUmFJREYyZTlZeTRxSThWZE5ReHNNMmRodHBzdlFkbA?oc=5",
+    "site": "plus.hankyung.com",
     "old": true
    }
   ],
@@ -544,9 +544,9 @@
     "src": "kontan.co.id",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS1h5OFVtSTM2UW90clFWMHkyeE9mNFlzVGhXQVVmZ3VGNnYwd2VRLUlORmhVbER0UHM5cWxhUXd3WXhvbU1Uem8yd0l0QVNiTWdHdm9ETlRRbEZsUnJ1VnQ3dWtoaFJEb0NjeWhuWGI2b0JjNmNkSE9tck4wNXEtSXVaSWF4SlZ5MmxnWk51TkFwSHNwOGFoTlU0Q2tjamtfVXRxZTYzOXZPS1lsTEZfd3N0LVh0V2fSAbABQVVfeXFMT0VVRF9rZDU0VmNKbVU2aF9GODR5UXJzdmR3bVRnekpNdTdKOElDclJ2TEZSYTFDZVNlQzl4OGhDbDZBUW5nM3VLUzJEbUxhMVlER2x2S21mbks5TEVkVTdPYUk3OWN3NTAzeGpxZUQzeVlNSXdjMEFNaEZVNURRZEQ0UDZfNUNsa3oxQ1ROdWZHcHhFaUNJNFNoaUNFYzJuOUhUVU5lVkh0YmJqN05TV3A?oc=5",
     "site": "keuangan.kontan.co.id",
+    "title_ko": "IDX 활동 둔화, 주식 거래 키움증권 33.8% 하락 이것이 전략입니다",
     "foreign": true,
-    "lang": "id",
-    "title_ko": "IDX 활동 둔화, 주식 거래 키움증권 33.8% 하락 이것이 전략입니다"
+    "lang": "id"
    },
    {
     "date": "2026-11-24",
@@ -643,6 +643,16 @@
   ],
   "하나증권|베트남": [
    {
+    "date": "2026-12-28",
+    "title": "Chứng khoán BIDV (BSI) - Thách thức với đợt tăng vốn mới",
+    "src": "Tin nhanh chứng khoán",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDFObFI2UTJ1U0RvOG85VThCWWlEMFp4UUVYdm81MEtBd0tjY3YxSk9ZamI2QlVaNTJPQnBha1o5QXlrWnc5NHc5Zzc2V3ZMNW5wcERqeHFhb3B3cElMUFB4ejhDQm9UaEZFbHNRcE1XVnNDRnhEcUQyNWV5Sjdrd0NFRDk3cndfckRYbmxNcXI5S2NuUElwMGpaRGxvdUVWMUQxVdIBoAFBVV95cUxNSEpuM05SUTM4YkFGRk1KWmtxTHpVYk9Pai1wdVNHQVBCSDRFNnNUMmVsTml1M2pVMEFNc1EyQkJfQjRVNVo3VHZKbjJRUml6ZWp4dDZoaFRfMFNacWhfV2FkQXB3dURPcnh4UkQzcmdSb21NaXJqaklpaVlBejd6ajhCM1VKclJrNU1QSXRXY0Z6elBEQ1l0V3d4dHFodVdC?oc=5",
+    "site": "www.tinnhanhchungkhoan.vn",
+    "foreign": true,
+    "lang": "vi",
+    "title_ko": "BIDV 증권(BSI) - 신규 증자로 인한 과제"
+   },
+   {
     "date": "2026-12-01",
     "title": "VinaCapital và Chứng khoán BIDV hợp tác phân phối chứng chỉ quỹ mở",
     "src": "Baodautu.vn",
@@ -679,16 +689,6 @@
     "title_ko": "BIDV 증권의 2분기 이익은 15% 증가했으며, 마진 대출은 9조 4,700억 VND 이상으로 정점을 찍었습니다",
     "foreign": true,
     "lang": "vi"
-   },
-   {
-    "date": "2026-04-22",
-    "title": "ĐHCĐ Chứng khoán BIDV (BSI): Mục tiêu lợi nhuận 700 tỷ đồng, nâng quy mô vốn lên 11.000 tỷ đồng",
-    "src": "Tin nhanh chứng khoán",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTjdfZXljM2RvdDd2NXJUNWNCTFVTNElBaXRoNHhRNFAtVUF0dTZrOW1LT1ZkMUdndmtZMFBXeE13OWk3SEJseHlXWWxOSTI0eE52VnlMclEta1Y4TnpseDZVRi1GaXg0d0ZaYk1ZZUg0RHBGclV6eUlEYUNzTS1JbzRUTG96Z2d3a3BfSlQ2WERuNkxTTjdxbm1rckdlUDNRSUF3Tk0xRUduUE53a3RHTEZNbGRTVFNWN21oSExxSDM2eE16Q21acUZDRnVuN0h3cEQxc09Wc9IB0wFBVV95cUxQUGlaVnhyamF0UThCTnNFZEpxS0oyYTdJcWV0NzlLNXh2TEUteDJxSWE4ZlRaRmdNX2JMTUk3ZFpVNVBNQ2h2Z1NoSU5IRlFnS21lamhjMzJlMnp6MTI3UlVTZXAxbjhaYkFiUGFfQW5VQjJZV0MtUl93MkpiaUkxWDY5NV82dWpfa24zNFBzLVhjcWxueEM0Z3otWVNsX0JPQVN0Rl82Tm82czlGakMzWnc1akdwanc5MThFWlhiblhLTXNoTjFIR3hzTXVRaWo5Ynlz?oc=5",
-    "site": "www.tinnhanhchungkhoan.vn",
-    "foreign": true,
-    "lang": "vi",
-    "title_ko": "BIDV 증권(BSI) 주주총회: 이익 목표 7,000억 VND, 자본 규모를 11조 VND로 증가"
    }
   ],
   "한국투자증권|미국": [
@@ -876,7 +876,5 @@
    }
   ]
  },
- "errors": [
-  "한국투자증권 베트남 (ko, 365일): HTTP 429: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; backgrou"
- ]
+ "errors": []
 }
