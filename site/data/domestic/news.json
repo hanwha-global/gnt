@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T20:23+09:00",
+ "updated_at": "2026-12-30T01:41+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -157,6 +157,17 @@
   "fca.org.uk"
  ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "time": "00:30",
+   "title": "한투증권, 글로벌 동맹 확대… 세계로 사업 확장",
+   "src": "동아일보",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iNzBUZC1EakV1Zk1HcmV3d2NEWjYxcjZzZkdIelF2Y1hfU3EzSFA3dWY0ZVgxdXJwY2oyUUdHZzUyeU9YX3RVVEpfc2JaVlh1Yk1veHlXQjI0LThMUUYwQWVpeWk2Z0RkWFdV0gFmQVVfeXFMT1Btb1JINVNjNVJGSDlJTzNGNmk1NG5kcEVUMDg1TVI4S2xIWjVyaXlILWl6TFV6YU9MVmZRQTVCbDlKSmkwel9PMlJ2aVIzV2hncFdzSXljTk4zdWdtcElPQkQ5bWJn?oc=5",
+   "site": "www.donga.com",
+   "firms": [
+    "한국투자증권"
+   ]
+  },
   {
    "date": "2026-12-29",
    "time": "11:26",
@@ -446,6 +457,17 @@
    ],
    "foreign": true,
    "lang": "vi"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "17:00",
+   "title": "한화투자 \"아모레퍼시픽 글로벌 성장세 지속, 더마·헤어케어 새로운 성장동력\"",
+   "src": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rUFdjY2RqQ2RrTF9YQkpBUm5CODFQSVJLRDVwN2pXSjFXQ0dTRXlIOHZtdFZPLWx0SmxZZEFFTVBPOFR0dWFjdDJqYlBFYmZ2dlM2S1hDRGlIc2VBbnVSbHNqcGk5TXliOWxpMzZQZDJFMzg?oc=5",
+   "site": "www.businesspost.co.kr",
+   "firms": [
+    "한화투자증권"
+   ]
   },
   {
    "date": "2026-11-30",
@@ -803,26 +825,6 @@
    "src": "경향신문",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuckV0V0ozWDlZQkRsXzNGM1BmVnZ1N2hRSXRSaXNoZFRuZWo2RENkVnBEZmJya01LNTJ5X2Q4TFNiWWxmTEt5dzk1V3llZExSUm4xQkRtNkExd9IBX0FVX3lxTE9USGdDTVdTNUEtX2Mwc0Qxa0stRTB5Tkx6NS1tNTFpUHZXN215MThITGk2ZlEzZjJnYVFkbW9GOEpzTmo5Vl80dzVjbW9zTDFWeHhHOVRDQkJLQmFoMHdz?oc=5",
    "site": "www.khan.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-11-01",
-   "time": "16:00",
-   "title": "토스, 일본 모바일 증권사 치어증권 인수 추진…일본 금융시장 진출 확대",
-   "src": "서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82NE0wZ0cta1pQWHA1SmVjejNkU2xvVmRQeGVhRU9KbHpuTkZkbmFXeE1rRUZGREVScFpNODR6X3lWQ2VkQmUyTmt2bHI0clVON1HSAVNBVV95cUxNTVVvaFR6b0NmZGxjU3ktYkItdmFBUW9lVjdIOWhkbTY4Vi1RVXQ5RFdTcEItdm9jcWZCdnRzUW83MV81VDBfMDZoRTc5bGo5UlhCRQ?oc=5",
-   "site": "www.sedaily.com",
-   "firms": []
-  },
-  {
-   "date": "2026-10-31",
-   "time": "18:00",
-   "title": "국내 금융사 일본 공략 속도…미래에셋 이어 토스도 진출",
-   "src": "세계일보",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IV3p6VHY3T0NTQ0gyR2dudlBQMzhpNHluNFAxQVF2MDZYbUhtTU1fU21FUGdnSE50cVhWWFZOVnUwVTVDVjlMc2lFYzlZbFBmYnNoQWtVUmXSAVRBVV95cUxOM0haRUJMY25uNV9MREJlbkhHenpzZjdqWWJpRUtaQW81c21fWVI4emRNN0lmWFBGZVF3alZNWEI1S3VvSEZfNEdJR2ZuOVpiR1N6djU?oc=5",
-   "site": "www.segye.com",
    "firms": [
     "미래에셋증권"
    ]

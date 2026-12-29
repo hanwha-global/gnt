@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T20:23+09:00",
+ "updated_at": "2026-12-30T01:41+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -14,19 +14,19 @@
      "priority": true
     },
     {
-     "date": "2026-11-29",
-     "time": "17:11",
-     "title": "K-Bank, which is about to be included in Morgan Stanley Capital International (MSCI) Korea's Small C..",
-     "src": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mWC1xNktwUEFvcVBydjBLazhrM2doeExHR0VYeDZ3Y2xCZUVXQVJkWHNNbDBDdmQwTDFzR0hFYktfdnVUczR0Yi1Pc1JkNzg?oc=5",
-     "priority": true
-    },
-    {
      "date": "2026-12-29",
      "time": "09:14",
      "title": "코스피, 배당락에도 반등…외국인 매수에 SK닉스 3%대↑",
      "src": "한국경제",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwUDFMSGdEY05DUkdaZWx4NVV3V2gzeHpjelA3QlBJMllwZm1MZTZCNzlUazNpajdfS0N6V2hlSXlOVjRZRVEwWDhVbjJmMjgxellSdHAyVXNaZw?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-28",
+     "time": "16:26",
+     "title": "코스피 ‘1월 효과’ 통할까…외국인 복귀 3대 조건은 ‘SOX·환율·VKOSPI'",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ3UtamlGblFwZ1ZWRl9pdWpnZFhlYzh6NVVNRTg5eVVMZGNsb3M2RVAzV1BtOEI0SU9kSUdoSkpyQjg4cUZ4RnN6cnA5NW1lSVdUUWhsaHZMZw?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-29",
+     "time": "18:23",
+     "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-29",
      "time": "18:23",
@@ -46,14 +54,6 @@
      "date": "2026-12-28",
      "time": "18:26",
      "title": "Treasury yields hold steady as traders return from holidays",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jallXYVpHMVA4SGdXZm5wcFp3c19GLURwTjZtcTJiX0JzeUJjbGJxTFNIdTB5blFoOXB4RlEyZklhNjlrVm5UaFNOREVlSU5tMWhIQVlMTUhqYm9TNWpHZ2Q0SGdSNWZ1U3lRSnRWRmJicFXSAXhBVV95cUxQT2NDSFByYWpBa1liOElhSTBIbkNjcjlXQ2lTX0xnbFZ4ZkFzR21WZU1yZHdTUWNYblo2c1h2VkpTYUR4VG16VUczZXlETkNjcDRvaU4zQlhOeW8wMTJ5dV95V09OeV9ETHBsdE4zNUdubzNaenR5cmM?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-28",
-     "time": "18:26",
-     "title": "Treasury yields are slightly lower as traders return from holidays",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jallXYVpHMVA4SGdXZm5wcFp3c19GLURwTjZtcTJiX0JzeUJjbGJxTFNIdTB5blFoOXB4RlEyZklhNjlrVm5UaFNOREVlSU5tMWhIQVlMTUhqYm9TNWpHZ2Q0SGdSNWZ1U3lRSnRWRmJicFXSAXhBVV95cUxQT2NDSFByYWpBa1liOElhSTBIbkNjcjlXQ2lTX0xnbFZ4ZkFzR21WZU1yZHdTUWNYblo2c1h2VkpTYUR4VG16VUczZXlETkNjcDRvaU4zQlhOeW8wMTJ5dV95V09OeV9ETHBsdE4zNUdubzNaenR5cmM?oc=5",
      "priority": false
@@ -112,7 +112,7 @@
      "date": "2026-12-24",
      "time": "13:38",
      "title": "Foreigners Sell Vietnam Stocks at Record Pace to Chase AI Gains",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQay0tMWF4OXNrSzRSanVDMXZ2MUl0TzJOWGgxbW5ZWGxPUjZhcTVmd0x1dzVpQlRPR3FScUx0YXMtY0hhU213dWlUb09aSWlnMS1jYUtzYlQ4U1ZXSzRicFBtZ1FJeFd1cml4b21xaEFkUHhpdWl3Z01mLUQtc0JWdENMZHhiek85UVVjdE9VWVVqNzdTalVJazhabXdXY3QyUU5EVDVMMXZYZC1yaEQ5MGVxeUw?oc=5",
      "priority": false
     }
@@ -180,6 +180,14 @@
    "label": "싱가포르",
    "items": [
     {
+     "date": "2026-12-29",
+     "time": "19:36",
+     "title": "Singapore shares continue to rally; STI up 1.3%",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWW8wcVFDVktuMC1XY2ptbnVQUUhQMDV4WjZkTUtGVDMyUG9rSnJuZjEyVnAyODk3dTRRbGdma2o0czJuRU1uczIwbHB0c0lVTENOc3JkZFFJbTJmSnNtcWpXRU5kSGpYanFVTGNwNlF2QjR6eGpha1kzN3hZNXZYR2poVngzZVhKM015RE9vTDJIOFZw?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-28",
      "time": "18:57",
      "title": "Singapore stocks notch slight gain; STI up 0.04%",
@@ -193,14 +201,6 @@
      "title": "Economists reiterate MAS hold call after November core inflation beats expectations",
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbm9jRHcwOHczQnVEcXV3OUJGa2dSY2FKamFrNHBHbTZ6dEEwazNTNDBLZmI0ZWNPdnJEeGRXRTc2TTU2NnlSdURoTjRqY19TUkR1eDc1dW1XWVlmNnIzX3RYZlFmMWlJcXktUlRudjlpUWcyR2FXWmw5UW9QRGp6TU0xX0Z3WFhBNlZIdkkwcjdOOVpOb01YYWlGU2xKRFZSeVlVeG13LTFwYml0NC1OSERBVlVKal91bHdEWHppRi1wR0Va?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-23",
-     "time": "14:25",
-     "title": "Singapore’s core inflation rises to 1.9% in November on services, food costs",
-     "src": "The Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbXNtbHBlU3VPb2dJcU5QZExkTXBOYmsyTm1UU2tkMTdVZXVzeW9raW1STklwWTdlSmNSWjZtR3NvbHNGUWFFWFdlNjdyWmpfRnVaaEtxZlJoSWhvLU44ek0wUk5KUTh3N245bmtlZlV1R2FpNzV6ZS1kRmR3ck94YVBUc255ZnZpVUhHOXZFclY5d0dVaHU2SjRvcw?oc=5",
      "priority": false
     }
    ]
