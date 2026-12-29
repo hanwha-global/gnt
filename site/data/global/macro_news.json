@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T12:57+09:00",
+ "updated_at": "2026-12-29T20:23+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -22,11 +22,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-28",
-     "time": "16:26",
-     "title": "코스피 ‘1월 효과’ 통할까…외국인 복귀 3대 조건은 ‘SOX·환율·VKOSPI'",
+     "date": "2026-12-29",
+     "time": "09:14",
+     "title": "코스피, 배당락에도 반등…외국인 매수에 SK닉스 3%대↑",
      "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQ3UtamlGblFwZ1ZWRl9pdWpnZFhlYzh6NVVNRTg5eVVMZGNsb3M2RVAzV1BtOEI0SU9kSUdoSkpyQjg4cUZ4RnN6cnA5NW1lSVdUUWhsaHZMZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwUDFMSGdEY05DUkdaZWx4NVV3V2gzeHpjelA3QlBJMllwZm1MZTZCNzlUazNpajdfS0N6V2hlSXlOVjRZRVEwWDhVbjJmMjgxellSdHAyVXNaZw?oc=5",
      "priority": false
     }
    ]
@@ -34,6 +34,14 @@
   "US": {
    "label": "미국",
    "items": [
+    {
+     "date": "2026-12-29",
+     "time": "18:23",
+     "title": "Treasury yields rise as investors await Fed Minutes",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-28",
      "time": "18:26",
@@ -48,14 +56,6 @@
      "title": "Treasury yields are slightly lower as traders return from holidays",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jallXYVpHMVA4SGdXZm5wcFp3c19GLURwTjZtcTJiX0JzeUJjbGJxTFNIdTB5blFoOXB4RlEyZklhNjlrVm5UaFNOREVlSU5tMWhIQVlMTUhqYm9TNWpHZ2Q0SGdSNWZ1U3lRSnRWRmJicFXSAXhBVV95cUxQT2NDSFByYWpBa1liOElhSTBIbkNjcjlXQ2lTX0xnbFZ4ZkFzR21WZU1yZHdTUWNYblo2c1h2VkpTYUR4VG16VUczZXlETkNjcDRvaU4zQlhOeW8wMTJ5dV95V09OeV9ETHBsdE4zNUdubzNaenR5cmM?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-28",
-     "time": "04:30",
-     "title": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까",
-     "src": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GeVl1YjlEbWQ5QWZOSXVEZ3RERVpFZ0JDYnRYdEZVR1A4Q1dXRFg0T1Nab082TWJYYVAtQlRCMEVUeUI0Rk4wU29aempLamNKUWc?oc=5",
      "priority": false
     }
    ]
@@ -112,7 +112,7 @@
      "date": "2026-12-24",
      "time": "13:38",
      "title": "Foreigners Sell Vietnam Stocks at Record Pace to Chase AI Gains",
-     "src": "Bloomberg.com",
+     "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQay0tMWF4OXNrSzRSanVDMXZ2MUl0TzJOWGgxbW5ZWGxPUjZhcTVmd0x1dzVpQlRPR3FScUx0YXMtY0hhU213dWlUb09aSWlnMS1jYUtzYlQ4U1ZXSzRicFBtZ1FJeFd1cml4b21xaEFkUHhpdWl3Z01mLUQtc0JWdENMZHhiek85UVVjdE9VWVVqNzdTalVJazhabXdXY3QyUU5EVDVMMXZYZC1yaEQ5MGVxeUw?oc=5",
      "priority": false
     }
@@ -121,6 +121,14 @@
   "JP": {
    "label": "일본",
    "items": [
+    {
+     "date": "2026-12-29",
+     "time": "13:19",
+     "title": "Japan's Nikkei rises nearly 1% as AI-linked stocks rally, Topix gains",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTVBYeHlOckE4MlV4OU9DMmNwMS03WnBrU0RyLWxpalBOUWliT1RqVk1STmY2TGc3bFRINF8yT0oyaUZmNUx4Z0tONjFWVHdST2ljWHZnblgxNDFpR0VsT3Roc2tUMjZZZEtCaFRVV1psVnJjekRWOXFMel9FZThXaDdCQjZzY0ttdThwUGhLa0h1c050NWNvU3kzMmRwV3pzelJMOUJpanNSRWJOTHpXV0VTdVdPY0U4SkNpLUlGYUNBSS1Vb0hXdEhDQzJiSm0wZnY0RWlqNVBnMmfSAeABQVVfeXFMUEdjOHVucVo5MGpKM1MyT2VZWlEwbkt0OVZzM1lYNmthTGVaVDEwMzZCQWFTdDBxR2JFVlhTZGk4UmNjYVFOYW9oZXJjdGJWZHlzVjBldmZwSktVZXB0MEJiY0JENXFrZk9WVU1HeDh2ODYwNUo0aVM3OElGNlRiSXdOa2tQYURyNXNPaENzOTlUcVRZdlRVQUdoRm9lc1U5X3Vody1wVmlaVm16VHFHTlNaX3V6Z0RxTkwzWHFITGo2WURKNTNGSEpsVTFWLWsySGM5cHBQeFJoRHJrdVpuMHI?oc=5",
+     "priority": false
+    },
     {
      "date": "2026-12-28",
      "time": "11:13",
@@ -136,14 +144,6 @@
      "src": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5",
      "priority": false
-    },
-    {
-     "date": "2026-12-28",
-     "time": "09:18",
-     "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
-     "src": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWkVhWWM4SjA2alpEaFJOSER3dHJEVkVXOGtsOVA4ekNnc0FRTVNTbUpYQlczSVAwY1NwZzNORDI2eXlhb0JlWEVuV1VKYmJIVVFzdkNqQ0RaSU5LNlNHb3p5UmRhZUhQTE1zUE9MNUdkWkdjelF3WGFmUmZMRDZpSWYwbFdlNkZTbVFkbjF4OXlxZUlOazY5R1g4WkhMZHBjclpVamZPUlh5NkFpek4zQm9SbUpmQdIBuwFBVV95cUxOVjVxNm1JdjRSekdQWFBZSnFSTjZRc0JnVFduaDBRVnlKS0hHMF9hNXdwbDgtLW5TanBOQW5uUkE1dkJRNHozc0twZkQ3U0FKeGVEZHJNR2xReHFOZ1hsWE5oNmR5WHdTcTBIUFhta2xOTk94cnhIeHB3bzRhNmlQVU1FT3VUUV9OU2dyMDN2X0l5T3JicGJ5Y2gwWFZtQ2xiY3N5NTl4b1BZTDdmQkRtUVNmTVpVNjVtMENB?oc=5",
-     "priority": false
     }
    ]
   },
@@ -151,27 +151,27 @@
    "label": "중국·홍콩",
    "items": [
     {
+     "date": "2026-12-29",
+     "time": "15:00",
+     "title": "China, Hong Kong stocks rise as tech shares rebound",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSGNRNFlKZ3hMdjZnX2Q0QkoxMl9fRG9fejdVYkw3NDBwdlRpaDdFVkRnX0xGdkFPNXVwVWhSczZzUElVa2hPWVJETFFfOGJZMHYwb1ZaNzRLYlUybVhvcWNESFlmNDJjRVdRLVNkc2k4OFdMZ3QwUDNCSlkxU3NGTFZnS2hEc01MV053UHZaOExQdXdpOW0tQ29qM1FIdHBBaDljZWxGYm96bkx5TlBKcHZoRXp1S0w2N2hsMWRGRGFqZGxkM1HSAcsBQVVfeXFMTjJBSXVZellWRkhpcmo0Y1R1U0l6QUhJckR0enRvWHFFbEFXLW1id3JtcUhva1ByMHdTWTg4dlIyYUFEd3RDeHFyaG9wVEJ3Z1JkODdKeFVaVEp2N2JqMGRLcmhFdzFyQktwU0RHSnZHMVlUS3lCR2dSbGJJZml0bEJZbWJtZFh1cEQ3V2ZVU19oV0tWZFh4VWZuelpMYVhRQkFKaFJURmtaUFBnUnlEaGpNbGxSX05QVk9WbUowYVVfQkl5bkxIQ1Zpb2s?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-29",
+     "time": "14:47",
+     "title": "Why Hong Kong’s IPO market thrived in 2026 even as the Hang Seng Index tumbled",
+     "src": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNajJqbEtaRDZQRkpaWUMxLTZlVDdhVTdFOTlrSnBiSmNaaTFuelNuMmNjdklrcmVveTJ2MnJCUlRSNHNFcEs1Tm1RV0lHNDJsdW5EcndqQU1vb2JUZW01ek9pSnh4czYweUs3UHBReWN1ZWwzZzVPOWZlQl84U3F6ZWpZWUd1UzZuTnlKYXliUFA5c19LdlBlWjlpUmxlMTBjZndiSmtTZGVtZlA5c2ZUNlV6TXZaLThhQklpMWVILUZnRWZrbTg3SdIByAFBVV95cUxNajJqbEtaRDZQRkpaWUMxLTZlVDdhVTdFOTlrSnBiSmNaaTFuelNuMmNjdklrcmVveTJ2MnJCUlRSNHNFcEs1Tm1RV0lHNDJsdW5EcndqQU1vb2JUZW01ek9pSnh4czYweUs3UHBReWN1ZWwzZzVPOWZlQl84U3F6ZWpZWUd1UzZuTnlKYXliUFA5c19LdlBlWjlpUmxlMTBjZndiSmtTZGVtZlA5c2ZUNlV6TXZaLThhQklpMWVILUZnRWZrbTg3SQ?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-28",
      "time": "14:00",
      "title": "Hong Kong stocks deepen losses as US strike on Cuba compounds AI chip-curb jitters",
      "src": "South China Morning Post",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeE8xSWNDckVyRlpjY2xPN1VCZnVXZTVFb2tRZWpicHRROHZiRUlYTjV1SmZxX1NRMDA1eTN2YV9zcnFVZ3hyYktINHZuSWR3ZzgxaEszbGlrcTR4TDkxX0draDVObXNKb1ZTWmNoN1Z5V04wRXBKcjRHRmVDVThyQXA1bENPQ0Frazh6cEZOeVotcEk1WFVsaFlYWjBRa2VxWDhpN3hHM0ZBbnY4OVgwVTdLSUgzVnZWVmowQ09MWmtkVExXbmpIaTEtdWdmbG5DaVF6RnZ2TXRmQdIB2gFBVV95cUxQc0plWElhTUJOSnU2N0FJLUZxMjR1a0ZmOVFsSTdvVTFydExhbWtaLWN1ZWRGNDcwd3huTkFVcTlFb01TYnRGOXNaX1FRVjhNOXNXaDloNVY5X21xOWV4dGdNMGN4NDVrNE5NV3BGX1cwLVJpX0E0am5RdmNsYU5XbTFrN3RMS1E4NVVoRGVsSXprM0d2MUdrdHdtcmNRSTdkODY1eHFSMkF0RWl0dGgtSXBzbmFzSXNrdXJGWDYxbHBxSjJoT043WVo0WDdaamFScG5JWE9MT2lpdw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-26",
-     "time": "17:30",
-     "title": "Opinion | China is raising property sector’s profile, but don’t expect more stimulus",
-     "src": "South China Morning Post",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN01DOE5JTW9RLVp6dmJfdm0tQW1WRk5VNlZnVG9rcE5TaXNJY25FYWtYOEFBQW9ZSjcxTzQtUlJhZUlDaTMzdnNTQWNQTnh5ZDluaGVFM0JZUEVnMzN4RWY2d3ViMGJBX2ZtMHdGUjJ2QkpqeDQyZWQ1cWhYWEdnT1pOTGZ2QS1rbGYxbklRTk4xR0hyOFhwYjFEb2kzMlZaZUJGVFpoeFBPV2pLQ19GWnctY1NHb3JXaGtySGpET1PSAcABQVVfeXFMUGY3aS15YWtpcndOSzY4ZEtnTVpuVVQ3c281b1hSVkFZeFJOZ1h0djJDMl9ZNm9FZXMwblRzZVB4WmxQcXNfTXlLTjNOUF9vaDIwUVhfWVN0OVpoWVdQMERzUkd3X3NZNE9uOTlEczQ1MjBEY281S0o0ZndsU2ZFTDhpRDlWQVNpVlVHdl9NQTdtU0kyd0VxVUNmTlN1eTRBekFpSmE4c1JkUkJrWVAyZ0ZWR1ViS3BUcmRlWENwWXZ1?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-22",
-     "time": "20:59",
-     "title": "Cyberattacks risk 'unauthorized trades' in Hong Kong stocks",
-     "src": "The Jakarta Post",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTmpyNjFKaXRTcXJ0ekljUjlDbkxadDc1ZUUxMW9qN3hFM3lYaTJSeTlURWFUWGlaaHpEeFhHUjEwb0lTTWFDc2hrV2o5T1Z5Ymp2OUMwZG9HRElUWW9feG1BVjRUVHhlRV9abkZFSTNrT1hRSFJCMGFoTDBUWDluWHhPT21jQzlBVjBILWRoZjkxX29LU0x1Q2pxZTNaVXNMUlQ2eUhIcHEyY093?oc=5",
      "priority": false
     }
    ]

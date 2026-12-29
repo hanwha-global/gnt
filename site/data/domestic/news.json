@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T12:57+09:00",
+ "updated_at": "2026-12-29T20:23+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -159,6 +159,15 @@
  "items": [
   {
    "date": "2026-12-29",
+   "time": "11:26",
+   "title": "“해외 사업 잘 나가네” 증권사 순익 역대 최대",
+   "src": "한경매거진",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xSkF1Tjc4UkRCS2RQVW90TjVyWlRJUW9JSmRNRHBqZlhHNUdKWUtmWDFvVE94NlNkQUZXVmcwUzhmYW5iZGdhalN2Y21qTVNHT1p5c0NsU05rb3p5Rk5aOFNNR01SMGZxM2dCeg?oc=5",
+   "site": "magazine.hankyung.com",
+   "firms": []
+  },
+  {
+   "date": "2026-12-29",
    "time": "11:05",
    "title": "\"국내증권사, 작년 해외서 역대급 순익…'낮은 자본효율성' 과제\"",
    "src": "연합뉴스",
@@ -287,6 +296,17 @@
   },
   {
    "date": "2026-12-16",
+   "time": "17:00",
+   "title": "한국투자금융, 카디프생명 인수…전문가 평가는 '미지근'",
+   "src": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wUTlaV0ZLYVU2MnRpV2tQUTltcmljU2xmNXVDMi1rTW1wVWxmUHphNlZaQWVCX1l0blEzRkN2bnIzSWRhbXE2bk5zQ2xhQQ?oc=5",
+   "site": "www.etnews.com",
+   "firms": [
+    "한국투자증권"
+   ]
+  },
+  {
+   "date": "2026-12-16",
    "time": "15:56",
    "title": "미래에셋증권 홍콩서 토큰화 자산 플랫폼 출시, 디지털자산 사업 확대 속도",
    "src": "비즈니스포스트",
@@ -346,7 +366,7 @@
   },
   {
    "date": "2026-12-10",
-   "time": "07:57",
+   "time": "17:00",
    "title": "신한투자증권 “의류, 이상고온·소비 위축 성장 둔화…해외 진출 기업 주목”",
    "src": "이투데이",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FUElhMVk0THExckJTdUxXZi1XM24zRmJCUUpObk5nRW9Vb05XUzBaOWYxOGZuZm5DMVhBSmp1UTR0YWdFUVFNb2lrT3pVUHRnTmhTSg?oc=5",
@@ -806,29 +826,6 @@
    "firms": [
     "미래에셋증권"
    ]
-  },
-  {
-   "date": "2026-10-31",
-   "time": "16:00",
-   "title": "[MD포커스] 박현주가 낙점한 日 증권사는 ‘산코’…미래에셋 “현지 리테일 진출”",
-   "src": "마이데일리",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XM2RCNk1TdC1IaG42SlhkUjdVanRWWEV0OGdwMk5hVVhpZmVrRnA4M01BdjRHRkYzLTlHZkxVMTNLT043aTZmMDdqck10UzVPR0xqbElCM3JXNE13eUlnOQ?oc=5",
-   "site": "mydaily.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
-  },
-  {
-   "date": "2026-10-31",
-   "time": "11:16",
-   "title": "BSC - Hana Securities Cooperation: Imprint in connecting the Vietnam - Korea capital market",
-   "src": "Laodong.vn",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWkJCei1sYndSRkNZemJtQ0JMOVQzLVlwcXVhRjlLTS1sQXN5dF9OZ0c4ZnhGZGoxVTJpWVNpWUVpQi1NQWRPdnFfeU9sTWZ1Mm9fRVFiNkV6UzlsNlRMTVVMVm5EM2tzSmVWRDlGRmt6QWlYMkR6QzBUY0wxU1ZzemljVFVKYTNmVThxbmJNYlRGREhIV21obmYteklsdFROOWdkRHU3S3JTWlY0Ulk3N1RWUDEyRHFrd1Nhek94SlNNQ3FjTXpHQlc5UWdadE90MUViSVFJbw?oc=5",
-   "site": "news.laodong.vn",
-   "firms": [
-    "하나증권"
-   ],
-   "foreign": true
   }
  ],
  "errors": []
