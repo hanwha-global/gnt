@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T19:59+09:00",
+ "updated_at": "2026-12-31T01:21+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -126,7 +126,7 @@
      "time": "18:37",
      "title": "Japan’s Nikkei Index Rises 21% This Year, Ending Four Consecutive Years of Gains",
      "src": "news.sbs.co.kr",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CZjJjdllTOUtpMmhmdFI3ZEpJRmNVa2Y3UzVtdzhjWWMwNURNcnpLN2VoMkVrLU4xVEZKcFQ1ZGRmd1JUM0hLRktqaENKX19kS3R2UDdxemJBSVdFSE5XMHV1OWtmZ0ttNjZZRmN3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LZjZQLUUtRXJxRnpUbUFFQTM1M1hoOGVQeExoQUZCajM4Y3FyNXNiZHk5c0ZOUDlkNTZLN1NKVk00MkhDNUVNdXViR1dSajRqQXFCWGd6eHNrbjB6S1cyWVQ0Ri1Pdw?oc=5",
      "priority": false
     },
     {
@@ -182,6 +182,14 @@
     {
      "date": "2026-12-30",
      "time": "19:20",
+     "title": "Singapore shares fall; STI down 0.6% as uncertainty follows US strikes on Cuba",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObXRjQ0xsNmJRamFOd3FOZUdLMElZRmpheFp2OG5pWWQzc1dKemh2c3JZdmxFUjNlTGRpS0NVeHRLYkRhUmxVb2hSbmMwRFY3VFJuMlotZG1QSWFxUjNTODRXa0VmVmJ0TVRCakl3ODR0WDFWcWw2X1dfZ2pYVnVVby11S2dEX1dFUnRVaWYzeXBVYWpKdjFuemhFbDdmaUo3U1ZwOTZScXJoRDl0elB0QUh0STR1Wm9UTGJHWkZR?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-30",
+     "time": "19:20",
      "title": "Singapore blue-chip stocks down 0.6%; uncertainty looms following US strikes on Cuba",
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnJ6Ql9qZDhuaHBDaGI5anV5TGMtSF8zQkdPY0w3b0QzVFdTNm1vU09jQ3hHU0NIRThzQ09xZHdvVlF1VzQ0YnlIZFFGTUZfQVdDMWpSTU5JcEJrMmlmSU1qWEVrd0hrcF95NEN5cWIyLXotVEpUVzFQcjQzQ2pXNHlRR1ZfSUt6dWJZMnJqUmpWWGN3MXJ6aG1kOXZiN1pXNjlId24zUEVQZ2IwNGNfTXNKcjhUcHA3YkhhS1VhQkZpQTdxRkwxaHh3?oc=5",
@@ -193,14 +201,6 @@
      "title": "Singapore shares continue to rally; STI up 1.3%",
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWW8wcVFDVktuMC1XY2ptbnVQUUhQMDV4WjZkTUtGVDMyUG9rSnJuZjEyVnAyODk3dTRRbGdma2o0czJuRU1uczIwbHB0c0lVTENOc3JkZFFJbTJmSnNtcWpXRU5kSGpYanFVTGNwNlF2QjR6eGpha1kzN3hZNXZYR2poVngzZVhKM015RE9vTDJIOFZw?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-28",
-     "time": "18:57",
-     "title": "Singapore stocks notch slight gain; STI up 0.04%",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2tON2NVR0NRSkhBeU5HZEcyakE1ZDgxNldHai1ObTkwMll4eTVoRXhBUktEVmo3X3J0MUxidkQxYzNQWGxuS0hvNE9SQmtZLVBlb0ZvR1ZHLVF4cDFxZEYzaUt4eDBxLWMxaGNyOU1IeWhWVUh0WVl6RnJkbzhtUG9vT016cmNOY1BUV1NuT2hwRkM1Q05ELWNB?oc=5",
      "priority": false
     }
    ]
