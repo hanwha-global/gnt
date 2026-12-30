@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T01:41+09:00",
+ "updated_at": "2026-12-30T11:07+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -35,27 +35,27 @@
    "label": "미국",
    "items": [
     {
+     "date": "2026-12-30",
+     "time": "08:32",
+     "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+     "src": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2026-12-29",
+     "time": "18:23",
+     "title": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
+     "src": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-29",
      "time": "18:23",
      "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-29",
-     "time": "18:23",
-     "title": "Treasury yields rise as investors await Fed Minutes",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-28",
-     "time": "18:26",
-     "title": "Treasury yields hold steady as traders return from holidays",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jallXYVpHMVA4SGdXZm5wcFp3c19GLURwTjZtcTJiX0JzeUJjbGJxTFNIdTB5blFoOXB4RlEyZklhNjlrVm5UaFNOREVlSU5tMWhIQVlMTUhqYm9TNWpHZ2Q0SGdSNWZ1U3lRSnRWRmJicFXSAXhBVV95cUxQT2NDSFByYWpBa1liOElhSTBIbkNjcjlXQ2lTX0xnbFZ4ZkFzR21WZU1yZHdTUWNYblo2c1h2VkpTYUR4VG16VUczZXlETkNjcDRvaU4zQlhOeW8wMTJ5dV95V09OeV9ETHBsdE4zNUdubzNaenR5cmM?oc=5",
      "priority": false
     }
    ]
@@ -112,7 +112,7 @@
      "date": "2026-12-24",
      "time": "13:38",
      "title": "Foreigners Sell Vietnam Stocks at Record Pace to Chase AI Gains",
-     "src": "Bloomberg.com",
+     "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQay0tMWF4OXNrSzRSanVDMXZ2MUl0TzJOWGgxbW5ZWGxPUjZhcTVmd0x1dzVpQlRPR3FScUx0YXMtY0hhU213dWlUb09aSWlnMS1jYUtzYlQ4U1ZXSzRicFBtZ1FJeFd1cml4b21xaEFkUHhpdWl3Z01mLUQtc0JWdENMZHhiek85UVVjdE9VWVVqNzdTalVJazhabXdXY3QyUU5EVDVMMXZYZC1yaEQ5MGVxeUw?oc=5",
      "priority": false
     }

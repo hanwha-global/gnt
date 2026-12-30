@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T01:41+09:00",
+ "updated_at": "2026-12-30T11:07+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -162,7 +162,7 @@
    "time": "00:30",
    "title": "한투증권, 글로벌 동맹 확대… 세계로 사업 확장",
    "src": "동아일보",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iNzBUZC1EakV1Zk1HcmV3d2NEWjYxcjZzZkdIelF2Y1hfU3EzSFA3dWY0ZVgxdXJwY2oyUUdHZzUyeU9YX3RVVEpfc2JaVlh1Yk1veHlXQjI0LThMUUYwQWVpeWk2Z0RkWFdV0gFmQVVfeXFMT1Btb1JINVNjNVJGSDlJTzNGNmk1NG5kcEVUMDg1TVI4S2xIWjVyaXlILWl6TFV6YU9MVmZRQTVCbDlKSmkwel9PMlJ2aVIzV2hncFdzSXljTk4zdWdtcElPQkQ5bWJn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04UzBKNkRkbjFmTHoyNlJ3V0VaY0VlemxFTzJ2bndLTHBNNDlEeEdWcU5peHFFcGhhei1oQjFRWnk2QWcwd3M3SUxPX0NwQXVNQ2lDdDZKZTVJZDVWcHdaaGRNT1RJOXRpamdYRmJ2blNBUEFCV3fSAWZBVV95cUxPUG1vUkg1U2M1UkZIOUlPM0Y2aTU0bmRwRVQwODVNUjhLbEhaNXJpeUgtaXpMVXphT0xWZlFBNUJsOUpKaTB6X08yUnZpUjNXaGdwV3NJeWNOTjN1Z21wSU9CRDltYmc?oc=5",
    "site": "www.donga.com",
    "firms": [
     "한국투자증권"
@@ -430,6 +430,21 @@
    "firms": [
     "NH투자증권"
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Hanwha đề cử Giám đốc Chiến lược vào HĐQT Pinetree",
+   "src": "Vietstock",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTWlZWkJ6SlhsNVl5N0RLOHQ2SGN1bEFrb00xalU4eU5fUXM2UzhkTW5oTUNEV28xQmlrbG1lUm0zUHA1ckNlaHVpNDZZaFExTktBOTFFRDhwZzRDQjdnZEFYRmpPWjRNVFdEYzkwUThQOWRYRlE2RXNQTW12d1hVV3hQa2RoWG4xV3NRR1N5Q1BwUURPY3Vlc3k5UQ?oc=5",
+   "site": "vietstock.vn",
+   "title_ko": "한화 이사회에 최고전략책임자를 지명합니다. 파인트리",
+   "hub": "한화투자증권|베트남",
+   "time": "",
+   "firms": [
+    "한화투자증권"
+   ],
+   "foreign": true,
+   "lang": "vi"
   },
   {
    "date": "2026-12-03",
@@ -817,17 +832,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVdjT01aeVpjUTJ5cmFlVnlpN3JydjdLVHpQNzl4RnNaOFBSNC1DYWJpa3AzR1Y3UDJaaWd2cmZDSzQ3eEdMZElQRk01UjI2SXhBU0xRY1BGa3EyMTNzbDhGdm9QVl95TWNLWE80S0lod2VVcHZpbFhvMHU4Yk54R0k3RnBrclE5dUdmeEdSQ05VU2JhSUZtX19DM2d4ODRTSV8wVkRuZVFDc0pGeE9yWnJoaFptY21raDNyX1RNYmoyQkXSAcgBQVVfeXFMT0FSYkpqQk9taEI1QUdERFBEWExnMy1Sd19GTmhyeUw5QXF2MHJaUmc1bkI4elo3WjhCMTZ0YmNOdUZjVjFzVEY3U01Oa3ZTNjJ5MHlhTTJ3N0Vvb2lKM2ZXS05vUDRDN3E5ZUplSGVHYzdHM19ITW1URzNUX1pJSmlValdPeWE2emh1clRMVnhSLWhiYjZHX2h3VHNQeFBTMnNDR0lVRUx4Z0thZzNFQmE5SWdxb0pxVzVpTVJpaG04OGtOSFJlQ0M?oc=5",
    "site": "www.koreatimes.co.kr",
    "firms": []
-  },
-  {
-   "date": "2026-11-01",
-   "time": "17:12",
-   "title": "미래에셋 이어 토스도 일본 증권사 인수…일본 시장 진출 나선 금융사들",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuckV0V0ozWDlZQkRsXzNGM1BmVnZ1N2hRSXRSaXNoZFRuZWo2RENkVnBEZmJya01LNTJ5X2Q4TFNiWWxmTEt5dzk1V3llZExSUm4xQkRtNkExd9IBX0FVX3lxTE9USGdDTVdTNUEtX2Mwc0Qxa0stRTB5Tkx6NS1tNTFpUHZXN215MThITGk2ZlEzZjJnYVFkbW9GOEpzTmo5Vl80dzVjbW9zTDFWeHhHOVRDQkJLQmFoMHdz?oc=5",
-   "site": "www.khan.co.kr",
-   "firms": [
-    "미래에셋증권"
-   ]
   }
  ],
  "errors": []

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T12:55+09:00",
+ "updated_at": "2026-12-30T11:05+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -395,10 +395,10 @@
   "미래에셋증권|홍콩": [
    {
     "date": "2026-12-16",
-    "title": "미래에셋증권 홍콩법인, 앱에서 토큰상품 주문하는 ‘RWA 아레나’ 출시",
-    "src": "매일경제",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51eTVYcFRzMTY1dE5aR2U0bktVX1pVZ1h2ckIyQVRFSXd0cWZQVHMtVDJQY1hyTnFaR0xPRVBXLThHekV1d2FnQTB0eF9KTVJGRmc?oc=5",
-    "site": "www.mk.co.kr"
+    "title": "미래에셋증권 홍콩법인, 토큰화 자산 플랫폼 'RWA Arena' 출시",
+    "src": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JeUo3c0xPc3Y5bVpRUW5pYlFLSmtYWU10MW94R1JZOUM4dTdVVGtuMnBzY1pwTFNORV83d2VqSzF1dnA0TjllcWNwdFVCQQ?oc=5",
+    "site": "www.etnews.com"
    },
    {
     "date": "2026-10-30",
@@ -648,9 +648,9 @@
     "src": "Tin nhanh chứng khoán",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDFObFI2UTJ1U0RvOG85VThCWWlEMFp4UUVYdm81MEtBd0tjY3YxSk9ZamI2QlVaNTJPQnBha1o5QXlrWnc5NHc5Zzc2V3ZMNW5wcERqeHFhb3B3cElMUFB4ejhDQm9UaEZFbHNRcE1XVnNDRnhEcUQyNWV5Sjdrd0NFRDk3cndfckRYbmxNcXI5S2NuUElwMGpaRGxvdUVWMUQxVdIBoAFBVV95cUxNSEpuM05SUTM4YkFGRk1KWmtxTHpVYk9Pai1wdVNHQVBCSDRFNnNUMmVsTml1M2pVMEFNc1EyQkJfQjRVNVo3VHZKbjJRUml6ZWp4dDZoaFRfMFNacWhfV2FkQXB3dURPcnh4UkQzcmdSb21NaXJqaklpaVlBejd6ajhCM1VKclJrNU1QSXRXY0Z6elBEQ1l0V3d4dHFodVdC?oc=5",
     "site": "www.tinnhanhchungkhoan.vn",
+    "title_ko": "BIDV 증권(BSI) - 신규 증자로 인한 과제",
     "foreign": true,
-    "lang": "vi",
-    "title_ko": "BIDV 증권(BSI) - 신규 증자로 인한 과제"
+    "lang": "vi"
    },
    {
     "date": "2026-12-01",
@@ -825,6 +825,16 @@
     "title_ko": "연말에 파인트리는 투자자에게 0% 이자율인 마진 T+를 출시합니다"
    },
    {
+    "date": "2026-12-04",
+    "title": "Hanwha đề cử Giám đốc Chiến lược vào HĐQT Pinetree",
+    "src": "Vietstock",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTWlZWkJ6SlhsNVl5N0RLOHQ2SGN1bEFrb00xalU4eU5fUXM2UzhkTW5oTUNEV28xQmlrbG1lUm0zUHA1ckNlaHVpNDZZaFExTktBOTFFRDhwZzRDQjdnZEFYRmpPWjRNVFdEYzkwUThQOWRYRlE2RXNQTW12d1hVV3hQa2RoWG4xV3NRR1N5Q1BwUURPY3Vlc3k5UQ?oc=5",
+    "site": "vietstock.vn",
+    "foreign": true,
+    "lang": "vi",
+    "title_ko": "한화 이사회에 최고전략책임자를 지명합니다. 파인트리"
+   },
+   {
     "date": "2026-11-17",
     "title": "Chứng khoán Pinetree nhận giải công ty có phí giao dịch tốt nhất Việt Nam",
     "src": "VnExpress",
@@ -833,16 +843,6 @@
     "foreign": true,
     "lang": "vi",
     "title_ko": "파인트리증권은 베트남에서 거래 수수료가 가장 우수한 회사로 상을 받았습니다."
-   },
-   {
-    "date": "2026-05-05",
-    "title": "Chứng khoán Pinetree có Chủ tịch mới",
-    "src": "Vietstock",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTJGRmdKYllEM2xocDdFZ3BySENvMGI0RzFYLVBrT0M1eUtBY0VGTElSR1RQM0RGUVVuMmkzVEFLaXR2RVNsQW9PaEtVSmtCWXZpazNGbEhDNWhRM2tHWUNZZmFQMk5faHpGM0NVNXFGNDdCdUMzSDI1emJrVkc2bHI2NzRpVWZW?oc=5",
-    "site": "vietstock.vn",
-    "title_ko": "파인트리증권 새 회장이 있습니다",
-    "foreign": true,
-    "lang": "vi"
    }
   ],
   "한화투자증권|싱가포르": [
