@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:06:13+00:00",
+ "updated": "2026-12-30T02:22:36+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-29",
+   "auto_checked": "2026-12-30",
    "items": [
     {
      "date": "2026-12-28",
@@ -75,6 +75,15 @@
      "src": "금융위원회",
      "topics": [
       "general"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "title": "불법 가상자산 취급업자(특금법상 미신고 가상자산사업자)에 대한 수사의뢰(DAXA, 9건) 및 접속차단(9건) 요청",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlUVJvd2g5dUtnTGJCeEhKN3JSR0RSOW1LRVFLbHVrRDhmV2ZtOHYyVmFRbEgzRk5QZmsyTzUydktXa0Yxa0tmdC1YQThFNXZ4S1pJNTJZZ05Oa0diOTBIZ2x0WUcwdnRhS1pNUkkxa1g5NnJ3?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "vasp"
      ]
     },
     {
@@ -545,8 +554,17 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-29",
+   "auto_checked": "2026-12-30",
    "items": [
+    {
+     "date": "2026-12-28",
+     "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWE5FU1liTjNsZEZvczZwTFkyZ0xhZjF5UkFqZ0NXbDM2T0lWWXVDNVpPazZmTlZQRkJxS19wbmV4VEk2TTNyYkVKUEg0ZUpRNTdLeEpUb05vWUlPWXQtMGZJc0tOckhiVlgyLVVfZjJoRk5EanY1ZlRrTktQc18zNE8yaw?oc=5",
+     "src": "SEC.gov",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-18",
      "title": "Equiniti Tokenization Program",
@@ -765,15 +783,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-29",
+   "auto_checked": "2026-12-30",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-29",
+   "auto_checked": "2026-12-30",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-29",
+   "auto_checked": "2026-12-30",
    "items": [
     {
      "date": "2026-12-01",
@@ -832,7 +850,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-29",
+   "auto_checked": "2026-12-30",
    "items": [
     {
      "date": "2026-11-12",
@@ -846,7 +864,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-29",
+   "auto_checked": "2026-12-30",
    "items": [
     {
      "date": "2026-12-17",
@@ -914,7 +932,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-29",
+   "auto_checked": "2026-12-30",
    "items": [
     {
      "date": "2026-12-24",
@@ -1216,11 +1234,11 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-29",
+   "auto_checked": "2026-12-30",
    "items": [
     {
      "date": "2026-12-24",
-     "title": "CRYPTO75130 - General approach to income and capital gains: Native tokenisation",
+     "title": "CRYPTO75130 - General approach to income and capital gains: Native tokenisation - HMRC internal manual",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OcXhnR3NlTy1tNVRzdWk1OGlHOUEzY1UxVUNfTzNMa0VtWFlUWm9KZTBuZzhMZ1gwZ1c4NlJWWFZvM0ZyTVhtekNqWW9zVGUwaUFWTkxkcG1aSFNabVg4UnNwSnlHYmtQQVJIOHpaRGRNczljM2dhME1fSDM?oc=5",
      "src": "GOV.UK",
      "topics": [
@@ -1282,10 +1300,28 @@
      ]
     },
     {
+     "date": "2026-12-24",
+     "title": "CRYPTO75130 - General approach to income and capital gains: Native tokenisation",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OcXhnR3NlTy1tNVRzdWk1OGlHOUEzY1UxVUNfTzNMa0VtWFlUWm9KZTBuZzhMZ1gwZ1c4NlJWWFZvM0ZyTVhtekNqWW9zVGUwaUFWTkxkcG1aSFNabVg4UnNwSnlHYmtQQVJIOHpaRGRNczljM2dhME1fSDM?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "sto"
+     ]
+    },
+    {
      "date": "2026-12-22",
      "title": "CONBOY TOKEN TECH LTD",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmEtNmxnSXdMdkgxRU8yTkMwQXJ5Mnh2ekh6RG03VTlRejYwZGJUSVhpTEFHOUQxWGQ5UDZXRnRwZ3hDd2MyMUhvVE9ybXBVZ1NHRnVfcTZZZGo4bndVQkR2V1p4WGhrd0hkalFOeU5RS1VvdGRaZ0R4bnNHWFluZ21HVFRST1k?oc=5",
      "src": "Find and update company information",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "title": "cryptonbot.trade",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9adE9QdmxURUQ5OU42czhySGFiaXlwYy05UjRtLU0ybWRnamc1SnVQbThvV0MzZTlDVWhmSkV2Ml8zTHpweXd4eXZMZkNlWndCUW5wUmR2aHI0cTdEMFdxR0pB?oc=5",
+     "src": "Financial Conduct Authority | FCA",
      "topics": [
       "general"
      ]
@@ -1312,6 +1348,15 @@
      "date": "2026-12-18",
      "title": "cryptomirateglobal.com",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zaUU1alpqcmg0UmI0Z1dUU0ZuVWtlUWhiYUl3M1Qyc0pzeGJyTWRRQXlJTzZpamxVTGg0V0gtdE8zNXlpWkd6VWhtMllpREYzeGx5QTczZ2FMNU5yQ0lJeGtNVUZsREN4d3c?oc=5",
+     "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "title": "cryptoprimfx.com",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZRmh2S3ZhTG5lVjVHWTZpS0ZpSkpROF9STjNpY3otSkdFS3dsRFdubWt5R2JSVFM4Mll4V0pvYTZHM3BuNVI0QVROZ2U0dFpvVksxOTB3ZzdES0JoMWVGamNB?oc=5",
      "src": "Financial Conduct Authority | FCA",
      "topics": [
       "general"
@@ -1617,7 +1662,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-29",
+   "auto_checked": "2026-12-30",
    "items": [
     {
      "date": "2026-12-23",

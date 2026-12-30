@@ -1,14 +1,28 @@
 {
- "updated": "2026-12-29T04:06:30+00:00",
+ "updated": "2026-12-30T02:22:40+00:00",
  "keep_days": 30,
  "errors": [],
  "markets": {
   "KR": [
    {
+    "date": "2026-12-30",
+    "title": "송금·결제엔 길 열린 블록체인…스테이블코인은 법제화 뒤로",
+    "src": "지디넷코리아",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55c1hodkhMWnlHQ3VCdFBkRHBuVGJZVExCLWxSTE85SjFkVmtxRUFPbmh4b084ZjhlRUJ3MFJrT1ZZSl9mWi1STjhEUjZqNmZXdllpeTJR?oc=5",
+    "code": "KR"
+   },
+   {
     "date": "2026-12-29",
     "title": "금융권 블록체인 망분리 규제 푼다…스테이블코인은 제외",
     "src": "전자신문",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44VWd0TF9jWnRqTWxZOS1iZzdtcTZUTTdBNzJSUVFhTERNd3Q5NTVKaWZyb0tOUEpGa25pZVZRZkwtZTRUeUFkZnQ1UkZ3Zw?oc=5",
+    "code": "KR"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "금융위, 금융권 블록체인 망분리 규제 완화 추진…스테이블코인 제외",
+    "src": "블루밍비트",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RYldUY1pxWUJLX0tsRFpVaFIwYm4tRERRbHdVMzB5bVdKZkpWT2NtX1dhV1lta1VKMEc0Ukx5WFNpZWxMWDMyNGNIZ2x6RkJy?oc=5",
     "code": "KR"
    },
    {
@@ -20,44 +34,30 @@
    },
    {
     "date": "2026-12-29",
-    "title": "금융권 블록체인 망분리 특례 내년 1월부터 추진…스테이블코인은 제외",
-    "src": "헤럴드경제",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FS1Rjbk0xQ3lXVHZWNHk5YTFsTVV6SE13ajVudzZTUTBKSnJzZzJUUXJhTGg2MVJRVFJFQW1kaS1aWEdpRVByUm94SGpIU1YtaHcwbE93?oc=5",
+    "title": "금융위, 내년부터 금융권 블록체인 망분리 규제 완화…스테이블코인은 제외",
+    "src": "블록미디어",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DWUxqT2k0N0t5WlNjeE9peUNGNS10a3dTSXdHLVhQWlVQU2dQNkZ1SGI4d2JiVE5sOFFvQmNjTGJNVzc5VGNfWmdtQndDVUxHVENTaEIxMlQ?oc=5",
     "code": "KR"
    },
    {
-    "date": "2026-12-27",
-    "title": "금융위 디지털자산법이 답하지 못한 것…“책임질 주체 빠졌다”[기고]",
-    "src": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVkstVFlDLVJzZlhRMDJLX2FkbFhWLXNrMndIdjV3Q0M1bXdPNkdPV3ZnN1NPc0NfVEFKSVkzVXpnSFVucXhWUXlYeEVSR2gyeEdOVUhPSTNoQXFWOWktRkdXUjlUeGNjMkVnX0tfaWpvTUpmdmVTVzdZLVh5UFpRdg?oc=5",
+    "date": "2026-12-29",
+    "title": "[미리보는 2027] ② 2월 4일 토큰증권 개막…기관은 MMF, 개인은 조각투자부터",
+    "src": "팝콘뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81T1B4Z3luWDROdFBQLTdMWlNGZXZPMmVrXzF1X1lNekJQMEVyaHJOUzE2b2xVQVZyX0RCcmNLTU5IVEVBUjg3WUFxVG5XMmFxUWVYcDZ2VnNUYWFsbFdWZGZJaC1uT0VQNndPdEh30gFyQVVfeXFMT3NwcktuMXRRdGxaUVUtRUVwWVNGVHNBQkNJdEk2SnRLYnNndm5ZeEt3eEpGeS1YZU9aNFl1eF9UcWh6WGV0OG1Mb1FNZnBPeC1DLVRCcVpmRmNXMXhfOFZxcVhBenh6aXJNY19xSFFGMGtR?oc=5",
     "code": "KR"
    },
    {
-    "date": "2026-12-26",
-    "title": "금융위 '디지털자산기본법' 결국 해 넘긴다...거래소 지분 제한·스테이블코인 발행 이견 여전",
-    "src": "테크M",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fVEtZOEM1cjVUTE1fa3lIc0VDcjRVR1RadTBJa2JwUW1va25icEFmdzctbFhmUEhYMVRDMmV1dDZ5aWV0NFFKVmV3MjQzRUhqdVFXQjNXRVhFUnJKci12ZndKWkFqQdIBakFVX3lxTE0yeFYtbU9qczB1dFhGb0V6YUxTQ09qbGktbnhXcEo3WVZ0ay1WS19RM1d2WFJiUTlsU2lWNlR5dXNQZlhkNzlXTnFkV2dPcXNSTGZxM0ltN3Q4TGk1N0VxWVhBeVdHTVM1MGc?oc=5",
+    "date": "2026-12-29",
+    "title": "금융사 송금·결제에 블록체인 시험 허용…금융위, 망분리 규제 특례 내년 1월 추진",
+    "src": "녹색경제신문",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ob1E0a0Z6SDNBenhYT0IwSjFQU1ZhQjU0UnUyQ3NWc0NWMjl3UHZ0WUcxa1VMNjVaTF9Wb1l6aXdSX2sxa2NRTm5iUWNkc3pNcmFZWUtoU0xKU1UxaTg5N2JLSjlfM2E3?oc=5",
     "code": "KR"
    },
    {
-    "date": "2026-12-24",
-    "title": "KB국민·카카오뱅크·토스뱅크 \"스테이블코인 발행사 지분 15% 한도 풀어달라\"",
-    "src": "제민일보",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14TmxvZ011SVdZZlZfZG0tN1lNRkJFMk5mMzc0T0RXV3RwWjV5TW05SXBKdDc0V0ZYMmVjMlBPYUoxcm45ajBuY0JrMGFSWUZvNlBsdXpINDNWaGJ2WG85THNzejhDbEk?oc=5",
-    "code": "KR"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "FIU \"스테이블코인 발행 자금세탁방지 위해 특금법 개정\"",
-    "src": "디지털애셋",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NamdCSlEtUVlpV3ZLUjY0emppRWVpOFBLUE5zekJuOHJmS0V2cHFGLXEtWUFtYm5pVC0yUXk1TWUwdGhhMmhaV0xmTGRwLUpzNnBRZmNnN1BqRTh4SXRzZmRaREZodmRzQ3N3X2JpcERyQQ?oc=5",
-    "code": "KR"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "원화 스테이블코인 가속도…카카오페이 “코인베이스와 협력”",
-    "src": "이데일리",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2JEUGVoeHlwM25rOXhQcGptRTJwaXFHdEE0dlVONUxNcC1Oc01TWVI3TWRVZjlIUm1EbGs0YUoxMEdDekswUDEzNVcyLThfZWExTzRkamd4MmpFYWdCY0FobS0yTkRobkd4b3otbUpUM2VJRExlczRtbU9TY0NhZw?oc=5",
+    "date": "2026-12-29",
+    "title": "금융권 블록체인 망분리 빗장 풀린다…스테이블코인은 제외",
+    "src": "금융소비자뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2d052X2VwUjJ5Rk5adUVoYWxITVhCNFZIOHA3ZExDVkNUU1NzYmVXcWhlV25tcTdHQkVmMnNnT2w4am4yblA0Yk94NFZ5UEJtc21TSDVJZFFIbW1SZTFQZkxjRlRkYzdjM2c?oc=5",
     "code": "KR"
    }
   ],
@@ -87,42 +87,49 @@
     "official": true
    },
    {
+    "date": "2026-12-29",
+    "title": "US rush to clarify stablecoin rules as GENIUS deadline looms",
+    "src": "CoinGeek",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMjZPMGFONEd1ZXpEZ0dhOW5kaUdLVDdqQzdpUjU2cTRNQzNKMG04d0RjaHdjQ01GVGZ0VGgwWWt1bFhsRTJadGlqeHFGSUE4RUlITWg2V1A0QWstRkIxWXdNbFJRdHhaWTBOM0NTM3hSUGxsZFNZNzV1SDd2NWZRbUxFM3BZdmhRanc?oc=5",
+    "code": "US"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "The SEC's Proposed Crypto Regulations Cite a \"Study\" by Two Nonexistent Authors With Fraudulent Academic Credentials",
+    "src": "Futurism",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUEZoQ3NjUElWdGJaTUl6bFFmQ3RiSVNBOEpMc0tnVVBnU2hIZUtFdGIzbFJycnNrcXhyV1hpR1RVM0NYUFFyWFNJZ3RZSGQzMTFERERmYzZScWNzYk1EbklxMTNyQkRfMGlLWU1jYURTSmtfOV9pYUNud0Jla1pBQS1GenBkZVRmRVdPSGVSV3hSX09taDNmQS1ReGNYZw?oc=5",
+    "code": "US"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "SEC crypto proposal cites a study by two invented authors; research papers cite the same website",
+    "src": "CASRAI",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01YXBmeHFBeGloYUhLLWlwNUt4bWhPbVZjc2tkSy16bnh2WGJzR1Q1Y25OM0xhYzJ4Rko5ak02VzVvcHJYMnlsVFdyWHlBbjJac1B2WjdHQ2xLRnF1YllwMmU5U2FwX3NYZm85Zm41SDlXTTg0Q2dBczJEeFBQNkU?oc=5",
+    "code": "US"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+    "src": "Decrypt",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS3RkZG1oQUVySTFiZ2YxU3ptVEtLaUQ2OVpkTFVYdzlCVDRKMDZuT1dNaW13cElhSElfRTg3LW5RdmN2SDdqM3Bjb1NxTG5LSTF0Q1R5ek1IbGFLVU5vVVNTNHdPRWM3azN5bkg1ZXVZcWtkcTZYWXFkWUw4SHFNR21JMWxhZlhCSEFQS0NONFlXWFN4M0trTUFnc3I0UElaRlRmMTBVYjVzeGc?oc=5",
+    "code": "US"
+   },
+   {
     "date": "2026-12-28",
     "title": "SEC Rounds Out Crypto Custody Rule Push with Broker-Dealer Proposal",
     "src": "The National Law Review",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVVKTUdnUkNBZ1k0NkVJb3d6ZHZxczhnMDlsUXF6aUIxRmNjTkpxMFNwcE43UGw0cWVDbVNTLTFvS3BSdFhEbkY4N21scDZiRklpVUI1cm0td1JHOGY4V25MS0doa1EzSmNCNW4za21HVmRvVUlYU2NCdVp4UVotR21JY1VKbXA4SXBpbzNmWHpfWV9ORWNBZXBhRdIBoAFBVV95cUxQRnU0YXJBTzh6RS1SSlRfVmhIdXFHV1RmOUxEMUEyVnRJaF9rdDlGaktmc3Rrd2JiOHF2c2lGTjFETkdFcVQ1ME53R0FUZzk0LTRhbFhhM3hrRERoYUVyNTZDRER5dmpXWElzcEJoU19UVU00RnBGcWZyZi1xQkNQaGdFTklGZkxsNEw2ZEtoeEZEeHJHLXhWNC00Q3dUVzk1?oc=5",
     "code": "US"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "How the SEC wants to make bitcoin (BTC), stablecoins, tokenized assets part of brokerage accounts",
-    "src": "CoinDesk",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZHU1WTVGU2F5WlJ2VWhzUkExNjJpQURQdHJSam93VHZsbEgyTjE0V0lyY2xBc3pucmRzVDA4azkzeFFpTWhySHF0ZXlEdURoOFZjMXUtdFdzNDZUNUNmWVJnMVR2UEpUbVBNdkU2Zm1pSEgtNUNkVjBHbjE0YXlLeTdSeXp6UUJReGpYNXM5bXBtcEI2ZHJERF9qTUhVb2h5aWxxQXlWRUdncWZYUUFnczctckdtRm1rcHBjb1hlSUtDbjVzVkU3Q3dYeGltT3h2OEdvc0dn?oc=5",
-    "code": "US"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "Proposed SEC Rule Could Put Stockbrokers in More Direct Competition With Cryptocurrency Exchanges",
-    "src": "WEEX",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLWhyV0RJZ2RIQVRkY1BuT29MUVd6R056RDF4TTdmWXJFS1NmUThaa3Ezb0RTZVdSWGNxeUhWMWUzeGdBa0JabXZGa1VMZHhfLXp6UjlaRmlsRjBzeEhNaHZoM2o0N1lKRHlIMmVVZWRaTmZzekhsQUlyRjZQRWJnQTQwaUMwVnFYampzc0MyZmVQNUxhMzdnUldKUE51ZVh4bHJaZUhocEFGeThPOU1WNDdkcmlwUG5uTjBYVENZNnpQYWEwY1JiYURUTjdWMUNCUXQyc2NXT0ZpSUF0OUxjckVuRUY0RkswZ0Vv?oc=5",
-    "code": "US"
-   },
-   {
-    "date": "2026-12-27",
-    "title": "SEC, CFTC Write 2026 Crypto Rules as CLARITY Act Stalls in Senate",
-    "src": "BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLYm1zb2NxdHlYckQwdllZU1MyMl9QNjh6RWtGUmpCdzJjQkxJZFF3bDdaM1ljQU1Ib0d0S29jdE9PdDM3RS1aWHVkQzlMTlpSQU45c3l5ZldXUjc0VzlJcjFYWHRnMzk4VVlyYjhiWTJoc0VLM0E?oc=5",
-    "code": "US"
-   },
-   {
-    "date": "2026-12-26",
-    "title": "SEC Rule 611 to end June 21, 2027: tokenized stocks",
-    "src": "Cryptonews",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPajB1M0JuTktQdW14TE9TaS1Sa1R3MjM2TlpsZHo4dTR2Rmt0VTltb0xYbGlPb3d2N2dCOU1zR3RFc0VjOEhhcW5KNi1qd2ozc3F3Z1d0eWhET0phX3NrMmtWdmxGRTh3MzhlUmcyX1JvQnhPSUp0MnJVaVBqRnZQTjJ3?oc=5",
-    "code": "US"
    }
   ],
   "JP": [
+   {
+    "date": "2026-12-29",
+    "title": "Crypto Licensing in 2027: Deadlines, Approval Rates and Why Applications Fail",
+    "src": "CoinLaw",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tN3FrZVFDZGxMN0tQbGQ1eGlfS3ZrSTQwSEk3bDhtcXFKZXdMNDNMcTdLWEFDLVUxOXczcnNYYUctVU5PeVF3WFZkYWNDZFJndmdNb0xXWWxwUQ?oc=5",
+    "code": "JP"
+   },
    {
     "date": "2026-12-28",
     "title": "Nomura to Sell Laser Digital to Marex After Crypto Losses",
@@ -135,6 +142,13 @@
     "title": "Asia's weekly TOP10 crypto news: Russia Exempts USDT Sales From VAT, Japan Adds Crypto Derivatives to Margin Interest Exemption and Top10 News",
     "src": "Substack",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRM2xHclZ4cTVUdkM5a0l6SkhQM3dNeHpoRDgyQ19PX2lkUmJKM1FHZldidXBMTFVaWDY0SnZsUmk5UnQtZ3Iwa0V1MlFLazctY1prUGZKWUNKSGdwclY5MmozM2tqTHB1MnlrNV84b2g0U29rVmNKeTFmZDE?oc=5",
+    "code": "JP"
+   },
+   {
+    "date": "2026-12-27",
+    "title": "Bitbank: Japanese Crypto Exchange",
+    "src": "CryptoSlate",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JTTg4dnVFdFJHRVBSampha2lMUWdlSkdGRjV6OWVQb2ZpaXhPSTBoMnNoY2JNUldfbFhHT0hvbXpGTFhfb1JMdzJxNGRQS3JWX2l4Zg?oc=5",
     "code": "JP"
    },
    {
@@ -160,81 +174,67 @@
    },
    {
     "date": "2026-12-25",
-    "title": "디지털자산 시장 활성화 나서는 日…파생상품 이자 비과세 추진",
-    "src": "블루밍비트",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iLXE4N2RUOUF0VUphT3hqMmlwd09hTE1YbXRVNEw2QVBSZFFvMzgtaXhXR1BxOTZyb0lUS0FQT3Q2MHY5N3FiY1VRWG5MWklY?oc=5",
-    "code": "JP"
-   },
-   {
-    "date": "2026-12-25",
     "title": "일본은행 임원 “디지털 금융 새 국면”…토큰화 결제 실험 끝냈지만 출시일은 미정",
     "src": "위키트리",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZZldLVVgwSTZ5QkpqTVlFbDRuMlFSM0g0NEZVN3QteDVVZmlkT2hfMThacmlEejAxWFA2R0lHM0FTb29pckJSWVQ3UHFIUVFwVDRVZ0p3?oc=5",
-    "code": "JP"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "日 금융청, 가상자산 파생상품 증거금 이자 비과세안 대강 반영",
-    "src": "토큰포스트",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lbi13c29md1gtM2xoR0NDY2xnQW9DcTFhMHM0cHg0dnN4cy1QdjBrMHEtTFd0NGZmUWJ0RzZ0S1RMY0RvamxPR1FheVRlVFJLRG9MMEl30gFbQVVfeXFMT0tPYXhsMjRPZFVrR3JpaE5hbzZIZzVLcGVyX2ZqME9lTDFuYXc4ZnhYbzhiUVYtRk5WZnRPUVRJc0g1Q1p4Q2c4Tk1kcmFTSHd2OGhTSFp1OXlaQQ?oc=5",
     "code": "JP"
    }
   ],
   "VN": [
    {
     "date": "2026-12-29",
+    "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
+    "src": "Bitcoin Magazine",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMzhQQkNaMkpCbnJ2UE5lTGlrQlFyUS13UzJzcWNrWV93YzRJRzBtcEgwLXh4cFVaQW00MF9JQzg5d1JGT0RJTVJ6THppVDJhMldXdmJnYzlBbWRTR3Y5QkNLZFNVaWluMU1GWk5FQjhRT2NDVFBoQXljalk5TU5wa1c4cDFlVk0zUnlmb3hsTGpXdmw4YlFiUGZuLUg1SXFoT3dBSmo3aTJQbHB6NXlYYmFfbmhqTHF0RWFHaHFMNnVBbV9zRGZMMTZCeDY?oc=5",
+    "code": "VN"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Vietnam Clears SCEX to Open the Country’s First Regulated Crypto Trading Market",
+    "src": "unchainedcrypto.com",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZWR6WDRaVjJFVUppNnphY1lxT3ZXNlpUNXR5ZmtsWjF5aFhEcjBBcENadDM5REQ2RXR5RzlmalEyMEYzejVpMm5fUlZUSk9UaUd2MDk1OGROY3pWRGZnMk1SOHpoN1ZXYmpmMEtSZFhXSjJEcUNueGc4S3gtZWJpajFQWmtmZkRYLUlMNUVEdEJzWnd6OW5KUlFkeWU4SjU3THBsaGItYjh3ZkE?oc=5",
+    "code": "VN"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Vietnam grants first-ever crypto exchange license to SCEX",
+    "src": "VOV5.VN",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1dQYk5meDRrZnJLZmMxRGdSOUdGN2pTM3lSdmU2c1pDcjB4NVpDQnNMZk91SjJ0SGRIYmlMTGZ5QndseU5iS1JGamRNRWlDbVR3LU40WHZJdndlWmNYUlZpYy0zbEhwMEJfa285Q2VvN0psd3M5SzZYT21RV1E2Y2V2WGhPdjBZM01fTUJSd3dacVVId2dOY3l1cw?oc=5",
+    "code": "VN"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "SCEX Became the First Licensed Cryptoasset Exchange in Vietnam",
+    "src": "Incrypted",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM3NBS2liNjdMSjNTZnctR0dZRHpZbDIxdlhPdjNNdVlEOG9QQ0ZfemNOSGgyMmpUYWhGYVppYi1IbFRGZ1ZYcl9oM1ZVcFA0SFpGcm5teDlvd3JZOTZTVmxIWV9qeHhtM2pyX0pucVlkdElLT1pOVG9MOGcwVjVmb2FwaTdwQThQbWZTVkJmZkxHZw?oc=5",
+    "code": "VN"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Vietnam licenses SCEX as first crypto exchange platform",
+    "src": "TNGlobal",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMERYWGRlNzBUdEpwZU54RWxHcTMwbzJ3Y3J0bEZZaEx5YXA1RnRMN1p2emtHVFpvT3EtZEwtUFdkZXRzNF9tQkdFRWVSbWd2dkM1YmJfc2JtTlZ0dGJsbDA4b3c3TVVRa3RUUjdqQ0tRSjRoSEwySVpXN24xYzI0TFdXUVdEV1ZXVExoTTdZOWRqUWhWOEE?oc=5",
+    "code": "VN"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Vietnam grants first licence for crypto asset trading platform",
+    "src": "LuatVietnam",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZjRKeWRSZXo4djMwZE5pRWp0VXg4V1AyLUdZX2RvZ01CektVUVo5dmtPbjR0dzl3NjdTeU1YVXhIVzBPTnR3ZXVMWTgyampXZk5KUXIzME84Nks1bkFEU2o4U1lWcmkxUHQwSGYwNkhhSnNTcm9KZ3FjaHFWcE5MYk1kWXBjOHRXRHhyV3MzRGR0UjlONFE0MFZxSC1OOTQ3SGNBWTgzSmUwSTVYVGRWV3Zva3hiR0NYLW1VX2NVQ2o5SGhnX01PRmRrOA?oc=5",
+    "code": "VN"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Vietnam's first licensed crypto exchange announces 16 digital assets for planned trading",
+    "src": "Vietnam+ (VietnamPlus)",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTjdQZGNETVlqemRmcU5sNUtHaHhqV3F5N29WOUlzRXY2QTczREYtNnJYVURlT2N5RFhJYUxHMXptX05FX1E5M3JoZGhiVVY2ZjNXbXNNVzJpRkQ0bkF3RFA5YjAtcG5GOHotczkxcEVqQmRHYkRHRjZyQ1FHQzNwWWsxeUxvN3MxREZWaFczS2ItR0htUFJvZTB0ck45SE5yanRfNXBxNGRKaHV0RzZ0VVozTzlqQThaTGpmYTNFd3JZQnVJandn?oc=5",
+    "code": "VN"
+   },
+   {
+    "date": "2026-12-29",
     "title": "SCEX becomes frist licensed crypto-asset trading platform in Vietnam",
     "src": "Vietnam Economic Times",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmVqZWFmUkdKeURhbVhnZVJLV2RSanpacW5PWmRWdlE1S2JvWURlc1J6eURocFM1elJxdDkySUhDVHdzeVg2MEc0RHZlT1RQWTg4bElRLTBlRThEMG1OeGE4VGktVDNHdVkyMTh3NnNiZXBEdk45cm1qbF9vNDUybDU2QjB1QjZiNHNWWjBNR2QyUDAzZHVpc0RNbmY?oc=5",
-    "code": "VN"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "SCEX Gets Vietnam's No. 01 Crypto Exchange License",
-    "src": "shattered.io",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUJGMzduT2VndWp3NG1lZVRGaFFJVVU2Wi1pMG9wSUo4NDhXalduWWh3UjRaYnMweVNKNHlnU2FUU3huUWg5ZHZPRkVZcHBkcjEwREhVS0pvV25UeF83OGtJelMzUThFNTNpdjF2VTdEX2xSZFBhU0VkcGQyM3RfOGJxMGVIUXVYQi10UzlRc0VBc090dXhxY1NtdHVaN2x3UENlVGhQUQ?oc=5",
-    "code": "VN"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "Vietnam grants its first crypto exchange license to SCEX under five-year pilot",
-    "src": "PrimeXBT",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM3V0N2dsbFh0REc4MTVzLXE1Ni00bEFKeXpoUlVnaXNhdEgzNFhTN2tKbnFMbTJxSlJDRDdwdDNjTERRMXh0OUgyS3BDRnNFZUFCZ0pXUnU0ejBYak9Hdk5rS2JGYWFDWF9MUlBYTlFhdXgzUE9uV3RsNkM0SmNZeS03Y1BndllQN2xLMVk3dmEzWHZndkdmZF9PR1I2SnI2VFRjUklLMkc?oc=5",
-    "code": "VN"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "Vietnam grants first crypto exchange license to SCEX under five-year pilot",
-    "src": "Crypto News",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lWVk3bVpEYmMtc0xGVUZ4NjZZS2tRa0pkeXJQWGxaWk5pNWdZRDV6VXB4WC1NVmdBTTY3S1gyMTYzN3M5THNTVVYwcXVBTE84RGpNWW9YdzFkNG1Ed3VrcjdHQzl1enU3RnpNUm5XR1NGdw?oc=5",
-    "code": "VN"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "Vietnam Grants First Crypto Exchange License",
-    "src": "Briefs Finance",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbl9ib3VoYjVNemNpaUd1WDE2Zm5Td0ZZUEFfZmh2NS10ZWhjamllaVZWVHpLZFpDeG15YWc0d0U0MUR6SjY3eVdQMHR2NXA2aENycWdzRVl0a1ZaMC1ZSGt6Vk9najF1d3k4OFhGOUVWaUVKanNlWXJoMGdnMHdycWlwSmM1SDNO?oc=5",
-    "code": "VN"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "Vietnam approves SCEX as first licensed crypto exchange under pilot trading program",
-    "src": "Cryptonews.net",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4ZzVqUXVoTk5YOVlwLWNERS1QVHZvTnZUdkZhOXB3MUZzMFc1ODMwQnBybzUwRG1YYkJiWFg4TmZnbVBBNzR3M2ZMeUg3SE95eUE3TDZiTQ?oc=5",
-    "code": "VN"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "Vietnam Grants First Crypto Exchange Licence, Giving Traders Six Months to Move Onshore",
-    "src": "Finance Magnates",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcUdPeVF2Um5XZUIyVTZYbnFWMUZjRnhobFNNRnh1WXZQZmVvZzQ3bGRxMDYwa014M3phVy1xUW94NDRlRDhfQXRJZ3NBRENua2VpZEp1SEZmX05OYld5dGloS05RakFZUTZHSFRzSDBWSnRaRTg1dlBIWHdURVdfYXYxNmswbG5GUkRWN1dOdElkTFNBMVpaanhyZnRndGpnVmRTYjNZem9sd184ZG1vRVZlLUJQT1JkeXFFVWNYeG5Vc0kwXzRzQVM1cmRRczFYbXlkRUhxa1NQc0tfZ1E?oc=5",
-    "code": "VN"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "SCEX Becomes Vietnam’s First Licensed Crypto Exchange",
-    "src": "ForkLog",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa3JtRlFWcHNGNTdibG9qbUJHZEFwYkNRaFBXN2llaEJtdFIxZEVzT1lyanNHSXp6R01XVWd4akZlcmRZejQxVTBPM2piM2t1UEFPQ01ySGhHbXR5S052RVhveXJ4amhMei0xcVlucUJJRHhnU1JWaURzSHctaXR3NzhB?oc=5",
     "code": "VN"
    }
   ],
@@ -298,6 +298,34 @@
   ],
   "ID": [
    {
+    "date": "2026-12-30",
+    "title": "Indonesia Plans Sharia-Compliant Crypto Rules to Expand Investment Options",
+    "src": "RRI.co.id",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNXdqRGlvSEthMklaUzlSUHI1OGdoZUljbEpsTHNGY0Y0MEc5SFZiaUZGQXB4TmpKOUN3aHRxZzdJV0dUZWZjTHZRbzExMTRCamdPYTVVS29kdGgtS2FuVEVLdDNWbk1QVmdlRmY2bDE4U3k2bE9faE5BQy1IT1lWWmZZbGJKUFR3OFZhdGRXY0dIbFctbU9jR0FhR0M0ZUxtU0dFSXRoWlZ6Y3VNeG51V3RR?oc=5",
+    "code": "ID"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Indonesia Prepares Sharia-Compliant Crypto Regulations",
+    "src": "Tempo.co English",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT3I0QmFzbjFZTTRnd3pnMWVtbWRQWmIyVzhFblhxTThhU3VEb2pCTFBDNXlVbW9RazBnQk90ZVJES2pwcE5mWG9Xdy1WNkhFRnZhTTdDZVdTVzEzUzdEMEJaQ0lyMl9zOFZ4Y0hrSmJvM3NqYlJobVd4WnBrNE5XaXlwUUpBOGEySnQ2MEVEdEI?oc=5",
+    "code": "ID"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Indonesia Regulator Proposes Crypto Investor Protection Mechanism",
+    "src": "TOKENPOST",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByWms1RFlFQXZSQV9fTUNyaHF0QVAtY0N1cHU3YVpsWUFSSExHSVJRYWc4WW5tRmNiaDBFdkhfdXg4eUFhLTZzVTRLZGs0T05ORGlCVkhsZUpwaWs?oc=5",
+    "code": "ID"
+   },
+   {
+    "date": "2026-12-29",
+    "title": "Indonesia's Financial Regulator Plans Asset Tokenization Rules for 2027",
+    "src": "RRI.co.id",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0d5NUlTTUo1ZTRQb0wzaXNqX0Q1cVZxRnphaWs2TUkwMUxPeWM2S1kweDRjbzlfUTJXWmdQOWRWRHJtT25kblJWMDhhQS1IbnJkdXc1bnF4Zy1pWVMydlF5VWVEcHRBQ2lpSy04SWhTS1duRHFPQlFvcEpxdkV3RTdad0xtOU45cVZzUzNLTTBuM0tPUkptWHhueVNUc1NkYlpwd1duNS0tRmZXSy03M0Q4QmlIXzJ4Mm10UWxqRjY0UQ?oc=5",
+    "code": "ID"
+   },
+   {
     "date": "2026-12-21",
     "title": "OJK Threatens Crypto Firms With $1.36 Million Fines Over Financial Manipulation",
     "src": "Jakarta Globe",
@@ -312,13 +340,6 @@
     "code": "ID"
    },
    {
-    "date": "2026-12-13",
-    "title": "Digital Asset Industry Reform in Indonesia through the Implementation of Cryptocurrency Licensing",
-    "src": "TIMES Indonesia",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHlwY0xWaERtN3BmZGx5SmxxU2F3WExDanJ6dE45ZF9feVdVZXhUc0t6S1BYVklZNlFYangwckJHblo5azJHcUN2S0dIOE9TbnU5WmRtUW5xMVdyMUdpZGxaMXl3aC1ZcmJaZFRCRENXWWpkbEktZ1BuNmxWeGRnbmMtSVNJLXFyYm1nT1FDN2twZ1hxTmY1aHh0MWtlaEVhTkZHNGtRSEFicnBMVy1YdlNORWdlaFV0V21ta3g1R1lxQlkxR01SZktNbU91aTVMUlBBdUxZXzE?oc=5",
-    "code": "ID"
-   },
-   {
     "date": "2026-12-11",
     "title": "OJK Announces 2027-2031 Roadmap for Crypto and Digital Finance",
     "src": "Coinfomania",
@@ -330,13 +351,6 @@
     "title": "Indonesia’s OJK Sets 2027–2031 Roadmap for Crypto, Digital Finance",
     "src": "TOKENPOST",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BbEZydVRBOFNIcU01T1BfemI5aFpjX3QxQS1nd0g4VGpJUGh3S0xPTG1GSVdqVkMzblB0N056YU5LN1VqMnRBdmRTeC1NRU9HVFlCeV9SVXZTMEU?oc=5",
-    "code": "ID"
-   },
-   {
-    "date": "2026-12-08",
-    "title": "OJK Prepares New Crypto Regulations for Indonesia in 2027",
-    "src": "RRI.co.id",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWhKbk5LNzN3NV91VjZpYWxfWE1HSk5wM3pXSDNyUzdrbjFZQVZ1UzVVUVFjUjV2ek1SWWZRcWJoZ0JPcGFqRVo3dTFBU1hldG5lVDZEVjd2Y1pZb1RUVkVCbHYzc24tUHJfZ3FQdU9EVFAyUDlOQ0NpNmYtaFRpV3FlTTRmcXkyNEVGQjd3M2xvblFBVlJnTF9MVWdtMU9rdVlQMExFem1VYWNlOFRLRg?oc=5",
     "code": "ID"
    }
   ],
@@ -392,9 +406,9 @@
    },
    {
     "date": "2026-12-07",
-    "title": "TradeFlow advances ADGM tokenised feeder fund development",
-    "src": "The Manila Times",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc3VwNnlmbFZDZGk4Q2cyTDlXZmZpdzM0WHZOMHdVaWZHWHl6SXVnYWtteHlFYUVUT1VDOXh1TFhVNlFrSklrTUdBRG14cnR3VDRTME1YcGhkRi1HUlNsdjRZRFJwR2RiajZ3QldQNVF1ZnBaemh6R0Y0SzdSN2VDSHJUeFM4UTNOWFNUc1ZnLTJQZl9SS3RYQXB6RHBjd3NaZWt6M0JrWEx2cEdVS1Awd2I2dERlSm5Nc3Exblk5azhWNXd0UlExcdIBzgFBVV95cUxONWlXTlJMbnJIYzdMOW84Tjl6b2pZNHMyWVA4ZmE4Si1SalhuZXZuRWgwVWpPQWhvenF5NzZLcWM2TE9hU3BFejhnUEZpNXpYYjFVOGl5YU9hX2V4R1BGOTJESTZvVnRIY0pGNE15QmxoNGlBU0kwVG1ESTJHRjdPczBTTEpYbzhvVnU4dllVYmU0WEEyZGl2M3YybWZsd3BYdlVMTFNHQWFDeU1saGtLMlVWeXZqcERoLTdjNTEtcGJIXzgyMnhBdmQ2SUYtUQ?oc=5",
+    "title": "Abu Dhabi regulator reviews Binance controls after $6.3 billion crypto heist",
+    "src": "Middle East Online",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHJuSkxpRVZBX1BjcWxqYXprejFwNkJkVkZoTnNpcnBlbGY1YVpxcVFGUmJoRGFERHVidnlEc3ZZem5KVjVsMmluX21yd0pDWk04amt6NHVXN1hpWHRLRWFGeVZRVl9EQXBaNXZWam9qZjV1ZXEtN3VXVElicFpVLUFzX0RNNktJWV9YUjF3U0NSazdvTWVNVkQ3b1pBTlUydXVpVmgwY0dLdzM1?oc=5",
     "code": "AE"
    }
   ]
