@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T11:05+09:00",
+ "updated_at": "2026-12-31T10:51+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -111,10 +111,10 @@
    },
    {
     "date": "2022-04-27",
-    "title": "NH Investment & Securities launches London corporation",
-    "src": "The Korea Herald",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TOGttY0tURjNMMEtqNVA4YmFDcFRyQVNKYm1wZlE4YVdpVWpTMjZoOS1qelJnVmFicGtxc0pOWG4zb1ZwOFZzcm03RngwQ1prcEZQdm9R?oc=5",
-    "site": "www.koreaherald.com",
+    "title": "NH투자증권, 런던 현지법인 'NHIS Europe' 출범",
+    "src": "대한경제",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4a0VOc296SFdXTnpMZ0NmMjRUWTRfQzFiYU5KRTZFaUdYMWI3TWtRUllJakFsQVlrcDUyTnhhMW5vTl9tanVrZDRjVVdYcDF3NktEa2pOajdWR05rOEp2bE1LY3JnN3FESzVLNW1BVTA2U1Nr?oc=5",
+    "site": "www.dnews.co.kr",
     "old": true
    }
   ],
@@ -135,9 +135,9 @@
     "src": "detikFinance",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVENSU3hBQk0ya1BmbkdhekJWRDBJcDRVd1RMcnBQanA3WXp3WVF5ZWNpQ1d2TFJSVFRIMFhVcEJLeVg5RnFJdzBFR01nSk5ScW9JMU9jOGJSU0hmQ0hkLWl0N2NpdG5EVTZsM2x5YWk5VHVuSFVwWEZEeTdoX1EtaG94MVRESHo5SUM0ZVM1aTVPRXE5dDR0WmZFRS1CMzlyd3VWTHFvVlY0dXRZZmIzXzhRS3gtWEg3RUYzaW1FUnhNd9IBxwFBVV95cUxPV092eFEyX01LUXdmNTJVN0ZyZE9zeDNJZEpBZklrclB6X3gxUG1kOFk2M2JLaHAxTHRLZ1JHSHdBTk5FMy0tTUpuNmVxTTdFVDYxOTR4MmZFWXhLRnNSa2dtTHF0Ym90MEZoNl8zMFdYM0Y0MVR4UGFPU1lHQjVKY05RdlhYRGtaaDVfNE8wS2JWRlpORU5STEtUR2Q1RzdRanNYVjZsX3FqTmlfSElMS0dmdXcyVmNDYTJTWlJ2dU51eVVKY2t3?oc=5",
     "site": "finance.detik.com",
+    "title_ko": "OJK, 발행자 베니 초크로 27억 IDR 벌금, NH 코린도 증권 허가 동결!",
     "foreign": true,
-    "lang": "id",
-    "title_ko": "OJK, 발행자 베니 초크로 27억 IDR 벌금, NH 코린도 증권 허가 동결!"
+    "lang": "id"
    }
   ],
   "NH투자증권|중국": [
@@ -469,13 +469,13 @@
    },
    {
     "date": "2026-02-04",
-    "title": "Dugaan Shinhan Sekuritas Goreng Saham PIPA, OJK: Kami Sedang Melakukan Pengumpulan Data",
-    "src": "Kompas.com",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVRGYVBsaXVEUWhTZjhvR2ZhaHJxZ1FRR2E1cjBBdFVETDJIeWp0Nk5kQ2hnbmpSTmpjREp2ZnVTdi1pcUVKVm10ellJdGl6Q1U3OHktVHRpZlhnUG9MMlNRMC1haHFSWUlpVFhjYWN1YWZ3Sk93Sm1xazl3cXpuUnJOaW9ndFFqVWNPXzlRVGpIRGkwWVZGQVhNZTl0OHpmdEJDb25BRDItcHlTRDd4c3ZVaWM3blFxWlNj?oc=5",
-    "site": "money.kompas.com",
+    "title": "Fakta-Fakta Penggerebekan Shinhan Sekuritas, Saham PIPA Terlibat",
+    "src": "CNBC Indonesia",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjJ1Nm9mTFhaSDhyWHphc3dXSnFKS212dElSYkVEaXNIakdYaGV1OHBabHFhaEh0YWFuM3VzNXlKNjFmNjJzS1F2MVhkUTlkVmVEMURjcjRoZ29XUnpBNWNPVTh0M3F4RkdJZkNMeXg1YlRBcGlZUk40SFdOc1hCeGp4aVFIX1VYdmdzbjk2T01UdDYwd2xLZWtPcVZpNjJmWHRpdUdCQkV2bG1mcjBqNVNjY1BfaV9kbGhkckh2bUo4bEHSAcgBQVVfeXFMTWlYdWl5UTJWY2dBNkRTaVFyemhoQUlVNWtvWU5SdXpvd1d1N3Jvc3BCaWN4cW03RGk1UVRTQUYtNFdSa3ZrdE93OWloMG82bUN0SkRvVlNxamtPWVRHcWVSLUhCS3RlYTFta3VTMXNBeXNMdS14NFJNY2U0Q1cyb3FWd09zV0tfdWFsOFJaNTNOcjF2azlQYzluc1ZVRDlxci16alJDZmZzeFJlaDEtZU1iTXMyZUY4WERydTlWSk9KcGpMTXpTZlc?oc=5",
+    "site": "www.cnbcindonesia.com",
     "foreign": true,
     "lang": "id",
-    "title_ko": "신한증권 튀김 PIPA 주식, OJK: 데이터를 수집하고 있습니다"
+    "title_ko": "신한증권 습격 사실, PIPA 주식 관련"
    }
   ],
   "신한투자증권|홍콩": [
@@ -648,9 +648,9 @@
     "src": "Tin nhanh chứng khoán",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDFObFI2UTJ1U0RvOG85VThCWWlEMFp4UUVYdm81MEtBd0tjY3YxSk9ZamI2QlVaNTJPQnBha1o5QXlrWnc5NHc5Zzc2V3ZMNW5wcERqeHFhb3B3cElMUFB4ejhDQm9UaEZFbHNRcE1XVnNDRnhEcUQyNWV5Sjdrd0NFRDk3cndfckRYbmxNcXI5S2NuUElwMGpaRGxvdUVWMUQxVdIBoAFBVV95cUxNSEpuM05SUTM4YkFGRk1KWmtxTHpVYk9Pai1wdVNHQVBCSDRFNnNUMmVsTml1M2pVMEFNc1EyQkJfQjRVNVo3VHZKbjJRUml6ZWp4dDZoaFRfMFNacWhfV2FkQXB3dURPcnh4UkQzcmdSb21NaXJqaklpaVlBejd6ajhCM1VKclJrNU1QSXRXY0Z6elBEQ1l0V3d4dHFodVdC?oc=5",
     "site": "www.tinnhanhchungkhoan.vn",
-    "title_ko": "BIDV 증권(BSI) - 신규 증자로 인한 과제",
     "foreign": true,
-    "lang": "vi"
+    "lang": "vi",
+    "title_ko": "BIDV 증권(BSI) - 신규 증자로 인한 과제"
    },
    {
     "date": "2026-12-01",
@@ -869,10 +869,10 @@
     "src": "Kompas.com",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3lHVVU2S1JfaW1BZlFVUzFQZ2tKemhHUmdsSHBwblZvZ1pYV1NfUnFlVGNEZkprUkRpbWxCZkxJQktWQzl1d25HWDgyVjFjM0FQWDY1UWtaZVM2OHFudDZmdzJSY2FDSFlNZjIyVWY2OUUxNXhtbXpBUnMxYUhxZGNMbUN3NFo0ZjFKOUducWlGM3JwTGp0NjVsRC01eWpMdVdCeGRzNVRaRmNzM0JiOGdwN3BTSHpVR2M2VHVYTE9nbzBwOHY0?oc=5",
     "site": "money.kompas.com",
+    "title_ko": "PinePick에 의존하며, 칩타다나는 스마트 기술을 통해 자본 시장 포용성을 이끌어",
     "foreign": true,
     "lang": "id",
-    "old": true,
-    "title_ko": "PinePick에 의존하며, 칩타다나는 스마트 기술을 통해 자본 시장 포용성을 이끌어"
+    "old": true
    }
   ]
  },
