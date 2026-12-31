@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T03:29:10+00:00",
- "checked_at": "2026-12-30T03:29:10+00:00",
+ "updated_at": "2026-12-31T03:40:41+00:00",
+ "checked_at": "2026-12-31T03:40:41+00:00",
  "weo_year": 2026,
  "fields": {
   "gdp_growth": {
@@ -27,6 +27,16 @@
    "label": "GDP",
    "unit": "십억 USD",
    "src": "IMF WEO 전망"
+  },
+  "mcap_gdp": {
+   "label": "상장주식 시가총액/GDP",
+   "unit": "%",
+   "src": "세계은행"
+  },
+  "turnover": {
+   "label": "주식 회전율",
+   "unit": "%",
+   "src": "세계은행"
   },
   "listed": {
    "label": "상장 국내기업 수",
@@ -429,8 +439,5 @@
    }
   }
  },
- "errors": [
-  "세계은행 CM.MKT.LCAP.GD.ZS: The read operation timed out",
-  "세계은행 CM.MKT.TRNR: The read operation timed out"
- ]
+ "errors": []
 }
