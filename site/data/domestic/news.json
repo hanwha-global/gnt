@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:20+09:00",
+ "updated_at": "2027-01-01T01:36+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -476,23 +476,23 @@
   {
    "date": "2026-11-30",
    "time": "17:00",
-   "title": "한화투자 \"아모레퍼시픽 글로벌 성장세 지속, 더마·헤어케어 새로운 성장동력\"",
-   "src": "비즈니스포스트",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rUFdjY2RqQ2RrTF9YQkpBUm5CODFQSVJLRDVwN2pXSjFXQ0dTRXlIOHZtdFZPLWx0SmxZZEFFTVBPOFR0dWFjdDJqYlBFYmZ2dlM2S1hDRGlIc2VBbnVSbHNqcGk5TXliOWxpMzZQZDJFMzg?oc=5",
-   "site": "www.businesspost.co.kr",
-   "firms": [
-    "한화투자증권"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "time": "17:00",
    "title": "삼성증권 \"2030년 ROE 15%·주주환원율 50%…디지털자산 시장도 진출\"",
    "src": "대한경제",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96RU53aFhBTXdIc0NZSS1GNDk1MGJHa3ZlcVlJVlBMeXB1MEEwRU5vZUNOaU0xRTJlOHZqR3d3M1NacUNTVk5NbHpQR2N4bkxzU3loSFpMWWF0SnM4QzlsOWFPaGhUalF4U1BId1g3a1g2SVYx?oc=5",
    "site": "www.dnews.co.kr",
    "firms": [
     "삼성증권"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "time": "17:00",
+   "title": "한화투자 \"아모레퍼시픽 글로벌 성장세 지속, 더마·헤어케어 새로운 성장동력\"",
+   "src": "비즈니스포스트",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rUFdjY2RqQ2RrTF9YQkpBUm5CODFQSVJLRDVwN2pXSjFXQ0dTRXlIOHZtdFZPLWx0SmxZZEFFTVBPOFR0dWFjdDJqYlBFYmZ2dlM2S1hDRGlIc2VBbnVSbHNqcGk5TXliOWxpMzZQZDJFMzg?oc=5",
+   "site": "www.businesspost.co.kr",
+   "firms": [
+    "한화투자증권"
    ]
   },
   {
@@ -627,6 +627,17 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhTk42UUNYYUtPYW5wUXpMREpjSzhLalIyenA1bkh4SWRqOVkzY203ZDZWNDV0TC1nSWExcWpyVkduYU9meHpGaC1Pb2JWd2VrUkczRlh2SjdTSHZubEpyZy1LTWZJSTNqZGUwUDlYU1_SAXRBVV95cUxONVlNRk9RNjNVWlBYcjVTdFhCQmtYOE92cmhFeVUxTlJVcmY2LWp3Yl92X1VkakpVbWxSZjVDODRIS0RYbmtnVGRMNXBCX2hxeTQtSmJ5NDVYZEs2bGotZDc3Nnh6OU1mQ1F1YnNrNzd0dTExVw?oc=5",
    "site": "news.einfomax.co.kr",
    "firms": []
+  },
+  {
+   "date": "2026-11-17",
+   "time": "17:00",
+   "title": "KB증권 베트남법인 계좌서 '비정상적 출금' 사고…\"경위 파악중\"",
+   "src": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11WkxHQXlvOUpHRHJkbGFNYUxac1pyRDlSdU5Pem9fbzFheEZmVzZWQTk3SEI5SkVSZ2EzQ1d3QTg0UkpJTkM3Q256MW9QQlJTZ1E?oc=5",
+   "site": "stock.mk.co.kr",
+   "firms": [
+    "KB증권"
+   ]
   },
   {
    "date": "2026-11-17",
@@ -822,15 +833,6 @@
    "src": "뉴데일리 경제",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XZldFM1dzeGRJYU1xZ29BaG9RWm5XeXd5alRsNjl5MEZWanFwMUhES3NMUnloMDdjTHBOS21Ga3dJb3RnNnNXNUNxbzB6aFA5MkFiRVRud1dERFgzbUpWbURGLWNsNGktcFdJbnFMcXlUUHBpNEo4T3REd9IBgAFBVV95cUxOVU52SjFyMmF3OElYYnVTci1JYXB3ODV6cUtTZ3dHLUx1T2g2Zmg1R1pZbmJXVC13T1BCOHpsX3RjOWZUNUZzYWd6Tjd0bzA3VHpBSzZqczBQdjJEa3NuYUhxR2Z2TkxJWndhQllnOG0zNEtGVGlXSXdkYnFLXy1TbA?oc=5",
    "site": "biz.newdaily.co.kr",
-   "firms": []
-  },
-  {
-   "date": "2026-11-02",
-   "time": "17:00",
-   "title": "한국은행, 주요 은행·증권사 가상자산 시장 진출·리스크 점검",
-   "src": "전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PYzUxY08tMlRmYWZyZXNNSy1tZEZoMG9oREFEZDlPcFpfbWFhWWdlaVlMTXZuWlBOZkpzWWFpbHRfVkRmQWVEd3JvcHJfdw?oc=5",
-   "site": "www.etnews.com",
    "firms": []
   }
  ],

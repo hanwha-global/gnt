@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T20:20+09:00",
+ "updated_at": "2027-01-01T01:36+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -35,11 +35,19 @@
    "label": "미국",
    "items": [
     {
-     "date": "2026-12-31",
-     "time": "19:27",
+     "date": "2027-01-01",
+     "time": "01:28",
      "title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
      "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2027-01-01",
+     "time": "01:03",
+     "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+     "src": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
      "priority": false
     },
     {
@@ -48,14 +56,6 @@
      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-31",
-     "time": "15:35",
-     "title": "AI 열풍에 물가 잡기 어려워진 美연준… 내년 금리 인상 가속화 가능성",
-     "src": "한국일보",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpUFo2ZlRtTDhZZW92d21PQWVwU1kyWnhFUEtXdFBkM2V3VDJKbERXWUpJNi1tRjFuV0NUU0dOb2JKWGYyclUtWDRmQUJrUllLZzJSUU5YZ3lhbjdRYzRfbmg1d2NfRFFBcDRZcjZn0gFzQVVfeXFMTlBUc2ZzLVExVlZEWTVJaHJYazFmS1NiSDhKTkVpTW1DRjN1RWU1M203YzRtQTg2TW1YU2NKekRWVVZmbzRib2NuNEJreWZ5NlBRMjctQjhncHhmcWJrbmVYVUpWYVJTZ0Z4R3JuU0VBbHByZw?oc=5",
      "priority": false
     }
    ]
@@ -162,7 +162,7 @@
      "date": "2026-12-30",
      "time": "14:02",
      "title": "Hong Kong Tech Stocks Tumble as Year-Old IPO Lockups Expire",
-     "src": "Bloomberg.com",
+     "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1E0T1BvdzFXQkRUVTFnYmwxZFJ1MlpjYlVYeHh4elJtX3dCbTdLUnBMTTdGcklkdENUSmZ0eVRSYkdyZTBidnAtbHdqV1N4V3loWEJPODlPRGl3VDFHRlZGU3hkSHBZVkVpdmVzUDVSQXVsRFJuWDZzeEFsNGpCS3ZSeUJ0ajJWYVdYSlp1UElBSHpBd20tMXFuZFl2N19IS1czZVBVcEVqU0I3VUd3?oc=5",
      "priority": false
     },
@@ -226,10 +226,10 @@
     },
     {
      "date": "2026-12-31",
-     "time": "17:38",
-     "title": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNjkwVjR1WlJ1UHBoMVhwRldHbjRaY1hSbDNRMFZ3TlZUSk1xa29QVUd0ZUZ6UVhZNURsbFJIVmMzUDhCc2dxQlp2SnFyMFd1Tnh3VkYySWtRZjNSM2JaV3pabFRfSTVxTUR2bFR2US05WWZxcVVlektGcTJSdGFWLWhGYkRfdHA3SW1PSTQ3UFJZQVdCaVBzUG1TZ0gtWkZrN3czM0RFQlREUEVPMEZfUS1xWk84VlFOSEFQZDZnT3Vwdw?oc=5",
+     "time": "20:52",
+     "title": "Indian stock market ends decade-long winning streak in 2026: Why Nifty 50, Sensex failed to extend rally into 11th year",
+     "src": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdjU3dXMwYkRwamtyQ0JRY0FHOEZZZHhWT2c3NGVmdTdIN3FycEp3SlYtLTh4U1dvY1drbU4yaXk2YTduZS0tUGFwZ0lpTXVBeDloejJFem5reUpxUmVBV2F1ZjJsOGJZaUh3ZlBOT1VFQ09RbFc4emhBbjBHQkVTVnZHelNqTF96d3BTazFqNUxvZDgzTXg3WEI5bnZfUk8xS1d2ZkFZcklkazIyeGlnMGViNEY2Snd0S0s2Y2VyUS05dDU0RWNaTjRrZVZuN3ZyRTlLVEdlb1N2VmlyYWxJLWxNelV0VXFKSXpVVzhKQzhHQVhNSmhDMVNMNXNBM2pfTGM0T0xodnZuUDJKRHVBLVFtelkzZ9IBmwJBVV95cUxNSlJXTGd6WVVJNHFBTUdjMXN6czlYbDBYTlZ1czN4eVY2enA0eWlBaGczbWttekNHZlRpZU12TmtwMUFSRVR1a19Ea1ZaSnJyN2FiOGlueXZUNm1jTHZZcDZDWkZEcC1vcl9JbEJoLXdCWng3WHg0cTlrYVBDOS1tOVJJb3dMdnlTWDRPcGlfUF9tS2NOTUZxY3d5NWs5bE1VZEx2eThEMXJNSkFyY19PaDM3Yjg4dGlJTjBQYXdsT2lPSUgzMHVxTUZSUnFmZjhTLUpZZFA1YllYZjk5N2xRNzVlS3ZiYVVEaERBOExBN0VyQnFlWkNBT2NZX1VyQjFlcGMwTDlZSzNWLW5JejdpSFBwTWRBalc3alpj?oc=5",
      "priority": false
     }
    ]
@@ -254,11 +254,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-01",
+     "date": "2026-12-03",
      "time": "17:00",
-     "title": "S&P Dow Jones, MSCI to overhaul global index classifications from 2028",
+     "title": "BSE gets Sebi nod to launch derivatives on MSCI BSE India index",
      "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSTFDTklfYm1hVUJ0RHNjTDhNNExLUmFjUUplcWxGaDVBRjdveGJDQ2M4UE1VelpneXFNa2RvOUVnb2hhZ2FTS21EelVJQVJXQ21IdWZiaFB4b0VOc0tFY0NjTGRkVDVIRTBTdk0weW9rZm1YcWZpVllEWWNHamsxZ0JrQU9kcU90ZXF2c1NjSVJJa3U1WU1PQWJGaWJpRDZ6bzc5THRCZGZVbzFFRVNud1Nja2xhaEppN0xsVWhuU05JVEhKNEYtMmtpa2NfZ3UxemxDcGxaeHh0UElZb0M5S1NWcGx5SDcwUnVqeGtOQdIB9AFBVV95cUxNZU5keFcwVGpFc05PcGV6OXluX2pfVHJfX2ZvdDVrSmJ3VVc4N0tOeXRWY194bF9XWVo1RmtKYlVuUVZ2ZHhPbWJxcjNoTjg4MU1xd1lxWlUxVW5RdGlzVGxRci1FMmc4MEtDN0pHTnJSY1ItY1RBRXgyZDZCRld3QXhacjVWa2g4SDcxbTRqWjJxLXN6ZWcwUkR4aWhsZ0M4M3F2TGp6aWNTckZkZ29lWTRZenN2Mkh5UzNKT3NyT1FGUGlxUUNjN3NwSUdrOXNJTkdiZ0lIdHl3Y0QxQ09lTEFMcldqWmVTbWVOM2ZZR2d0NC1Q?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLUhWbUFDbkR4aUlYeXdMbEVqdzlkd3RLZkprVnN4b2FSNzZZUlNrYXhjdWJQOW82SU9oTkF5QzlPRklrd1Y4b1BQWXF5N2ZBanZrcUJXMV9hR3ZHZy1jbE0tY1BFTFVkd2xwd2w2Ykp3eURwVm1yS1B3OEFqbTRVSUlBb29oMnFra09yQ2dPbHhPOXNobkJGOFpuLWtIR3YyTWJTcEdfU3ZaNGh4R2ZKd2hrZndCMGUtQ0RrWXQ5NzJQTGZUWWUtTFhiUWVUMzc1Ukgw0gHYAUFVX3lxTE5TalNOT19GZUJ4eTJ4YlhvTEJwcVNHTzRRM2pBNVh6aU5MMlVIT2NCZjFxOTFycm5qSGFYZzU3Z3EtSXFYZ1BnVEdMVlo5ZlAwZGVSblp2dHhwbEp2bGhpMjhNd0xLRjBkd3p6N3VvSHJBZ2hnazNJSnR5MXMycU1FUFlfdzE5OW81VHdDdmVKWFNXcWNkdTJJV0VWSm9KTW1IcHZLZ3FTN2VPTlJQS1dXT09iOWIweUVvcEVWWVdWcnFVa0Nudzlkbm85SzFJUnZxcFdHZFRxRQ?oc=5",
      "priority": true
     }
    ]
