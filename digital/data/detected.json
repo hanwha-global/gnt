@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:22:36+00:00",
+ "updated": "2026-12-31T02:06:24+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,8 +66,17 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-30",
+   "auto_checked": "2026-12-31",
    "items": [
+    {
+     "date": "2026-12-28",
+     "title": "금융권에서 다양한 혁신금융서비스 개발에 블록체인 활용이 가능해집니다.",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWUZkakw5Y0RoTFJYWUFqMHNtOF9PaW9SdmpCRWRNRTU1T2FXZ0xwaUNCSHNNaVVLd3lmTnZfUnc5dzNoYlI3bDdtcWdra244MzhnU2Rua3pFcU4waC1XZzMwNENIaWVBQ2Y5RkU1Q1hySGZzSURWdEFpYmhKRU5Na09Zb3J3RHlsWjRoWUVoMW5wcy1yYTNSZHBYMzM5MExhdzlfVWJXOHdvd1l3QVBTWXFMQnhqdTg4WGVmXzA4QkRBM0c3YU9ELXE4VFVORUtzOElUa0RVaHhtRFVCajl6c1hXcjFjb0pFNmFB?oc=5",
+     "src": "대한민국 정책브리핑",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-28",
      "title": "디지털자산의 AI·양자컴퓨팅 관련 보안 위협 대응 방향",
@@ -554,7 +563,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-30",
+   "auto_checked": "2026-12-31",
    "items": [
     {
      "date": "2026-12-28",
@@ -783,15 +792,15 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-30",
+   "auto_checked": "2026-12-31",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-30",
+   "auto_checked": "2026-12-31",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-30",
+   "auto_checked": "2026-12-31",
    "items": [
     {
      "date": "2026-12-01",
@@ -850,7 +859,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-30",
+   "auto_checked": "2026-12-31",
    "items": [
     {
      "date": "2026-11-12",
@@ -864,7 +873,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-30",
+   "auto_checked": "2026-12-31",
    "items": [
     {
      "date": "2026-12-17",
@@ -932,7 +941,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-30",
+   "auto_checked": "2026-12-31",
    "items": [
     {
      "date": "2026-12-24",
@@ -1234,7 +1243,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-30",
+   "auto_checked": "2026-12-31",
    "items": [
     {
      "date": "2026-12-24",
@@ -1256,6 +1265,24 @@
     },
     {
      "date": "2026-12-24",
+     "title": "CRYPTO75180 - General approach to income and capital gains: when this treatment does not apply",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55OHdkVUI3UGF1Nm9MaHQwaC12eWZMbDNueHM3Y1NGTzhXVk9feGNuazBWel9zWFV3dmVyYlRBNU5VYWtpbWpRbDVTUnhpQ001UXFCREh4c28zcTY0aGZ3a3BITnRFbXBhVDAtbTF3SER5a1lYMUhXMmtPRWc?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "title": "CRYPTO75170 - General approach to income and capital gains: disposals and other transactions",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tb1pYeHVjZ3UwQ3hjSVhHUElDLWhCR0ZfeXhTRHk3QnoxeGN5bi01Z1VIc3k5a2YycnFxS25iME9naDE1dnp0X3pVX000V01SN0JFcks3QWk1b3dMZTRJeEUzbFNRNWhudkhaVFNZSGtsaU9ZZ0NiNUtfZUQ?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-24",
      "title": "CRYPTO75140 - Native tokenisation: Example",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jbXZLNFZ4WFJPaVlUNEFUSEpJLThENkRGVWNud3M2QzBBYlh0Q0o5aHdpdE5ZNXNjNklTOGRScjRoM01kTDVjbGxHSDlBU1dtOUlvWVZwczJLZ1gweHB4Q05TVzJWWHRBVkJjR2pfeDlhcV8tUzcybDN0VXo?oc=5",
      "src": "GOV.UK",
@@ -1270,6 +1297,15 @@
      "src": "GOV.UK",
      "topics": [
       "tax"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "title": "CRYPTO75000 - Fund tokenisation: Introduction",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SZks4SDZ4QkxUNFpybUlTTmJ3am11TG9uMEJxNWJqVzk0bXh0WS1RZEI2d05lVlBWdFFLUGFSdFlsUl9SYS1kU29PZVZaZ2RIOUlvOERIcXNLWmVNM2R6ZDliN3pral83R3Jsak5HQlliNldBR2c2N1BkVXY?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "sto"
      ]
     },
     {
@@ -1662,7 +1698,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-30",
+   "auto_checked": "2026-12-31",
    "items": [
     {
      "date": "2026-12-23",
