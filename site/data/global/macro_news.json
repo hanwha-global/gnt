@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T11:03+09:00",
+ "updated_at": "2027-01-01T20:31+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -82,9 +82,9 @@
     {
      "date": "2026-12-09",
      "time": "17:00",
-     "title": "Indonesia’s first IPO since MSCI threat pops 25% in rare debut",
-     "src": "The Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZjhOSXdZMTQwUll2VUl5VldoS0kxaFEzN0R4T0lHUEdnWG81ZlNDS0hJZzR1eU9XUU1yenlkekFvWkg2R2NxMnJIdDlpeWVNUVQ4UklOLUl1OXVqR2hTVGRXdk84NnFjLVJZRUpHM29QWU5jUGM3S1BRLVVjT09INUR2QWVKYXFNdDBQV0RwMEZlQ3ZNYmMtTjZGelQxSGs?oc=5",
+     "title": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
+     "src": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmFLYTV3bGVtMEY1VDFLTkhYY1BFckZGcXQ2WU4wMUJ6d3VnWWpvZ3UzZC16UnZsWlhueU5uSXJmeUZRZm0tZ1F0RzhaN0FHUW1KQ2NWNERGeDN2LXhqVDZVS3hsY0VTUDdpQktrLWVIanRheHpHLWN6WUZyMzJwV0Ewa2JzNkRuSTVZNmFOWGVzRWpHMzRmRElzYlJPbDVGclg1X2V2eWdYb2RIMTRuSG93?oc=5",
      "priority": true
     }
    ]
@@ -122,6 +122,14 @@
    "label": "일본",
    "items": [
     {
+     "date": "2027-01-01",
+     "time": "12:05",
+     "title": "10 Nikkei 225 Stocks to Watch in 2027 After a Record Year-End Close: Kioxia, SoftBank, Toyota and More",
+     "src": "International Business Times Australia",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kYnhSVnNZdG1peDhyN0xuX2k3cmYtV1pVdVM2Smo3U1hmOGp3bkVHdWVtdXNLWW4tNGNjQy1pOXRwbWt6RE0wWHh1TlJ4am1sNkNRNU1YZjB3aF93SWE1M2ZESDNxZXJTOUV6d1BybUNtQ28?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-30",
      "time": "18:37",
      "title": "Japan’s Nikkei Index Rises 21% This Year, Ending Four Consecutive Years of Gains",
@@ -135,14 +143,6 @@
      "title": "Japan's Nikkei rises nearly 1% as AI-linked stocks rally, Topix gains",
      "src": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTVBYeHlOckE4MlV4OU9DMmNwMS03WnBrU0RyLWxpalBOUWliT1RqVk1STmY2TGc3bFRINF8yT0oyaUZmNUx4Z0tONjFWVHdST2ljWHZnblgxNDFpR0VsT3Roc2tUMjZZZEtCaFRVV1psVnJjekRWOXFMel9FZThXaDdCQjZzY0ttdThwUGhLa0h1c050NWNvU3kzMmRwV3pzelJMOUJpanNSRWJOTHpXV0VTdVdPY0U4SkNpLUlGYUNBSS1Vb0hXdEhDQzJiSm0wZnY0RWlqNVBnMmfSAeABQVVfeXFMUEdjOHVucVo5MGpKM1MyT2VZWlEwbkt0OVZzM1lYNmthTGVaVDEwMzZCQWFTdDBxR2JFVlhTZGk4UmNjYVFOYW9oZXJjdGJWZHlzVjBldmZwSktVZXB0MEJiY0JENXFrZk9WVU1HeDh2ODYwNUo0aVM3OElGNlRiSXdOa2tQYURyNXNPaENzOTlUcVRZdlRVQUdoRm9lc1U5X3Vody1wVmlaVm16VHFHTlNaX3V6Z0RxTkwzWHFITGo2WURKNTNGSEpsVTFWLWsySGM5cHBQeFJoRHJrdVpuMHI?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-28",
-     "time": "11:13",
-     "title": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
-     "src": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5",
      "priority": false
     }
    ]
@@ -181,6 +181,14 @@
    "items": [
     {
      "date": "2027-01-01",
+     "time": "18:34",
+     "title": "Retail investors pour S$7.7 billion into Singapore stocks in 2026",
+     "src": "The Business Times",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMzA2TVE4Rjd5V3hBeGp3aVhmZG9kVXhoT08tamtpd0w1RzRiTjhwcjhmZWEtYTRHTC04TVhqY2hWQ291Q2xuVlRlcVlrMlhIYXlGc3F0aEJjYzNHOVhyclBsc1I3WklJQmZMbUtjNi1mNFU2Q3VBQjZBSTk3a1NBbzRLOGNGRjgyTVU4aU5GTHdpVklkczQzOUFwZ0wyaHByQ2VVdExtQUdxdVE?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2027-01-01",
      "time": "03:48",
      "title": "CNA938 Rewind - Singapore GDP grows 5.4% in Q3 as MAS holds monetary policy steady",
      "src": "CNA",
@@ -193,14 +201,6 @@
      "title": "Singapore stocks face choppy start to 2027 after roller-coaster ride in 2026",
      "src": "The Straits Times",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGpkTEZnSzB3YlVwcTVfdnJmMUd1MENVeW1Fa2E2VjExR0dvRURJajNyY3RkeU9Fb1lSVkhLeHE1QjFuREVaaUlHOEhrMUFLQVVHNkt0cmNsSlFLcTRBczI0eU83bVhpQThkVllpdzdSbG43ZmFLXzdTbzRReGZpSGpvV3RObUE4aEZOUmZ5QlpmNUFPS3FUQjJ3ZWd3eXRqcmxrOEJJaHJBZnRnWlg4d0RMc0c?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-31",
-     "time": "08:00",
-     "title": "After a sharp year-end sell-off, can Singapore bank stocks regain momentum in 2027?",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1Y4VHJlSDZkV2l4RDZ1NEFZR1FHR1gzNC1DOEpHTklfa1d6Y3RRSnF4WEZJblVibWFkZnZOZjBhcHJvNFBpVWo5Szd1M1Yyc01GdlZlUEtZNzY5czY5b3ZHUlZGRjZZNlJkMmllQmNwU1RwalZUSmVHRjVvM2xyOXN2bkVIUWcwN24ycHBjVlpSV29rVWFZOFdha1laR2lvRTBCMno2d3VGajJvV0pxS2FtOUFZbVJnOF9wUGNqTTZyX2hFVHFUY0kwRGkxSDItbVFSdXVB?oc=5",
      "priority": false
     }
    ]
@@ -225,11 +225,11 @@
      "priority": true
     },
     {
-     "date": "2026-12-31",
-     "time": "20:52",
-     "title": "Indian stock market ends decade-long winning streak in 2026: Why Nifty 50, Sensex failed to extend rally into 11th year",
-     "src": "Livemint",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdjU3dXMwYkRwamtyQ0JRY0FHOEZZZHhWT2c3NGVmdTdIN3FycEp3SlYtLTh4U1dvY1drbU4yaXk2YTduZS0tUGFwZ0lpTXVBeDloejJFem5reUpxUmVBV2F1ZjJsOGJZaUh3ZlBOT1VFQ09RbFc4emhBbjBHQkVTVnZHelNqTF96d3BTazFqNUxvZDgzTXg3WEI5bnZfUk8xS1d2ZkFZcklkazIyeGlnMGViNEY2Snd0S0s2Y2VyUS05dDU0RWNaTjRrZVZuN3ZyRTlLVEdlb1N2VmlyYWxJLWxNelV0VXFKSXpVVzhKQzhHQVhNSmhDMVNMNXNBM2pfTGM0T0xodnZuUDJKRHVBLVFtelkzZ9IBmwJBVV95cUxNSlJXTGd6WVVJNHFBTUdjMXN6czlYbDBYTlZ1czN4eVY2enA0eWlBaGczbWttekNHZlRpZU12TmtwMUFSRVR1a19Ea1ZaSnJyN2FiOGlueXZUNm1jTHZZcDZDWkZEcC1vcl9JbEJoLXdCWng3WHg0cTlrYVBDOS1tOVJJb3dMdnlTWDRPcGlfUF9tS2NOTUZxY3d5NWs5bE1VZEx2eThEMXJNSkFyY19PaDM3Yjg4dGlJTjBQYXdsT2lPSUgzMHVxTUZSUnFmZjhTLUpZZFA1YllYZjk5N2xRNzVlS3ZiYVVEaERBOExBN0VyQnFlWkNBT2NZX1VyQjFlcGMwTDlZSzNWLW5JejdpSFBwTWRBalc3alpj?oc=5",
+     "date": "2027-01-01",
+     "time": "13:10",
+     "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
+     "src": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGs2dTV0Rm9zc2J1cFd4Z1k1bDhzMUNkNmhWNlVvdElHMnJwWGliZ0M0X0NJYnFqVFdjeGt0bjdtcWlxV0swM1Mxa1JKNE40dmNLazk1UDNUNlV3cVhzYWNDZzJkdHNjdzVwQm9GRG80WWIyZXQ0LTNmb0h5ai1pZGM4NmpBS0l1ckd3ZmlVWGhqYUMteWp1TmM0aWJ0TXFrWW5SXzVTeWZOTEdqWVdv?oc=5",
      "priority": false
     }
    ]
