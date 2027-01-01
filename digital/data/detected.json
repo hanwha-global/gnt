@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:06:24+00:00",
+ "updated": "2027-01-01T02:21:55+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-28",
@@ -563,7 +563,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-28",
@@ -792,16 +792,26 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": []
   },
   "VN": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": []
   },
   "SG": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
+    {
+     "date": "2026-12-30",
+     "title": "Guidelines to Notice PSN02 on Prevention of Money Laundering and Countering the Financing of Terrorism - Digital Payment Token Service",
+     "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQeFBDM0hsY1VHRW5qSDQwajFpSE5fcl9zSzRKRkx0VzZWR040SVZjc25mMzlnbHFmUG9aMHp5NUZzd2Rzd21tNENBb0lNWnNJbWdyZExtbzZNblhfdWRxaTAwWEtBcUpDbTEyNnBRa0J3S1NyMy1DLTRuYlYySXE5NkxLdzBVWHo4NkIyeFAyV3c1dWl5dTRDSXJBWXFhZHNOVG9GRHRnbTRRellRQlZrNXpvZTg1ZWYzUXItMVVGc0hSR1pxekU0YTRNMzMyM2VhVGMtRE5VY1NSS0Y1aGhHY1Z2Tnp2UzlkSWxnVVNrVFYyUmJXTmNDRV95V2RHVk5sUEpxM3JXRElYMGJuQUxoT3U4S2xBTHc2NmZuY2dlMTBGNVFZU3dfNnhnaVpCZS02Zmx6YjR3eFJmZUluTjJHSDU2NWI3OEdZckFLZ0xWVXg3YkwtdzdNa1JUYWRJUkpUZnZUalowd1V3MVNHaTdfXzJXZ3FESC16TWx4SU51YzVuOXVUeUQ3UlZYLXJtbGNoLXpFNC1mNzlMdWM5d3pORjU4T3RJcUx6ZEYzeUdkbWp0Z3BsNDNreUxNdGc1NDl1cmc?oc=5",
+     "src": "Monetary Authority of Singapore",
+     "topics": [
+      "stable",
+      "aml"
+     ]
+    },
     {
      "date": "2026-12-01",
      "title": "Response to Letter “Protect retail crypto investors from cyberattacks” – The Straits Times, 17 November 2026",
@@ -859,7 +869,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-11-12",
@@ -873,7 +883,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-17",
@@ -941,7 +951,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-24",
@@ -1243,8 +1253,17 @@
    ]
   },
   "UK": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
+    {
+     "date": "2026-12-31",
+     "title": "Crypto - FCA",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3hMTTBzRVBlc1UzaEZZUDFhVGpsZ0M3QW8tN1VTbmh3V3JHa2lQZmFlTGY2THBxZFhTbXk1dUZyRGxCend4blVaZlNfZnpZY3BPVHNUSDBEU2d1NFB0eERVZHBDc3VJb3JRa0dCWl84b2lRbTFDTndHWjQ5M1FIUTNvOFprVGYxLUpaWjZUN3BEcVRMYnFLVA?oc=5",
+     "src": "Financial Conduct Authority | FCA",
+     "topics": [
+      "general"
+     ]
+    },
     {
      "date": "2026-12-24",
      "title": "CRYPTO75130 - General approach to income and capital gains: Native tokenisation - HMRC internal manual",
@@ -1357,15 +1376,6 @@
      "date": "2026-12-21",
      "title": "cryptonbot.trade",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9adE9QdmxURUQ5OU42czhySGFiaXlwYy05UjRtLU0ybWRnamc1SnVQbThvV0MzZTlDVWhmSkV2Ml8zTHpweXd4eXZMZkNlWndCUW5wUmR2aHI0cTdEMFdxR0pB?oc=5",
-     "src": "Financial Conduct Authority | FCA",
-     "topics": [
-      "general"
-     ]
-    },
-    {
-     "date": "2026-12-19",
-     "title": "Crypto - FCA",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3hMTTBzRVBlc1UzaEZZUDFhVGpsZ0M3QW8tN1VTbmh3V3JHa2lQZmFlTGY2THBxZFhTbXk1dUZyRGxCend4blVaZlNfZnpZY3BPVHNUSDBEU2d1NFB0eERVZHBDc3VJb3JRa0dCWl84b2lRbTFDTndHWjQ5M1FIUTNvOFprVGYxLUpaWjZUN3BEcVRMYnFLVA?oc=5",
      "src": "Financial Conduct Authority | FCA",
      "topics": [
       "general"
@@ -1698,7 +1708,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-23",
