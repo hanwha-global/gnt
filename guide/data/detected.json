@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:28:37+00:00",
+ "updated": "2027-01-01T02:38:03+00:00",
  "keep_days": 180,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-08",
@@ -77,7 +77,7 @@
    ]
   },
   "VN": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-11-05",
@@ -94,7 +94,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-09",
@@ -123,7 +123,7 @@
    ]
   },
   "SG": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-14",
@@ -146,18 +146,18 @@
    ]
   },
   "AE": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
-     "date": "2026-12-30",
-     "title": "Financial activity licenses | Service Details | Services | Capital...",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44OGJKOURDWU1hcDMzYXNvVXpRMC04Z1lqV1VNcjE2d1BGTHMyLWVJY3NGdUZmQTRtZFdHay1penRET0d5QTFvSll6X0N3TThJcHRkM1drZEdVeWlBWWFpS2M2ZE9mWGFIWTlWY3Rhcw?oc=5",
+     "date": "2027-01-01",
+     "title": "Licensed Companies | Open Data | Capital Market Authority",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sZ0c0ekdkbElXVjIyT1llXzFSbFNJVXdUQkRSMDdxb09HYm9tRkVPT1NnRkNFb1B0ekhSSUNkdGh4R3ItU09oNGw2Z21xelZraUo1YUJxTmNRc2lWOUQ5WEVucjA1WGZIdlRR?oc=5",
      "src": "sca.gov.ae"
     },
     {
-     "date": "2026-12-29",
-     "title": "Licensed Companies | Open Data | Capital Market Authority",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sZ0c0ekdkbElXVjIyT1llXzFSbFNJVXdUQkRSMDdxb09HYm9tRkVPT1NnRkNFb1B0ekhSSUNkdGh4R3ItU09oNGw2Z21xelZraUo1YUJxTmNRc2lWOUQ5WEVucjA1WGZIdlRR?oc=5",
+     "date": "2026-12-31",
+     "title": "Financial activity licenses | Service Details | Services | Capital...",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44OGJKOURDWU1hcDMzYXNvVXpRMC04Z1lqV1VNcjE2d1BGTHMyLWVJY3NGdUZmQTRtZFdHay1penRET0d5QTFvSll6X0N3TThJcHRkM1drZEdVeWlBWWFpS2M2ZE9mWGFIWTlWY3Rhcw?oc=5",
      "src": "sca.gov.ae"
     },
     {
@@ -181,7 +181,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-08",
@@ -228,11 +228,11 @@
    ]
   },
   "JP": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": []
   },
   "HK": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-24",
@@ -327,13 +327,19 @@
    ]
   },
   "CN": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-30",
      "title": "HKSAR gov't to streamline licensing for low Earth orbit satellites",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WbEM5emg2TEttVkh0V3BFY2d5MlJIOGFYT0tCRE5TaXRfZV81UG9wQ2hxWkY5ZHNBV1Eyd3dEYnFXSG5Zbl9MWmMxNkJ2YnlLVS1OQmFoenJZOVB6N0lock5NMVR3SFBrcnVQb1RacVRHWE9TX1lWeXpn?oc=5",
      "src": "China's State Council Information Office"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "A guide to Shanghai's bilingual online licensing service for foreign doctors_In Focus",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZVctUEduclFLMlYySkY2VGJPSGtCVEcxV1VyZ1BUS1IyLVd2cWFoVXB6SDN5eDZoMmtuUVZJX1I0VFVsLU4tOTVmTFp4eDIwSWdnRmpTUWVzTEk5RXFzajh3eWdHMHFSdjFDN2pXbG9DcFFFaEwwMzFYdVFibFg0Q291enhldGZTblFwZDg4ZXh3QkU?oc=5",
+     "src": "International Services Shanghai"
     },
     {
      "date": "2026-12-21",
@@ -350,11 +356,11 @@
    ]
   },
   "GB": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": []
   },
   "IN": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-11-17",
@@ -365,11 +371,11 @@
    ]
   },
   "MN": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": []
   },
   "BR": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-12-26",
@@ -722,7 +728,7 @@
    ]
   },
   "TH": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": [
     {
      "date": "2026-11-15",
@@ -733,7 +739,7 @@
    ]
   },
   "KH": {
-   "auto_checked": "2026-12-31",
+   "auto_checked": "2027-01-01",
    "items": []
   }
  }
