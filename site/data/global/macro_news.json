@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T20:31+09:00",
+ "updated_at": "2027-01-02T01:51+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -38,7 +38,7 @@
      "date": "2027-01-01",
      "time": "10:28",
      "title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
      "priority": false
     },
@@ -46,16 +46,16 @@
      "date": "2027-01-01",
      "time": "04:43",
      "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-31",
-     "time": "17:51",
-     "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
-     "src": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
+     "date": "2027-01-01",
+     "time": "04:20",
+     "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+     "src": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
      "priority": false
     }
    ]
@@ -217,19 +217,19 @@
      "priority": true
     },
     {
-     "date": "2026-12-02",
-     "time": "17:00",
-     "title": "BSE gets Sebi nod to launch futures and options on MSCI BSE India index",
-     "src": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTzJhZE9qQTJaYU9Lb2t1X3pZQ0ZQUERQNkhWbjdMQjQ0Y1ZLTlV1UzZQOFRxWU1CMzVzZ3I3TXZmU2xpR1ZpNm9GRzBnNl9kNEliaF9icW90eGxfcURBaUMwYWtUaVZMMm91MVhLVlFBNnJWVk0wczFxZ043MnZtczlqQm5pdHZOUklmUERkZE9lX3NFTVd0QzBhb2RuVjhQV1M0SnFMaTQwbkFCdzViNUdndEQ1aFY4a2FYRlltQlVjN3dhdlBfS3hvWHBQc3B1a2ZsNHgzQmdLMUhKU2fSAeMBQVVfeXFMUHA3bXFIUU9pVlBBVHZ1aHZVUmdLc2lDYUZMZFZndndqeEZ2YlpZa3k5NXZKcGludmpxclVtbHVZRXFucTVLeWctNjBWUi1zTnJkUzZ0Q2lqMTQ4clVidE1GRVV6SkUzaU9kbF9oZGRoS2VYWGdiaWpUeWUtbk95T3hIS2tfSzVoRmtPS2I1ODVfTFpGWFlRWW8ybzFmNGFpT3RRejgzWFEtb3JoQ3IzWldqN3JOVEFkRGRTSWkxUXF2NklPbWRORlBoQjQ2akdJYlVLYUR4dE1rYXpucW1mNno0aDQ?oc=5",
-     "priority": true
-    },
-    {
      "date": "2027-01-01",
      "time": "13:10",
      "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGs2dTV0Rm9zc2J1cFd4Z1k1bDhzMUNkNmhWNlVvdElHMnJwWGliZ0M0X0NJYnFqVFdjeGt0bjdtcWlxV0swM1Mxa1JKNE40dmNLazk1UDNUNlV3cVhzYWNDZzJkdHNjdzVwQm9GRG80WWIyZXQ0LTNmb0h5ai1pZGM4NmpBS0l1ckd3ZmlVWGhqYUMteWp1TmM0aWJ0TXFrWW5SXzVTeWZOTEdqWVdv?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2027-01-01",
+     "time": "12:58",
+     "title": "Stock market predictions 2027: How high can Nifty go and which stocks could make you money?",
+     "src": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVdWX1VSelF3aS02T19DcTB5UWNlX0xZUWJTVkdHTHNzckp4dDdzU04tbkxNa0ZkZ3YtY0tSSV9XaTVBbDNrUGV2VTFsMkxYRGhzUW5GR2p0X3hSNzBxYUJUM2VVRi1MZkhHa0lIaFNzeGdLN2g2Y2RBR2ZXVVRocXIwcUZFRTlIWDhoWmluelMzcHo3cEpySDlrN0I4aUIyemE5TWJXSnUtd0tNSVFPanYyUktKOEJETklBU2dTOU5EVjNOTl9WLVBqaHEzWEVoZmdpWm1nQ3FaQUhTZVM4a2dwTVFvSUVOTW1OLS04ZTV6eUIxU2fSAfsBQVVfeXFMTWZ1RVRkbEJPajJNb2NjaVRhTDBLVXVMYmFXU1FkVVhzSW5aekpLYk1QeUNrcGxxQVh3bzhjSGg4SHBxTFcxd0hDUjRad05SMUtHUEUwblJnakg5UFFJQWpBekJhbWpNZlZaOU1NOWpkRTRKTE41SDloaHloWjJVSWdNS1JRWm9MQ1hscE83c0pYdEl0UlRtUWtuWVN6U1duRU1lTEhKRko3MmVvQ2dXN2p2dzZEbUROSGRiNUM2eW9YMl9IVFlBWTFEOWZDcWZmQUxUMDE0UHh0amNtckMzS0EwMTlNSVVMRG8wcVVtUEJNSkFKR3JkVXFZZmc?oc=5",
      "priority": false
     }
    ]
