@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T01:36+09:00",
+ "updated_at": "2027-01-01T11:03+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "sources": [
   "연합뉴스",
@@ -157,6 +157,30 @@
   "fca.org.uk"
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "time": "07:02",
+   "title": "해외로 뻗은 K-증권사, 영토 넓혔지만 곳간은 ‘빈약’",
+   "src": "데일리안",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOGYxWXBtX2hDbE9RbUhsVi1QU01JazJQMGxNLXcyNC12N2I1Tzk3QUFFcUdTSDZ0MDdUdGZCX2ZEYzB4OHctV0toNUtGdTl3NGFPUlZzOU1SaEpFWTRkNS12NjFkdnRnRG1kZmNKSGZnczBNQW5DNW4xNTNSaUJHTm9LTWtRY3Ayb2hkSjdYdXZUb0ZqdGdZaUlOQXFpbFRTRWZpbTZUVkduUENPUDF5cURVUUxTTjBGQks1ZVJWTnVMaFZnRklWamJLR2NteXJfa01zaWZ3SDl1VHZESFdRYktHSVdJN0k5dkg2aEZ4VDJtVGtsX1VET3RwYVdzTDJJb3c?oc=5",
+   "site": "www.dailian.co.kr",
+   "firms": []
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Chứng khoán BIDV (BSI) cùng đối tác thành lập công ty quản lý quỹ vốn điều lệ 200 tỷ đồng",
+   "src": "Tin nhanh chứng khoán",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUzZOdDZoR0Rfb1VkT1owSmwwUUh6cEZuR2VRNXFiZ2pJckQydDFwUGZJeU1LYnlzeHhpMTBQY0x3NWRsa1F0NTJqcU9PblZkWV9UOHJGZEhSb0NKV2ZhTTRxNTRaLWlqd2xXNXRBUFJqN0RPdk5aQVF4RmcwYWJIalBRb19OaGVRQ19lRkJSM2x0Z1lVSVR1VUFxNzBFV3JadFNKMXZ0Z1Q0SWNnQzJJX3F4WUZTXzZPUzUzbEhROFFNeHg4SFZjRF9JTFVicVF2ODVJ0gHPAUFVX3lxTFBWVEp5Wlk3eFU2LVo5YXRucGJ3R0c1ZkNQaGlVdDJwdmk4aWFISlJrQ18tbU1NQ2oyb0V5cVJZRm54Zk1BS3pQWXp0LVlMV2ZDZVRtWWFpNU9LS1JuemxYYm1QOXdUSk1NcGdOeFhIU1NCQ2pTOExXM1JoNTNkNVpvX1VjcjJfOW1sMGozZWdzZUZENUlIWWRQcDZueTdXOHdMaE8wVVJwM1VXdENRUFpvNVY3ZmFwLThTTFBIcEd1TlVJWjhyV0dialg1SEF6Yw?oc=5",
+   "site": "www.tinnhanhchungkhoan.vn",
+   "title_ko": "BIDV 증권(BSI)과 파트너는 2,000억VND의 정관 자본금으로 펀드 관리 회사를 설립했습니다.",
+   "hub": "하나증권|베트남",
+   "time": "",
+   "firms": [
+    "하나증권"
+   ],
+   "foreign": true,
+   "lang": "vi"
+  },
   {
    "date": "2026-12-30",
    "time": "00:30",
@@ -814,26 +838,6 @@
    "firms": [
     "키움증권"
    ]
-  },
-  {
-   "date": "2026-11-04",
-   "time": "09:19",
-   "title": "키움증권, 사우디 식약청장 간담회…韓 바이오 기업 진출 돕는다",
-   "src": "아시아경제",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xSV8tMWYxLW9teUlVa0ozQkZqZnE5dl9wOVU2anFpNzZvRU83ZDItM3FBT2U4cnNaOGxOYmpqMm13RDh0NWR0TEJ5S0d3cFJhdnVrdXZSaWN1LU1HZkRFcA?oc=5",
-   "site": "www.asiae.co.kr",
-   "firms": [
-    "키움증권"
-   ]
-  },
-  {
-   "date": "2026-11-03",
-   "time": "17:00",
-   "title": "온투업·일본 증권사까지 … 토스, 확장 속도만큼 커진 관리 책임",
-   "src": "뉴데일리 경제",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XZldFM1dzeGRJYU1xZ29BaG9RWm5XeXd5alRsNjl5MEZWanFwMUhES3NMUnloMDdjTHBOS21Ga3dJb3RnNnNXNUNxbzB6aFA5MkFiRVRud1dERFgzbUpWbURGLWNsNGktcFdJbnFMcXlUUHBpNEo4T3REd9IBgAFBVV95cUxOVU52SjFyMmF3OElYYnVTci1JYXB3ODV6cUtTZ3dHLUx1T2g2Zmg1R1pZbmJXVC13T1BCOHpsX3RjOWZUNUZzYWd6Tjd0bzA3VHpBSzZqczBQdjJEa3NuYUhxR2Z2TkxJWndhQllnOG0zNEtGVGlXSXdkYnFLXy1TbA?oc=5",
-   "site": "biz.newdaily.co.kr",
-   "firms": []
   }
  ],
  "errors": []

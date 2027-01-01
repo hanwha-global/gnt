@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T10:51+09:00",
+ "updated_at": "2027-01-01T11:01+09:00",
  "source": "Google News RSS · 국내 주요 언론 + 해외 매체·기관",
  "keep_days": 365,
  "fallback_days": 1825,
@@ -111,10 +111,10 @@
    },
    {
     "date": "2022-04-27",
-    "title": "NH투자증권, 런던 현지법인 'NHIS Europe' 출범",
-    "src": "대한경제",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4a0VOc296SFdXTnpMZ0NmMjRUWTRfQzFiYU5KRTZFaUdYMWI3TWtRUllJakFsQVlrcDUyTnhhMW5vTl9tanVrZDRjVVdYcDF3NktEa2pOajdWR05rOEp2bE1LY3JnN3FESzVLNW1BVTA2U1Nr?oc=5",
-    "site": "www.dnews.co.kr",
+    "title": "NH Investment & Securities launches London corporation",
+    "src": "The Korea Herald",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TOGttY0tURjNMMEtqNVA4YmFDcFRyQVNKYm1wZlE4YVdpVWpTMjZoOS1qelJnVmFicGtxc0pOWG4zb1ZwOFZzcm03RngwQ1prcEZQdm9R?oc=5",
+    "site": "www.koreaherald.com",
     "old": true
    }
   ],
@@ -643,6 +643,16 @@
   ],
   "하나증권|베트남": [
    {
+    "date": "2026-12-31",
+    "title": "Chứng khoán BIDV (BSI) cùng đối tác thành lập công ty quản lý quỹ vốn điều lệ 200 tỷ đồng",
+    "src": "Tin nhanh chứng khoán",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUzZOdDZoR0Rfb1VkT1owSmwwUUh6cEZuR2VRNXFiZ2pJckQydDFwUGZJeU1LYnlzeHhpMTBQY0x3NWRsa1F0NTJqcU9PblZkWV9UOHJGZEhSb0NKV2ZhTTRxNTRaLWlqd2xXNXRBUFJqN0RPdk5aQVF4RmcwYWJIalBRb19OaGVRQ19lRkJSM2x0Z1lVSVR1VUFxNzBFV3JadFNKMXZ0Z1Q0SWNnQzJJX3F4WUZTXzZPUzUzbEhROFFNeHg4SFZjRF9JTFVicVF2ODVJ0gHPAUFVX3lxTFBWVEp5Wlk3eFU2LVo5YXRucGJ3R0c1ZkNQaGlVdDJwdmk4aWFISlJrQ18tbU1NQ2oyb0V5cVJZRm54Zk1BS3pQWXp0LVlMV2ZDZVRtWWFpNU9LS1JuemxYYm1QOXdUSk1NcGdOeFhIU1NCQ2pTOExXM1JoNTNkNVpvX1VjcjJfOW1sMGozZWdzZUZENUlIWWRQcDZueTdXOHdMaE8wVVJwM1VXdENRUFpvNVY3ZmFwLThTTFBIcEd1TlVJWjhyV0dialg1SEF6Yw?oc=5",
+    "site": "www.tinnhanhchungkhoan.vn",
+    "foreign": true,
+    "lang": "vi",
+    "title_ko": "BIDV 증권(BSI)과 파트너는 2,000억VND의 정관 자본금으로 펀드 관리 회사를 설립했습니다."
+   },
+   {
     "date": "2026-12-28",
     "title": "Chứng khoán BIDV (BSI) - Thách thức với đợt tăng vốn mới",
     "src": "Tin nhanh chứng khoán",
@@ -679,16 +689,6 @@
     "foreign": true,
     "lang": "vi",
     "title_ko": "BIDV 증권(BSC): 3분기 매출은 19% 증가했으며, IB 부문이 크게 기여했습니다"
-   },
-   {
-    "date": "2026-07-21",
-    "title": "Chứng khoán BIDV lãi quý II tăng 15%, dư nợ margin lập đỉnh hơn 9.470 tỷ đồng",
-    "src": "Thời báo Tài chính Việt Nam",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGlRR2dKSnF2V29KdHVSWkpkcUZQZFRabWp5WUlRWXk4MEwyUk5BTVBaTHdERWZBaWl1dnV3bkRvaTJIOTZCS3JDYXhQZUN5TFNtR2w2b0JZUElQMTZIUWI2NDVtZGVfQlpHUmZYdjhZTWFQMlB1a3I4ODJHVTBDRlNEakhRdndiOUx5WjVYVnhKZTlCWENVSU1rdjlkZGkwSmNPYy1LV2YwdE9oMGtNSnF5cHUzd2toTzBsUWtn?oc=5",
-    "site": "thoibaotaichinhvietnam.vn",
-    "title_ko": "BIDV 증권의 2분기 이익은 15% 증가했으며, 마진 대출은 9조 4,700억 VND 이상으로 정점을 찍었습니다",
-    "foreign": true,
-    "lang": "vi"
    }
   ],
   "한국투자증권|미국": [

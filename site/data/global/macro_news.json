@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T01:36+09:00",
+ "updated_at": "2027-01-01T11:03+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -14,19 +14,19 @@
      "priority": true
     },
     {
-     "date": "2026-12-29",
-     "time": "14:09",
-     "title": "외국인 48조 벌고 개인 29조 잃고… 개미들 코스피 50% 올라야 본전",
-     "src": "한국일보",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5haE1sMzZCbHJzQVhmel9uWkRNcENkU0lJZ3VNUlJTSHlOaXBoSGd0R3Y0bGg2SVQyeWFwMFZOYXpmdkduU1VHSDVuWTJnUEdwMU9mZVl0SkpueHVJdHdkLThISU1XYngyUS1XSWVB0gFzQVVfeXFMTTBKNGhpbHVwNzRoc3FQbEk2cTAyV1NQUjJtVFdBb1VjYTdGc1MxWmdwUHMxUy0zNjdWVktYanNiR2ZPV0pBbHB1WUtRaFBDUkRiNHhnMG0xRmxaR3FZMmF2N0Jkc1EwbUswbFpKTkFqd21wOA?oc=5",
+     "date": "2027-01-01",
+     "time": "04:09",
+     "title": "한은 \"대내외 여건 따라 기준금리 인상 시기·속도 결정\"",
+     "src": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWUpUdE1BT0wwRGs2YnZFcFI2d1JnZjZGZzRoZ01SNXdJSUhBb2dxYnNNYVd2Mml0aHdfc3VLOG13cWxwRnB2TW5STXJKQ2NnUGc?oc=5",
      "priority": false
     },
     {
-     "date": "2026-12-29",
-     "time": "09:14",
-     "title": "코스피, 배당락에도 반등…외국인 매수에 SK닉스 3%대↑",
+     "date": "2026-12-31",
+     "time": "15:55",
+     "title": "한은 긴축기조 유지…금리 1~2회 올릴 듯",
      "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwUDFMSGdEY05DUkdaZWx4NVV3V2gzeHpjelA3QlBJMllwZm1MZTZCNzlUazNpajdfS0N6V2hlSXlOVjRZRVEwWDhVbjJmMjgxellSdHAyVXNaZw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxb3NEcHN0MmI4WDZmNzZYWFFjRWJvNWxPMkx4bERlU2xGQ1doS3Q2bERfUm12TFpFTmQ4Mm95WEpIeG1JYmd6WExPX1FrT1U5MC11dTBCcjlwQQ?oc=5",
      "priority": false
     }
    ]
@@ -36,24 +36,24 @@
    "items": [
     {
      "date": "2027-01-01",
-     "time": "01:28",
+     "time": "10:28",
      "title": "US 10-Year Yields Set to End Year Above 5% for First Time in Quarter Century",
-     "src": "Bloomberg.com",
+     "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzZwLXVqeExfR09OOEFBcWJYcjRaT2xEWk5lLXNkLU9XR2tBNXY2RUJ5TGdRcHo2Y3dJN2ttUUQ4aHB2TjZsQWlWZzBiYmxkaTRTN2pfSHVpdGd1UDh2aDdxLWFYNk5rU1BCYm1GdmtSWGFHd2U2Vkc0dXBhd1JSRmVlZnJJVDB2RmRKYzg1MEZJWkE3b1c1NUx1ZFJpYV9tOHNORnJHblQtaEZ4Mk9OcWYzXzlYZFBVdF9OMEZLam5Vd0pHMVVXZXRMNA?oc=5",
      "priority": false
     },
     {
      "date": "2027-01-01",
-     "time": "01:03",
+     "time": "04:43",
      "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-     "src": "Bloomberg.com",
+     "src": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
      "priority": false
     },
     {
      "date": "2026-12-31",
      "time": "17:51",
-     "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+     "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
      "src": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
      "priority": false
@@ -180,6 +180,14 @@
    "label": "싱가포르",
    "items": [
     {
+     "date": "2027-01-01",
+     "time": "03:48",
+     "title": "CNA938 Rewind - Singapore GDP grows 5.4% in Q3 as MAS holds monetary policy steady",
+     "src": "CNA",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVXo1NzN6TTJiMzFTeFRxZ0gyVjVidjk5TThkd2pnMXRQWHZ6UDlKMVZKb0dWczU5ZTdJZFRmQzZ1UkRGb2N3RUU0NTB1eDl3VzVzU21ZNEQ4bG8wTmppZzhsS1RmanF5Q3BiZnIweWhEZHdfem00R1ZtcnhpVmMzaTVIU01SVHQ1QzVDSlA5REZhZjZIY29xYzZNNUphTTZOYXljYm1BVzF4WmEtQW03TnZzQzNIbEFvRW5ZaFotdERUMWtneEx3TS1XQnc2X0RTX3lXRXBrckJBdmRDeHdmdVd6Y29lczYwTnpIZg?oc=5",
+     "priority": false
+    },
+    {
      "date": "2026-12-31",
      "time": "13:45",
      "title": "Singapore stocks face choppy start to 2027 after roller-coaster ride in 2026",
@@ -193,14 +201,6 @@
      "title": "After a sharp year-end sell-off, can Singapore bank stocks regain momentum in 2027?",
      "src": "The Business Times",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1Y4VHJlSDZkV2l4RDZ1NEFZR1FHR1gzNC1DOEpHTklfa1d6Y3RRSnF4WEZJblVibWFkZnZOZjBhcHJvNFBpVWo5Szd1M1Yyc01GdlZlUEtZNzY5czY5b3ZHUlZGRjZZNlJkMmllQmNwU1RwalZUSmVHRjVvM2xyOXN2bkVIUWcwN24ycHBjVlpSV29rVWFZOFdha1laR2lvRTBCMno2d3VGajJvV0pxS2FtOUFZbVJnOF9wUGNqTTZyX2hFVHFUY0kwRGkxSDItbVFSdXVB?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-30",
-     "time": "19:20",
-     "title": "Singapore shares fall; STI down 0.6% as uncertainty follows US strike on Cuba",
-     "src": "The Business Times",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObkw4YWNaQVdYU3QxTUtRWmx1MUF1TDZOSUJVUGRTNW1hMGtjc2NINEpjRTl4N3dneG5zR0FkVGtVRDNObHRxNFFuXzdOS2cxOFMzSkF3TXB5SWU2cXphZFVxQ1FqbzIzRW1hb1dDcHItc3ExNUxMakQxRVRrcTJsdF9vVTh5SmNzdTFVM3V0TC1SdElRN3NnU01YN0trZENzTHFsUDhtX2lMOWxmdW1UbE1rYXFyUm1uQmh2bQ?oc=5",
      "priority": false
     }
    ]
