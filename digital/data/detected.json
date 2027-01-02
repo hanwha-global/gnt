@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:21:55+00:00",
+ "updated": "2027-01-02T02:23:01+00:00",
  "keep_days": 120,
  "official_domains": {
   "KR": [
@@ -66,22 +66,22 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-28",
-     "title": "금융권에서 다양한 혁신금융서비스 개발에 블록체인 활용이 가능해집니다.",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWUZkakw5Y0RoTFJYWUFqMHNtOF9PaW9SdmpCRWRNRTU1T2FXZ0xwaUNCSHNNaVVLd3lmTnZfUnc5dzNoYlI3bDdtcWdra244MzhnU2Rua3pFcU4waC1XZzMwNENIaWVBQ2Y5RkU1Q1hySGZzSURWdEFpYmhKRU5Na09Zb3J3RHlsWjRoWUVoMW5wcy1yYTNSZHBYMzM5MExhdzlfVWJXOHdvd1l3QVBTWXFMQnhqdTg4WGVmXzA4QkRBM0c3YU9ELXE4VFVORUtzOElUa0RVaHhtRFVCajl6c1hXcjFjb0pFNmFB?oc=5",
-     "src": "대한민국 정책브리핑",
+     "title": "디지털자산의 AI·양자컴퓨팅 관련 보안 위협 대응 방향",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjJxY1FoWjBCSW5uRjBpcGpmX1VRdzcyUERFQm11R0w0M21jamZrRHQ0RERzWWk2LVJqcUdUdnBiTzB3eGx4YmVWckxYaTVoSjE4a05ydl9HYjl2T2tiaG5pWkVXbzNZZHQyUjhFSm1wbURUWlZVemctSmJXSzBZUzAtRUs1M0prbWMwQ0VR?oc=5",
+     "src": "금융위원회",
      "topics": [
       "general"
      ]
     },
     {
      "date": "2026-12-28",
-     "title": "디지털자산의 AI·양자컴퓨팅 관련 보안 위협 대응 방향",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjJxY1FoWjBCSW5uRjBpcGpmX1VRdzcyUERFQm11R0w0M21jamZrRHQ0RERzWWk2LVJqcUdUdnBiTzB3eGx4YmVWckxYaTVoSjE4a05ydl9HYjl2T2tiaG5pWkVXbzNZZHQyUjhFSm1wbURUWlZVemctSmJXSzBZUzAtRUs1M0prbWMwQ0VR?oc=5",
-     "src": "금융위원회",
+     "title": "금융권에서 다양한 혁신금융서비스 개발에 블록체인 활용이 가능해집니다.",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWUZkakw5Y0RoTFJYWUFqMHNtOF9PaW9SdmpCRWRNRTU1T2FXZ0xwaUNCSHNNaVVLd3lmTnZfUnc5dzNoYlI3bDdtcWdra244MzhnU2Rua3pFcU4waC1XZzMwNENIaWVBQ2Y5RkU1Q1hySGZzSURWdEFpYmhKRU5Na09Zb3J3RHlsWjRoWUVoMW5wcy1yYTNSZHBYMzM5MExhdzlfVWJXOHdvd1l3QVBTWXFMQnhqdTg4WGVmXzA4QkRBM0c3YU9ELXE4VFVORUtzOElUa0RVaHhtRFVCajl6c1hXcjFjb0pFNmFB?oc=5",
+     "src": "대한민국 정책브리핑",
      "topics": [
       "general"
      ]
@@ -563,7 +563,7 @@
    ]
   },
   "US": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-28",
@@ -792,15 +792,25 @@
    ]
   },
   "JP": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": []
   },
   "VN": {
-   "auto_checked": "2027-01-01",
-   "items": []
+   "auto_checked": "2027-01-02",
+   "items": [
+    {
+     "date": "2026-12-29",
+     "title": "03 Bộ ký kết Quy chế phối hợp trong quản lý, giám sát thị trường tài sản mã hóa tại Việt Nam",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWW5NTkF4bkRPUEdweklzaWNPaktERFplOEJ0Sk52UXdJa0ZkajFtVTJ1MDNxMGR6Wmh2ZUJ5dTJtT21aNmlMNDRsVmhtTEZIQTRkazQwWTAxend4b3hBazZpVGIzdGw1ZlROT1dTZktKX3hDaDlCc2NCTzdFcnF0YUVaNG8wSTZsdFBMbndOUTR1SDVqcUc2LUhLWklrUE84Z1VmU3E5Sk1XODhfM1NUTlN2QkE3TnNNVFRLSDNUbkxSSjk2UUxlQWU2Nlgtb1J2b2VqQWgwdUZxaEl1VmhBR1B1eEM?oc=5",
+     "src": "Cổng thông tin điện tử Bộ Tài Chính",
+     "topics": [
+      "general"
+     ]
+    }
+   ]
   },
   "SG": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-30",
@@ -869,7 +879,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-11-12",
@@ -883,7 +893,7 @@
    ]
   },
   "AE": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-17",
@@ -951,7 +961,7 @@
    ]
   },
   "EU": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-24",
@@ -1253,7 +1263,7 @@
    ]
   },
   "UK": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-31",
@@ -1295,6 +1305,15 @@
      "date": "2026-12-24",
      "title": "CRYPTO75170 - General approach to income and capital gains: disposals and other transactions",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tb1pYeHVjZ3UwQ3hjSVhHUElDLWhCR0ZfeXhTRHk3QnoxeGN5bi01Z1VIc3k5a2YycnFxS25iME9naDE1dnp0X3pVX000V01SN0JFcks3QWk1b3dMZTRJeEUzbFNRNWhudkhaVFNZSGtsaU9ZZ0NiNUtfZUQ?oc=5",
+     "src": "GOV.UK",
+     "topics": [
+      "general"
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "title": "CRYPTO75160 - Digital twin / Replication tokens: Example - HMRC internal manual",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ySzVHbzB0Mm1JdFJxSGJwNkJHNTJMSmNBZXM2X24xWl9PVnlWdGhXaVFFUlJ5ZlFfM1FXNHNiSWdtZWtvVy1zMFlaX1FiX193b01qVm1kNVdpSzY4bUVQS29JNGdXalNWVXhyLVdzSFFwS1dYa2tYUmRLYUs?oc=5",
      "src": "GOV.UK",
      "topics": [
       "general"
@@ -1708,7 +1727,7 @@
    ]
   },
   "HK": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-23",
