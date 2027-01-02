@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:38:03+00:00",
+ "updated": "2027-01-02T02:36:59+00:00",
  "keep_days": 180,
  "official_domains": {
   "KR": [
@@ -66,7 +66,7 @@
  "errors": [],
  "markets": {
   "KR": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-08",
@@ -77,7 +77,7 @@
    ]
   },
   "VN": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-11-05",
@@ -94,7 +94,7 @@
    ]
   },
   "ID": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-09",
@@ -123,7 +123,7 @@
    ]
   },
   "SG": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-14",
@@ -146,18 +146,18 @@
    ]
   },
   "AE": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
+    {
+     "date": "2027-01-01",
+     "title": "Financial activity licenses | Service Details | Services | Capital...",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44OGJKOURDWU1hcDMzYXNvVXpRMC04Z1lqV1VNcjE2d1BGTHMyLWVJY3NGdUZmQTRtZFdHay1penRET0d5QTFvSll6X0N3TThJcHRkM1drZEdVeWlBWWFpS2M2ZE9mWGFIWTlWY3Rhcw?oc=5",
+     "src": "sca.gov.ae"
+    },
     {
      "date": "2027-01-01",
      "title": "Licensed Companies | Open Data | Capital Market Authority",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sZ0c0ekdkbElXVjIyT1llXzFSbFNJVXdUQkRSMDdxb09HYm9tRkVPT1NnRkNFb1B0ekhSSUNkdGh4R3ItU09oNGw2Z21xelZraUo1YUJxTmNRc2lWOUQ5WEVucjA1WGZIdlRR?oc=5",
-     "src": "sca.gov.ae"
-    },
-    {
-     "date": "2026-12-31",
-     "title": "Financial activity licenses | Service Details | Services | Capital...",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44OGJKOURDWU1hcDMzYXNvVXpRMC04Z1lqV1VNcjE2d1BGTHMyLWVJY3NGdUZmQTRtZFdHay1penRET0d5QTFvSll6X0N3TThJcHRkM1drZEdVeWlBWWFpS2M2ZE9mWGFIWTlWY3Rhcw?oc=5",
      "src": "sca.gov.ae"
     },
     {
@@ -181,8 +181,14 @@
    ]
   },
   "US": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
+    {
+     "date": "2026-12-31",
+     "title": "Licensing, Acquisitions and Other Arrangements (Details) - SEC.gov",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yM3VWYVpsNGtrdVJtSzlpQno0bzZMdzcwU2ZuZExFVkRxLXpyZUxUcG9FQVdUY0kya1NtWVY2SmN1VDFBSkNidDJjdnhBTnBCWDU4czN4SWdFNEw4a21SY2IzY2hES3pJRkVRQ3U3Ym81bk04bGRJMmZkbDJZOWc?oc=5",
+     "src": "SEC.gov"
+    },
     {
      "date": "2026-12-08",
      "title": "Proposed rule: Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
@@ -228,11 +234,11 @@
    ]
   },
   "JP": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": []
   },
   "HK": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-24",
@@ -327,7 +333,7 @@
    ]
   },
   "CN": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-30",
@@ -356,12 +362,24 @@
    ]
   },
   "GB": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": []
   },
   "IN": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
+    {
+     "date": "2027-01-01",
+     "title": "Draft Guidelines for ‘on tap’ Licensing of Urban Co-operative Banks",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxUzRKWXhfbmRQVnBfWEZaX053NVJ3SVVMQVJmTmVOSU5fUkpVTVc3eG1EOWcyVUdkLVFUbUhmSVJwSE11bzhLRS1yUU9rNUt1RUFqT3htTTRwNVRoMktsa3I0MHdPTnNvblBuUnVHRF81aTdJRDl3ODYtRno?oc=5",
+     "src": "Reserve Bank of India"
+    },
+    {
+     "date": "2027-01-01",
+     "title": "Draft - Foreign Exchange Management (Foreign Investment) Rules, 2026",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CbE84MkJIcWl4Wm9ROFg3YWVlS3VZYzJRU2k0OWVyVml6bklMUl9CTG9vU2Y5bkllUmxKakdTdFotTHVpLWszTnQ1QXF5c3BCbW80OTNsYnR3cGVHLXkxdXFXS0t1LU1wS1JRX3lITmNVUQ?oc=5",
+     "src": "Reserve Bank of India"
+    },
     {
      "date": "2026-11-17",
      "title": "Corrigendum: Pre-Bid Queries and responses to GeM Bid No. GEM/2026/B/8209802 for Procurement of MS Office 20 24 Standard License",
@@ -371,11 +389,11 @@
    ]
   },
   "MN": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": []
   },
   "BR": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-12-26",
@@ -728,7 +746,7 @@
    ]
   },
   "TH": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": [
     {
      "date": "2026-11-15",
@@ -739,7 +757,7 @@
    ]
   },
   "KH": {
-   "auto_checked": "2027-01-01",
+   "auto_checked": "2027-01-02",
    "items": []
   }
  }
