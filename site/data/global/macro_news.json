@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T01:51+09:00",
+ "updated_at": "2027-01-02T11:11+09:00",
  "source": "Google News RSS · 매체 화이트리스트",
  "countries": {
   "KR": {
@@ -162,7 +162,7 @@
      "date": "2026-12-30",
      "time": "14:02",
      "title": "Hong Kong Tech Stocks Tumble as Year-Old IPO Lockups Expire",
-     "src": "Bloomberg",
+     "src": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY1E0T1BvdzFXQkRUVTFnYmwxZFJ1MlpjYlVYeHh4elJtX3dCbTdLUnBMTTdGcklkdENUSmZ0eVRSYkdyZTBidnAtbHdqV1N4V3loWEJPODlPRGl3VDFHRlZGU3hkSHBZVkVpdmVzUDVSQXVsRFJuWDZzeEFsNGpCS3ZSeUJ0ajJWYVdYSlp1UElBSHpBd20tMXFuZFl2N19IS1czZVBVcEVqU0I3VUd3?oc=5",
      "priority": false
     },
@@ -181,6 +181,14 @@
    "items": [
     {
      "date": "2027-01-01",
+     "time": "23:37",
+     "title": "Retail investors pour $7.7b into Singapore stocks in 2026",
+     "src": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMlI3Q1BuQkJJMEd3em55MnFkVW0tckkzVE9ZTWszOTNQVkJaenR1NVFIRmdDdkNJSTZQTXFRU0dOMUJmUndCRDVORUdCYUQzZ0x1SHN3M21xV3czdEJtZU0yWEdiVG10MVRwbTJ5QVNGTEFFUFhKTlJxLWZ2R2F1azRZWG85V2wxT2ZjcmVZd0JxQWNRcGdBWmNqWmQxTUNiY3cwVS1KVVBkM29XcXBpVGR3?oc=5",
+     "priority": false
+    },
+    {
+     "date": "2027-01-01",
      "time": "18:34",
      "title": "Retail investors pour S$7.7 billion into Singapore stocks in 2026",
      "src": "The Business Times",
@@ -193,14 +201,6 @@
      "title": "CNA938 Rewind - Singapore GDP grows 5.4% in Q3 as MAS holds monetary policy steady",
      "src": "CNA",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVXo1NzN6TTJiMzFTeFRxZ0gyVjVidjk5TThkd2pnMXRQWHZ6UDlKMVZKb0dWczU5ZTdJZFRmQzZ1UkRGb2N3RUU0NTB1eDl3VzVzU21ZNEQ4bG8wTmppZzhsS1RmanF5Q3BiZnIweWhEZHdfem00R1ZtcnhpVmMzaTVIU01SVHQ1QzVDSlA5REZhZjZIY29xYzZNNUphTTZOYXljYm1BVzF4WmEtQW03TnZzQzNIbEFvRW5ZaFotdERUMWtneEx3TS1XQnc2X0RTX3lXRXBrckJBdmRDeHdmdVd6Y29lczYwTnpIZg?oc=5",
-     "priority": false
-    },
-    {
-     "date": "2026-12-31",
-     "time": "13:45",
-     "title": "Singapore stocks face choppy start to 2027 after roller-coaster ride in 2026",
-     "src": "The Straits Times",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGpkTEZnSzB3YlVwcTVfdnJmMUd1MENVeW1Fa2E2VjExR0dvRURJajNyY3RkeU9Fb1lSVkhLeHE1QjFuREVaaUlHOEhrMUFLQVVHNkt0cmNsSlFLcTRBczI0eU83bVhpQThkVllpdzdSbG43ZmFLXzdTbzRReGZpSGpvV3RObUE4aEZOUmZ5QlpmNUFPS3FUQjJ3ZWd3eXRqcmxrOEJJaHJBZnRnWlg4d0RMc0c?oc=5",
      "priority": false
     }
    ]
